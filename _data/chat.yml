@@ -1,5 +1,3 @@
 active_provider: openai
-
-providers:
-  openai:
-    model: gpt-4o
+active_model: gpt-4o
+# Provider/model definitions are shared by Jekyll and the Worker in chat-providers.json.

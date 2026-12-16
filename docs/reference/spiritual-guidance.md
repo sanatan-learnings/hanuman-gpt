@@ -1,13 +1,15 @@
 # Spiritual Guidance API Configuration
 
-The spiritual guidance feature uses OpenAI's API through a Cloudflare Worker proxy for secure, frictionless access. The RAG system searches across all enabled collections (Hanuman Chalisa, Sundar Kaand, etc.).
+The spiritual guidance feature uses configurable chat providers through a Cloudflare Worker proxy. Direct OpenAI remains the default; NVIDIA Inference Hub is available for integration trials with Nemotron 3 Ultra and GPT-6.2 Sol. See [chat provider configuration](../guides/chat-provider-switching.md) for setup, model selection and validation. The RAG system searches across enabled collections independently of the chat provider.
 
 ## Current Setup: Cloudflare Worker
 
 **Architecture:**
 ```
-User Browser → Cloudflare Worker → OpenAI API → Response
-                (proxies request)   (GPT-4 + embeddings)
+User Browser → Cloudflare Worker → OpenAI or Inference Hub → Response
+                (chat routing)
+
+Verse retrieval → Existing configured embedding provider (unchanged)
 ```
 
 **Benefits:**
@@ -29,19 +31,14 @@ const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev';
 1. User asks a question in the guidance interface
 2. Browser sends request to Cloudflare Worker
 3. Worker validates and rate-limits the request
-4. Worker forwards to OpenAI API (using secure API key)
-5. OpenAI returns spiritual guidance response
-6. Worker sends response back to browser
+4. Worker validates the configured provider/model and applies that model's request settings
+5. The selected provider returns a response
+6. Worker normalizes the response for the browser and its verse citations
 
 ## Cost
 
 - **Cloudflare Worker**: Free (within 100k requests/day limit)
-- **OpenAI API**: ~$0.01 per query
-  - Query embedding: ~$0.0000004
-  - GPT-4o input: ~$0.005
-  - GPT-4o output: ~$0.005
-
-**Example**: 100 queries/day = $1/day = ~$30/month
+- **Model APIs**: cost depends on the chosen chat model, retrieval provider and token usage. Compare actual rates and measured token counts during evaluation; an absent catalog price does not imply free usage.
 
 ## Security
 

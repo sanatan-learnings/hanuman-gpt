@@ -1,21 +1,77 @@
 /**
  * Cloudflare Worker - API Proxy for Hanuman GPT
  *
- * This worker securely proxies OpenAI, Hugging Face, and Bedrock requests without exposing API keys.
+ * This worker securely proxies chat and embedding requests without exposing API keys.
  * Deploy this to Cloudflare Workers and set required secrets.
  *
  * Deployment:
  *   1. Go to https://dash.cloudflare.com/
  *   2. Workers & Pages > Create Application > Create Worker
- *   3. Paste this code
+ *   3. Run wrangler deploy from this repository (bundles shared imports)
  *   4. Settings > Variables > Add secrets:
  *      - OPENAI_API_KEY (for chat + OpenAI embeddings)
+ *      - INFERENCE_HUB_API_KEY (for Inference Hub chat trials)
  *      - HF_TOKEN (for Hugging Face embeddings)
  *      - AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY (+ AWS_SESSION_TOKEN if temporary creds)
  *      - AWS_REGION (for Bedrock embeddings, e.g. us-east-1)
  *   5. Copy worker URL (e.g., https://hanumanji-api.your-subdomain.workers.dev)
  *   6. Update WORKER_URL in assets/js/guidance.js
  */
+
+import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
+import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
+
+function chatError(message, status, type) {
+  return Response.json({ error: { message, type } }, { status, headers: CORS_HEADERS });
+}
+
+async function handleChatRequest(body, env) {
+  let selection;
+  try {
+    const provider = body.type === 'chat_inference-hub' ? 'inference-hub' : 'openai';
+    selection = resolveChatModel(chatProviders, provider, body.model);
+  } catch (error) {
+    return chatError(error.message, 400, 'invalid_request_error');
+  }
+  const messages = body.messages;
+  if (!Array.isArray(messages) || messages.length === 0 || messages.length > 40 ||
+      messages.some(message => !message || !['system', 'user', 'assistant'].includes(message.role) ||
+        typeof message.content !== 'string' || !message.content.trim()) ||
+      messages.reduce((total, message) => total + message.content.length, 0) > 120000) {
+    return chatError('Provide 1–40 text messages, up to 120,000 characters in total.', 400, 'invalid_request_error');
+  }
+  const key = env[selection.providerConfig.secret];
+  if (!key) return chatError('The selected chat provider is not configured.', 503, 'configuration_error');
+
+  const upstream = buildChatRequest(selection, messages);
+  const controller = new AbortController();
+  const configuredTimeout = Number(env.CHAT_TIMEOUT_MS);
+  const timeoutMs = configuredTimeout > 0 ? Math.min(configuredTimeout, 60000) : 45000;
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  console.log('route=chat', 'provider=', selection.provider, 'model=', selection.model);
+  try {
+    const response = await fetch(upstream.url, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(upstream.body),
+      signal: controller.signal
+    });
+    if (!response.ok) {
+      console.warn('Chat upstream error', selection.provider, response.status);
+      if (response.status === 429) return chatError('The chat provider is busy or its quota is exhausted. Please try again later.', 429, 'rate_limit_error');
+      if ([401, 403].includes(response.status)) return chatError('The chat provider could not authorize this model. Please contact the site operator.', 502, 'provider_auth_error');
+      return chatError('The chat provider is unavailable. Please try again later.', 502, 'provider_error');
+    }
+    const normalized = normalizeChatResponse(await response.json(), selection.profile.api);
+    return Response.json({ ...normalized, model: selection.model, provider: selection.provider }, { headers: CORS_HEADERS });
+  } catch (error) {
+    if (controller.signal.aborted) return chatError('The chat provider took too long to respond. Please try again.', 504, 'timeout_error');
+    // Never relay an upstream exception: it may contain credentials or internal URLs.
+    return chatError('The chat provider returned no complete answer. Please retry or choose another model.', 502, 'provider_error');
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 // CORS headers for browser requests
 const CORS_HEADERS = {
@@ -387,54 +443,8 @@ async function handleRequest(request, env) {
           'Content-Type': 'application/json',
         },
       });
-    } else if (!body.type || body.type === 'chat_openai') {
-      console.log('route=chat provider=openai model=', body.model || 'gpt-4o');
-      if (!env.OPENAI_API_KEY) {
-        console.error('OPENAI_API_KEY not set in worker secrets');
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Server configuration error: OPENAI_API_KEY missing',
-            type: 'configuration_error',
-          }
-        }), {
-          status: 500,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      // Validate chat request
-      if (!body.messages || !Array.isArray(body.messages)) {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Invalid request: messages array required',
-            type: 'invalid_request_error',
-          }
-        }), {
-          status: 400,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      // Forward chat completion request to OpenAI
-      upstreamResponse = await fetch('https://api.openai.com/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${env.OPENAI_API_KEY}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          model: body.model || 'gpt-4o',
-          messages: body.messages,
-          temperature: body.temperature || 0.7,
-          max_tokens: body.max_tokens || 1000,
-        }),
-      });
+    } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_inference-hub') {
+      return handleChatRequest(body, env);
     } else {
       return new Response(JSON.stringify({
         error: {

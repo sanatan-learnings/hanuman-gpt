@@ -36,6 +36,7 @@ exclude:
   - .venv/
   - scripts/
   - workers/
+  - tests/
   - data/embeddings/puranic/
   - "**/*.temp.*"
 

@@ -1,0 +1,20 @@
+name: Chat provider tests
+
+on:
+  push:
+    paths: ['_data/chat*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', '.github/workflows/chat-tests.yml']
+  pull_request:
+    paths: ['_data/chat*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', '.github/workflows/chat-tests.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/*.test.mjs

@@ -37,7 +37,7 @@ See [setup guide](setup.md) for detailed local development instructions.
 
 ## Cloudflare Worker (API Proxy)
 
-Deploy a serverless proxy for OpenAI chat and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys.
+Deploy a serverless proxy for configurable chat (OpenAI or Inference Hub) and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys. See [chat provider/model setup](chat-provider-switching.md) for Inference Hub secrets, deployment order and integration checks.
 
 ### Benefits
 
@@ -78,7 +78,8 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 
 **Prerequisites:**
 - Cloudflare account: https://dash.cloudflare.com/sign-up
-- OpenAI API key (required for chat)
+- OpenAI API key (for OpenAI chat and OpenAI embeddings)
+- Inference Hub application key (only for Hub chat trials)
 - AWS IAM credentials with Bedrock model access (required if runtime provider is Bedrock)
 - Hugging Face token (required if runtime provider is Hugging Face)
 - Node.js and Wrangler CLI

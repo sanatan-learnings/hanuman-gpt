@@ -1,0 +1,105 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import providers from '../_data/chat-providers.json' with { type: 'json' };
+import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
+
+const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8')
+    .replace(/^import .*?;\n/, '');
+
+function browser(saved = {}, direct = false) {
+    const storage = new Map(Object.entries(saved));
+    const elements = new Map();
+    for (const id of ['runtimeChatProviderSelect', 'runtimeChatModelSelect', 'runtimeChatProviderLabel',
+        'runtimeChatModelLabel', 'runtimeConfigStatus']) elements.set(id, {
+        value: '', style: {}, textContent: '', options: [],
+        replaceChildren() { this.options = []; },
+        appendChild(option) { this.options.push(option); }
+    });
+    const context = vm.createContext({
+        window: { CHAT_CONFIG: { provider: 'openai', model: 'gpt-4o', providers }, addEventListener() {} },
+        document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
+        localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
+        setTimeout() { return 1; }, clearTimeout() {}, console,
+        resolveChatModel, buildChatRequest, normalizeChatResponse,
+        fetch: async () => { throw new Error('Unexpected network call'); }
+    });
+    vm.runInContext(direct ? source.replace("const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev';", "const WORKER_URL = '';") : source, context);
+    const run = code => vm.runInContext(code, context);
+    return { context, elements, storage, run };
+}
+
+test('provider/model selectors are independent, remembered per provider, and do not reset history or embeddings', () => {
+    const b = browser();
+    b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
+    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.context.applyRuntimeChatProviderSelection();
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nvidia/nemotron-3-ultra');
+    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 2);
+    b.elements.get('runtimeChatModelSelect').value = 'openai/openai/gpt-6.2-sol';
+    b.context.applyRuntimeChatModelSelection();
+    b.elements.get('runtimeChatProviderSelect').value = 'openai';
+    b.context.applyRuntimeChatProviderSelection();
+    assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
+    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.context.applyRuntimeChatProviderSelection();
+    assert.equal(b.run('runtimeChatConfig.model'), 'openai/openai/gpt-6.2-sol');
+    assert.equal(b.run('conversationHistory[0].content'), 'पहला प्रश्न');
+    assert.equal(b.run('embeddingsData.marker'), true);
+    const reloaded = browser(Object.fromEntries(b.storage));
+    assert.equal(reloaded.run('runtimeChatConfig.model'), 'openai/openai/gpt-6.2-sol');
+});
+
+test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {
+    for (const value of ['invalid JSON', 'null', '7', '[]', '{"openai":"removed-model"}']) {
+        const b = browser({ hc_chat_provider_override: 'removed-provider', hc_chat_model_overrides: value });
+        assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
+        assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
+    }
+});
+
+test('switching during an answer is blocked; direct browser mode cannot select Hub', () => {
+    const b = browser();
+    b.run('isProcessing = true');
+    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.context.applyRuntimeChatProviderSelection();
+    assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
+    const direct = browser({}, true);
+    direct.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    direct.context.applyRuntimeChatProviderSelection();
+    assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
+    const cachedHub = browser({ hc_chat_provider_override: 'inference-hub' }, true);
+    assert.equal(cachedHub.run('runtimeChatConfig.provider'), 'openai');
+});
+
+test('browser sends RAG context and follow-up history to the selected Worker route', async () => {
+    const b = browser();
+    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.context.applyRuntimeChatProviderSelection();
+    b.run("conversationHistory = [{ role: 'user', content: 'First question' }, { role: 'assistant', content: 'Previous answer' }]");
+    b.context.fetch = async (_, options) => {
+        const body = JSON.parse(options.body);
+        assert.equal(body.type, 'chat_inference-hub');
+        assert.equal(body.model, 'nvidia/nvidia/nemotron-3-ultra');
+        assert.match(body.messages[0].content, /Relevant Verses/);
+        assert.equal(body.messages[1].content, 'First question');
+        assert.equal(body.messages.at(-1).content, 'Follow-up');
+        assert.equal(body.temperature, undefined);
+        return Response.json({ choices: [{ message: { content: 'Guidance with citations' }, finish_reason: 'stop' }] });
+    };
+    assert.equal(await b.context.getGuidance('Follow-up', [], 'en'), 'Guidance with citations');
+});
+
+test('direct OpenAI still uses the user key and model-specific request settings', async () => {
+    const b = browser({}, true);
+    b.run("apiKey = 'user-key'");
+    b.context.fetch = async (url, options) => {
+        assert.equal(url, 'https://api.openai.com/v1/chat/completions');
+        assert.equal(options.headers.Authorization, 'Bearer user-key');
+        assert.equal(JSON.parse(options.body).max_tokens, 300);
+        assert.equal(JSON.parse(options.body).type, undefined);
+        return Response.json({ choices: [{ message: { content: 'Answer' }, finish_reason: 'stop' }] });
+    };
+    assert.equal(await b.context.getGuidance('Question', [], 'en'), 'Answer');
+});

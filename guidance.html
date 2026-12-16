@@ -7,10 +7,12 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 {% assign t_hi = site.data.translations.hi %}
 {% assign emb = site.data.embeddings %}
 {% assign chat = site.data.chat %}
+{% assign chat_providers = site.data['chat-providers'] %}
 {% assign active_provider_key = emb.active_provider | default: 'openai' %}
 {% assign active_provider = emb.providers[active_provider_key] %}
 {% assign active_chat_provider_key = chat.active_provider | default: 'openai' %}
-{% assign active_chat_provider = chat.providers[active_chat_provider_key] %}
+{% assign active_chat_provider = chat_providers[active_chat_provider_key] %}
+{% assign active_chat_model = chat.active_model | default: active_chat_provider.default_model %}
 
 <div class="guidance-container">
     <div class="guidance-header">
@@ -107,7 +109,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
             <span data-lang="en">Chat:</span>
             <span data-lang="hi">चैट:</span>
             <strong id="runtimeChatProviderLabel">{{ active_chat_provider_key }}</strong>
-            <code id="runtimeChatModelLabel">{{ active_chat_provider.model }}</code>
+            <code id="runtimeChatModelLabel">{{ active_chat_model }}</code>
         </div>
     </div>
 
@@ -134,10 +136,19 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
                     <span data-lang="hi">चैट प्रदाता</span>
                 </label>
                 <select id="runtimeChatProviderSelect">
-                    {% for provider_hash in chat.providers %}
+                    {% for provider_hash in chat_providers %}
                     {% assign provider_key = provider_hash[0] %}
                     {% assign provider_value = provider_hash[1] %}
-                    <option value="{{ provider_key }}">{{ provider_key }} ({{ provider_value.model }})</option>
+                    <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                    {% endfor %}
+                </select>
+                <label for="runtimeChatModelSelect">
+                    <span data-lang="en">Chat model</span>
+                    <span data-lang="hi">चैट मॉडल</span>
+                </label>
+                <select id="runtimeChatModelSelect">
+                    {% for model_hash in active_chat_provider.models %}
+                    <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
                     {% endfor %}
                 </select>
             </div>
@@ -622,8 +633,8 @@ window.EMBEDDINGS_CONFIG = {
 };
 window.CHAT_CONFIG = {
     provider: "{{ active_chat_provider_key }}",
-    model: "{{ active_chat_provider.model | default: 'gpt-4o' }}",
-    providers: {{ chat.providers | jsonify }}
+    model: {{ active_chat_model | jsonify }},
+    providers: {{ chat_providers | jsonify }}
 };
 </script>
-<script src="{{ '/assets/js/guidance.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/guidance.js' | relative_url }}"></script>

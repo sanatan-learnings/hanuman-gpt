@@ -15,7 +15,7 @@
  *      - AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY (+ AWS_SESSION_TOKEN if temporary creds)
  *      - AWS_REGION (for Bedrock embeddings, e.g. us-east-1)
  *   5. Copy worker URL (e.g., https://hanumanji-api.your-subdomain.workers.dev)
- *   6. Update WORKER_URL in assets/js/guidance.js
+ *   6. Update guidance_worker_url in _config.yml
  */
 
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };

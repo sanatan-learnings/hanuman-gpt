@@ -113,9 +113,9 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
    - Format: `https://hanumanji-api.your-subdomain.workers.dev`
 
 5. **Update Frontend:**
-   Edit `assets/js/guidance.js`:
-   ```javascript
-   const WORKER_URL = 'https://your-worker-url.workers.dev';
+   Edit `_config.yml`:
+   ```yaml
+   guidance_worker_url: "https://your-worker-url.workers.dev"
    ```
 
 6. **Test Chat Path:**
@@ -134,7 +134,7 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 
 8. **Deploy to GitHub:**
    ```bash
-   git add assets/js/guidance.js
+   git add _config.yml
    git commit -m "Enable Cloudflare Worker for spiritual guidance"
    git push
    ```

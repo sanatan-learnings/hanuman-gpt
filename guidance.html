@@ -632,6 +632,7 @@ window.EMBEDDINGS_CONFIG = {
     }
 };
 window.CHAT_CONFIG = {
+    workerUrl: {{ site.guidance_worker_url | jsonify }},
     provider: "{{ active_chat_provider_key }}",
     model: {{ active_chat_model | jsonify }},
     providers: {{ chat_providers | jsonify }}

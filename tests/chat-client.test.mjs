@@ -18,14 +18,15 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
-        window: { CHAT_CONFIG: { provider: 'openai', model: 'gpt-4o', providers }, addEventListener() {} },
+        window: { CHAT_CONFIG: { provider: 'openai', model: 'gpt-4o', providers,
+            workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
         setTimeout() { return 1; }, clearTimeout() {}, console,
         resolveChatModel, buildChatRequest, normalizeChatResponse,
         fetch: async () => { throw new Error('Unexpected network call'); }
     });
-    vm.runInContext(direct ? source.replace("const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev';", "const WORKER_URL = '';") : source, context);
+    vm.runInContext(source, context);
     const run = code => vm.runInContext(code, context);
     return { context, elements, storage, run };
 }
@@ -78,7 +79,8 @@ test('browser sends RAG context and follow-up history to the selected Worker rou
     b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
     b.context.applyRuntimeChatProviderSelection();
     b.run("conversationHistory = [{ role: 'user', content: 'First question' }, { role: 'assistant', content: 'Previous answer' }]");
-    b.context.fetch = async (_, options) => {
+    b.context.fetch = async (url, options) => {
+        assert.equal(url, 'http://127.0.0.1:8787');
         const body = JSON.parse(options.body);
         assert.equal(body.type, 'chat_inference-hub');
         assert.equal(body.model, 'nvidia/nvidia/nemotron-3-ultra');

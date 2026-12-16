@@ -34,10 +34,9 @@ const CHAT_OVERRIDE_STORAGE_KEY = 'hc_chat_provider_override';
 const CHAT_MODEL_STORAGE_KEY = 'hc_chat_model_overrides';
 const PROVIDER_CONFIG_MAP = EMBEDDINGS_CONFIG.providers || {};
 const CHAT_PROVIDER_CONFIG_MAP = CHAT_CONFIG.providers || {};
-// Cloudflare Worker URL (set this after deploying your worker)
-// If set, the worker will be used and API key won't be required from users
-// Example: 'https://hanumanji-api.your-subdomain.workers.dev'
-const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev'; // Leave empty to use user-provided API key mode
+// Jekyll injects this from _config.yml; _config.dev.yml points to the local Worker.
+// An empty value selects user-provided OpenAI key mode.
+const WORKER_URL = CHAT_CONFIG.workerUrl || '';
 
 let runtimeEmbeddingsConfig = resolveRuntimeEmbeddingsConfig();
 let runtimeChatConfig = resolveRuntimeChatConfig();

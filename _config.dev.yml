@@ -1,0 +1,3 @@
+# Apply after _config.yml. Local chat and query embeddings use the local Worker.
+url: "http://127.0.0.1:4000"
+guidance_worker_url: "http://127.0.0.1:8787"

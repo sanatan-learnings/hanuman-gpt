@@ -21,9 +21,9 @@ Verse retrieval → Existing configured embedding provider (unchanged)
 - ✅ Works with GitHub Pages hosting
 
 **Configuration:**
-```javascript
-// assets/js/guidance.js
-const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev';
+```yaml
+# _config.yml
+guidance_worker_url: "https://hanumanji-api.arungupta.workers.dev"
 ```
 
 ## How It Works
@@ -51,9 +51,9 @@ const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev';
 
 The code supports an alternative mode where users provide their own OpenAI API keys:
 
-```javascript
-// To enable user-provided key mode:
-const WORKER_URL = ''; // Empty string
+```yaml
+# To enable user-provided key mode:
+guidance_worker_url: ""
 ```
 
 This removes all costs for you but adds friction (users must create OpenAI accounts and enter API keys).

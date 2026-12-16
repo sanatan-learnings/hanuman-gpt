@@ -43,6 +43,41 @@ These are catalog-based profiles, not an assertion that a deployment's key has a
 4. Publish the site. On `/guidance/?lang=en`, open **Config**, choose **Inference Hub**, then choose **Nemotron 3 Ultra** under **Chat model**. The model menu updates for the selected provider, and choices are remembered per browser and provider. Conversation history is preserved when switching between answers. Provider/model switching is blocked while an answer is in flight.
 5. Verify English and Hindi questions, a follow-up, rendered citations and the displayed provider/model. Then test GPT-6.2 Sol to exercise Responses normalization. Test a deployment without the Hub secret and confirm a clear configuration error.
 
+## Local dev server
+
+Use Ruby 3.3 (matching the site workflow), Bundler 4.0.4 and Node 22 or newer. Install the site dependencies once:
+
+```bash
+gem install bundler -v 4.0.4
+bundle install
+```
+
+Create `.dev.vars` in the repository root with your development credentials:
+
+```dotenv
+OPENAI_API_KEY=your-openai-development-key
+INFERENCE_HUB_API_KEY=your-inference-hub-development-key
+```
+
+The OpenAI key is still needed for query embeddings when testing Hub chat. `.dev.vars` is ignored by Git and excluded from the site build. Do not commit credentials. Local mode does not deploy a Worker, but requests to model providers use the supplied credentials and their quotas.
+
+Start two terminals from the checkout:
+
+```bash
+# Terminal 1: local Worker, reads .dev.vars automatically
+npx wrangler@4 dev --local --ip 127.0.0.1 --port 8787
+```
+
+```bash
+# Terminal 2: local Jekyll site, explicitly selects the local Worker
+bundle exec jekyll serve --config _config.yml,_config.dev.yml \
+  --host 127.0.0.1 --port 4000 --force_polling
+```
+
+Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config and select Inference Hub / Nemotron 3 Ultra. Ask an English question, a Hindi question and a follow-up. Browser Network requests must go to `127.0.0.1:8787`; the local Worker terminal reports the selected provider/model. The same page with `?lang=hi` tests the Hindi interface. Existing browser preferences may override `_data/chat.yml`.
+
+The local override applies to chat and query embeddings. Without `--config _config.yml,_config.dev.yml`, the site uses the production Worker URL. Use the repository's OpenAI collection embedding files for retrieval; this workflow does not require regenerating them.
+
 Example Worker request (replace the deployment URL):
 
 ```bash
@@ -64,7 +99,7 @@ Both API formats return the browser's existing `choices[0].message.content` shap
 
 ## Default and rollback
 
-Selecting a model under Config changes only that browser. To change the site default, edit `_data/chat.yml`, rebuild and publish. Saved browser choices take precedence; remove `hc_chat_provider_override` and `hc_chat_model_overrides` from local storage to test the site default again.
+Selecting a model under Config changes only that browser. To change the site default, edit `_data/chat.yml`, rebuild and publish. `_config.yml` selects the production Worker URL; `_config.dev.yml` overrides it for local testing. Saved browser choices take precedence; remove `hc_chat_provider_override` and `hc_chat_model_overrides` from local storage to test the site default again.
 
 To revert an integration trial, choose OpenAI under Config or restore the previous provider/model default. Keep the registry version consistent between Worker and site. After GPT-4o's shutdown, recovery must use a supported model, not GPT-4o.
 

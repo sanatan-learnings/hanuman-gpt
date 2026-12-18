@@ -1,0 +1,13 @@
+# Local Cloudflare Worker credentials. From the repository root:
+#   cp .dev.vars.example .dev.vars
+# Fill in .dev.vars, then start (or restart) wrangler dev.
+# Never commit .dev.vars or put real keys in this sample.
+# .env is used by content-generation scripts; Wrangler reads .dev.vars.
+
+# Required for query embeddings, including when chat uses NVIDIA Inference Hub.
+# Also used when OpenAI is selected as the chat provider.
+OPENAI_API_KEY=
+
+# Required only when NVIDIA Inference Hub is selected as the chat provider.
+# Use a dedicated development credential with access to the selected model.
+INFERENCE_HUB_API_KEY=

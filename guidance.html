@@ -108,8 +108,8 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
         <div class="runtime-summary-item">
             <span data-lang="en">Chat:</span>
             <span data-lang="hi">चैट:</span>
-            <strong id="runtimeChatProviderLabel">{{ active_chat_provider_key }}</strong>
-            <code id="runtimeChatModelLabel">{{ active_chat_model }}</code>
+            <strong id="runtimeChatProviderLabel">{{ active_chat_provider.name }}</strong>
+            <code id="runtimeChatModelLabel" title="{{ active_chat_model }}">{{ active_chat_provider.models[active_chat_model].name }}</code>
         </div>
     </div>
 
@@ -514,10 +514,6 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     display: flex;
     align-items: center;
     gap: 6px;
-}
-
-.runtime-summary-item strong {
-    text-transform: lowercase;
 }
 
 .runtime-summary-item code {

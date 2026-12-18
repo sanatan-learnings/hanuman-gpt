@@ -10,7 +10,7 @@
  *   3. Run wrangler deploy from this repository (bundles shared imports)
  *   4. Settings > Variables > Add secrets:
  *      - OPENAI_API_KEY (for chat + OpenAI embeddings)
- *      - INFERENCE_HUB_API_KEY (for Inference Hub chat trials)
+ *      - INFERENCE_HUB_API_KEY (for NVIDIA Inference Hub chat trials)
  *      - HF_TOKEN (for Hugging Face embeddings)
  *      - AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY (+ AWS_SESSION_TOKEN if temporary creds)
  *      - AWS_REGION (for Bedrock embeddings, e.g. us-east-1)

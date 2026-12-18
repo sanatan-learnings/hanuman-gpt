@@ -6,7 +6,7 @@
     "default_model": "gpt-4o",
     "models": {
       "gpt-4o": {
-        "name": "GPT-4o (legacy baseline)",
+        "name": "GPT-4o",
         "api": "chat_completions",
         "token_parameter": "max_tokens",
         "max_output_tokens": 300,
@@ -15,13 +15,13 @@
     }
   },
   "inference-hub": {
-    "name": "Inference Hub",
+    "name": "NVIDIA Inference Hub",
     "base_url": "https://inference-api.nvidia.com/v1",
     "secret": "INFERENCE_HUB_API_KEY",
     "default_model": "nvidia/nvidia/nemotron-3-ultra",
     "models": {
       "nvidia/nvidia/nemotron-3-ultra": {
-        "name": "Nemotron 3 Ultra (integration trial)",
+        "name": "Nemotron 3 Ultra",
         "api": "chat_completions",
         "token_parameter": "max_tokens",
         "max_output_tokens": 2048,
@@ -32,7 +32,7 @@
         }
       },
       "openai/openai/gpt-6.2-sol": {
-        "name": "GPT-6.2 Sol (integration trial)",
+        "name": "GPT-6.2 Sol",
         "api": "responses",
         "token_parameter": "max_output_tokens",
         "max_output_tokens": 4096,

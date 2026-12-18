@@ -19,9 +19,9 @@ The Hub registry includes:
 
 These are catalog-based profiles, not an assertion that a deployment's key has access. Confirm the exact model IDs and supported request options using the application's Hub key. Nemotron's profile disables thinking through `chat_template_kwargs.enable_thinking`; verify that the Hub deployment accepts this option and returns final text. Empty, reasoning-only and output-limited results are surfaced as errors.
 
-## Test Inference Hub
+## Test NVIDIA Inference Hub
 
-1. Confirm Inference Hub permits this public application's workload and that its API is reachable from Cloudflare. Use a dedicated application credential with the required model entitlements.
+1. Confirm NVIDIA Inference Hub permits this public application's workload and that its API is reachable from Cloudflare. Use a dedicated application credential with the required model entitlements.
 2. Store the key as a Worker secret:
 
    ```bash
@@ -40,7 +40,7 @@ These are catalog-based profiles, not an assertion that a deployment's key has a
 
    Wrangler bundles the imported registry and shared protocol module. Pasting only `cloudflare-worker.js` into the dashboard is no longer sufficient.
 
-4. Publish the site. On `/guidance/?lang=en`, open **Config**, choose **Inference Hub**, then choose **Nemotron 3 Ultra** under **Chat model**. The model menu updates for the selected provider, and choices are remembered per browser and provider. Conversation history is preserved when switching between answers. Provider/model switching is blocked while an answer is in flight.
+4. Publish the site. On `/guidance/?lang=en`, open **Config**, choose **NVIDIA Inference Hub**, then choose **Nemotron 3 Ultra** under **Chat model**. The model menu updates for the selected provider, and choices are remembered per browser and provider. Conversation history is preserved when switching between answers. Provider/model switching is blocked while an answer is in flight.
 5. Verify English and Hindi questions, a follow-up, rendered citations and the displayed provider/model. Then test GPT-6.2 Sol to exercise Responses normalization. Test a deployment without the Hub secret and confirm a clear configuration error.
 
 ## Local dev server
@@ -52,14 +52,15 @@ gem install bundler -v 4.0.4
 bundle install
 ```
 
-Create `.dev.vars` in the repository root with your development credentials:
+Copy the checked-in sample from the repository root:
 
-```dotenv
-OPENAI_API_KEY=your-openai-development-key
-INFERENCE_HUB_API_KEY=your-inference-hub-development-key
+```bash
+cp .dev.vars.example .dev.vars
 ```
 
-The OpenAI key is still needed for query embeddings when testing Hub chat. `.dev.vars` is ignored by Git and excluded from the site build. Do not commit credentials. Local mode does not deploy a Worker, but requests to model providers use the supplied credentials and their quotas.
+Open `.dev.vars` in your editor and fill in `OPENAI_API_KEY` and, for Hub chat, `INFERENCE_HUB_API_KEY`. The sample contains empty values; copying it alone does not configure authentication. If `.dev.vars` already exists, edit it rather than overwriting it. Restart the local Worker after changing keys.
+
+The OpenAI key is still needed for query embeddings when testing Hub chat. `.dev.vars` is ignored by Git and excluded from the site build; `.dev.vars.example` is tracked as a template. The separate `.env` file is for content-generation scripts and is not read by this Worker setup. Do not commit credentials. Local mode does not deploy a Worker, but requests to model providers use the supplied credentials and their quotas.
 
 Start two terminals from the checkout:
 
@@ -74,7 +75,7 @@ bundle exec jekyll serve --config _config.yml,_config.dev.yml \
   --host 127.0.0.1 --port 4000 --force_polling
 ```
 
-Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config and select Inference Hub / Nemotron 3 Ultra. Ask an English question, a Hindi question and a follow-up. Browser Network requests must go to `127.0.0.1:8787`; the local Worker terminal reports the selected provider/model. The same page with `?lang=hi` tests the Hindi interface. Existing browser preferences may override `_data/chat.yml`.
+Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config and select NVIDIA Inference Hub / Nemotron 3 Ultra. Ask an English question, a Hindi question and a follow-up. Browser Network requests must go to `127.0.0.1:8787`; the local Worker terminal reports the selected provider/model. The same page with `?lang=hi` tests the Hindi interface. Existing browser preferences may override `_data/chat.yml`.
 
 The local override applies to chat and query embeddings. Without `--config _config.yml,_config.dev.yml`, the site uses the production Worker URL. Use the repository's OpenAI collection embedding files for retrieval; this workflow does not require regenerating them.
 
@@ -105,4 +106,8 @@ To revert an integration trial, choose OpenAI under Config or restore the previo
 
 ## Verification status
 
-Automated tests mock upstream APIs. They cover routing, credentials, request parameters, English/Hindi text transport, conversation history, storage recovery, errors, response normalization and the existing embedding path. A successful live Hub request and approval for this public workload are separate deployment checks; do not treat the automated tests as completing them. Comparative answer-quality and cost evaluation belongs to #40.
+All 15 automated tests pass with mocked upstream APIs. They cover routing, credentials, request parameters, English/Hindi text transport, conversation history, storage recovery, errors, response normalization and the existing embedding path.
+
+Local smoke tests also returned HTTP 200 for OpenAI query embeddings and chat, and for English/Hindi follow-up requests through NVIDIA Inference Hub using Nemotron 3 Ultra and GPT-6.2 Sol. The local Jekyll guidance page and its required scripts, styles and OpenAI embedding manifest loaded successfully. These checks establish connectivity and response handling, not comparative answer quality.
+
+Before production rollout, confirm permission for this public application's workload and connectivity from the deployed Cloudflare Worker. No production deployment was performed as part of these local checks. Comparative answer-quality and cost evaluation belongs to #40; embedding provider/model separation belongs to #42.

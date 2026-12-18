@@ -68,8 +68,11 @@ function updateRuntimeBadge() {
 function updateRuntimeChatBadge() {
     const providerEl = document.getElementById('runtimeChatProviderLabel');
     const modelEl = document.getElementById('runtimeChatModelLabel');
-    if (providerEl) providerEl.textContent = runtimeChatConfig.provider;
-    if (modelEl) modelEl.textContent = runtimeChatConfig.model;
+    if (providerEl) providerEl.textContent = runtimeChatConfig.providerConfig.name || runtimeChatConfig.provider;
+    if (modelEl) {
+        modelEl.textContent = runtimeChatConfig.profile.name || runtimeChatConfig.model;
+        modelEl.title = runtimeChatConfig.model;
+    }
 }
 
 function savedChatModels() {
@@ -167,7 +170,7 @@ function applyRuntimeChatProviderSelection() {
     if (!Object.hasOwn(CHAT_PROVIDER_CONFIG_MAP, select.value)) return;
     if (!WORKER_URL && select.value !== 'openai') {
         select.value = runtimeChatConfig.provider;
-        showRuntimeConfigStatus('Inference Hub requires the configured Worker.', true);
+        showRuntimeConfigStatus('NVIDIA Inference Hub requires the configured Worker.', true);
         return;
     }
     localStorage.setItem(CHAT_OVERRIDE_STORAGE_KEY, select.value);

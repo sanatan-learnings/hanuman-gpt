@@ -4,10 +4,10 @@
 # Never commit .dev.vars or put real keys in this sample.
 # .env is used by content-generation scripts; Wrangler reads .dev.vars.
 
-# Required for query embeddings, including when chat uses NVIDIA Inference Hub.
+# Required for query embeddings, including when chat uses NVIDIA API Catalog.
 # Also used when OpenAI is selected as the chat provider.
 OPENAI_API_KEY=
 
-# Required only when NVIDIA Inference Hub is selected as the chat provider.
-# Use a dedicated development credential with access to the selected model.
-INFERENCE_HUB_API_KEY=
+# Required only when NVIDIA API Catalog is selected as the chat provider.
+# Generate a public API key at build.nvidia.com, not internal Inference Hub.
+NVIDIA_API_KEY=

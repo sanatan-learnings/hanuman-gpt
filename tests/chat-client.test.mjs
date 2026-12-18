@@ -34,56 +34,56 @@ function browser(saved = {}, direct = false) {
 test('provider/model selectors are independent, remembered per provider, and do not reset history or embeddings', () => {
     const b = browser();
     b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
-    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nvidia/nemotron-3-ultra');
-    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 2);
-    b.elements.get('runtimeChatModelSelect').value = 'openai/openai/gpt-6.2-sol';
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 1);
+    b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3-ultra-550b-a55b';
     b.context.applyRuntimeChatModelSelection();
     b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
-    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'openai/openai/gpt-6.2-sol');
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
     assert.equal(b.run('conversationHistory[0].content'), 'पहला प्रश्न');
     assert.equal(b.run('embeddingsData.marker'), true);
     const reloaded = browser(Object.fromEntries(b.storage));
-    assert.equal(reloaded.run('runtimeChatConfig.model'), 'openai/openai/gpt-6.2-sol');
+    assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
 });
 
 test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {
     for (const value of ['invalid JSON', 'null', '7', '[]', '{"openai":"removed-model"}']) {
-        const b = browser({ hc_chat_provider_override: 'removed-provider', hc_chat_model_overrides: value });
+        const b = browser({ hc_chat_provider_override: 'inference-hub', hc_chat_model_overrides: value });
         assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
         assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
     }
 });
 
-test('switching during an answer is blocked; direct browser mode cannot select Hub', () => {
+test('switching during an answer is blocked; direct browser mode cannot select NVIDIA API', () => {
     const b = browser();
     b.run('isProcessing = true');
-    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
     const direct = browser({}, true);
-    direct.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    direct.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     direct.context.applyRuntimeChatProviderSelection();
     assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
-    const cachedHub = browser({ hc_chat_provider_override: 'inference-hub' }, true);
-    assert.equal(cachedHub.run('runtimeChatConfig.provider'), 'openai');
+    const cachedNvidia = browser({ hc_chat_provider_override: 'nvidia-api' }, true);
+    assert.equal(cachedNvidia.run('runtimeChatConfig.provider'), 'openai');
 });
 
 test('browser sends RAG context and follow-up history to the selected Worker route', async () => {
     const b = browser();
-    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     b.run("conversationHistory = [{ role: 'user', content: 'First question' }, { role: 'assistant', content: 'Previous answer' }]");
     b.context.fetch = async (url, options) => {
         assert.equal(url, 'http://127.0.0.1:8787');
         const body = JSON.parse(options.body);
-        assert.equal(body.type, 'chat_inference-hub');
-        assert.equal(body.model, 'nvidia/nvidia/nemotron-3-ultra');
+        assert.equal(body.type, 'chat_nvidia-api');
+        assert.equal(body.model, 'nvidia/nemotron-3-ultra-550b-a55b');
         assert.match(body.messages[0].content, /Relevant Verses/);
         assert.equal(body.messages[1].content, 'First question');
         assert.equal(body.messages.at(-1).content, 'Follow-up');
@@ -106,9 +106,9 @@ test('direct OpenAI still uses the user key and model-specific request settings'
     assert.equal(await b.context.getGuidance('Question', [], 'en'), 'Answer');
 });
 
-test('Hub throttling preserves structured errors and displays neutral English/Hindi guidance', async () => {
+test('NVIDIA API throttling preserves structured errors and displays neutral English/Hindi guidance', async () => {
     const b = browser();
-    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     b.context.fetch = async () => Response.json({ error: {
         type: 'rate_limit_error',

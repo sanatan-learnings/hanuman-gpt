@@ -66,6 +66,8 @@ bundle exec jekyll serve --force_polling
 
 **→ See [Local Development Guide](docs/guides/local-development.md)** for detailed setup instructions and troubleshooting.
 
+To test **Ask Hanuman** with a local API Worker, follow the [local chat setup](docs/guides/chat-provider-switching.md#local-dev-server), including copying `.dev.vars.example` to `.dev.vars` and adding development keys.
+
 ### Generate New Verse Content
 
 Use `verse-generate` to create new verses with AI-generated content, images, audio, and embeddings.

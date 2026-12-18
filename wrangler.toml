@@ -23,6 +23,8 @@ PURANIC_EMBEDDINGS_BASE_URL = "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.d
 
 # Secrets (set via `wrangler secret put`, not in this file):
 # OPENAI_API_KEY      -> OpenAI chat + OpenAI embeddings
+# INFERENCE_HUB_API_KEY -> Inference Hub chat (optional for integration trials)
+# CHAT_TIMEOUT_MS    -> Optional chat timeout in milliseconds (default 45000, max 60000)
 # HF_TOKEN            -> Hugging Face embeddings
 # AWS_ACCESS_KEY_ID   -> Bedrock embeddings
 # AWS_SECRET_ACCESS_KEY -> Bedrock embeddings

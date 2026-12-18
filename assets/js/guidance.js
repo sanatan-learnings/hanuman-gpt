@@ -1,12 +1,14 @@
+import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
+
 /**
  * Hanuman Chalisa Spiritual Guidance - RAG System
  *
  * This script implements a client-side RAG (Retrieval Augmented Generation) pipeline:
  * 1. Loads pre-generated embeddings across enabled collections
- * 2. Uses provider-aware query embeddings (OpenAI/Bedrock/Hugging Face) + OpenAI chat
+ * 2. Uses provider-aware query embeddings (OpenAI/Bedrock/Hugging Face) + configured chat
  * 3. Detects query language (English/Hindi)
  * 4. Performs semantic search using cosine similarity
- * 5. Sends relevant verses + query to GPT-4 for spiritual guidance
+ * 5. Sends relevant verses + query to the selected chat model
  * 6. Displays AI response with verse citations
  */
 
@@ -19,8 +21,6 @@ let isProcessing = false;
 // Configuration
 const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
 const TOP_K = 3; // Number of relevant verses to retrieve
-const MAX_TOKENS = 300;
-const TEMPERATURE = 0.7;
 const DEFAULT_EMBEDDINGS_INDEX_PATH = '/data/embeddings/providers/openai/collections/index.json';
 const EMBEDDINGS_CONFIG = (typeof window !== 'undefined' && window.EMBEDDINGS_CONFIG)
     ? window.EMBEDDINGS_CONFIG
@@ -31,15 +31,15 @@ const CHAT_CONFIG = (typeof window !== 'undefined' && window.CHAT_CONFIG)
 const HF_API_TOKEN_STORAGE_KEY = 'hc_hf_token';
 const EMBEDDINGS_OVERRIDE_STORAGE_KEY = 'hc_embeddings_provider_override';
 const CHAT_OVERRIDE_STORAGE_KEY = 'hc_chat_provider_override';
+const CHAT_MODEL_STORAGE_KEY = 'hc_chat_model_overrides';
 const PROVIDER_CONFIG_MAP = EMBEDDINGS_CONFIG.providers || {};
 const CHAT_PROVIDER_CONFIG_MAP = CHAT_CONFIG.providers || {};
+// Jekyll injects this from _config.yml; _config.dev.yml points to the local Worker.
+// An empty value selects user-provided OpenAI key mode.
+const WORKER_URL = CHAT_CONFIG.workerUrl || '';
+
 let runtimeEmbeddingsConfig = resolveRuntimeEmbeddingsConfig();
 let runtimeChatConfig = resolveRuntimeChatConfig();
-
-// Cloudflare Worker URL (set this after deploying your worker)
-// If set, the worker will be used and API key won't be required from users
-// Example: 'https://hanumanji-api.your-subdomain.workers.dev'
-const WORKER_URL = 'https://hanumanji-api.arungupta.workers.dev'; // Leave empty to use user-provided API key mode
 
 function resolveRuntimeEmbeddingsConfig() {
     const baseProvider = EMBEDDINGS_CONFIG.provider || 'openai';
@@ -65,23 +65,54 @@ function updateRuntimeBadge() {
     if (modelEl) modelEl.textContent = runtimeEmbeddingsConfig.model;
 }
 
+function getChatRateLimitMessage(error, lang) {
+    if (error.type !== 'rate_limit_error' && error.status !== 429) return null;
+    return lang === 'hi'
+        ? 'सेवा अभी व्यस्त है या उसकी उपयोग सीमा पूरी हो गई है। कृपया थोड़ी देर बाद पुनः प्रयास करें।'
+        : 'The service is busy or its usage limit has been reached. Please try again later.';
+}
+
 function updateRuntimeChatBadge() {
     const providerEl = document.getElementById('runtimeChatProviderLabel');
     const modelEl = document.getElementById('runtimeChatModelLabel');
-    if (providerEl) providerEl.textContent = runtimeChatConfig.provider;
-    if (modelEl) modelEl.textContent = runtimeChatConfig.model;
+    if (providerEl) providerEl.textContent = runtimeChatConfig.providerConfig.name || runtimeChatConfig.provider;
+    if (modelEl) {
+        modelEl.textContent = runtimeChatConfig.profile.name || runtimeChatConfig.model;
+        modelEl.title = runtimeChatConfig.model;
+    }
+}
+
+function savedChatModels() {
+    try {
+        const models = JSON.parse(localStorage.getItem(CHAT_MODEL_STORAGE_KEY));
+        return models && typeof models === 'object' && !Array.isArray(models) ? models : {};
+    }
+    catch { return {}; }
 }
 
 function resolveRuntimeChatConfig() {
-    const baseProvider = CHAT_CONFIG.provider || 'openai';
-    const overrideProvider = localStorage.getItem(CHAT_OVERRIDE_STORAGE_KEY);
-    const provider = (overrideProvider && CHAT_PROVIDER_CONFIG_MAP[overrideProvider]) ? overrideProvider : baseProvider;
-    const providerConfig = CHAT_PROVIDER_CONFIG_MAP[provider] || {};
+    const savedProvider = localStorage.getItem(CHAT_OVERRIDE_STORAGE_KEY);
+    const preferredProvider = Object.hasOwn(CHAT_PROVIDER_CONFIG_MAP, savedProvider) ? savedProvider : CHAT_CONFIG.provider;
+    const provider = WORKER_URL ? preferredProvider : 'openai';
+    const providerConfig = CHAT_PROVIDER_CONFIG_MAP[provider];
+    const savedModel = savedChatModels()[provider];
+    const configuredModel = provider === CHAT_CONFIG.provider ? CHAT_CONFIG.model : null;
+    const model = [savedModel, configuredModel, providerConfig.default_model]
+        .find(id => Object.hasOwn(providerConfig.models, id));
+    return resolveChatModel(CHAT_PROVIDER_CONFIG_MAP, provider, model);
+}
 
-    return {
-        provider,
-        model: providerConfig.model || CHAT_CONFIG.model || 'gpt-4o'
-    };
+function populateChatModels() {
+    const select = document.getElementById('runtimeChatModelSelect');
+    if (!select) return;
+    select.replaceChildren();
+    Object.entries(runtimeChatConfig.providerConfig.models).forEach(([id, profile]) => {
+        const option = document.createElement('option');
+        option.value = id;
+        option.textContent = profile.name;
+        select.appendChild(option);
+    });
+    select.value = runtimeChatConfig.model;
 }
 
 function showRuntimeConfigStatus(message, isError = false) {
@@ -107,6 +138,7 @@ function initRuntimeConfigPanel() {
     if (chatSelectEl) {
         chatSelectEl.value = runtimeChatConfig.provider;
     }
+    populateChatModels();
     updateRuntimeBadge();
     updateRuntimeChatBadge();
 }
@@ -135,24 +167,43 @@ async function applyRuntimeProviderSelection() {
 }
 
 function applyRuntimeChatProviderSelection() {
-    const selectEl = document.getElementById('runtimeChatProviderSelect');
-    if (!selectEl) return;
-
-    const nextProvider = selectEl.value;
-    const nextConfig = CHAT_PROVIDER_CONFIG_MAP[nextProvider];
-    if (!nextConfig) {
-        showRuntimeConfigStatus(`Unknown chat provider: ${nextProvider}`, true);
+    const select = document.getElementById('runtimeChatProviderSelect');
+    if (!select) return;
+    if (isProcessing) {
+        select.value = runtimeChatConfig.provider;
+        showRuntimeConfigStatus('Wait for the current answer before switching models.', true);
         return;
     }
-
-    runtimeChatConfig = {
-        provider: nextProvider,
-        model: nextConfig.model || 'gpt-4o'
-    };
-
-    localStorage.setItem(CHAT_OVERRIDE_STORAGE_KEY, nextProvider);
+    if (!Object.hasOwn(CHAT_PROVIDER_CONFIG_MAP, select.value)) return;
+    if (!WORKER_URL && select.value !== 'openai') {
+        select.value = runtimeChatConfig.provider;
+        showRuntimeConfigStatus('NVIDIA Inference Hub requires the configured Worker.', true);
+        return;
+    }
+    localStorage.setItem(CHAT_OVERRIDE_STORAGE_KEY, select.value);
+    runtimeChatConfig = resolveRuntimeChatConfig();
+    populateChatModels();
     updateRuntimeChatBadge();
     showRuntimeConfigStatus('Chat provider updated');
+}
+
+function applyRuntimeChatModelSelection() {
+    const select = document.getElementById('runtimeChatModelSelect');
+    if (!select) return;
+    if (isProcessing) {
+        select.value = runtimeChatConfig.model;
+        showRuntimeConfigStatus('Wait for the current answer before switching models.', true);
+        return;
+    }
+    try {
+        const next = resolveChatModel(CHAT_PROVIDER_CONFIG_MAP, runtimeChatConfig.provider, select.value);
+        const models = savedChatModels();
+        models[next.provider] = next.model;
+        localStorage.setItem(CHAT_MODEL_STORAGE_KEY, JSON.stringify(models));
+        runtimeChatConfig = next;
+        updateRuntimeChatBadge();
+        showRuntimeConfigStatus('Chat model updated');
+    } catch (error) { showRuntimeConfigStatus(error.message, true); }
 }
 
 /**
@@ -408,9 +459,8 @@ function setupEventListeners() {
         applyRuntimeChatProviderSelection();
     });
 
-    document.getElementById('runtimeChatProviderSelect')?.addEventListener('change', () => {
-        applyRuntimeChatProviderSelection();
-    });
+    document.getElementById('runtimeChatProviderSelect')?.addEventListener('change', applyRuntimeChatProviderSelection);
+    document.getElementById('runtimeChatModelSelect')?.addEventListener('change', applyRuntimeChatModelSelection);
 }
 
 /**
@@ -815,7 +865,7 @@ function buildSystemPrompt(verses, lang) {
 }
 
 /**
- * Get spiritual guidance from GPT-4
+ * Get spiritual guidance from the configured chat provider
  */
 async function getGuidance(query, verses, lang) {
     try {
@@ -827,12 +877,11 @@ async function getGuidance(query, verses, lang) {
             { role: 'user', content: query }
         ];
 
+        const selection = runtimeChatConfig;
         const requestBody = {
-            model: runtimeChatConfig.model,
-            messages: messages,
-            temperature: TEMPERATURE,
-            max_tokens: MAX_TOKENS,
-            type: runtimeChatConfig.provider === 'openai' ? 'chat_openai' : `chat_${runtimeChatConfig.provider}`
+            model: selection.model,
+            messages,
+            type: `chat_${selection.provider}`
         };
 
         let response;
@@ -853,14 +902,14 @@ async function getGuidance(query, verses, lang) {
             }
             // Use direct OpenAI API (requires user's API key)
             console.log('Calling OpenAI API directly');
-            const { type, ...openAIRequestBody } = requestBody;
-            response = await fetch('https://api.openai.com/v1/chat/completions', {
+            const direct = buildChatRequest(selection, messages);
+            response = await fetch(direct.url, {
                 method: 'POST',
                 headers: {
                     'Authorization': `Bearer ${apiKey}`,
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify(openAIRequestBody)
+                body: JSON.stringify(direct.body)
             });
         }
 
@@ -874,11 +923,15 @@ async function getGuidance(query, verses, lang) {
                 code: error.error?.code,
                 param: error.error?.param
             });
-            throw new Error(error.error?.message || `HTTP ${response.status}`);
+            const apiError = new Error(error.error?.message || `HTTP ${response.status}`);
+            apiError.type = error.error?.type;
+            apiError.status = response.status;
+            throw apiError;
         }
 
         const data = await response.json();
-        return data.choices[0].message.content;
+        const normalized = normalizeChatResponse(data, WORKER_URL ? 'chat_completions' : selection.profile.api);
+        return normalized.choices[0].message.content;
     } catch (error) {
         console.error('Error getting guidance:', error);
         console.error('Error stack:', error.stack);
@@ -1008,8 +1061,10 @@ async function handleSendQuery() {
             ? 'त्रुटि: कुछ गलत हो गया। कृपया पुनः प्रयास करें।'
             : 'Error: Something went wrong. Please try again.';
 
-        // Check if it's an OpenAI API error (GPT-4 part)
-        if (error.message.includes('API key') || error.message.includes('Bearer')) {
+        const rateLimitMessage = getChatRateLimitMessage(error, lang);
+        if (rateLimitMessage) {
+            errorMsg = rateLimitMessage;
+        } else if (error.message.includes('API key') || error.message.includes('Bearer')) {
             errorMsg = lang === 'hi'
                 ? 'अमान्य OpenAI API key। कृपया अपनी key जांचें और पुनः प्रयास करें।'
                 : 'Invalid OpenAI API key. Please check your key and try again.';

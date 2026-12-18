@@ -33,6 +33,11 @@ vendor/bundle/
 
 # Environment variables (API keys)
 .env
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
+node_modules/
 
 # Python
 __pycache__/

@@ -2,6 +2,8 @@
 
 This guide helps you set up a local Jekyll environment to test changes before pushing to GitHub Pages.
 
+For **Ask Hanuman** chat testing, also follow the [local Worker and credentials setup](chat-provider-switching.md#local-dev-server). Copy `.dev.vars.example` to `.dev.vars`, fill in your development keys, and run the Worker alongside Jekyll with the development configuration.
+
 ## Why Local Development?
 
 - **Faster iteration**: See changes immediately without waiting for GitHub Actions

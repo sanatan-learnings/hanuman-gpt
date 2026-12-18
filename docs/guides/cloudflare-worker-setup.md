@@ -37,7 +37,7 @@ See [setup guide](setup.md) for detailed local development instructions.
 
 ## Cloudflare Worker (API Proxy)
 
-Deploy a serverless proxy for OpenAI chat and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys.
+Deploy a serverless proxy for configurable chat (OpenAI or NVIDIA Inference Hub) and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys. See [chat provider/model setup](chat-provider-switching.md) for NVIDIA Inference Hub secrets, deployment order and integration checks.
 
 ### Benefits
 
@@ -78,7 +78,8 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 
 **Prerequisites:**
 - Cloudflare account: https://dash.cloudflare.com/sign-up
-- OpenAI API key (required for chat)
+- OpenAI API key (for OpenAI chat and OpenAI embeddings)
+- NVIDIA Inference Hub application key (only for Hub chat trials)
 - AWS IAM credentials with Bedrock model access (required if runtime provider is Bedrock)
 - Hugging Face token (required if runtime provider is Hugging Face)
 - Node.js and Wrangler CLI
@@ -112,9 +113,9 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
    - Format: `https://hanumanji-api.your-subdomain.workers.dev`
 
 5. **Update Frontend:**
-   Edit `assets/js/guidance.js`:
-   ```javascript
-   const WORKER_URL = 'https://your-worker-url.workers.dev';
+   Edit `_config.yml`:
+   ```yaml
+   guidance_worker_url: "https://your-worker-url.workers.dev"
    ```
 
 6. **Test Chat Path:**
@@ -133,7 +134,7 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 
 8. **Deploy to GitHub:**
    ```bash
-   git add assets/js/guidance.js
+   git add _config.yml
    git commit -m "Enable Cloudflare Worker for spiritual guidance"
    git push
    ```

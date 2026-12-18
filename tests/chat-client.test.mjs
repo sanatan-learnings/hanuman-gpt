@@ -105,3 +105,27 @@ test('direct OpenAI still uses the user key and model-specific request settings'
     };
     assert.equal(await b.context.getGuidance('Question', [], 'en'), 'Answer');
 });
+
+test('Hub throttling preserves structured errors and displays neutral English/Hindi guidance', async () => {
+    const b = browser();
+    b.elements.get('runtimeChatProviderSelect').value = 'inference-hub';
+    b.context.applyRuntimeChatProviderSelection();
+    b.context.fetch = async () => Response.json({ error: {
+        type: 'rate_limit_error',
+        message: 'The chat provider is busy or its quota is exhausted. Please try again later.'
+    } }, { status: 429 });
+    await assert.rejects(b.context.getGuidance('Question', [], 'en'), error => {
+        assert.equal(error.status, 429);
+        assert.equal(error.type, 'rate_limit_error');
+        for (const lang of ['en', 'hi']) {
+            const message = b.context.getChatRateLimitMessage(error, lang);
+            assert.ok(message);
+            assert.doesNotMatch(message, /OpenAI|billing|credits/i);
+        }
+        assert.match(b.context.getChatRateLimitMessage(error, 'en'), /try again later/i);
+        assert.match(b.context.getChatRateLimitMessage(error, 'hi'), /पुनः प्रयास/);
+        return true;
+    });
+    assert.ok(b.context.getChatRateLimitMessage({ status: 429 }, 'en'));
+    assert.equal(b.context.getChatRateLimitMessage({ status: 502, type: 'provider_auth_error' }, 'en'), null);
+});

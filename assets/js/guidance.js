@@ -65,6 +65,13 @@ function updateRuntimeBadge() {
     if (modelEl) modelEl.textContent = runtimeEmbeddingsConfig.model;
 }
 
+function getChatRateLimitMessage(error, lang) {
+    if (error.type !== 'rate_limit_error' && error.status !== 429) return null;
+    return lang === 'hi'
+        ? 'सेवा अभी व्यस्त है या उसकी उपयोग सीमा पूरी हो गई है। कृपया थोड़ी देर बाद पुनः प्रयास करें।'
+        : 'The service is busy or its usage limit has been reached. Please try again later.';
+}
+
 function updateRuntimeChatBadge() {
     const providerEl = document.getElementById('runtimeChatProviderLabel');
     const modelEl = document.getElementById('runtimeChatModelLabel');
@@ -916,7 +923,10 @@ async function getGuidance(query, verses, lang) {
                 code: error.error?.code,
                 param: error.error?.param
             });
-            throw new Error(error.error?.message || `HTTP ${response.status}`);
+            const apiError = new Error(error.error?.message || `HTTP ${response.status}`);
+            apiError.type = error.error?.type;
+            apiError.status = response.status;
+            throw apiError;
         }
 
         const data = await response.json();
@@ -1051,8 +1061,10 @@ async function handleSendQuery() {
             ? 'त्रुटि: कुछ गलत हो गया। कृपया पुनः प्रयास करें।'
             : 'Error: Something went wrong. Please try again.';
 
-        // Check if it's an OpenAI API error (GPT-4 part)
-        if (error.message.includes('API key') || error.message.includes('Bearer')) {
+        const rateLimitMessage = getChatRateLimitMessage(error, lang);
+        if (rateLimitMessage) {
+            errorMsg = rateLimitMessage;
+        } else if (error.message.includes('API key') || error.message.includes('Bearer')) {
             errorMsg = lang === 'hi'
                 ? 'अमान्य OpenAI API key। कृपया अपनी key जांचें और पुनः प्रयास करें।'
                 : 'Invalid OpenAI API key. Please check your key and try again.';

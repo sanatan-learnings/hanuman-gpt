@@ -106,7 +106,7 @@ To revert an integration trial, choose OpenAI under Config or restore the previo
 
 ## Verification status
 
-All 15 automated tests pass with mocked upstream APIs. They cover routing, credentials, request parameters, English/Hindi text transport, conversation history, storage recovery, errors, response normalization and the existing embedding path.
+All 16 automated tests pass with mocked upstream APIs. They cover routing, credentials, request parameters, English/Hindi text transport, conversation history, storage recovery, provider-neutral throttling messages, response normalization and the existing embedding path.
 
 Local smoke tests also returned HTTP 200 for OpenAI query embeddings and chat, and for English/Hindi follow-up requests through NVIDIA Inference Hub using Nemotron 3 Ultra and GPT-6.2 Sol. The local Jekyll guidance page and its required scripts, styles and OpenAI embedding manifest loaded successfully. These checks establish connectivity and response handling, not comparative answer quality.
 

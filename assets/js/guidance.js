@@ -177,7 +177,7 @@ function applyRuntimeChatProviderSelection() {
     if (!Object.hasOwn(CHAT_PROVIDER_CONFIG_MAP, select.value)) return;
     if (!WORKER_URL && select.value !== 'openai') {
         select.value = runtimeChatConfig.provider;
-        showRuntimeConfigStatus('NVIDIA Inference Hub requires the configured Worker.', true);
+        showRuntimeConfigStatus('NVIDIA API Catalog requires the configured Worker.', true);
         return;
     }
     localStorage.setItem(CHAT_OVERRIDE_STORAGE_KEY, select.value);

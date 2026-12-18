@@ -1,113 +1,66 @@
 # Chat providers and models
 
-The guidance page can use direct OpenAI or NVIDIA Inference Hub through the Cloudflare Worker. Embedding configuration and indexes are independent and are not changed by a chat selection.
+OpenAI is the production default. **NVIDIA API Catalog (build.nvidia.com)** is the selectable public Nemotron provider. Chat selection does not change query embeddings or collection indexes.
 
-## Configuration
+## Provider decision
 
-- `_data/chat.yml` selects the site default with `active_provider` and `active_model`.
-- `_data/chat-providers.json` is the shared provider/model registry, consumed by Jekyll and imported by the Worker. Each provider specifies its base URL, secret binding name, default model and model profiles. Profiles specify the API format, token parameter, output budget and supported options.
-- The registry contains no secret values. Only registered provider/model pairs are accepted by the Worker; client-supplied URLs, token budgets and sampling options are ignored.
+This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured OpenAI default.
 
-OpenAI / GPT-4o remains the existing baseline for this integration change. Replacing that default before its January 14, 2027 shutdown is tracked in [#40](https://github.com/sanatan-learnings/hanuman-gpt/issues/40).
+| Provider | Endpoint | Worker secret | Configured model |
+|---|---|---|---|
+| OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-4o` |
+| NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3-ultra-550b-a55b` |
 
-The Hub registry includes:
+`_data/chat.yml` selects the default. `_data/chat-providers.json` is the shared browser/Worker registry. Client-supplied endpoints, token budgets and sampling options are ignored. Direct browser key mode supports OpenAI only.
 
-| Model | API | Purpose |
-|---|---|---|
-| `nvidia/nvidia/nemotron-3-ultra` | Chat Completions | Initial Hindi/English integration trial |
-| `openai/openai/gpt-6.2-sol` | Responses | Alternative model and Responses adapter trial |
+## Public NVIDIA credentials
 
-These are catalog-based profiles, not an assertion that a deployment's key has access. Confirm the exact model IDs and supported request options using the application's Hub key. Nemotron's profile disables thinking through `chat_template_kwargs.enable_thinking`; verify that the Hub deployment accepts this option and returns final text. Empty, reasoning-only and output-limited results are surfaced as errors.
+Sign in at the [Nemotron model page](https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b/build), select **Generate API Key**, and save the public key as `NVIDIA_API_KEY`. Never reuse `INFERENCE_HUB_API_KEY` or place keys in browser code.
 
-## Test NVIDIA Inference Hub
-
-1. Confirm NVIDIA Inference Hub permits this public application's workload and that its API is reachable from Cloudflare. Use a dedicated application credential with the required model entitlements.
-2. Store the key as a Worker secret:
-
-   ```bash
-   wrangler secret put INFERENCE_HUB_API_KEY
-   ```
-
-   Keep `OPENAI_API_KEY` for the existing OpenAI chat and embedding paths. Never paste either key into the browser, repository or test output.
-
-3. Run the checks, then deploy the **Worker first** using the same repository revision as the site:
-
-   ```bash
-   node --test tests/*.test.mjs
-   wrangler deploy --dry-run
-   wrangler deploy
-   ```
-
-   Wrangler bundles the imported registry and shared protocol module. Pasting only `cloudflare-worker.js` into the dashboard is no longer sufficient.
-
-4. Publish the site. On `/guidance/?lang=en`, open **Config**, choose **NVIDIA Inference Hub**, then choose **Nemotron 3 Ultra** under **Chat model**. The model menu updates for the selected provider, and choices are remembered per browser and provider. Conversation history is preserved when switching between answers. Provider/model switching is blocked while an answer is in flight.
-5. Verify English and Hindi questions, a follow-up, rendered citations and the displayed provider/model. Then test GPT-6.2 Sol to exercise Responses normalization. Test a deployment without the Hub secret and confirm a clear configuration error.
+The public service has separate limits and terms. Free trial access is for evaluation; production use requires an appropriate NVIDIA or provider subscription. A selectable provider does not establish production entitlement. See [API reference](https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b/apireference) and [trial terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf).
 
 ## Local dev server
 
-Use Ruby 3.3 (matching the site workflow), Bundler 4.0.4 and Node 22 or newer. Install the site dependencies once:
+Use Ruby 3.3, Bundler 4.0.4 and Node 22 or newer. From the repository root:
 
 ```bash
 gem install bundler -v 4.0.4
 bundle install
-```
-
-Copy the checked-in sample from the repository root:
-
-```bash
 cp .dev.vars.example .dev.vars
 ```
 
-Open `.dev.vars` in your editor and fill in `OPENAI_API_KEY` and, for Hub chat, `INFERENCE_HUB_API_KEY`. The sample contains empty values; copying it alone does not configure authentication. If `.dev.vars` already exists, edit it rather than overwriting it. Restart the local Worker after changing keys.
+If `.dev.vars` exists, edit it instead of overwriting it. Fill in `OPENAI_API_KEY` and `NVIDIA_API_KEY`; copying empty values alone does not configure access. OpenAI is still needed for query embeddings when NVIDIA handles chat. Restart the Worker after key changes. `.dev.vars` is ignored by Git and excluded from the site build; `.env` is for content-generation scripts.
 
-The OpenAI key is still needed for query embeddings when testing Hub chat. `.dev.vars` is ignored by Git and excluded from the site build; `.dev.vars.example` is tracked as a template. The separate `.env` file is for content-generation scripts and is not read by this Worker setup. Do not commit credentials. Local mode does not deploy a Worker, but requests to model providers use the supplied credentials and their quotas.
-
-Start two terminals from the checkout:
+Start two terminals:
 
 ```bash
-# Terminal 1: local Worker, reads .dev.vars automatically
+# Terminal 1
 npx wrangler@4 dev --local --ip 127.0.0.1 --port 8787
 ```
 
 ```bash
-# Terminal 2: local Jekyll site, explicitly selects the local Worker
+# Terminal 2: explicitly use the local Worker
 bundle exec jekyll serve --config _config.yml,_config.dev.yml \
   --host 127.0.0.1 --port 4000 --force_polling
 ```
 
-Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config and select NVIDIA Inference Hub / Nemotron 3 Ultra. Ask an English question, a Hindi question and a follow-up. Browser Network requests must go to `127.0.0.1:8787`; the local Worker terminal reports the selected provider/model. The same page with `?lang=hi` tests the Hindi interface. Existing browser preferences may override `_data/chat.yml`.
+Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config, choose **NVIDIA API Catalog**, then **Nemotron 3 Ultra**. Test English, Hindi and follow-ups; use `?lang=hi` for the Hindi interface. Confirm browser requests go to `127.0.0.1:8787`. Local requests still consume provider quota.
 
-The local override applies to chat and query embeddings. Without `--config _config.yml,_config.dev.yml`, the site uses the production Worker URL. Use the repository's OpenAI collection embedding files for retrieval; this workflow does not require regenerating them.
+## Deployment and verification
 
-Example Worker request (replace the deployment URL):
+Set the public key on the Worker, then deploy the Worker before the matching site revision:
 
 ```bash
-curl https://YOUR-WORKER.workers.dev \
-  -H 'Content-Type: application/json' \
-  -d '{"type":"chat_inference-hub","model":"nvidia/nvidia/nemotron-3-ultra","messages":[{"role":"user","content":"हनुमानजी से साहस के बारे में क्या सीख सकते हैं?"}]}'
+npx wrangler@4 secret put NVIDIA_API_KEY
+node --test tests/*.test.mjs
+npx wrangler@4 deploy --dry-run
+npx wrangler@4 deploy
 ```
 
-Both API formats return the browser's existing `choices[0].message.content` shape, plus provider/model metadata. System instructions and prior user/assistant messages are forwarded. This is text-only, non-streaming chat; tool calls, images and audio are outside this change.
+Keep OpenAI as the default and preserve its existing secret. Missing NVIDIA credentials return a configuration error without falling back to another provider key. Removed Hub routes return HTTP 400 even if an old secret exists.
 
-## Limits and failures
+Verify the public endpoint locally and from Cloudflare before declaring rollout complete. Earlier internal Hub tests do not validate this endpoint. Automated tests mock upstream calls and cover endpoint/key isolation, model parameters, old Hub preference recovery, rejected Hub routes, English/Hindi errors, follow-ups and response handling.
 
-- Chat requests allow 1–40 text messages and at most 120,000 characters in total.
-- Output budgets and request options come from the Worker registry, not the caller. Models outside the registry are rejected.
-- The upstream deadline is 45 seconds, configurable with Worker variable `CHAT_TIMEOUT_MS` up to 60 seconds.
-- Missing secrets return 503; upstream authorization failures return 502; provider quota errors return 429; timeouts return 504. Raw upstream error bodies are not exposed to the browser.
-- The existing in-memory per-IP rate limiter remains best-effort across Worker instances.
-- Without a Worker, user-provided-key mode supports OpenAI only. Hub credentials are never collected client-side.
+Choose OpenAI under Config to recover, or clear `hc_chat_provider_override` and `hc_chat_model_overrides` to restore defaults. #40 owns GPT-4o replacement before January 14, 2027 and quality/cost comparisons. #41 and #42 own embedding coverage and provider/model separation.
 
-## Default and rollback
-
-Selecting a model under Config changes only that browser. To change the site default, edit `_data/chat.yml`, rebuild and publish. `_config.yml` selects the production Worker URL; `_config.dev.yml` overrides it for local testing. Saved browser choices take precedence; remove `hc_chat_provider_override` and `hc_chat_model_overrides` from local storage to test the site default again.
-
-To revert an integration trial, choose OpenAI under Config or restore the previous provider/model default. Keep the registry version consistent between Worker and site. After GPT-4o's shutdown, recovery must use a supported model, not GPT-4o.
-
-## Verification status
-
-All 16 automated tests pass with mocked upstream APIs. They cover routing, credentials, request parameters, English/Hindi text transport, conversation history, storage recovery, provider-neutral throttling messages, response normalization and the existing embedding path.
-
-Local smoke tests also returned HTTP 200 for OpenAI query embeddings and chat, and for English/Hindi follow-up requests through NVIDIA Inference Hub using Nemotron 3 Ultra and GPT-6.2 Sol. The local Jekyll guidance page and its required scripts, styles and OpenAI embedding manifest loaded successfully. These checks establish connectivity and response handling, not comparative answer quality.
-
-Before production rollout, confirm permission for this public application's workload and connectivity from the deployed Cloudflare Worker. No production deployment was performed as part of these local checks. Comparative answer-quality and cost evaluation belongs to #40; embedding provider/model separation belongs to #42.
+Chat limits remain 1–40 text messages and 120,000 characters, with a 45-second timeout (up to 60 seconds via `CHAT_TIMEOUT_MS`). IP rate limiting is best-effort. Provider errors and throttling messages are sanitized.

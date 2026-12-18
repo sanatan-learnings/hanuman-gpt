@@ -37,7 +37,7 @@ See [setup guide](setup.md) for detailed local development instructions.
 
 ## Cloudflare Worker (API Proxy)
 
-Deploy a serverless proxy for configurable chat (OpenAI or NVIDIA Inference Hub) and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys. See [chat provider/model setup](chat-provider-switching.md) for NVIDIA Inference Hub secrets, deployment order and integration checks.
+Deploy a serverless proxy for configurable chat (OpenAI or NVIDIA API Catalog) and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys. See [chat provider/model setup](chat-provider-switching.md) for NVIDIA API Catalog secrets, deployment order and integration checks.
 
 ### Benefits
 
@@ -79,7 +79,7 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 **Prerequisites:**
 - Cloudflare account: https://dash.cloudflare.com/sign-up
 - OpenAI API key (for OpenAI chat and OpenAI embeddings)
-- NVIDIA Inference Hub application key (only for Hub chat trials)
+- NVIDIA API Catalog application key (only for NVIDIA public API chat trials)
 - AWS IAM credentials with Bedrock model access (required if runtime provider is Bedrock)
 - Hugging Face token (required if runtime provider is Hugging Face)
 - Node.js and Wrangler CLI
@@ -96,6 +96,8 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 2. **Add Worker Secrets:**
    ```bash
    wrangler secret put OPENAI_API_KEY
+   # Optional: public build.nvidia.com provider; never use an internal Hub key
+   wrangler secret put NVIDIA_API_KEY
    wrangler secret put HF_TOKEN
    wrangler secret put AWS_ACCESS_KEY_ID
    wrangler secret put AWS_SECRET_ACCESS_KEY

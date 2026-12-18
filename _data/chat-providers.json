@@ -10,33 +10,30 @@
         "api": "chat_completions",
         "token_parameter": "max_tokens",
         "max_output_tokens": 300,
-        "options": { "temperature": 0.7 }
+        "options": {
+          "temperature": 0.7
+        }
       }
     }
   },
-  "inference-hub": {
-    "name": "NVIDIA Inference Hub",
-    "base_url": "https://inference-api.nvidia.com/v1",
-    "secret": "INFERENCE_HUB_API_KEY",
-    "default_model": "nvidia/nvidia/nemotron-3-ultra",
+  "nvidia-api": {
+    "name": "NVIDIA API Catalog",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "secret": "NVIDIA_API_KEY",
+    "default_model": "nvidia/nemotron-3-ultra-550b-a55b",
     "models": {
-      "nvidia/nvidia/nemotron-3-ultra": {
+      "nvidia/nemotron-3-ultra-550b-a55b": {
         "name": "Nemotron 3 Ultra",
         "api": "chat_completions",
         "token_parameter": "max_tokens",
         "max_output_tokens": 2048,
         "options": {
-          "temperature": 1.0,
+          "temperature": 1,
           "top_p": 0.95,
-          "chat_template_kwargs": { "enable_thinking": false }
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
         }
-      },
-      "openai/openai/gpt-6.2-sol": {
-        "name": "GPT-6.2 Sol",
-        "api": "responses",
-        "token_parameter": "max_output_tokens",
-        "max_output_tokens": 4096,
-        "options": { "reasoning": { "effort": "low" } }
       }
     }
   }

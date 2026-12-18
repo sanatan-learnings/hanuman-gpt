@@ -10,7 +10,7 @@
  *   3. Run wrangler deploy from this repository (bundles shared imports)
  *   4. Settings > Variables > Add secrets:
  *      - OPENAI_API_KEY (for chat + OpenAI embeddings)
- *      - INFERENCE_HUB_API_KEY (for NVIDIA Inference Hub chat trials)
+ *      - NVIDIA_API_KEY (for NVIDIA API Catalog chat trials)
  *      - HF_TOKEN (for Hugging Face embeddings)
  *      - AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY (+ AWS_SESSION_TOKEN if temporary creds)
  *      - AWS_REGION (for Bedrock embeddings, e.g. us-east-1)
@@ -28,7 +28,7 @@ function chatError(message, status, type) {
 async function handleChatRequest(body, env) {
   let selection;
   try {
-    const provider = body.type === 'chat_inference-hub' ? 'inference-hub' : 'openai';
+    const provider = body.type === 'chat_nvidia-api' ? 'nvidia-api' : 'openai';
     selection = resolveChatModel(chatProviders, provider, body.model);
   } catch (error) {
     return chatError(error.message, 400, 'invalid_request_error');
@@ -443,7 +443,7 @@ async function handleRequest(request, env) {
           'Content-Type': 'application/json',
         },
       });
-    } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_inference-hub') {
+    } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_nvidia-api') {
       return handleChatRequest(body, env);
     } else {
       return new Response(JSON.stringify({

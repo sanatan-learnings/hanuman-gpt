@@ -110,6 +110,7 @@ See [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk) 
 
 - **[Local Development](guides/local-development.md)** - Setup and run locally
 - **[Content Generation](guides/content-generation.md)** - Create verses and media
+- **[Sundar Kaand Model Evaluation](guides/sundar-kaand-model-evaluation.md)** - Qwen rejection, observed failures, and replacement criteria
 - **[Cloudflare Worker](guides/cloudflare-worker-setup.md)** - Deploy API proxy
 - **[Embedding Provider Switching](guides/embedding-provider-switching.md)** - OpenAI/Bedrock/Hugging Face setup and runtime switching
 

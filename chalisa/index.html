@@ -2,6 +2,7 @@
 layout: default
 title: Hanuman Chalisa
 collection_key: hanuman-chalisa
+learning_entry: true
 ---
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
@@ -32,6 +33,16 @@ collection_key: hanuman-chalisa
             </select>
         </div>
     </div>
+
+    <a class="chalisa-learning-entry" href="{{ '/chalisa/learn/' | relative_url }}">
+        <span>
+            <strong data-lang="en">Understand the Chalisa</strong>
+            <strong data-lang="hi">चालीसा को समझें</strong>
+            <span class="chalisa-learning-entry-description" data-lang="en">Explore its stories, meaning and connection with everyday life.</span>
+            <span class="chalisa-learning-entry-description" data-lang="hi">हिन्दी संस्करण जल्द आ रहा है। अंग्रेज़ी मार्गदर्शिका उपलब्ध है।</span>
+        </span>
+        <span aria-hidden="true">→</span>
+    </a>
 
     <div class="collection-meta">
         <details class="about-section-compact">

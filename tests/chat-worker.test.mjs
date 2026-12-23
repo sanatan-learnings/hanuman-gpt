@@ -37,13 +37,13 @@ test('legacy OpenAI route preserves conversation, credentials and response shape
     assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
 });
 
-test('NVIDIA API Nemotron uses its own secret and server-owned model parameters', async t => {
+test('NVIDIA API defaults to Lightning with its own secret and server-owned model parameters', async t => {
     t.mock.method(globalThis, 'fetch', async (url, options) => {
         assert.equal(url, 'https://integrate.api.nvidia.com/v1/chat/completions');
         assert.equal(options.headers.Authorization, 'Bearer nvidia-test-secret');
         const body = JSON.parse(options.body);
         assert.deepEqual(body.messages, messages);
-        assert.equal(body.model, 'nvidia/nemotron-3-ultra-550b-a55b');
+        assert.equal(body.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
         assert.equal(body.max_tokens, 2048);
         assert.equal(body.temperature, 1);
         assert.deepEqual(body.chat_template_kwargs, { enable_thinking: false });
@@ -57,6 +57,26 @@ test('NVIDIA API Nemotron uses its own secret and server-owned model parameters'
     assert.equal(result.choices[0].message.content, 'साहस के साथ सेवा करें।');
     assert.equal(result.provider, 'nvidia-api');
     assert.ok(!JSON.stringify(result).includes('test-secret'));
+});
+
+test('Lightning uses its registered public endpoint and bounded non-streaming parameters', async t => {
+    t.mock.method(globalThis, 'fetch', async (url, options) => {
+        assert.equal(url, 'https://integrate.api.nvidia.com/v1/chat/completions');
+        assert.equal(options.headers.Authorization, 'Bearer nvidia-test-secret');
+        const body = JSON.parse(options.body);
+        assert.equal(body.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
+        assert.equal(body.max_tokens, 2048);
+        assert.equal(body.stream, false);
+        assert.deepEqual(body.chat_template_kwargs, { enable_thinking: false });
+        assert.deepEqual(body.messages, messages);
+        return Response.json(answer('श्रद्धा और सेवा के साथ आगे बढ़ें।'));
+    });
+    const response = await worker.fetch(request({ type: 'chat_nvidia-api',
+        model: 'nvidia/nemotron-3.5-lightning-30b-a3b', stream: true, max_tokens: 999999, messages }), env);
+    assert.equal(response.status, 200);
+    const result = await response.json();
+    assert.equal(result.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    assert.match(result.choices[0].message.content, /श्रद्धा/);
 });
 
 

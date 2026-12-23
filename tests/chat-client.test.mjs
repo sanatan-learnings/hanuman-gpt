@@ -5,8 +5,10 @@ import vm from 'node:vm';
 import providers from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
+import { buildSystemPrompt } from '../assets/js/chat-prompt.mjs';
+
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8')
-    .replace(/^import .*?;\n/, '');
+    .replace(/^import .*?;\n/gm, '');
 const defaults = fs.readFileSync(new URL('../_data/chat.yml', import.meta.url), 'utf8');
 const defaultProvider = defaults.match(/^active_provider:\s*(\S+)/m)[1];
 const defaultModel = defaults.match(/^active_model:\s*(\S+)/m)[1];
@@ -26,7 +28,7 @@ function browser(saved = {}, direct = false) {
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
         setTimeout() { return 1; }, clearTimeout() {}, console,
-        resolveChatModel, buildChatRequest, normalizeChatResponse,
+        resolveChatModel, buildChatRequest, normalizeChatResponse, buildSystemPrompt,
         fetch: async () => { throw new Error('Unexpected network call'); }
     });
     vm.runInContext(source, context);
@@ -34,10 +36,10 @@ function browser(saved = {}, direct = false) {
     return { context, elements, storage, run };
 }
 
-test('new visitors use Ultra while direct-key mode uses the supported OpenAI recovery model', () => {
+test('new visitors use Lightning while direct-key mode uses the supported OpenAI recovery model', () => {
     const fresh = browser();
     assert.equal(fresh.run('runtimeChatConfig.provider'), 'nvidia-api');
-    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
     const direct = browser({}, true);
     assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
     assert.equal(direct.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
@@ -55,8 +57,8 @@ test('provider/model selectors are independent, remembered per provider, and do 
     b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
-    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 1);
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 2);
     b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3-ultra-550b-a55b';
     b.context.applyRuntimeChatModelSelection();
     b.elements.get('runtimeChatProviderSelect').value = 'openai';
@@ -103,7 +105,7 @@ test('browser sends RAG context and follow-up history to the selected Worker rou
         assert.equal(url, 'http://127.0.0.1:8787');
         const body = JSON.parse(options.body);
         assert.equal(body.type, 'chat_nvidia-api');
-        assert.equal(body.model, 'nvidia/nemotron-3-ultra-550b-a55b');
+        assert.equal(body.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
         assert.match(body.messages[0].content, /Relevant Verses/);
         assert.equal(body.messages[1].content, 'First question');
         assert.equal(body.messages.at(-1).content, 'Follow-up');

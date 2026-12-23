@@ -37,13 +37,13 @@ test('legacy OpenAI route preserves conversation, credentials and response shape
     assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
 });
 
-test('NVIDIA API Nemotron uses its own secret and server-owned model parameters', async t => {
+test('NVIDIA API defaults to Lightning with its own secret and server-owned model parameters', async t => {
     t.mock.method(globalThis, 'fetch', async (url, options) => {
         assert.equal(url, 'https://integrate.api.nvidia.com/v1/chat/completions');
         assert.equal(options.headers.Authorization, 'Bearer nvidia-test-secret');
         const body = JSON.parse(options.body);
         assert.deepEqual(body.messages, messages);
-        assert.equal(body.model, 'nvidia/nemotron-3-ultra-550b-a55b');
+        assert.equal(body.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
         assert.equal(body.max_tokens, 2048);
         assert.equal(body.temperature, 1);
         assert.deepEqual(body.chat_template_kwargs, { enable_thinking: false });

@@ -1,17 +1,17 @@
 # Chat providers and models
 
-**Nemotron 3 Ultra through NVIDIA API Catalog (build.nvidia.com) is the chat default.** OpenAI GPT-5.4 mini is a manual recovery option. Chat selection does not change OpenAI query embeddings or collection indexes.
+**Nemotron 3.5 Lightning through NVIDIA API Catalog (build.nvidia.com) is the chat default.** OpenAI GPT-5.4 mini is a manual recovery option. Chat selection does not change OpenAI query embeddings or collection indexes.
 
 ## Provider decision
 
-This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured Ultra default.
+This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured Lightning default.
 
 | Provider | Endpoint | Worker secret | Configured model |
 |---|---|---|---|
 | OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-5.4-mini` |
-| NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3-ultra-550b-a55b` |
+| NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3.5-lightning-30b-a3b` |
 
-Nemotron 3.5 Lightning (`nvidia/nemotron-3.5-lightning-30b-a3b`) is also selectable as an evaluation candidate. Ultra remains the default until the [Lightning evaluation and production checks](lightning-evaluation.md) pass. This does not change retrieval or embeddings.
+Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b`) remains selectable as an alternative. See the [Lightning comparison and rollout checks](lightning-evaluation.md). This does not change retrieval or embeddings.
 
 `_data/chat.yml` selects the default. `_data/chat-providers.json` is the shared browser/Worker registry. Client-supplied endpoints, token budgets and sampling options are ignored. Direct browser key mode supports OpenAI only.
 
@@ -46,7 +46,7 @@ bundle exec jekyll serve --config _config.yml,_config.dev.yml \
   --host 127.0.0.1 --port 4000 --force_polling
 ```
 
-Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config, choose **NVIDIA API Catalog**, then **Nemotron 3 Ultra**. Test English, Hindi and follow-ups; use `?lang=hi` for the Hindi interface. Confirm browser requests go to `127.0.0.1:8787`. Local requests still consume provider quota.
+Open <http://127.0.0.1:4000/guidance/?lang=en>, expand Config, choose **NVIDIA API Catalog**, then **Nemotron 3.5 Lightning**. Test English, Hindi and follow-ups; use `?lang=hi` for the Hindi interface. Confirm browser requests go to `127.0.0.1:8787`. Local requests still consume provider quota.
 
 ## Deployment and verification
 
@@ -63,7 +63,7 @@ Preserve both provider secrets. Missing NVIDIA credentials return a configuratio
 
 Verify the public endpoint locally and from Cloudflare before declaring rollout complete. Earlier internal Hub tests do not validate this endpoint. Automated tests mock upstream calls and cover endpoint/key isolation, model parameters, old Hub preference recovery, rejected Hub routes, English/Hindi errors, follow-ups and response handling.
 
-Choose OpenAI / GPT-5.4 mini under Config for manual recovery. Direct browser key mode also uses this model. There is no automatic cross-provider fallback. Existing valid saved provider selections remain in effect; a saved OpenAI GPT-4o selection resolves to GPT-5.4 mini. Clear `hc_chat_provider_override` and `hc_chat_model_overrides` to use the site-wide Ultra default.
+Choose OpenAI / GPT-5.4 mini under Config for manual recovery. Direct browser key mode also uses this model. There is no automatic cross-provider fallback. Existing valid saved provider selections remain in effect; a saved OpenAI GPT-4o selection resolves to GPT-5.4 mini. Clear `hc_chat_provider_override` and `hc_chat_model_overrides` to use the site-wide Lightning default.
 
 GPT-5.4 mini uses `max_completion_tokens` and `reasoning_effort: none` without sampling overrides. See its [model documentation](https://developers.openai.com/api/docs/models/gpt-5.4-mini). Its request handling has automated coverage; perform a live production recovery check after deploying this registry. #40 tracks default replacement and production verification; Lightning evaluation is separate. #41 and #42 own embedding coverage and provider/model separation.
 

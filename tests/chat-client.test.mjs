@@ -36,10 +36,10 @@ function browser(saved = {}, direct = false) {
     return { context, elements, storage, run };
 }
 
-test('new visitors use Ultra while direct-key mode uses the supported OpenAI recovery model', () => {
+test('new visitors use Lightning while direct-key mode uses the supported OpenAI recovery model', () => {
     const fresh = browser();
     assert.equal(fresh.run('runtimeChatConfig.provider'), 'nvidia-api');
-    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
     const direct = browser({}, true);
     assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
     assert.equal(direct.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
@@ -57,20 +57,20 @@ test('provider/model selectors are independent, remembered per provider, and do 
     b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
     assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 2);
-    b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3.5-lightning-30b-a3b';
+    b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3-ultra-550b-a55b';
     b.context.applyRuntimeChatModelSelection();
     b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
     assert.equal(b.run('conversationHistory[0].content'), 'पहला प्रश्न');
     assert.equal(b.run('embeddingsData.marker'), true);
     const reloaded = browser(Object.fromEntries(b.storage));
-    assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
 });
 
 test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {
@@ -105,7 +105,7 @@ test('browser sends RAG context and follow-up history to the selected Worker rou
         assert.equal(url, 'http://127.0.0.1:8787');
         const body = JSON.parse(options.body);
         assert.equal(body.type, 'chat_nvidia-api');
-        assert.equal(body.model, 'nvidia/nemotron-3-ultra-550b-a55b');
+        assert.equal(body.model, 'nvidia/nemotron-3.5-lightning-30b-a3b');
         assert.match(body.messages[0].content, /Relevant Verses/);
         assert.equal(body.messages[1].content, 'First question');
         assert.equal(body.messages.at(-1).content, 'Follow-up');

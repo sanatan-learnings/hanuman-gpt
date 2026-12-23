@@ -1,8 +1,8 @@
 # Evaluate Lightning against Ultra
 
-Issue #50 targets Nemotron 3.5 Lightning as the next chat default **after** evaluation and production checks. Until those checks pass, Ultra remains the configured default. OpenAI embeddings and source indexes are unchanged.
+Nemotron 3.5 Lightning is the configured chat default under #50, following the initial comparison and local browser testing in English and Hindi. Ultra remains selectable as an alternative. OpenAI embeddings and source indexes are unchanged.
 
-## Candidate configuration
+## Model configuration
 
 Select **NVIDIA API Catalog → Nemotron 3.5 Lightning** in Config. Its registered ID is `nvidia/nemotron-3.5-lightning-30b-a3b`. It uses the same public NVIDIA key as Ultra, a 2,048-token limit, temperature 1, top-p 0.95, thinking disabled and explicit non-streaming responses. Worker-owned settings cannot be overridden by the browser.
 
@@ -32,8 +32,8 @@ Review each answer and record a verdict with rationale for:
 - Respectful devotional tone, practical relevance and honest uncertainty.
 - Follow-up continuity, usable final text and absence of reasoning leakage/truncation.
 
-Compare errors, latency distributions and token usage; do not claim a speed or cost advantage from model size alone. Extend the fixture set with representative real retrieval results before deciding on the default. Test the browser in both interfaces and confirm saved model selections, citations and manual recovery.
+Compare errors, latency distributions and token usage; do not claim a speed or cost advantage from model size alone. Extend the fixture set with representative real retrieval results when reviewing future default changes. Test the browser in both interfaces and confirm saved model selections, citations and manual recovery.
 
-Only after satisfactory review: change `_data/chat.yml` and the NVIDIA provider's `default_model` to Lightning, retain Ultra in `models`, deploy the Worker before the site, then verify fresh-browser defaults, production follow-ups and recovery. If access or quality fails, retain Ultra and document the blocker in #50. A successful HTTP request or a Devanagari character check is not a quality pass.
+`_data/chat.yml` and the NVIDIA provider's `default_model` both select Lightning; Ultra remains in `models`. After merge, deploy the Worker before the site, then verify fresh-browser defaults, production follow-ups and manual recovery. Existing valid saved model selections remain respected. Revert both default settings to Ultra if rollback is needed. A successful HTTP request or a Devanagari character check is not a quality pass.
 
-This branch is based on PR #51's Ultra-default work; merge/rebase that dependency before rollout. Do not close #50 until the chosen default is deployed and verified.
+PR #51 is already merged. Source grounding improvements continue in #53; the initial comparison findings remain in [the results report](lightning-initial-results.md).

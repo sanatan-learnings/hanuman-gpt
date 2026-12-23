@@ -79,7 +79,7 @@ The **second opening doha** expresses the humility behind that relationship: he 
 <details markdown="1">
 <summary>Read the doha and its meaning</summary>
 
-> बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।  
+> बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।<br>
 > बल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥
 
 **In plain English:** Recognizing the limits of my own understanding, I remember Hanumanji, the son of Vayu. Grant me strength, discernment and learning; relieve my suffering and help me overcome harmful tendencies.

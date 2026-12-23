@@ -32,6 +32,8 @@ export function adaptChapter(text, chapter, settings = config) {
         (_, alt, src) => '[![' + alt + '](' + src + ')](' + src + ')');
     // Kramdown needs explicit Markdown processing inside expandable HTML blocks.
     body = body.replace(/<details>/g, '<details markdown="1">');
+    // Preserve the source's intentional poetic line breaks without trailing whitespace.
+    body = body.replace(/ {2,}$/gm, '<br>');
     const title = heading[1].replace(/^Part \d+\s*[—–-]\s*/, '');
     const frontMatter = [
         '---', 'layout: learning', 'learning: true', 'lang: en',

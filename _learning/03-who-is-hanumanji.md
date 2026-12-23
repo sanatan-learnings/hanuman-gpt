@@ -116,7 +116,7 @@ Before unpacking the verse:
 
 Chaupai 31 says:
 
-> अष्ट सिद्धि नौ निधि के दाता।  
+> अष्ट सिद्धि नौ निधि के दाता।<br>
 > अस बर दीन जानकी माता॥
 >
 > *Ashta siddhi nau nidhi ke data, asa bar din Janaki mata.*
@@ -163,7 +163,7 @@ Hanumanji's extraordinary abilities arise from his divine origins and blessings.
 
 > राम दूत अतुलित बल धामा। अंजनि पुत्र पवनसुत नामा॥
 >
-> *Ram doot atulit bal dhama, Anjani putra Pavansut nama.*  
+> *Ram doot atulit bal dhama, Anjani putra Pavansut nama.*<br>
 > — Chaupai 2
 
 The verse identifies him as Shri Ram's messenger, an abode of incomparable strength, Anjana's son and the son of Vayu. **Ram doot—Shri Ram's messenger—gives that strength its direction.**

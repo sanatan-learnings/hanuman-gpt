@@ -40,7 +40,7 @@ and the definitive source remain unchanged.
 | Transliteration | One attempt rendered the target word चढि with an incorrect initial consonant | Failed |
 | Batch readiness | Only one target was evaluated, with multiple substantive errors | Rejected |
 
-Raw candidate outputs and execution logs remain in local temporary evaluation
+Qwen candidate outputs and execution logs remain in local temporary evaluation
 storage outside Git. No API keys, provider reasoning traces, or credentials are
 included in this report.
 
@@ -52,6 +52,49 @@ transliteration or leak into Hindi fields. Those are SDK parser failures,
 addressed by regression tests in PR #158, and are not sufficient evidence by
 themselves to judge a model's linguistic quality. The model rejection above
 rests on the separate translation, grounding, and language findings.
+
+## Decision: Lightning not selected for offline verse enrichment
+
+The completed `nvidia/nemotron-3.5-lightning-30b-a3b` attempt on the same
+`chaupai-31` target did not meet the Sundar Kaand enrichment requirements. Its
+draft was rejected rather than repaired and published. This decision concerns
+this offline content workflow; the app's chat evaluation is documented
+[separately](lightning-initial-results.md).
+
+### Setup and evidence limits
+
+- NVIDIA Build endpoint; released SDK **0.103.0**.
+- The target canonical Devanagari was preserved exactly.
+- The SDK used temperature 0.3, without an explicit output-token cap or reasoning
+  setting for this run. Canonical neighboring context had not yet been added.
+- The completed CLI operation took approximately **254 seconds**. Provider token
+  usage and billed cost were not captured. This duration is not a controlled
+  speed comparison against the later capped, grounded Super VL request.
+- The preserved [Lightning snapshot](../evidence/sundar-kaand-model-evaluation/lightning.generated.json)
+  is the SDK-parsed page, not the raw API answer. Formatting/field-assignment
+  defects must therefore be distinguished from model-content defects.
+
+| Requirement | Lightning output observed | Why it fails this workflow |
+| --- | --- | --- |
+| Literal phrase meaning | Rendered `कहि न जाइ` as “saying not to go” | Here it means that the description cannot be expressed; the draft changes the meaning |
+| Awadhi vocabulary | Glossed `बिसेषी` as “without/except”; Hindi literal text ended with `बिना` | This is not the meaning of the supplied word, which conveys the special/extraordinary character of the fort |
+| Narrative sequence | Said Hanuman had already entered the city at night before climbing the mountain | The canonical sequence places the city-entry passage later, at position 42 (`chaupai-33`) |
+| Source-faithful word entries | Used `देखि` where the target has `देखी` | The generated word list changes the supplied spelling; the phonetic list consequently lacks the target word देखी |
+| Transliteration | Began with `gira` for गिरि and used `dekhi` for देखी | Vowels and source-word fidelity need correction |
+| Word-level coverage | 12 meaning entries but one substituted source word; 11 phonetic entries, missing देखी | Entry count alone does not establish complete source-word coverage |
+
+The parsed `story.en` was empty and `story.hi` contained both English and Hindi.
+That field-mixing observation is logged as an **SDK parsing/format-handling
+problem**, addressed in SDK PR #158; it is not counted as an independent reason
+to reject Lightning's language ability. The substantive meaning, vocabulary,
+chronology, and source-spelling errors above are sufficient to reject this
+specific draft.
+
+**Decision:** do not select Lightning for the Sundar Kaand text-generation batch
+on the strength of this attempt. A future, explicitly requested reevaluation
+would need the fixed parser, controlled settings, canonical context, and the
+same content checks. This is a workflow-specific finding from one target,
+not a universal ranking of the model.
 
 ## Replacement selection
 
@@ -96,9 +139,11 @@ billing or end-to-end experimentation cost measurement.
 | IAST/source fidelity | Used `dekhi` for देखी and Sanskritized बिसेषी as `viśeśī` | Corrected to `dekhī` and `biseṣī` |
 | Word-level coverage | 12 phonetic entries and 12 word meanings, covering every target word | Passed coverage check; gloss for तेहिं edited to reflect the agent pronoun |
 
-The raw output is preserved outside Git. A separate assistant-edited draft fixes
-these localized issues, removes unavailable media references, and retains
-canonical source-line provenance. Its canonical equality, bilingual-field
+The raw API output remains outside Git. Sanitized SDK-page snapshots are now
+preserved in the [evaluation evidence folder](../evidence/sundar-kaand-model-evaluation/README.md).
+A separate assistant-edited draft fixes the localized issues and also makes
+pronoun/wording corrections and a Hindi-paragraph rewrite, removes unavailable
+media references, and retains canonical source-line provenance. Its canonical equality, bilingual-field
 presence, and complete source-word coverage were checked. Neither draft is
 published or committed as a verse page.
 
@@ -110,3 +155,21 @@ attempts, so elapsed times are observations rather than a reliable speed
 benchmark. Release the SDK fixes before consumer generation, and review the
 remaining verse types before selecting a bulk workflow. Qwen remains rejected
 for this pilot; no further Qwen requests were made.
+
+
+## Exact Super VL editorial changes
+
+The earlier brief summary understated the scope: the assistant-edited draft has
+**nine text-field changes**, plus **four media/provenance changes**. In addition
+to removing `fortificaciones` and correcting IAST, the edits adjust the gloss for
+तेहिं, polish both literal translations, and rewrite the Hindi context paragraph.
+The English story, both interpretive explanations, and all practical applications
+were retained. Canonical Devanagari is unchanged.
+
+- [Readable before/after comparison, with reasons for every edit](../evidence/sundar-kaand-model-evaluation/super-vl-editorial-changes.md).
+- [Complete unified JSON diff](../evidence/sundar-kaand-model-evaluation/super-vl-editorial.diff).
+- [Generated Super VL snapshot](../evidence/sundar-kaand-model-evaluation/super-vl.generated.json).
+- [Assistant-edited Super VL snapshot](../evidence/sundar-kaand-model-evaluation/super-vl.reviewed.json).
+
+Lightning was not edited into a replacement page; its rejected snapshot is
+provided to show the failures. The applied before/after comparison is for Super VL.

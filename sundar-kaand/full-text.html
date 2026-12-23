@@ -1,15 +1,17 @@
 ---
 layout: default
-title: "Complete Sundar Kaand - Full Text"
-description: "Read the complete Sundar Kaand with all verses on a single page with Devanagari text, transliteration, and translations"
+title: "Sundar Kaand - Available Verses"
+description: "Read the available Sundar Kaand verses on one page with Devanagari text, transliteration, and translations. Coverage is in progress."
 ---
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
+{% assign verses = site.verses | where: "collection_key", "sundar-kaand" | sort: "verse_number" %}
+{% assign total_verses = verses | size %}
 
 <div class="full-chalisa-container">
     <div class="full-chalisa-header">
-        <h1><span data-lang="en">Complete Sundar Kaand</span><span data-lang="hi">संपूर्ण सुंदर कांड</span></h1>
-        <p class="subtitle"><span data-lang="en">All verses on one page — Devanagari, transliteration, and translation</span><span data-lang="hi">सभी पद एक पृष्ठ पर — देवनागरी, लिप्यंतरण और अनुवाद</span></p>
+        <h1><span data-lang="en">Sundar Kaand — Available Verses</span><span data-lang="hi">सुंदर कांड — उपलब्ध पद</span></h1>
+        <p class="subtitle"><span data-lang="en">{{ total_verses }} of {{ site.data.collections.sundar-kaand.canonical_entries }} entries available — Devanagari, transliteration, and translation</span><span data-lang="hi">{{ site.data.collections.sundar-kaand.canonical_entries }} में से {{ total_verses }} प्रविष्टियाँ उपलब्ध — देवनागरी, लिप्यंतरण और अनुवाद</span></p>
 
         <div class="view-options">
             <label><input type="checkbox" id="toggle-transliteration" checked> <span data-lang="en">{{ t_en.full_chalisa.show_transliteration }}</span></label>
@@ -33,8 +35,6 @@ description: "Read the complete Sundar Kaand with all verses on a single page wi
     </div>
 
     <div class="verses-content">
-        {% assign verses = site.verses | where: "collection_key", "sundar-kaand" | sort: "verse_number" %}
-        {% assign total_verses = verses | size %}
         {% assign prev_type = "" %}
         {% for verse in verses %}
             {% assign url_parts = verse.url | split: '/' %}
@@ -49,6 +49,10 @@ description: "Read the complete Sundar Kaand with all verses on a single page wi
                         <span data-lang="en">🎵 Narrative Chaupais</span><span data-lang="hi">🎵 कथा चौपाई</span>
                     {% elsif verse.verse_type == 'doha' %}
                         <span data-lang="en">💫 Transitional Dohas</span><span data-lang="hi">💫 संक्रमण दोहा</span>
+                    {% elsif verse.verse_type == 'chhanda' %}
+                        <span data-lang="en">Chhanda Stanzas</span><span data-lang="hi">छंद</span>
+                    {% elsif verse.verse_type == 'soratha' %}
+                        <span data-lang="en">Soratha</span><span data-lang="hi">सोरठा</span>
                     {% endif %}
                 </h3>
                 <div class="verse-type-group">
@@ -59,8 +63,8 @@ description: "Read the complete Sundar Kaand with all verses on a single page wi
                  data-verse-label="{{ verse_label }}"
                  data-verse-seq="{{ forloop.index }}"
                  data-verse-total="{{ total_verses }}"
-                 data-audio="{{ '/audio/sundar-kaand/' | append: verse_id | append: '-full.mp3' | relative_url }}">
-            <div class="verse-compact-layout">
+                 {% if verse.audio_available != false %}data-audio="{{ '/audio/sundar-kaand/' | append: verse_id | append: '-full.mp3' | relative_url }}"{% endif %}>
+            <div class="verse-compact-layout{% unless verse.image %} text-only{% endunless %}">
                 {% if verse.image %}
                 <div class="verse-thumbnail">
                     <img src="{{ verse.image | relative_url }}" alt="{{ verse.title_en | default: verse.title }}" loading="lazy">
@@ -196,6 +200,7 @@ description: "Read the complete Sundar Kaand with all verses on a single page wi
     gap: 12px;
     padding: 12px;
 }
+.verse-compact-layout.text-only { grid-template-columns: minmax(0, 1fr); }
 .verse-thumbnail {
     width: 80px;
     height: 80px;

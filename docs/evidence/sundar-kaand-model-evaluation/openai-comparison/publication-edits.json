@@ -1,0 +1,61 @@
+{
+  "note": "Exact text-field changes from the preserved unedited OpenAI snapshots to the ten proposed verse pages. Navigation, source, media and generation metadata are assembled separately. Canonical Devanagari is unchanged.",
+  "changes": [
+    {
+      "verse_id": "chaupai-32",
+      "field": "meaning",
+      "before": "**अति उतंग** means “exceedingly high” and describes Lanka, the city named in the preceding verse. **जलनिधि चहु पासा** means “the ocean on all four sides.” In **कनक कोट कर परम प्रकासा**, **कनक कोट** is “the golden rampart,” **कर** means “of,” and **परम प्रकासा** is “exceptional brilliance.”",
+      "after": "अति उतंग means “exceedingly high” and describes Lanka, the city named in the preceding verse. जलनिधि चहु पासा means “the ocean on all four sides.” In कनक कोट कर परम प्रकासा, कनक कोट is “the golden rampart,” कर means “of,” and परम प्रकासा is “exceptional brilliance.”",
+      "reason": "Remove Markdown emphasis markers from plain-text fields so readers do not see literal formatting delimiters."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "interpretive_meaning.en",
+      "before": "Read spiritually, the verse invites us to notice splendor without being overawed by it. The golden rampart is dazzling and the ocean makes Lanka seem inaccessible, yet the preceding verse places the emphasis on the Lord’s power rather than the observer’s own prowess.",
+      "after": "Read spiritually, the verse invites us to notice splendor without being overawed by it. The golden rampart is dazzling and the ocean makes Lanka seem inaccessible, yet the earlier neighboring verse about the Lord’s power places the emphasis on divine strength rather than the observer’s own prowess.",
+      "reason": "The Lord’s power is described at position 35, not the immediate predecessor at position 36."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "interpretive_meaning.hi",
+      "before": "आध्यात्मिक दृष्टि से यह चौपाई सिखाती है कि वैभव को देखें, पर उससे अभिभूत न हों। सोने का परकोटा चकाचौंध करता है और समुद्र लंका को दुर्गम बनाता है, फिर भी पिछली चौपाई में बल देखने वाले के अपने सामर्थ्य पर नहीं, प्रभु के प्रताप पर है।",
+      "after": "आध्यात्मिक दृष्टि से यह चौपाई सिखाती है कि वैभव को देखें, पर उससे अभिभूत न हों। सोने का परकोटा चकाचौंध करता है और समुद्र लंका को दुर्गम बनाता है, फिर भी प्रभु के प्रताप का वर्णन करने वाली पहले की चौपाई में बल देखने वाले के अपने सामर्थ्य पर नहीं, प्रभु के प्रताप पर है।",
+      "reason": "Replace the incorrect immediate-previous-verse reference with earlier context."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "interpretive_meaning.en",
+      "before": "By calling Rama’s arrows a *tīrtha*, Tulsidas brings judgment and grace together in a single image. The verse does not excuse the demons’ cruelty, but it does suggest that even those depicted as cruel are not beyond divine grace.",
+      "after": "By calling Rama’s arrows a tīrtha, Tulsidas brings judgment and grace together in a single image. The verse does not excuse the demons’ cruelty, but it does suggest that even those depicted as cruel are not beyond divine grace.",
+      "reason": "Remove Markdown emphasis markers from plain-text fields so readers do not see literal formatting delimiters."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.5.meaning.en",
+      "before": "where?; whither?",
+      "after": "says; asks",
+      "reason": "Use the introductory speech reading; avoid declaring the competing grammatical reading impossible."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.5.meaning.hi",
+      "before": "कहाँ?; किधर?",
+      "after": "कहती है; पूछती है",
+      "reason": "Keep the word-level gloss consistent with Lankini introducing her spoken challenge."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "meaning",
+      "before": "“नाम लंकिनी एक निसिचरी” introduces a night-roaming demoness named Lankini. “सो” refers back to her, and her question follows directly: “कह चलेसि” means “Where are you going?” and “मोहि निंदरी” means “disregarding me.” Thus, “कह” means “where” here, not “says”; the act of speaking is implied.",
+      "after": "“नाम लंकिनी एक निसिचरी” introduces a night-roaming demoness named Lankini. “सो” refers back to her, and “कह” introduces her spoken challenge. “चलेसि मोहि निंदरी” challenges Hanuman for proceeding while disregarding her: “Where are you going, disregarding me?”",
+      "reason": "Remove the unverified exclusive claim that कह means where and cannot mean says. The sentence-level translation is retained."
+    },
+    {
+      "verse_id": "chaupai-36",
+      "field": "practical_application.when_to_use.hi",
+      "before": "सुंदरकांड के पाठ में इसका दोहा नहीं, चौपाई के रूप में पाठ करें, या जब धैर्य बनाए रखते हुए दृढ़ रहने की आवश्यकता हो, तब इसके भाव पर विचार करें।",
+      "after": "सुंदरकांड के पाठ में इस चौपाई का पाठ करें, या जब धैर्य बनाए रखते हुए दृढ़ रहने की आवश्यकता हो, तब इसके भाव पर विचार करें।",
+      "reason": "Remove an unnecessary aside contrasting the verse with a doha."
+    }
+  ]
+}

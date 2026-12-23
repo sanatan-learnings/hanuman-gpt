@@ -1,0 +1,463 @@
+{
+  "layout": "verse",
+  "collection_key": "sundar-kaand",
+  "permalink": "/sundar-kaand/chhanda-01/",
+  "title_en": "Splendor and Fortifications of Lanka",
+  "title_hi": "लंका की भव्यता और दुर्ग-रचना",
+  "verse_number": 38,
+  "section_verse_number": 1,
+  "verse_type": "chhanda",
+  "next_verse": "/sundar-kaand/",
+  "image": "/images/sundar-kaand/modern-minimalist/chhanda-01.png",
+  "devanagari": "कनक कोट बिचित्र मनि कृत सुंदरायतना घना।\nचउहट्ट हट्ट सुबट्ट बीथीं चारु पुर बहु बिधि बना॥\nगज बाजि खच्चर निकर पदचर रथ बरूथिन्ह को गनै॥\nबहुरूप निसिचर जूथ अतिबल सेन बरनत नहिं बनै",
+  "transliteration": "kanaka koṭa vicitra maṇi kṛta sundarāyatanā ghanā | cauhaṭṭa haṭṭa subaṭṭa bīthīṃ cāru pura bahu vidhi banā | gaja bāji khacchara nikara pada cara ratha barūthiṃ ko ga�nai | bahurūpa niṣicara jūtha atibala sena varanata nahiṃ banai",
+  "phonetic_notes": [
+    {
+      "word": "कनक",
+      "phonetic": "ka-na-k",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कोट",
+      "phonetic": "ko-ṭa",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बिचित्र",
+      "phonetic": "vi-ci-tra",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "मनि",
+      "phonetic": "ma-ṇi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कृत",
+      "phonetic": "kṛta",
+      "emphasis": "single syllable"
+    },
+    {
+      "word": "सुंदरायतना",
+      "phonetic": "sun-da-ra-ya-ta-na",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "घना",
+      "phonetic": "gha-na",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "चउहट्ट",
+      "phonetic": "cau-ha-ṭṭa",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "हट्ट",
+      "phonetic": "ha-ṭṭa",
+      "emphasis": "single syllable"
+    },
+    {
+      "word": "सुबट्ट",
+      "phonetic": "su-ba-ṭṭa",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "बीथीं",
+      "phonetic": "bī-thīṃ",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "चारु",
+      "phonetic": "cā-ru",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पुर",
+      "phonetic": "pu-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बहु",
+      "phonetic": "ba-hu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बना",
+      "phonetic": "ba-na",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "गज",
+      "phonetic": "ga-ja",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बाजि",
+      "phonetic": "bā-ji",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "खच्चर",
+      "phonetic": "kha-ccha-ra",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "निकर",
+      "phonetic": "ni-kara",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पदचर",
+      "phonetic": "pa-da-ca-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "रथ",
+      "phonetic": "ra-tha",
+      "emphasis": "single syllable"
+    },
+    {
+      "word": "बरूथिन्ह",
+      "phonetic": "ba-rū-thi-n̐ha",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "को",
+      "phonetic": "ko",
+      "emphasis": "single syllable"
+    },
+    {
+      "word": "गनै",
+      "phonetic": "ga-nai",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "निसिचर",
+      "phonetic": "ni-si-ca-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "जूथ",
+      "phonetic": "jū-tha",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "अतिबल",
+      "phonetic": "a-ti-bala",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "सेन",
+      "phonetic": "se-na",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बरनत",
+      "phonetic": "va-ra-na-ta",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "नहिं",
+      "phonetic": "na-hiṃ",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "बनै",
+      "phonetic": "ba-nai",
+      "emphasis": "first syllable"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "कनक",
+      "roman": "Kanaka",
+      "meaning": {
+        "en": "gold",
+        "hi": "सोना"
+      }
+    },
+    {
+      "word": "कोट",
+      "roman": "Koṭa",
+      "meaning": {
+        "en": "fort/wall",
+        "hi": "किला/दीवार"
+      }
+    },
+    {
+      "word": "बिचित्र",
+      "roman": "Vicitra",
+      "meaning": {
+        "en": "wonderful/diverse",
+        "hi": "अद्भुत/विविध"
+      }
+    },
+    {
+      "word": "मनि",
+      "roman": "Maṇi",
+      "meaning": {
+        "en": "gem/jewel",
+        "hi": "रत्न/मणि"
+      }
+    },
+    {
+      "word": "कृत",
+      "roman": "Kṛta",
+      "meaning": {
+        "en": "made/created",
+        "hi": "बनाया गया"
+      }
+    },
+    {
+      "word": "सुंदरायतना",
+      "roman": "Sundarāyatanā",
+      "meaning": {
+        "en": "beautiful dwellings",
+        "hi": "सुंदर निवास स्थान"
+      }
+    },
+    {
+      "word": "घना",
+      "roman": "Ghanā",
+      "meaning": {
+        "en": "dense/thick",
+        "hi": "घना/मोटा"
+      }
+    },
+    {
+      "word": "चउहट्ट",
+      "roman": "Cauhaṭṭa",
+      "meaning": {
+        "en": "crossroads/intersections",
+        "hi": "चौराहे"
+      }
+    },
+    {
+      "word": "हट्ट",
+      "roman": "Haṭṭa",
+      "meaning": {
+        "en": "markets",
+        "hi": "बाजार"
+      }
+    },
+    {
+      "word": "सुबट्ट",
+      "roman": "Subaṭṭa",
+      "meaning": {
+        "en": "excellent streets",
+        "hi": "उत्तम गलियां/सड़कें"
+      }
+    },
+    {
+      "word": "बीथीं",
+      "roman": "Bīthīṃ",
+      "meaning": {
+        "en": "streets/lanes",
+        "hi": "गलियां/सड़कें"
+      }
+    },
+    {
+      "word": "चारु",
+      "roman": "Cāru",
+      "meaning": {
+        "en": "beautiful",
+        "hi": "सुंदर"
+      }
+    },
+    {
+      "word": "पुर",
+      "roman": "Pura",
+      "meaning": {
+        "en": "city",
+        "hi": "नगर"
+      }
+    },
+    {
+      "word": "बहु",
+      "roman": "Bahu",
+      "meaning": {
+        "en": "many",
+        "hi": "अनेक/बहुत"
+      }
+    },
+    {
+      "word": "विधि",
+      "roman": "Vidhi",
+      "meaning": {
+        "en": "ways/manners",
+        "hi": "प्रकार/तरीके"
+      }
+    },
+    {
+      "word": "बना",
+      "roman": "Banā",
+      "meaning": {
+        "en": "made/constructed",
+        "hi": "बनाया गया"
+      }
+    },
+    {
+      "word": "गज",
+      "roman": "Gaja",
+      "meaning": {
+        "en": "elephants",
+        "hi": "हाथी"
+      }
+    },
+    {
+      "word": "बाजि",
+      "roman": "Bāji",
+      "meaning": {
+        "en": "horses",
+        "hi": "घोड़े"
+      }
+    },
+    {
+      "word": "खच्चर",
+      "roman": "Khacchara",
+      "meaning": {
+        "en": "mules",
+        "hi": "खच्चर"
+      }
+    },
+    {
+      "word": "निकर",
+      "roman": "Nikara",
+      "meaning": {
+        "en": "multitude/group",
+        "hi": "समूह/भीड़"
+      }
+    },
+    {
+      "word": "पदचर",
+      "roman": "Pada cara",
+      "meaning": {
+        "en": "foot soldiers",
+        "hi": "पैदल सैनिक"
+      }
+    },
+    {
+      "word": "रथ",
+      "roman": "Ratha",
+      "meaning": {
+        "en": "chariots",
+        "hi": "रथ"
+      }
+    },
+    {
+      "word": "बरूथिन्ह",
+      "roman": "Barūthiṃ",
+      "meaning": {
+        "en": "groups/herds",
+        "hi": "समूह/झुंड"
+      }
+    },
+    {
+      "word": "को",
+      "roman": "Ko",
+      "meaning": {
+        "en": "of",
+        "hi": "का/की"
+      }
+    },
+    {
+      "word": "गनै",
+      "roman": "Gaṇai",
+      "meaning": {
+        "en": "count/enumerate",
+        "hi": "गिनना/गिनती करना"
+      }
+    },
+    {
+      "word": "बहुरूप",
+      "roman": "Bahurūpa",
+      "meaning": {
+        "en": "of many forms",
+        "hi": "अनेक रूपों वाला"
+      }
+    },
+    {
+      "word": "निसिचर",
+      "roman": "Niṣicara",
+      "meaning": {
+        "en": "nocturnal beings/demons",
+        "hi": "राक्षस/रात में घूमने वाले"
+      }
+    },
+    {
+      "word": "जूथ",
+      "roman": "Jūtha",
+      "meaning": {
+        "en": "troops/groups",
+        "hi": "दल/टोली"
+      }
+    },
+    {
+      "word": "अतिबल",
+      "roman": "Atibala",
+      "meaning": {
+        "en": "very powerful",
+        "hi": "अत्यंत शक्तिशाली"
+      }
+    },
+    {
+      "word": "सेन",
+      "roman": "Sena",
+      "meaning": {
+        "en": "army",
+        "hi": "सेना"
+      }
+    },
+    {
+      "word": "बरनत",
+      "roman": "Varanata",
+      "meaning": {
+        "en": "describing",
+        "hi": "वर्णन करना"
+      }
+    },
+    {
+      "word": "नहिं",
+      "roman": "Nahiṃ",
+      "meaning": {
+        "en": "not",
+        "hi": "नहीं"
+      }
+    },
+    {
+      "word": "बनै",
+      "roman": "Banai",
+      "meaning": {
+        "en": "can become/possible",
+        "hi": "संभव हो सकता है"
+      }
+    }
+  ],
+  "literal_translation": {
+    "en": "The golden fort, made of wonderful gems, has dense beautiful dwellings. Crossroads, markets, and excellent streets make the beautiful city in many ways. Elephants, horses, mules, multitudes, foot soldiers, chariots, and herds cannot be counted. The army of many-formed demons is so powerful that describing it is not possible.",
+    "hi": "सोने का किला, अद्भुत रत्नों से बना, घने सुंदर निवास स्थानों वाला है। चौराहे, बाजार और उत्तम गलियां सुंदर नगर को अनेक प्रकार से बनाती हैं। हाथी, घोड़े, खच्चर, भीड़, पैदल सैनिक, रथ और झुंडों की गिनती नहीं की जा सकती। अनेक रूपों वाले राक्षसों की सेना इतनी शक्तिशाली है कि उसका वर्णन करना संभव नहीं है।"
+  },
+  "interpretive_meaning": {
+    "en": "This verse describes the opulence and military might of Lanka, emphasizing that its material grandeur and demon army are beyond ordinary comprehension. It sets the stage for Hanuman's mission by showing the formidable nature of Ravana's kingdom, highlighting that spiritual courage is needed to face such overwhelming worldly power.",
+    "hi": "यह पद्य लंका की वैभवशाली और सैन्य शक्ति का वर्णन करता है, जो सामान्य समझ से परे है। यह हनुमान जी के मिशन के लिए मंच तैयार करता है, दिखाता है कि रावण के राज्य की प्रकृति कितनी भयानक है, और यह बताता है कि इतनी भारी सांसारिक शक्ति का सामना करने के लिए आध्यात्मिक साहस की आवश्यकता है।"
+  },
+  "story": {
+    "en": "This verse appears in the Sundara Kanda of the Ramayana, during Hanuman's first sight of Lanka. Having crossed the ocean, Hanuman observes the city's magnificent fortifications, golden walls, and jeweled structures. The description of the vast demon army with elephants, horses, and chariots establishes Lanka as a formidable fortress ruled by Ravana. This context highlights the challenge Hanuman faces in locating Sita and confronting the demon forces single-handedly.",
+    "hi": "यह पद्य रामायण के सुंदरकांड में आता है, जब हनुमान जी पहली बार लंका देखते हैं। समुद्र पार करने के बाद, हनुमान जी शहर के भव्य दुर्ग, सोने की दीवारों और रत्नजटित संरचनाओं को देखते हैं। हाथी, घोड़े और रथों वाली विशाल राक्षस सेना का वर्णन लंका को रावण द्वारा शासित एक दुर्गम किले के रूप में स्थापित करता है। यह संदर्भ हनुमान जी के सामने आने वाली चुनौती को उजागर करता है कि उन्हें अकेले ही सीता जी का पता लगाना है और राक्षस बलों का सामना करना है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Great obstacles may appear insurmountable, but devotion and courage enable one to face any challenge.",
+      "hi": "बड़ी बाधाएं अपराजेय लग सकती हैं, लेकिन भक्ति और साहस किसी भी चुनौती का सामना करने में सक्षम बनाते हैं।"
+    },
+    "when_to_use": {
+      "en": "When facing overwhelming difficulties or feeling intimidated by powerful opposition.",
+      "hi": "जब भारी कठिनाइयों का सामना कर रहे हों या शक्तिशाली विरोध से डर रहे हों।"
+    }
+  },
+  "meaning": "Gold fort, wonderful gems made beautiful dwellings dense. Crossroads, markets, excellent streets, beautiful city made in many ways. Elephants, horses, mules multitude, foot soldiers, chariots, herds of them count. Many forms demon troops very powerful army describing not possible.",
+  "translation": {
+    "en": "The golden fort, made of wonderful gems, has dense beautiful dwellings. Crossroads, markets, and excellent streets make the beautiful city in many ways. Elephants, horses, mules, multitudes, foot soldiers, chariots, and herds cannot be counted. The army of many-formed demons is so powerful that describing it is not possible."
+  }
+}

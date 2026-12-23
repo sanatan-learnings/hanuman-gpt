@@ -1,0 +1,275 @@
+{
+  "note": "Presence and exact source-word checks are structural only; copied canonical equality is not translation accuracy. Punctuation is stripped and whitespace tokens compared. Latin matches flag review and are not automatically errors.",
+  "entries": [
+    {
+      "verse_id": "chaupai-31",
+      "position": 36,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 12
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 12
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chaupai-32",
+      "position": 37,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chhanda-01",
+      "position": 38,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 33
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 33
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chhanda-02",
+      "position": 39,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 33
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 33
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chhanda-03",
+      "position": 40,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 37
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 37
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "doha-03",
+      "position": 41,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 16
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 16
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chaupai-33",
+      "position": 42,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chaupai-34",
+      "position": 43,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chaupai-35",
+      "position": 44,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        }
+      },
+      "latin_words_in_hindi": []
+    },
+    {
+      "verse_id": "chaupai-36",
+      "position": 45,
+      "checks": {
+        "canonical_exact": true,
+        "transliteration_present": true,
+        "no_replacement_character": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": []
+    }
+  ]
+}

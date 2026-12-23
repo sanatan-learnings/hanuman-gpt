@@ -1,0 +1,174 @@
+{
+  "layout": "verse",
+  "collection_key": "sundar-kaand",
+  "permalink": "/sundar-kaand/chaupai-32/",
+  "title_en": "Hanuman's Arrival at Lanka's Golden Fort",
+  "title_hi": "हनुमान का लंका के सुनहरे किले पर आगमन",
+  "verse_number": 37,
+  "section_verse_number": 32,
+  "verse_type": "chaupai",
+  "next_verse": "/sundar-kaand/",
+  "image": "/images/sundar-kaand/modern-minimalist/chaupai-32.png",
+  "devanagari": "अति उतंग जलनिधि चहु पासा। कनक कोट कर परम प्रकासा॥",
+  "transliteration": "ati utanga jalanidhi cahu pāsa | kanaka koṭa kara parama prakāśa ||",
+  "phonetic_notes": [
+    {
+      "word": "अति",
+      "phonetic": "a-ti",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "उतंग",
+      "phonetic": "u-tan-ga",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "जलनिधि",
+      "phonetic": "ja-la-ni-dhi",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "चहु",
+      "phonetic": "ca-hu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पासा",
+      "phonetic": "pā-sā",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "कनक",
+      "phonetic": "ka-na-ka",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कोट",
+      "phonetic": "ko-ṭa",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "कर",
+      "phonetic": "ka-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "परम",
+      "phonetic": "pa-ra-ma",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "प्रकासा",
+      "phonetic": "pra-kā-sā",
+      "emphasis": "second syllable"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "अति",
+      "roman": "Ati",
+      "meaning": {
+        "en": "very/exceedingly",
+        "hi": "अत्यधिक/बहुत"
+      }
+    },
+    {
+      "word": "उतंग",
+      "roman": "Utanga",
+      "meaning": {
+        "en": "crossed/gone beyond",
+        "hi": "पार कर लिया/पार हो गया"
+      }
+    },
+    {
+      "word": "जलनिधि",
+      "roman": "Jalanidhi",
+      "meaning": {
+        "en": "ocean/sea",
+        "hi": "समुद्र/सागर"
+      }
+    },
+    {
+      "word": "चहु",
+      "roman": "Cahu",
+      "meaning": {
+        "en": "four/all around",
+        "hi": "चारों ओर/सर्वत्र"
+      }
+    },
+    {
+      "word": "पासा",
+      "roman": "Pāsa",
+      "meaning": {
+        "en": "side/near",
+        "hi": "पास/पास में"
+      }
+    },
+    {
+      "word": "कनक",
+      "roman": "Kanaka",
+      "meaning": {
+        "en": "gold",
+        "hi": "सोना"
+      }
+    },
+    {
+      "word": "कोट",
+      "roman": "Koṭa",
+      "meaning": {
+        "en": "fort/fortress",
+        "hi": "किला/दुर्ग"
+      }
+    },
+    {
+      "word": "कर",
+      "roman": "Kara",
+      "meaning": {
+        "en": "doing/making",
+        "hi": "करते हुए/करके"
+      }
+    },
+    {
+      "word": "परम",
+      "roman": "Parama",
+      "meaning": {
+        "en": "supreme/ultimate",
+        "hi": "परम/अत्यंत"
+      }
+    },
+    {
+      "word": "प्रकासा",
+      "roman": "Prakāśa",
+      "meaning": {
+        "en": "radiance/splendor",
+        "hi": "चमक/प्रकाश/चमक"
+      }
+    }
+  ],
+  "literal_translation": {
+    "en": "Having very much crossed the ocean, [Hanuman] came near all around the golden fort, doing supreme radiance.",
+    "hi": "समुद्र को बहुत पार करके, हनुमान चारों ओर सोने के किले के पास आए, जो परम चमक कर रहे थे।"
+  },
+  "interpretive_meaning": {
+    "en": "This verse marks Hanuman's successful arrival at Lanka after crossing the vast ocean. The golden fort radiating supreme splendor symbolizes the formidable challenge of Ravana's kingdom, which Hanuman overcame through devotion and divine strength.",
+    "hi": "यह पंक्ति हनुमान के विशाल समुद्र को पार करने के बाद लंका में सफल आगमन को दर्शाती है। सोने का किला जो परम चमक बिखेर रहा है, रावण के राज्य की कठिन चुनौती का प्रतीक है, जिसे हनुमान ने भक्ति और दिव्य शक्ति से पार कर लिया।"
+  },
+  "story": {
+    "en": "In the Sundara Kanda, Hanuman has been searching for Sita in Lanka. The preceding verses describe his approach to Lanka and the observation of its formidable fortifications. This verse captures the moment he reaches the golden fort of Lanka, radiant and magnificent, after crossing the ocean. The neighboring chhandas further describe the beauty and grandeur of Lanka's city, its gates, streets, and the powerful demons guarding it.",
+    "hi": "सुंदर कांड में, हनुमान लंका में सीता की खोज कर रहे हैं। पिछली पंक्तियाँ लंका के निकट आने और उसके दुर्गम किलों के अवलोकन का वर्णन करती हैं। यह पंक्ति उस क्षण को दर्शाती है जब हनुमान समुद्र पार करने के बाद लंका के सोने के किले तक पहुँचते हैं, जो चमकदार और भव्य है। पड़ोसी छंद लंका के शहर की सुंदरता और भव्यता, इसके द्वारों, सड़कों और इसकी रक्षा करने वाले शक्तिशाली राक्षसों का आगे वर्णन करते हैं।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Great obstacles can be overcome through determination and divine grace.",
+      "hi": "बड़ी बाधाओं को दृढ़ संकल्प और दिव्य कृपा से पार किया जा सकता है।"
+    },
+    "when_to_use": {
+      "en": "When facing seemingly impossible challenges or beginning a difficult journey.",
+      "hi": "जब असंभव लगने वाली चुनौतियों का सामना कर रहे हों या किसी कठिन यात्रा की शुरुआत कर रहे हों।"
+    }
+  },
+  "meaning": "अति (very) उतंग (crossed) जलनिधि (ocean) चहु (all around) पासा (near/side) कनक (gold) कोट (fort) कर (doing) परम (supreme) प्रकासा (radiance).",
+  "translation": {
+    "en": "Having very much crossed the ocean, [Hanuman] came near all around the golden fort, doing supreme radiance."
+  }
+}

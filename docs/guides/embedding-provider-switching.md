@@ -67,3 +67,22 @@ Run `node --test tests/*.test.mjs` (Node 22+) and serve Jekyll using the [local 
 Worker secrets remain `OPENAI_API_KEY`, `HF_TOKEN` and AWS credentials (`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, optional `AWS_SESSION_TOKEN`, plus `AWS_REGION`). A missing secret does not borrow another provider's key. Bedrock requires the Worker and fails if query embeddings are unavailable; OpenAI and Hugging Face retain their existing keyword fallback when live query embedding requests fail.
 
 For rollback, restore the previous `active_provider` and `active_model` and republish the site; retain its Worker adapter and matching index. Browser overrides take precedence, so test defaults in a fresh browser profile. No vectors were regenerated for this separation, and the OpenAI default is unchanged.
+
+## Published-page coverage checks
+
+The current content PR updates OpenAI and Hugging Face to cover all published
+verse pages in all five enabled collections. Bedrock is explicitly deferred
+under #41. Run the offline audit after any verse/index update:
+
+```bash
+./venv/bin/python scripts/check-embedding-coverage.py
+# Check the deferred provider explicitly to see its remaining gaps:
+./venv/bin/python scripts/check-embedding-coverage.py --provider bedrock-cohere
+```
+
+The audit checks both language URL sets against actual published frontmatter,
+not README counts, and rejects missing collections, duplicates, stale URLs,
+wrong model metadata, counts and checksum mismatches. CI runs it through the
+Python regression suite. [Generation evidence and retrieval limits](../evidence/issue-41/README.md)
+are recorded separately: complete coverage does not establish retrieval parity.
+OpenAI remains the default.

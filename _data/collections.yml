@@ -13,6 +13,7 @@ hanuman-chalisa:
 
 sundar-kaand:
   key: "sundar-kaand"
+  canonical_entries: 598
   name_en: "Sundar Kaand"
   name_hi: "सुंदर कांड"
   author_en: "Goswami Tulsidas"

@@ -1,0 +1,520 @@
+{
+  "layout": "verse",
+  "collection_key": "sundar-kaand",
+  "permalink": "/sundar-kaand/chhanda-03/",
+  "title_en": "Hanuman's Mission and Tulsidas's Prayer",
+  "title_hi": "हनुमान का मिशन और तुलसीदास की प्रार्थना",
+  "verse_number": 40,
+  "section_verse_number": 3,
+  "verse_type": "chhanda",
+  "next_verse": "/sundar-kaand/",
+  "image": "/images/sundar-kaand/modern-minimalist/chhanda-03.png",
+  "devanagari": "करि जतन भट कोटिन्ह बिकट तन नगर चहुँ दिसि रच्छहीं।\nकहुँ महिष मानषु धेनु खर अज खल निसाचर भच्छहीं॥\nएहि लागि तुलसीदास इन्ह की कथा कछु एक है कही।\nरघुबीर सर तीरथ सरीरन्हि त्यागि गति पैहहिं सही",
+  "transliteration": "kari jatana bhaṭa koṭiṃ bikaṭa tan nagara caḥu̱ diṣi racchahiṃ | kahū̱ mahiṣa mānuṣa dhenu khara aja khala nisācara bhaicchahiṃ || ehi lāgi tulasīdāsa iṃha kī kathā kacchu eka hai kahī | raghubīra sara tīrtha sarīraṃhi tyāga gati paihahiṃ sahī ||",
+  "phonetic_notes": [
+    {
+      "word": "करि",
+      "phonetic": "ka-ri",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "जतन",
+      "phonetic": "ja-tan",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "भट",
+      "phonetic": "bha-ta",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कोटिन्ह",
+      "phonetic": "ko-ti-nha",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "बिकट",
+      "phonetic": "bi-ka-ta",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "तन",
+      "phonetic": "ta-na",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "नगर",
+      "phonetic": "na-ga-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "चहुँ",
+      "phonetic": "ca-hu̱",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "दिसि",
+      "phonetic": "di-si",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "रच्छहीं",
+      "phonetic": "rac-chahiṃ",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "कहुँ",
+      "phonetic": "ka-hu̱",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "महिष",
+      "phonetic": "ma-hi-sa",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "मानषु",
+      "phonetic": "mā-nu-sa",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "धेनु",
+      "phonetic": "dhe-nu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "खर",
+      "phonetic": "kha-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "अज",
+      "phonetic": "a-ja",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "खल",
+      "phonetic": "kha-la",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "निसाचर",
+      "phonetic": "ni-sā-ca-ra",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "भच्छहीं",
+      "phonetic": "bhaic-chahiṃ",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "एहि",
+      "phonetic": "e-hi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "लागि",
+      "phonetic": "lā-gi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "तुलसीदास",
+      "phonetic": "tu-la-sī-dā-sa",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "इन्ह",
+      "phonetic": "i-nha",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "की",
+      "phonetic": "kī",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कथा",
+      "phonetic": "ka-thā",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कछु",
+      "phonetic": "ka-cchu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "एक",
+      "phonetic": "e-ka",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "है",
+      "phonetic": "hai",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कही",
+      "phonetic": "ka-hi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "रघुबीर",
+      "phonetic": "ra-ghu-bī-ra",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "सर",
+      "phonetic": "sa-ra",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "सरीरन्हि",
+      "phonetic": "sa-rī-ra-n-hi",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "त्यागि",
+      "phonetic": "tyā-gi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "गति",
+      "phonetic": "ga-ti",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पैहहिं",
+      "phonetic": "pai-ha-hiṃ",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "सही",
+      "phonetic": "sa-hi",
+      "emphasis": "first syllable"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "करि",
+      "roman": "Kari",
+      "meaning": {
+        "en": "doing/making",
+        "hi": "करके/कर के"
+      }
+    },
+    {
+      "word": "जतन",
+      "roman": "Jatana",
+      "meaning": {
+        "en": "effort/endeavor",
+        "hi": "प्रयास/जतन"
+      }
+    },
+    {
+      "word": "भट",
+      "roman": "Bhaṭa",
+      "meaning": {
+        "en": "warrior/soldier",
+        "hi": "योद्धा/सैनिक"
+      }
+    },
+    {
+      "word": "कोटिन्ह",
+      "roman": "Koṭiṃ",
+      "meaning": {
+        "en": "crores/millions",
+        "hi": "करोड़/लाखों"
+      }
+    },
+    {
+      "word": "बिकट",
+      "roman": "Bikaṭa",
+      "meaning": {
+        "en": "terrible/fearful",
+        "hi": "भयानक/डरावना"
+      }
+    },
+    {
+      "word": "तन",
+      "roman": "Tana",
+      "meaning": {
+        "en": "body/form",
+        "hi": "शरीर/रूप"
+      }
+    },
+    {
+      "word": "नगर",
+      "roman": "Nagara",
+      "meaning": {
+        "en": "city",
+        "hi": "नगर/शहर"
+      }
+    },
+    {
+      "word": "चहुँ",
+      "roman": "Caḥu̱",
+      "meaning": {
+        "en": "four",
+        "hi": "चार"
+      }
+    },
+    {
+      "word": "दिसि",
+      "roman": "Diṣi",
+      "meaning": {
+        "en": "directions",
+        "hi": "दिशाएं"
+      }
+    },
+    {
+      "word": "रच्छहीं",
+      "roman": "Racchahiṃ",
+      "meaning": {
+        "en": "spread/pervade",
+        "hi": "फैलाना/व्याप्त होना"
+      }
+    },
+    {
+      "word": "कहुँ",
+      "roman": "Kahū̱",
+      "meaning": {
+        "en": "somewhere",
+        "hi": "कहीं/कहीं पर"
+      }
+    },
+    {
+      "word": "महिष",
+      "roman": "Mahiṣa",
+      "meaning": {
+        "en": "buffalo",
+        "hi": "भैंस/महिष"
+      }
+    },
+    {
+      "word": "मानषु",
+      "roman": "Mānuṣa",
+      "meaning": {
+        "en": "human",
+        "hi": "मनुष्य/इंसान"
+      }
+    },
+    {
+      "word": "धेनु",
+      "roman": "Dhenu",
+      "meaning": {
+        "en": "cow",
+        "hi": "गाय/गौ"
+      }
+    },
+    {
+      "word": "खर",
+      "roman": "Khara",
+      "meaning": {
+        "en": "donkey",
+        "hi": "गधा"
+      }
+    },
+    {
+      "word": "अज",
+      "roman": "Aja",
+      "meaning": {
+        "en": "goat",
+        "hi": "बकरी"
+      }
+    },
+    {
+      "word": "खल",
+      "roman": "Khala",
+      "meaning": {
+        "en": "wicked/demoniac",
+        "hi": "दुष्ट/खल"
+      }
+    },
+    {
+      "word": "निसाचर",
+      "roman": "Nisācara",
+      "meaning": {
+        "en": "nocturnal being/demon",
+        "hi": "राक्षस/रात में घूमने वाला"
+      }
+    },
+    {
+      "word": "भच्छहीं",
+      "roman": "Bhaicchahiṃ",
+      "meaning": {
+        "en": "eat/devour",
+        "hi": "खाना/भक्षण करना"
+      }
+    },
+    {
+      "word": "एहि",
+      "roman": "Ehi",
+      "meaning": {
+        "en": "for this",
+        "hi": "इसके लिए"
+      }
+    },
+    {
+      "word": "लागि",
+      "roman": "Lāgi",
+      "meaning": {
+        "en": "for/sake of",
+        "hi": "के लिए"
+      }
+    },
+    {
+      "word": "तुलसीदास",
+      "roman": "Tulasīdāsa",
+      "meaning": {
+        "en": "Tulsidas",
+        "hi": "तुलसीदास"
+      }
+    },
+    {
+      "word": "इन्ह",
+      "roman": "Iṃha",
+      "meaning": {
+        "en": "these/their",
+        "hi": "इनकी/उनकी"
+      }
+    },
+    {
+      "word": "की",
+      "roman": "Kī",
+      "meaning": {
+        "en": "of",
+        "hi": "की/का"
+      }
+    },
+    {
+      "word": "कथा",
+      "roman": "Kathā",
+      "meaning": {
+        "en": "story/narrative",
+        "hi": "कथा/कहानी"
+      }
+    },
+    {
+      "word": "कछु",
+      "roman": "Kacchu",
+      "meaning": {
+        "en": "some/a little",
+        "hi": "कुछ"
+      }
+    },
+    {
+      "word": "एक",
+      "roman": "Eka",
+      "meaning": {
+        "en": "one",
+        "hi": "एक"
+      }
+    },
+    {
+      "word": "है",
+      "roman": "Hai",
+      "meaning": {
+        "en": "is",
+        "hi": "है"
+      }
+    },
+    {
+      "word": "कही",
+      "roman": "Kahī",
+      "meaning": {
+        "en": "said/told",
+        "hi": "कहा गया"
+      }
+    },
+    {
+      "word": "रघुबीर",
+      "roman": "Raghubīra",
+      "meaning": {
+        "en": "Lord Rama",
+        "hi": "रघुबीर/राम"
+      }
+    },
+    {
+      "word": "सर",
+      "roman": "Sara",
+      "meaning": {
+        "en": "lake/pool",
+        "hi": "सरोवर/तालाब"
+      }
+    },
+    {
+      "word": "तीर्थ",
+      "roman": "Tīrtha",
+      "meaning": {
+        "en": "pilgrimage/holy place",
+        "hi": "तीर्थ/पवित्र स्थान"
+      }
+    },
+    {
+      "word": "सरीरन्हि",
+      "roman": "Sarīraṃhi",
+      "meaning": {
+        "en": "bodies",
+        "hi": "शरीरों"
+      }
+    },
+    {
+      "word": "त्यागि",
+      "roman": "Tyāgi",
+      "meaning": {
+        "en": "abandoning/leaving",
+        "hi": "त्याग कर/छोड़ कर"
+      }
+    },
+    {
+      "word": "गति",
+      "roman": "Gati",
+      "meaning": {
+        "en": "state/condition",
+        "hi": "गति/स्थिति"
+      }
+    },
+    {
+      "word": "पैहहिं",
+      "roman": "Paihahiṃ",
+      "meaning": {
+        "en": "attain/reach",
+        "hi": "प्राप्त करना/पाना"
+      }
+    },
+    {
+      "word": "सही",
+      "roman": "Sahī",
+      "meaning": {
+        "en": "certainly/indeed",
+        "hi": "निश्चित रूप से/जरूर"
+      }
+    }
+  ],
+  "literal_translation": {
+    "en": "Making effort, millions of warriors spread throughout the four directions in the terrible bodily form of the city. Somewhere they devour buffaloes, humans, cows, donkeys, goats, wicked ones, and nocturnal beings. For this reason, Tulsidas has told some part of their story. By abandoning bodies in the lake-pilgrimage of Lord Rama, they certainly attain that state.",
+    "hi": "प्रयास करके, लाखों योद्धा शहर के भयानक रूप में चारों दिशाओं में फैल गए। कहीं वे भैंस, मनुष्य, गाय, गधा, बकरी, दुष्ट और रात्रिचर राक्षसों को खा जाते हैं। इस कारण तुलसीदास ने उनकी कथा का कुछ भाग कहा है। रघुबीर के सरोवर-तीर्थ में शरीर त्यागने से वे निश्चित रूप से उस स्थिति को प्राप्त करते हैं।"
+  },
+  "interpretive_meaning": {
+    "en": "This verse describes the fierce and widespread nature of the demonic forces guarding Lanka, emphasizing their destructive tendencies. Tulsidas humbly presents his narration as a small portion of a vast epic, while highlighting that surrender to Lord Rama leads to liberation from the physical body and attainment of the highest spiritual state.",
+    "hi": "यह पद्य लंका की रक्षा करने वाली राक्षस सेनाओं के भयानक और व्यापक स्वरूप का वर्णन करता है, जो उनकी विनाशकारी प्रवृत्ति पर जोर देता है। तुलसीदास विनम्रतापूर्वक अपनी कथा को एक विशाल महाकाव्य का एक छोटा सा भाग बताते हैं, साथ ही यह भी रेखांकित करते हैं कि प्रभु राम में समर्पण करने से शरीर से मुक्ति और सर्वोच्च आध्यात्मिक स्थिति की प्राप्ति होती है।"
+  },
+  "story": {
+    "en": "This verse is from the Sundara Kanda of the Ramcharitmanas, where Hanuman enters Lanka to find Sita. The preceding context describes the magnificent architecture and defenses of Lanka. This verse details the demonic army that guards the city, noting their ability to take terrifying forms and consume various living beings. Tulsidas then interjects his own role as a narrator, stating that he is only recounting a fraction of the glory. The final line speaks to the spiritual benefit of associating with Lord Rama, suggesting that even the physical form left behind in His service leads to a divine state.",
+    "hi": "यह पद्य रामचरितमानस के सुंदरकांड से है, जहां हनुमान सीता की खोज में लंका में प्रवेश करते हैं। पिछले संदर्भ में लंका के भव्य वास्तुकला और रक्षा का वर्णन किया गया है। यह पद्य शहर की रक्षा करने वाली राक्षस सेना का विवरण देता है, जो भयानक रूप लेने और विभिन्न जीवों को खाने की उनकी क्षमता को दर्शाता है। तुलसीदास फिर अपनी कथाकार की भूमिका में हस्तक्षेप करते हैं, कहते हैं कि वे केवल महिमा का एक अंश बता रहे हैं। अंतिम पंक्ति प्रभु राम से जुड़ने के आध्यात्मिक लाभ की बात करती है, जो सुझाव देती है कि उनकी सेवा में छोड़ा गया शारीरिक रूप भी एक दिव्य स्थिति की ओर ले जाता है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "One should recognize the overwhelming nature of worldly challenges but trust that devotion to the Divine provides ultimate protection and liberation.",
+      "hi": "व्यक्ति को सांसारिक चुनौतियों की भारी प्रकृति को पहचानना चाहिए, लेकिन यह भरोसा रखना चाहिए कि दिव्य के प्रति भक्ति अंतिम सुरक्षा और मुक्ति प्रदान करती है।"
+    },
+    "when_to_use": {
+      "en": "Recite when facing overwhelming obstacles or when seeking courage to undertake a difficult spiritual task.",
+      "hi": "जब भारी बाधाओं का सामना कर रहे हों या किसी कठिन आध्यात्मिक कार्य का साहस जुटाना हो तब पाठ करें।"
+    }
+  },
+  "meaning": "करि जतन भट कोटिन्ह बिकट तन नगर चहुँ दिसि रच्छहीं। कहुँ महिष मानषु धेनु खर अज खल निसाचर भच्छहीं॥ एहि लागि तुलसीदास इन्ह की कथा कछु एक है कही। रघुबीर सर तीर्थ सरीरन्हि त्यागि गति पैहहिं सही Doing effort, millions of warriors, terrible body, city, four directions, spread. Somewhere buffalo, human, cow, donkey, goat, wicked, nocturnal beings, eat. For this purpose Tulsidas, of these, story, some one is said. Lord Rama lake pilgrimage bodies abandoning state attain certainly.",
+  "translation": {
+    "en": "Making effort, millions of warriors spread throughout the four directions in the terrible bodily form of the city. Somewhere they devour buffaloes, humans, cows, donkeys, goats, wicked ones, and nocturnal beings. For this reason, Tulsidas has told some part of their story. By abandoning bodies in the lake-pilgrimage of Lord Rama, they certainly attain that state."
+  }
+}

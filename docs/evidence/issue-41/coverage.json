@@ -1,0 +1,62 @@
+{
+  "checked_on": "2026-12-23",
+  "scope": "OpenAI and Hugging Face; Bedrock explicitly deferred under issue #41",
+  "providers": [
+    {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "collections": {
+        "bajrang-baan": {
+          "en": 59,
+          "hi": 59
+        },
+        "hanuman-chalisa": {
+          "en": 43,
+          "hi": 43
+        },
+        "sankat-mochan-hanumanashtak": {
+          "en": 8,
+          "hi": 8
+        },
+        "sundar-kaand": {
+          "en": 45,
+          "hi": 45
+        },
+        "hanuman-bahuk": {
+          "en": 44,
+          "hi": 44
+        }
+      },
+      "complete": true,
+      "errors": []
+    },
+    {
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "collections": {
+        "bajrang-baan": {
+          "en": 59,
+          "hi": 59
+        },
+        "hanuman-bahuk": {
+          "en": 44,
+          "hi": 44
+        },
+        "hanuman-chalisa": {
+          "en": 43,
+          "hi": 43
+        },
+        "sankat-mochan-hanumanashtak": {
+          "en": 8,
+          "hi": 8
+        },
+        "sundar-kaand": {
+          "en": 45,
+          "hi": 45
+        }
+      },
+      "complete": true,
+      "errors": []
+    }
+  ]
+}

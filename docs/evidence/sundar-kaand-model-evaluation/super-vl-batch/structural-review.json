@@ -1,0 +1,287 @@
+{
+  "note": "Structural checks do not establish linguistic correctness. Word coverage compares whitespace tokens after punctuation removal; it is not a semantic or syllable check. Raw navigation/media defaults need assembly before publication.",
+  "entries": [
+    {
+      "verse_id": "chaupai-32",
+      "position": 37,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chhanda-01",
+      "position": 38,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": false
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [
+            "बहुरूप",
+            "बिधि"
+          ],
+          "extra_words": [],
+          "entry_count": 31
+        },
+        "word_meanings": {
+          "missing_source_words": [
+            "बिधि"
+          ],
+          "extra_words": [
+            "विधि"
+          ],
+          "entry_count": 33
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "position": 39,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [
+            "बिधि"
+          ],
+          "extra_words": [],
+          "entry_count": 31
+        },
+        "word_meanings": {
+          "missing_source_words": [
+            "बिधि"
+          ],
+          "extra_words": [
+            "विधि"
+          ],
+          "entry_count": 32
+        }
+      },
+      "latin_words_in_hindi": [
+        "coexist"
+      ],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chhanda-03",
+      "position": 40,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [
+            "तीरथ"
+          ],
+          "extra_words": [],
+          "entry_count": 36
+        },
+        "word_meanings": {
+          "missing_source_words": [
+            "तीरथ"
+          ],
+          "extra_words": [
+            "तीर्थ"
+          ],
+          "entry_count": 37
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "doha-03",
+      "position": 41,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 16
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 16
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chaupai-33",
+      "position": 42,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chaupai-34",
+      "position": 43,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chaupai-35",
+      "position": 44,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 10
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    },
+    {
+      "verse_id": "chaupai-36",
+      "position": 45,
+      "checks": {
+        "canonical_exact": true,
+        "type_exact": true,
+        "literal_translation_bilingual": true,
+        "interpretive_meaning_bilingual": true,
+        "story_bilingual": true,
+        "teaching_bilingual": true,
+        "when_to_use_bilingual": true,
+        "transliteration_present": true,
+        "no_replacement_character": true
+      },
+      "word_coverage": {
+        "phonetic_notes": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        },
+        "word_meanings": {
+          "missing_source_words": [],
+          "extra_words": [],
+          "entry_count": 9
+        }
+      },
+      "latin_words_in_hindi": [],
+      "editorial_status": "unreviewed evaluation draft"
+    }
+  ]
+}

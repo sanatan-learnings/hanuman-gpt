@@ -1,0 +1,86 @@
+--- super-vl.generated.json
++++ super-vl.reviewed.json
+@@ -9,9 +9,8 @@
+   "verse_type": "chaupai",
+   "previous_verse": "/sundar-kaand/chaupai-30/",
+   "next_verse": "/sundar-kaand/",
+-  "image": "/images/sundar-kaand/modern-minimalist/chaupai-31.png",
+   "devanagari": "गिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी॥",
+-  "transliteration": "giri para caḍhi laṅkā tehiṃ dekhi | kahi na jāi ati durga viśeśī ||",
++  "transliteration": "giri para caḍhi laṅkā tehiṃ dekhī । kahi na jāi ati durga biseṣī ॥",
+   "phonetic_notes": [
+     {
+       "word": "गिरि",
+@@ -70,7 +69,7 @@
+     },
+     {
+       "word": "बिसेषी",
+-      "phonetic": "vi-śe-śī",
++      "phonetic": "bi-se-ṣī",
+       "emphasis": "third syllable"
+     }
+   ],
+@@ -111,13 +110,13 @@
+       "word": "तेहिं",
+       "roman": "tehiṃ",
+       "meaning": {
+-        "en": "there/thereupon",
+-        "hi": "वहां/तब"
++        "en": "he / by him (Hanuman)",
++        "hi": "उन्होंने / उनके द्वारा (हनुमानजी ने)"
+       }
+     },
+     {
+       "word": "देखी",
+-      "roman": "dekhi",
++      "roman": "dekhī",
+       "meaning": {
+         "en": "saw/viewed",
+         "hi": "देखा/देखा गया"
+@@ -165,7 +164,7 @@
+     },
+     {
+       "word": "बिसेषी",
+-      "roman": "viśeśī",
++      "roman": "biseṣī",
+       "meaning": {
+         "en": "special/particular",
+         "hi": "विशेष/विशेष रूप से"
+@@ -173,8 +172,8 @@
+     }
+   ],
+   "literal_translation": {
+-    "en": "Climbing upon the mountain, he saw Lanka there; it cannot be described in words, it is an exceedingly special fort.",
+-    "hi": "पर्वत पर चढ़कर उसने वहां लंका देखी; इसे शब्दों में नहीं कहा जा सकता, यह अत्यंत विशेष दुर्ग है।"
++    "en": "Climbing the mountain, he saw Lanka—an extraordinary, formidable fortress beyond description.",
++    "hi": "पर्वत पर चढ़कर हनुमानजी ने लंका देखी। उसकी अत्यंत दुर्गम और अद्भुत किलेबंदी का वर्णन नहीं किया जा सकता।"
+   },
+   "interpretive_meaning": {
+     "en": "The verse conveys that Lanka's grandeur and strength surpass ordinary human description. Hanuman's direct vision reveals a fortress so formidable that language fails to capture its full majesty, emphasizing the magnitude of the challenge he faced.",
+@@ -182,7 +181,7 @@
+   },
+   "story": {
+     "en": "In Sundar Kāṇḍ, Hanuman has crossed the ocean and reached the vicinity of Lanka. Having climbed a mountain to gain a vantage point, he beholds the city of Lanka for the first time. The neighboring verses describe the vast mountain and Hanuman's fearless approach through the Lord's glory, while the following verses describe Lanka's golden fortifications and magnificent architecture. This verse marks the moment of visual confrontation between Hanuman and the demon kingdom's capital.",
+-    "hi": "सुंदर काण्ड में, हनुमान समुद्र पार करके लंका के निकट पहुंच चुके हैं। एक पर्वत पर चढ़कर वे पहली बार लंका नगर को देखते हैं। पड़ोसी पंक्तियाँ विशाल पर्वत और प्रभु की महिमा के माध्यम से हनुमान के निडर दृष्टिकोण का वर्णन करती हैं, जबकि बाद की पंक्तियाँ लंका की स्वर्णिम fortificaciones और शानदार वास्तुकला का वर्णन करती हैं। यह पंक्ति हनुमान और राक्षस राज्य की राजधानी के बीच दृश्य सामना के क्षण को चिह्नित करती है।"
++    "hi": "सुंदरकांड में हनुमानजी समुद्र पार करके लंका के निकट पहुँच चुके हैं। एक पर्वत पर चढ़कर वे लंका नगर को देखते हैं। इससे पहले की चौपाइयों में विशाल पर्वत और प्रभु की कृपा से हनुमानजी के निर्भय होने का वर्णन है। आगे की पंक्तियाँ लंका की सोने की किलेबंदी और भव्य भवनों का वर्णन करती हैं। यह चौपाई पर्वत से दुर्गम लंका के दर्शन का क्षण प्रस्तुत करती है।"
+   },
+   "practical_application": {
+     "teaching": {
+@@ -197,5 +196,17 @@
+   "meaning": "गिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी॥ Mountain upon climbing Lanka there saw. Saying not go very fort special. Climbing upon the mountain, Hanuman saw Lanka there. It cannot be described in words; it is an exceedingly special fort.",
+   "translation": {
+     "en": "Climbing upon the mountain, he saw Lanka there; it cannot be described in words, it is an exceedingly special fort."
++  },
++  "audio_available": false,
++  "source_lines": [
++    57,
++    57
++  ],
++  "generation": {
++    "provider": "nvidia-build",
++    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
++    "sdk_source_commit": "748898e",
++    "sdk_status": "unreleased checkout for evaluation only",
++    "review_status": "assistant-edited draft; not published"
+   }
+ }

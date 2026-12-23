@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-23",
+  "status": "evaluation drafts; not approved for publication",
+  "source_file": "data/verses/sundar-kaand.yml",
+  "source_sha256": "bb62e8275db9f78e76f334e6571a5a9a2a9174e5470570197faf14efc06cb647",
+  "endpoint": "https://integrate.api.nvidia.com/v1",
+  "concurrency": 2,
+  "automatic_retries": 0,
+  "sdk_source_status": "PR #158 checkout; unreleased evaluation",
+  "sdk_source_commit": "748898e7b7bab3b48c16d0b94cdec215ae08cdca",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "elapsed_seconds": 181.03,
+  "entries": [
+    {
+      "position": 37,
+      "verse_id": "chaupai-32",
+      "elapsed_seconds": 23.42,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1306,
+            "prompt_tokens": 1232,
+            "total_tokens": 2538,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 38,
+      "verse_id": "chhanda-01",
+      "elapsed_seconds": 55.7,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 2850,
+            "prompt_tokens": 1308,
+            "total_tokens": 4158,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 39,
+      "verse_id": "chhanda-02",
+      "elapsed_seconds": 47.14,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 2861,
+            "prompt_tokens": 1314,
+            "total_tokens": 4175,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 40,
+      "verse_id": "chhanda-03",
+      "elapsed_seconds": 95.74,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 3331,
+            "prompt_tokens": 1316,
+            "total_tokens": 4647,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 41,
+      "verse_id": "doha-03",
+      "elapsed_seconds": 32.81,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1655,
+            "prompt_tokens": 1242,
+            "total_tokens": 2897,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 42,
+      "verse_id": "chaupai-33",
+      "elapsed_seconds": 23.56,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1408,
+            "prompt_tokens": 1185,
+            "total_tokens": 2593,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 43,
+      "verse_id": "chaupai-34",
+      "elapsed_seconds": 25.3,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1369,
+            "prompt_tokens": 1112,
+            "total_tokens": 2481,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 44,
+      "verse_id": "chaupai-35",
+      "elapsed_seconds": 20.39,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1257,
+            "prompt_tokens": 1100,
+            "total_tokens": 2357,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    },
+    {
+      "position": 45,
+      "verse_id": "chaupai-36",
+      "elapsed_seconds": 24.51,
+      "exit_code": 0,
+      "error_type": null,
+      "sdk_source_commit": "748898e",
+      "sdk_source_status": "PR #158 checkout; evaluation only",
+      "candidate_exists": true,
+      "requests": [
+        {
+          "requested_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "returned_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+          "finish_reason": "stop",
+          "max_tokens": 8192,
+          "extra_body": {
+            "reasoning_effort": "none"
+          },
+          "temperature": 0.3,
+          "usage": {
+            "completion_tokens": 1172,
+            "prompt_tokens": 1100,
+            "total_tokens": 2272,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        }
+      ],
+      "dollar_cost": null,
+      "process_exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+name: Chalisa learning tests
+
+on:
+  pull_request:
+    paths: ['_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
+  push:
+    paths: ['_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/chalisa-learning.test.mjs
+      - name: Read pinned guide revision
+        id: guide
+        run: echo "revision=$(node -p "require('./_data/chalisa-learning.json').revision")" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: sanatan-learnings/hanuman-chalisa-decoded
+          ref: ${{ steps.guide.outputs.revision }}
+          path: .learning-source
+      - run: node scripts/import-chalisa-learning.mjs --source .learning-source --check
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - run: bundle exec jekyll build
+      - run: node scripts/check-chalisa-learning-links.mjs

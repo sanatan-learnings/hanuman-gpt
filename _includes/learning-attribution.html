@@ -1,0 +1,6 @@
+{% assign guide = site.data.chalisa-learning %}
+<div class="learning-attribution">
+    <p>From <a href="https://github.com/{{ guide.repository }}/tree/{{ guide.revision }}">{{ guide.credit }}</a> · <a href="{{ guide.license_url }}">{{ guide.license }}</a>.</p>
+    <p>Adapted for the website with chapter navigation and updated links. Original creator credits and third-party notices apply.</p>
+    {% if page.source_file %}<a href="https://github.com/{{ guide.repository }}/blob/{{ guide.revision }}/{{ page.source_file }}">View this chapter’s source</a>{% endif %}
+</div>

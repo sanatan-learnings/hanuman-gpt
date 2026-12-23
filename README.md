@@ -14,7 +14,7 @@ A detailed, verse-by-verse exploration of sacred Hindu texts related to Lord Han
 
 **Currently featured:**
 - **Hanuman Chalisa** ✅ Complete - 43 verses by Goswami Tulsidas glorifying Lord Hanuman
-- **Sankat Mochan Hanumanashtak** ✅ Complete - 9 verses for removing obstacles
+- **Sankat Mochan Hanumanashtak** ✅ Complete - 8 published verses for removing obstacles
 - **Sundar Kaand** 🚧 In Progress - 45 of 598 canonical entries available; the latest 10 entries are text only
 - **Bajrang Baan** ✅ Complete - 59 verses of protective Hanuman stuti by Goswami Tulsidas
 - **Hanuman Bahuk** ✅ Complete - 44 verses by Goswami Tulsidas, composed during illness as a prayer to Hanuman for relief
@@ -27,7 +27,7 @@ This guide provides deep understanding of each verse with translations, meanings
 
 ## Features
 
-- **📖 5 Collections** - Hanuman Chalisa (43), Sankat Mochan Hanumanashtak (9), Sundar Kaand (45), Bajrang Baan (59), Hanuman Bahuk (44)
+- **📖 5 Collections** - Hanuman Chalisa (43), Sankat Mochan Hanumanashtak (8), Sundar Kaand (45), Bajrang Baan (59), Hanuman Bahuk (44)
 - **🔤 Bilingual** - Full content in English and हिन्दी (Hindi) with word-by-word meanings, transliteration, and interpretive explanations
 - **🎵 Audio Pronunciation** - Regular and slow recitations where available (AI-generated via Eleven Labs)
 - **🖼️ AI-Generated Images** - Artwork for illustrated verses (gpt-image-1); the latest Sundar Kaand entries are text only

@@ -1,0 +1,694 @@
+{
+  "provider": "huggingface",
+  "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "dimensions": 768,
+  "new_vectors": 108,
+  "existing_entries_unchanged": true,
+  "counts_before_for_updated_collections": {
+    "sundar-kaand": {
+      "en": 35,
+      "hi": 35
+    },
+    "hanuman-bahuk": {
+      "en": 0,
+      "hi": 0
+    }
+  },
+  "generated_at": "2026-12-23T23:39:46.494022+00:00",
+  "document_builder": "sanatan-verse-sdk 0.103.0 build_document",
+  "generation_metadata": {
+    "execution": "local SentenceTransformer.encode",
+    "device": "cpu",
+    "normalize_embeddings": false,
+    "max_seq_length": 128,
+    "model_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.27.1",
+      "torch": "2.16.0"
+    },
+    "elapsed_seconds": 31.4,
+    "baseline_checks": [
+      {
+        "language": "en",
+        "verse": "sundar-kaand/chaupai-30",
+        "cosine_to_existing": 0.9999999584241924
+      },
+      {
+        "language": "hi",
+        "verse": "sundar-kaand/chaupai-30",
+        "cosine_to_existing": 1.000000044189577
+      }
+    ]
+  },
+  "new_document_hashes": [
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-31",
+      "language": "en",
+      "sha256": "dc438b494194031265dc0273ff8a0a7a35166598807fd8274661e9db8730c760"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-31",
+      "language": "hi",
+      "sha256": "415984360cbedeb02fe170514b9ff382863254b80eb3e580337aa861bb936948"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-32",
+      "language": "en",
+      "sha256": "089a4383550b3bf8b747a738adb91464c618be1c321dc5da8075060bab9e3227"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-32",
+      "language": "hi",
+      "sha256": "3d53b0f0ab26978f408547ab7a4fc2739ddf648e01b4fd7f39a4a79d97fe5735"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-33",
+      "language": "en",
+      "sha256": "1ceb6fee7ef003dddaa87da7f1fed3aa7c19abca43e4c994a119af6525caa709"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-33",
+      "language": "hi",
+      "sha256": "3afe26ea4f665d310a4d3afeb5660cb1cd92b7b7610d41b2d280396c639d8bbc"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-34",
+      "language": "en",
+      "sha256": "410bd66c5aeeef1025d18f48d7a82fd1e98a1befd4f197d79eb9671a55d478e1"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-34",
+      "language": "hi",
+      "sha256": "b4f7386431abf6d51437e7c81c2e663395c4832be6861e5aca9fa7fbe5abf8e2"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-35",
+      "language": "en",
+      "sha256": "97618c95c90edf2d618246530abad020ee09aeb343cca69dddd7bfab636f6206"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-35",
+      "language": "hi",
+      "sha256": "49bab0b105ef2bcfe2fdf360af58efa50623814554e5ff7d62d1d537a87b56d2"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-36",
+      "language": "en",
+      "sha256": "ee63b033d68b9c42a1a0775b199fd6d4067b2f55d32627733ed8115c8ee04be3"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chaupai-36",
+      "language": "hi",
+      "sha256": "8d40493f9c836c1d67a8fd3bc416d2c610a30c00d0c2049da9c40b731fef1448"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-01",
+      "language": "en",
+      "sha256": "38e0255f552731371d05994c823701cb3ffeda053c2f528f3a3cde3b0128c06d"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-01",
+      "language": "hi",
+      "sha256": "5cd2c1eda66f0982e8a2eea3dc16a2e18b570260f0516cef15099ded3ed2e46e"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-02",
+      "language": "en",
+      "sha256": "e892b9f18794dfe3af36cc01841d2480e917ea0b391da1049591a2f9b9dcb26b"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-02",
+      "language": "hi",
+      "sha256": "d5605c500692987558041de8f35c739a5b72db1ef26c670a36aa317b10cf99d5"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-03",
+      "language": "en",
+      "sha256": "7ce866f3b0e1dc5da4780c71a47d16db013f40686678353e38c4dbb71a432bc9"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "chhanda-03",
+      "language": "hi",
+      "sha256": "593f3538aa08fe3bcf23cb61190521026c41f9e8d0cc588f3da0b59ffabdbe4a"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "doha-03",
+      "language": "en",
+      "sha256": "8079853f75788ddf1b5e492d2d8aee6f98ffe16d686b27ca105c1275fa6b2d03"
+    },
+    {
+      "collection": "sundar-kaand",
+      "verse_id": "doha-03",
+      "language": "hi",
+      "sha256": "fdadf4599ff96fbf05283b52913ae984295d557f67c2c40b2f19d26d290cd4bf"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "chhappay-01",
+      "language": "en",
+      "sha256": "2d5ca1abde7fb31fab38020e580a6cc45ec77d5e472c6a1956865393f65d08e7"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "chhappay-01",
+      "language": "hi",
+      "sha256": "c65b93359a9036896f38117d3fb477696486c4260fbe3811c0f596fbdc4045f5"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "chhappay-02",
+      "language": "en",
+      "sha256": "5a0b3b77f5d32b23e935e8e7722acf85f96599a46d411f808052fac5f068fc27"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "chhappay-02",
+      "language": "hi",
+      "sha256": "348c143795367fe730060321ce1a2ed0bf6570f66bdddb0c0150b612ce097260"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-01",
+      "language": "en",
+      "sha256": "3cedd98686993d824a8b778baa20d9392b8ab10e85caacc371e44af4c1f797d9"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-01",
+      "language": "hi",
+      "sha256": "f028f264c7c8238351b1dc5bbe0b8d062a5f3b0ae19cd47155fb5865fd136252"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-02",
+      "language": "en",
+      "sha256": "206e195f1e74e990f004f156458ab92301a8ba5c9bb51fa334fc3ee23d8e3f1b"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-02",
+      "language": "hi",
+      "sha256": "a89cf141e3485383d122d0f60debf4f62c5e3fa4c9f7adfb199fdd2920ab6a51"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-03",
+      "language": "en",
+      "sha256": "d6fd5b3749173faee1e938b394dda60fcf55f68dcbbc7aa0ef4c9b4b10cd2ce8"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-03",
+      "language": "hi",
+      "sha256": "c458f3fb1c8c2af05e77c94ed1e0a2e1d712964277f115a659d7c77c6317b531"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-04",
+      "language": "en",
+      "sha256": "b6c80fded1480e5b0340205efaac2722f937b4b8ede5c4af3b8a84f0d1b7aeaf"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-04",
+      "language": "hi",
+      "sha256": "b8d74a6b94b8270dd9f12a726d57a4f6c5682b3d20bcd9e22d1d0de67bb497b0"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-05",
+      "language": "en",
+      "sha256": "f6c10634b900db57d35c627955aa5e5653cf1a08bd52de91d724edbc34d1f7da"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-05",
+      "language": "hi",
+      "sha256": "e1cfd3f955005ad2a74e2ef49e5e61db4637883422ca50c56a68bfe008e62cdb"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-06",
+      "language": "en",
+      "sha256": "69417fde3974ef7a361beb2b6410bdc7fe09fff8a8d8ba2779f9f3d770dca15c"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-06",
+      "language": "hi",
+      "sha256": "b48e3fd2371cfe6f1c9ee4d531ffdb0f2b2efb520e7f198ba6fd40a4c6599d7a"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-07",
+      "language": "en",
+      "sha256": "62974363c6aa72e63c1301ed4b74840a758c7989538503c416e21658a6b92b2b"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-07",
+      "language": "hi",
+      "sha256": "5b2475091c85a937ba14d7b4d9cfcb142d37ef26dafd3287bbeaea31e3a7dd0f"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-08",
+      "language": "en",
+      "sha256": "ec7636010ccf26f50f68721a805842826669c40775f48cfff13853873c0707f1"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-08",
+      "language": "hi",
+      "sha256": "c000cf231998b637648281060f6bc248763ea1cd7f60cb74b6cef243f9531b16"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-09",
+      "language": "en",
+      "sha256": "749c361c77791a95bf05bb26f11de245ee571dedb33904224b15091af71f2b95"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-09",
+      "language": "hi",
+      "sha256": "6cff33490c312cc094a33fd5c403523fc2eaf28573bc0cb578934739e1e76282"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-10",
+      "language": "en",
+      "sha256": "e83dc4ef206c635614258dbca3611ce891bb6f7bff1d5701b944a4a94708f874"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-10",
+      "language": "hi",
+      "sha256": "f18c32387dc179dddabc2cfa9592490b4188dd468e7d76cdd9ed51e279b85cda"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-11",
+      "language": "en",
+      "sha256": "2aa75fa9443c4b1cddecf2f774a1d2040cf4c78400749806e958a6c4b836b9e4"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-11",
+      "language": "hi",
+      "sha256": "40826b4669f625fb271474b268ddf907697497415f0a8cdfc99b0ed5e8243f53"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-12",
+      "language": "en",
+      "sha256": "6e10cd3956818fe63d90ef4bcb2d7d4bfd03181242c8b3711530f41507b7a2f3"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-12",
+      "language": "hi",
+      "sha256": "ae1e20c42824058f434778d23d24cf694df258ba349ecc4c33ce9c7efa86d3ba"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-13",
+      "language": "en",
+      "sha256": "631851a60abc1bd7bfc84af3fd798dd2304e1855bbf9106e42aa303dfffebf98"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-13",
+      "language": "hi",
+      "sha256": "31474c49d6b76f54458097bb5b3d597f5463c2bc74406019e49f04a00ac5c910"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-14",
+      "language": "en",
+      "sha256": "6e120dda148edbffccebb29941eb6c8f7ba27e234f2bfa7193b5f0432bbac10f"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-14",
+      "language": "hi",
+      "sha256": "5706e4e2ec5c8f75c455e962e9916d2110642e8faa4aa1e1fa6fbc028934bfdd"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-15",
+      "language": "en",
+      "sha256": "a2f08c96ce5f671994743a8f884d0dcc1f53ac535f976beb9af91cabbf09d293"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-15",
+      "language": "hi",
+      "sha256": "396e44d9334c94e4a184835d03b0d52f779bb49858d025630ef13ba317a9888f"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-16",
+      "language": "en",
+      "sha256": "f883b93bd3d979d1a23a8498267bb6bd0447cfc3773fa304b2dd5749bcbefa55"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-16",
+      "language": "hi",
+      "sha256": "e7983f383d853864e648aac91e4dc3a23e21256b640df643102a400108b65017"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-17",
+      "language": "en",
+      "sha256": "e6c8bdf35a566491c99f9e8fd1d68306ed603fb3b9a186093ee36fd43a0a7aaa"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-17",
+      "language": "hi",
+      "sha256": "ece6baaccc58980d7d13d4629eeb5b9af4f81dee39baf0eecd8a3b51e1a58fee"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-18",
+      "language": "en",
+      "sha256": "018b62eff887a3c6f0dd8e9bb1d1274c66d894e492ea0b90631340599998a3e2"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-18",
+      "language": "hi",
+      "sha256": "075335bf13c359ac6f4a709f8add70b6d1db2241dca211adc8cd9c23c9b9b7fd"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-19",
+      "language": "en",
+      "sha256": "36e31017f74cc27fb7d8eff36219dce3676265b8fa94b28067240d8f8746b57e"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-19",
+      "language": "hi",
+      "sha256": "a12a8b49c9632f452206e5ea10c5bc6e9e975bdf0e54d24aa733a2bf7c08a0d5"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-20",
+      "language": "en",
+      "sha256": "1b2b5abee401bd6bdf5f3bc819db6bfc2d0b7d2daa42ae3e9fd4ef58ffefd80d"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-20",
+      "language": "hi",
+      "sha256": "aeadda51f495be6ac709896ef5a2a065909af7e1bd726201ddcedb2eb92806e4"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-21",
+      "language": "en",
+      "sha256": "4a0b8d5c47b34fe5d22350f083e0a3eacafe157cd310b6c3c60f3af25d53bd6b"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-21",
+      "language": "hi",
+      "sha256": "aea13e0f8299ca709ea252d9689bc9a08af6c10db4b07b60780707fd51dad799"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-22",
+      "language": "en",
+      "sha256": "c1b7424c07540651234ac8c9a7236d810644c10b3dbe9109bb2adfb3ee77b8ab"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-22",
+      "language": "hi",
+      "sha256": "cbabf2dba760924adf6781af1d926c98e89df0c83c5453ad05012743aa98f064"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-23",
+      "language": "en",
+      "sha256": "485deb5ddacad7d76f885e32fe3cf384b46d7e864d1fc0c579c6509d24f5c394"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-23",
+      "language": "hi",
+      "sha256": "3e0a145e58983c2c967b74cc78d4c7bc81a6d2a560293f1e0ad28fec71975219"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-24",
+      "language": "en",
+      "sha256": "d0140d1280c4864f85f7500b2cdeabff606afdc69bc4086657f70e47f41f08ea"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-24",
+      "language": "hi",
+      "sha256": "1e9f1f49c1577e8be51ff5b2eb08b288235ee1e9956aa8b1300742decbaa6f18"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-25",
+      "language": "en",
+      "sha256": "a7a53300adc8eeae998bc7e289892fc8953d9568874249a01d6e6c6fc6604090"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-25",
+      "language": "hi",
+      "sha256": "8eddd34a390e0120def653c4101b024f5426c0f005c0925a631fcf7bbf35c3db"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-26",
+      "language": "en",
+      "sha256": "a11a8496ba0302230a3d864c0b7eb52960b9cd2b4352cdafdf80a4e358c5ea48"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-26",
+      "language": "hi",
+      "sha256": "489a411184d3b89f453114f2996e418c3aff3363b0c8bd8896e1d3400b92c381"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-27",
+      "language": "en",
+      "sha256": "3675881a98dfe16357c707c2b0fb360504a01a4836ccc840dbe12bc7736e0771"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-27",
+      "language": "hi",
+      "sha256": "1f629df1e0575f428c808c49f8678671f2ffe6d2c6409e61f33995e74ce012b1"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-28",
+      "language": "en",
+      "sha256": "1802a070b954dfa41012fe403cb9e9bed7bd36d3ffe04db28750d0aae5b79b84"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-28",
+      "language": "hi",
+      "sha256": "0e41a1f369aec365a0377e991854ff6658f58178e37c6ad10c96db06c574ef4c"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-29",
+      "language": "en",
+      "sha256": "2c6f35d013fa4935a539f2ac20021951c6bb4d8dbd709f08218a367a67706f50"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-29",
+      "language": "hi",
+      "sha256": "cb3bc2de1184bf958494f183c5c430ddef9d93ed9d0c0d90bb449d0e6c65e2a6"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-30",
+      "language": "en",
+      "sha256": "1b3892d687cb669edbe9b18523c333ad1d0b8deac1bbe8befe5f343c9ebfe644"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-30",
+      "language": "hi",
+      "sha256": "7084830c9529cd9f71b15797b997d98cf75b89bb239a5c7b96dd8908a5c3594a"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-31",
+      "language": "en",
+      "sha256": "9cfce96f71c43a03838782fdf2d36458862530acbc5e685a4d60a6626787c811"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-31",
+      "language": "hi",
+      "sha256": "5050f8e2d197401d058a718e3f5834c405483f1e54cd43575f21ac4b64c6dd93"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-32",
+      "language": "en",
+      "sha256": "602848fb0a8d96c7020f8d740adbdb9cb03f9e5cff709360cf5fe5f5fade9a49"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-32",
+      "language": "hi",
+      "sha256": "597710c04e4be5fd572a3d9c91ea95030591feb645c65c29b7dcd728872318d7"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-33",
+      "language": "en",
+      "sha256": "01539a46442afe77ae98e7da73fdaaa1b02d5c5aca84fdcce40fa52bfb1f4e02"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-33",
+      "language": "hi",
+      "sha256": "f6a2bab55545a2c7ab846a5eaeaf473be2414b16570c71f3e025de2e60a029f8"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-34",
+      "language": "en",
+      "sha256": "de518e4d3a76794c6d832b5f74f3fe19589637f25792ac81a058f287180d27ae"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-34",
+      "language": "hi",
+      "sha256": "2033f48816e0b5b2a4713801b676428029c8110375ce0b1490fe3088c728a779"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-35",
+      "language": "en",
+      "sha256": "97987d0243d3e62ec4f91102b698c7cb44be6fcbefadba46080ddcecd73528cf"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-35",
+      "language": "hi",
+      "sha256": "c70d23d4024184dec06c62521f4b47645c35562e966704d15b2dea59e17c5512"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-36",
+      "language": "en",
+      "sha256": "f2378496cb2909244bda4d81976117b4de29d8c46b973d2d9d5c63d27b310810"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "ghanakshari-36",
+      "language": "hi",
+      "sha256": "1221cc98c6387d03b3d2b4c6c5884962afa693c9284bcf7ecc0d101356a9e4d4"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "jhulna-01",
+      "language": "en",
+      "sha256": "8d98c3b1d77cf5dbe6745c5ce94c83e1a03a81631b61e9339eba290707a5c5e9"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "jhulna-01",
+      "language": "hi",
+      "sha256": "9c4eb6900d330bd83a7211a1c3368ce3cabcab90543e92d67cdd53a16ecdc4d2"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-01",
+      "language": "en",
+      "sha256": "3b95609f0a11098ad161ddff60b396a6baff683ff18970f510d5aee3df3c0a21"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-01",
+      "language": "hi",
+      "sha256": "cd254d381e4ac12a67b18ce64cbcf9457a7b2b6a3eb7db9511239d7ce28e7821"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-02",
+      "language": "en",
+      "sha256": "3aa00a686d7fd8ea5c88197346be4ef05866614bd6801e420628e136e4809078"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-02",
+      "language": "hi",
+      "sha256": "f46b6aae47c30bdefffd9af9f4eaef5a9705f1551068891967d8c4e704082812"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-03",
+      "language": "en",
+      "sha256": "fc632dc8d34ef99181c4a8efec0c62037f7e984c020fbfc9283dcdda6fd00e8e"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-03",
+      "language": "hi",
+      "sha256": "9375f0265fe30f22a0cf17d178b719bcb0559634471209d9d5fbb3f03fef6ddf"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-04",
+      "language": "en",
+      "sha256": "706d7ea05d9719b9000afb5f7070f6cf74b63afbf296ac8a494cdc941da91cd4"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-04",
+      "language": "hi",
+      "sha256": "5d64b78776449aa8320478f27342eea1c15ac474669d8a4421e46a7012d37ba6"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-05",
+      "language": "en",
+      "sha256": "8e10d673ebc8d83b068a98476757b3208c9a9a913e9b9c833cf3d35e55ffb179"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "verse_id": "savaiya-05",
+      "language": "hi",
+      "sha256": "78489e7a1e93bcb180822fbb441247e278dbc4b89ec3ebec6e4816b58232265a"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "provider": "openai",
+  "model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "counts_before": {
+    "en": 35,
+    "hi": 35
+  },
+  "counts_after": {
+    "en": 45,
+    "hi": 45
+  },
+  "new_vectors": 20,
+  "existing_entries_unchanged": true,
+  "document_builder": "sanatan-verse-sdk 0.103.0 build_document",
+  "generated_at": "2026-12-23T23:33:06.446417+00:00",
+  "new_document_hashes": [
+    {
+      "verse_id": "chaupai-31",
+      "language": "en",
+      "sha256": "dc438b494194031265dc0273ff8a0a7a35166598807fd8274661e9db8730c760"
+    },
+    {
+      "verse_id": "chaupai-31",
+      "language": "hi",
+      "sha256": "415984360cbedeb02fe170514b9ff382863254b80eb3e580337aa861bb936948"
+    },
+    {
+      "verse_id": "chaupai-32",
+      "language": "en",
+      "sha256": "089a4383550b3bf8b747a738adb91464c618be1c321dc5da8075060bab9e3227"
+    },
+    {
+      "verse_id": "chaupai-32",
+      "language": "hi",
+      "sha256": "3d53b0f0ab26978f408547ab7a4fc2739ddf648e01b4fd7f39a4a79d97fe5735"
+    },
+    {
+      "verse_id": "chhanda-01",
+      "language": "en",
+      "sha256": "38e0255f552731371d05994c823701cb3ffeda053c2f528f3a3cde3b0128c06d"
+    },
+    {
+      "verse_id": "chhanda-01",
+      "language": "hi",
+      "sha256": "5cd2c1eda66f0982e8a2eea3dc16a2e18b570260f0516cef15099ded3ed2e46e"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "language": "en",
+      "sha256": "e892b9f18794dfe3af36cc01841d2480e917ea0b391da1049591a2f9b9dcb26b"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "language": "hi",
+      "sha256": "d5605c500692987558041de8f35c739a5b72db1ef26c670a36aa317b10cf99d5"
+    },
+    {
+      "verse_id": "chhanda-03",
+      "language": "en",
+      "sha256": "7ce866f3b0e1dc5da4780c71a47d16db013f40686678353e38c4dbb71a432bc9"
+    },
+    {
+      "verse_id": "chhanda-03",
+      "language": "hi",
+      "sha256": "593f3538aa08fe3bcf23cb61190521026c41f9e8d0cc588f3da0b59ffabdbe4a"
+    },
+    {
+      "verse_id": "doha-03",
+      "language": "en",
+      "sha256": "8079853f75788ddf1b5e492d2d8aee6f98ffe16d686b27ca105c1275fa6b2d03"
+    },
+    {
+      "verse_id": "doha-03",
+      "language": "hi",
+      "sha256": "fdadf4599ff96fbf05283b52913ae984295d557f67c2c40b2f19d26d290cd4bf"
+    },
+    {
+      "verse_id": "chaupai-33",
+      "language": "en",
+      "sha256": "1ceb6fee7ef003dddaa87da7f1fed3aa7c19abca43e4c994a119af6525caa709"
+    },
+    {
+      "verse_id": "chaupai-33",
+      "language": "hi",
+      "sha256": "3afe26ea4f665d310a4d3afeb5660cb1cd92b7b7610d41b2d280396c639d8bbc"
+    },
+    {
+      "verse_id": "chaupai-34",
+      "language": "en",
+      "sha256": "410bd66c5aeeef1025d18f48d7a82fd1e98a1befd4f197d79eb9671a55d478e1"
+    },
+    {
+      "verse_id": "chaupai-34",
+      "language": "hi",
+      "sha256": "b4f7386431abf6d51437e7c81c2e663395c4832be6861e5aca9fa7fbe5abf8e2"
+    },
+    {
+      "verse_id": "chaupai-35",
+      "language": "en",
+      "sha256": "97618c95c90edf2d618246530abad020ee09aeb343cca69dddd7bfab636f6206"
+    },
+    {
+      "verse_id": "chaupai-35",
+      "language": "hi",
+      "sha256": "49bab0b105ef2bcfe2fdf360af58efa50623814554e5ff7d62d1d537a87b56d2"
+    },
+    {
+      "verse_id": "chaupai-36",
+      "language": "en",
+      "sha256": "ee63b033d68b9c42a1a0775b199fd6d4067b2f55d32627733ed8115c8ee04be3"
+    },
+    {
+      "verse_id": "chaupai-36",
+      "language": "hi",
+      "sha256": "8d40493f9c836c1d67a8fd3bc416d2c610a30c00d0c2049da9c40b731fef1448"
+    }
+  ],
+  "generation_metadata": {
+    "api": "https://api.openai.com/v1/embeddings",
+    "usage": {
+      "prompt_tokens": 16290,
+      "total_tokens": 16290
+    }
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "small-entry-en",
+    "language": "en",
+    "query": "How did Hanuman plan to enter Lanka without attracting the guards' attention?",
+    "expected_urls": [
+      "/sundar-kaand/doha-03/",
+      "/sundar-kaand/chaupai-33/"
+    ]
+  },
+  {
+    "id": "lankini-blow-hi",
+    "language": "hi",
+    "query": "हनुमान ने लंकिनी को घूँसा मारा तो उसके साथ क्या हुआ?",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-36/"
+    ]
+  },
+  {
+    "id": "arrows-en",
+    "language": "en",
+    "query": "What do Rama's arrows symbolize when Tulsidas describes the demons guarding Lanka?",
+    "expected_urls": [
+      "/sundar-kaand/chhanda-03/"
+    ]
+  },
+  {
+    "id": "golden-rampart-hi",
+    "language": "hi",
+    "query": "लंका के स्वर्ण परकोटे और चारों ओर फैले समुद्र का वर्णन किस पद में है?",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-32/",
+      "/sundar-kaand/chhanda-01/"
+    ]
+  },
+  {
+    "id": "thieves-en",
+    "language": "en",
+    "query": "Who says that thieves are her food when Hanuman approaches Lanka?",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-35/"
+    ]
+  },
+  {
+    "id": "wrestlers-hi",
+    "language": "hi",
+    "query": "लंका में पहलवान अखाड़ों में क्या कर रहे थे?",
+    "expected_urls": [
+      "/sundar-kaand/chhanda-02/"
+    ]
+  },
+  {
+    "id": "bahuk-en",
+    "language": "en",
+    "query": "Tulsidas prays to Hanuman for relief from pain in his arm in Hanuman Bahuk.",
+    "expected_collection": "hanuman-bahuk"
+  },
+  {
+    "id": "bahuk-hi",
+    "language": "hi",
+    "query": "हनुमान बाहुक में तुलसीदास अपनी बाँह के दर्द से मुक्ति के लिए हनुमानजी से क्या प्रार्थना करते हैं?",
+    "expected_collection": "hanuman-bahuk"
+  }
+]

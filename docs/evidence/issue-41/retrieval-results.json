@@ -1,0 +1,731 @@
+{
+  "note": "Small targeted English/Hindi smoke check using actual query vectors and unchanged browser findRelevantVerses with k=3, including collection diversification. No chat-generation calls or browser/Worker end-to-end test.",
+  "reports": [
+    {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "query_generation": "OpenAI embeddings API",
+      "indexed_counts": {
+        "en": 199,
+        "hi": 199
+      },
+      "hits_at_3": 7,
+      "case_count": 8,
+      "results": [
+        {
+          "id": "small-entry-en",
+          "language": "en",
+          "query": "How did Hanuman plan to enter Lanka without attracting the guards' attention?",
+          "expected_urls": [
+            "/sundar-kaand/doha-03/",
+            "/sundar-kaand/chaupai-33/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-33/",
+              "collection": "sundar-kaand",
+              "similarity": 0.544751615639678
+            },
+            {
+              "url": "/sundar-kaand/chaupai-31/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5440524277249774
+            },
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5429013963396623
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-33/",
+              "collection": "sundar-kaand",
+              "similarity": 0.544751615639678
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-03/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5200139795399256
+            },
+            {
+              "url": "/chalisa/chaupai-21/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.5038946249133889
+            }
+          ]
+        },
+        {
+          "id": "lankini-blow-hi",
+          "language": "hi",
+          "query": "हनुमान ने लंकिनी को घूँसा मारा तो उसके साथ क्या हुआ?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-36/"
+          ],
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 9,
+          "raw_top3": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-20/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.39843097897548413
+            },
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.3700188919020225
+            },
+            {
+              "url": "/sundar-kaand/chaupai-34/",
+              "collection": "sundar-kaand",
+              "similarity": 0.3643374598779348
+            }
+          ],
+          "results": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-20/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.39843097897548413
+            },
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.3700188919020225
+            },
+            {
+              "url": "/bajrang-baan/chaupai-04/",
+              "collection": "bajrang-baan",
+              "similarity": 0.3496749359952797
+            }
+          ]
+        },
+        {
+          "id": "arrows-en",
+          "language": "en",
+          "query": "What do Rama's arrows symbolize when Tulsidas describes the demons guarding Lanka?",
+          "expected_urls": [
+            "/sundar-kaand/chhanda-03/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chhanda-03/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6902840889682005
+            },
+            {
+              "url": "/chalisa/chaupai-10/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.5500986081872227
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-03/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5413821565043635
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chhanda-03/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6902840889682005
+            },
+            {
+              "url": "/chalisa/chaupai-10/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.5500986081872227
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-03/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5413821565043635
+            }
+          ]
+        },
+        {
+          "id": "golden-rampart-hi",
+          "language": "hi",
+          "query": "लंका के स्वर्ण परकोटे और चारों ओर फैले समुद्र का वर्णन किस पद में है?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-32/",
+            "/sundar-kaand/chhanda-01/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-32/",
+              "collection": "sundar-kaand",
+              "similarity": 0.44178978140136393
+            },
+            {
+              "url": "/sundar-kaand/chhanda-01/",
+              "collection": "sundar-kaand",
+              "similarity": 0.380909245469865
+            },
+            {
+              "url": "/sundar-kaand/chhanda-03/",
+              "collection": "sundar-kaand",
+              "similarity": 0.36501950822773116
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-32/",
+              "collection": "sundar-kaand",
+              "similarity": 0.44178978140136393
+            },
+            {
+              "url": "/bajrang-baan/chaupai-44/",
+              "collection": "bajrang-baan",
+              "similarity": 0.3033523916170077
+            },
+            {
+              "url": "/chalisa/chaupai-22/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.295482828263413
+            }
+          ]
+        },
+        {
+          "id": "thieves-en",
+          "language": "en",
+          "query": "Who says that thieves are her food when Hanuman approaches Lanka?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-35/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6537380159191188
+            },
+            {
+              "url": "/sundar-kaand/chaupai-34/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5933123289762119
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-02/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5555996609878806
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6537380159191188
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-02/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5555996609878806
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-17/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.4991502290629594
+            }
+          ]
+        },
+        {
+          "id": "wrestlers-hi",
+          "language": "hi",
+          "query": "लंका में पहलवान अखाड़ों में क्या कर रहे थे?",
+          "expected_urls": [
+            "/sundar-kaand/chhanda-02/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chhanda-02/",
+              "collection": "sundar-kaand",
+              "similarity": 0.3572106742236876
+            },
+            {
+              "url": "/bajrang-baan/chaupai-18/",
+              "collection": "bajrang-baan",
+              "similarity": 0.3153284098817985
+            },
+            {
+              "url": "/bajrang-baan/chaupai-07/",
+              "collection": "bajrang-baan",
+              "similarity": 0.31115528883669485
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chhanda-02/",
+              "collection": "sundar-kaand",
+              "similarity": 0.3572106742236876
+            },
+            {
+              "url": "/bajrang-baan/chaupai-18/",
+              "collection": "bajrang-baan",
+              "similarity": 0.3153284098817985
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-05/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.30377552060831053
+            }
+          ]
+        },
+        {
+          "id": "bahuk-en",
+          "language": "en",
+          "query": "Tulsidas prays to Hanuman for relief from pain in his arm in Hanuman Bahuk.",
+          "expected_collection": "hanuman-bahuk",
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-19/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.696471493835194
+            },
+            {
+              "url": "/hanuman-bahuk/savaiya-05/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.6867487007182527
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-24/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.6860986831447491
+            }
+          ],
+          "results": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-19/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.696471493835194
+            },
+            {
+              "url": "/chalisa/chaupai-25/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.6026479728595543
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-06/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.5946505139498792
+            }
+          ]
+        },
+        {
+          "id": "bahuk-hi",
+          "language": "hi",
+          "query": "हनुमान बाहुक में तुलसीदास अपनी बाँह के दर्द से मुक्ति के लिए हनुमानजी से क्या प्रार्थना करते हैं?",
+          "expected_collection": "hanuman-bahuk",
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-13/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.5331558323854972
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-23/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.46799322489486483
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-09/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.4358998379674689
+            }
+          ],
+          "results": [
+            {
+              "url": "/hanuman-bahuk/ghanakshari-13/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.5331558323854972
+            },
+            {
+              "url": "/bajrang-baan/chaupai-33/",
+              "collection": "bajrang-baan",
+              "similarity": 0.40532850575136725
+            },
+            {
+              "url": "/sankat-mochan-hanumanashtak/pada-08/",
+              "collection": "sankat-mochan-hanumanashtak",
+              "similarity": 0.3810505508562197
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "query_generation": "local SentenceTransformer.encode",
+      "indexed_counts": {
+        "en": 199,
+        "hi": 199
+      },
+      "hits_at_3": 3,
+      "case_count": 8,
+      "results": [
+        {
+          "id": "small-entry-en",
+          "language": "en",
+          "query": "How did Hanuman plan to enter Lanka without attracting the guards' attention?",
+          "expected_urls": [
+            "/sundar-kaand/doha-03/",
+            "/sundar-kaand/chaupai-33/"
+          ],
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 2,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-31/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6409731866002955
+            },
+            {
+              "url": "/sundar-kaand/chaupai-33/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5836598294739729
+            },
+            {
+              "url": "/sundar-kaand/doha-03/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5788269864280825
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-31/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6409731866002955
+            },
+            {
+              "url": "/bajrang-baan/chaupai-12/",
+              "collection": "bajrang-baan",
+              "similarity": 0.545641725050042
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-35/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.5188288754592529
+            }
+          ]
+        },
+        {
+          "id": "lankini-blow-hi",
+          "language": "hi",
+          "query": "हनुमान ने लंकिनी को घूँसा मारा तो उसके साथ क्या हुआ?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-36/"
+          ],
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 3,
+          "raw_top3": [
+            {
+              "url": "/bajrang-baan/chaupai-07/",
+              "collection": "bajrang-baan",
+              "similarity": 0.6629574442187524
+            },
+            {
+              "url": "/sundar-kaand/chaupai-34/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6319636759848739
+            },
+            {
+              "url": "/sundar-kaand/chaupai-36/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6196125013978504
+            }
+          ],
+          "results": [
+            {
+              "url": "/bajrang-baan/chaupai-07/",
+              "collection": "bajrang-baan",
+              "similarity": 0.6629574442187524
+            },
+            {
+              "url": "/sundar-kaand/chaupai-34/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6319636759848739
+            },
+            {
+              "url": "/chalisa/chaupai-11/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.5951184639500225
+            }
+          ]
+        },
+        {
+          "id": "arrows-en",
+          "language": "en",
+          "query": "What do Rama's arrows symbolize when Tulsidas describes the demons guarding Lanka?",
+          "expected_urls": [
+            "/sundar-kaand/chhanda-03/"
+          ],
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 56,
+          "raw_top3": [
+            {
+              "url": "/chalisa/chaupai-30/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.6370465632454053
+            },
+            {
+              "url": "/bajrang-baan/chaupai-24/",
+              "collection": "bajrang-baan",
+              "similarity": 0.623619601539457
+            },
+            {
+              "url": "/chalisa/chaupai-10/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.6093793728285054
+            }
+          ],
+          "results": [
+            {
+              "url": "/chalisa/chaupai-30/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.6370465632454053
+            },
+            {
+              "url": "/bajrang-baan/chaupai-24/",
+              "collection": "bajrang-baan",
+              "similarity": 0.623619601539457
+            },
+            {
+              "url": "/hanuman-bahuk/savaiya-04/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.5642521366747558
+            }
+          ]
+        },
+        {
+          "id": "golden-rampart-hi",
+          "language": "hi",
+          "query": "लंका के स्वर्ण परकोटे और चारों ओर फैले समुद्र का वर्णन किस पद में है?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-32/",
+            "/sundar-kaand/chhanda-01/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-32/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6549091149753461
+            },
+            {
+              "url": "/sundar-kaand/chaupai-09/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6115919358866929
+            },
+            {
+              "url": "/sundar-kaand/chaupai-23/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5535782349757251
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-32/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6549091149753461
+            },
+            {
+              "url": "/chalisa/chaupai-01/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.5184672423203556
+            },
+            {
+              "url": "/bajrang-baan/chaupai-03/",
+              "collection": "bajrang-baan",
+              "similarity": 0.49453590184957785
+            }
+          ]
+        },
+        {
+          "id": "thieves-en",
+          "language": "en",
+          "query": "Who says that thieves are her food when Hanuman approaches Lanka?",
+          "expected_urls": [
+            "/sundar-kaand/chaupai-35/"
+          ],
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 1,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6219296658394668
+            },
+            {
+              "url": "/sundar-kaand/chaupai-12/",
+              "collection": "sundar-kaand",
+              "similarity": 0.5988222249253071
+            },
+            {
+              "url": "/bajrang-baan/chaupai-15/",
+              "collection": "bajrang-baan",
+              "similarity": 0.5877749195930181
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-35/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6219296658394668
+            },
+            {
+              "url": "/bajrang-baan/chaupai-15/",
+              "collection": "bajrang-baan",
+              "similarity": 0.5877749195930181
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-05/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.5677907663196922
+            }
+          ]
+        },
+        {
+          "id": "wrestlers-hi",
+          "language": "hi",
+          "query": "लंका में पहलवान अखाड़ों में क्या कर रहे थे?",
+          "expected_urls": [
+            "/sundar-kaand/chhanda-02/"
+          ],
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 122,
+          "raw_top3": [
+            {
+              "url": "/bajrang-baan/chaupai-08/",
+              "collection": "bajrang-baan",
+              "similarity": 0.28675721973589613
+            },
+            {
+              "url": "/sundar-kaand/chaupai-36/",
+              "collection": "sundar-kaand",
+              "similarity": 0.26345136422081195
+            },
+            {
+              "url": "/bajrang-baan/chaupai-07/",
+              "collection": "bajrang-baan",
+              "similarity": 0.25243479694692716
+            }
+          ],
+          "results": [
+            {
+              "url": "/bajrang-baan/chaupai-08/",
+              "collection": "bajrang-baan",
+              "similarity": 0.28675721973589613
+            },
+            {
+              "url": "/sundar-kaand/chaupai-36/",
+              "collection": "sundar-kaand",
+              "similarity": 0.26345136422081195
+            },
+            {
+              "url": "/chalisa/chaupai-09/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.22372302211527137
+            }
+          ]
+        },
+        {
+          "id": "bahuk-en",
+          "language": "en",
+          "query": "Tulsidas prays to Hanuman for relief from pain in his arm in Hanuman Bahuk.",
+          "expected_collection": "hanuman-bahuk",
+          "target_in_runtime_top3": true,
+          "raw_target_rank": 4,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-20/",
+              "collection": "sundar-kaand",
+              "similarity": 0.729313305390499
+            },
+            {
+              "url": "/sundar-kaand/chaupai-13/",
+              "collection": "sundar-kaand",
+              "similarity": 0.6796132200761659
+            },
+            {
+              "url": "/sundar-kaand/chaupai-12/",
+              "collection": "sundar-kaand",
+              "similarity": 0.664544283399076
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-20/",
+              "collection": "sundar-kaand",
+              "similarity": 0.729313305390499
+            },
+            {
+              "url": "/hanuman-bahuk/ghanakshari-28/",
+              "collection": "hanuman-bahuk",
+              "similarity": 0.6634111925282007
+            },
+            {
+              "url": "/bajrang-baan/chaupai-17/",
+              "collection": "bajrang-baan",
+              "similarity": 0.6618301353396597
+            }
+          ]
+        },
+        {
+          "id": "bahuk-hi",
+          "language": "hi",
+          "query": "हनुमान बाहुक में तुलसीदास अपनी बाँह के दर्द से मुक्ति के लिए हनुमानजी से क्या प्रार्थना करते हैं?",
+          "expected_collection": "hanuman-bahuk",
+          "target_in_runtime_top3": false,
+          "raw_target_rank": 37,
+          "raw_top3": [
+            {
+              "url": "/sundar-kaand/chaupai-20/",
+              "collection": "sundar-kaand",
+              "similarity": 0.7861046276870971
+            },
+            {
+              "url": "/sundar-kaand/shloka-03/",
+              "collection": "sundar-kaand",
+              "similarity": 0.7534705271831097
+            },
+            {
+              "url": "/sundar-kaand/chaupai-14/",
+              "collection": "sundar-kaand",
+              "similarity": 0.7478944904067684
+            }
+          ],
+          "results": [
+            {
+              "url": "/sundar-kaand/chaupai-20/",
+              "collection": "sundar-kaand",
+              "similarity": 0.7861046276870971
+            },
+            {
+              "url": "/chalisa/chaupai-11/",
+              "collection": "hanuman-chalisa",
+              "similarity": 0.7436574017546392
+            },
+            {
+              "url": "/bajrang-baan/chaupai-17/",
+              "collection": "bajrang-baan",
+              "similarity": 0.7341030101020429
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

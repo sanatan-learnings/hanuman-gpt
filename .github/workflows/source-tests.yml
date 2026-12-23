@@ -2,9 +2,9 @@ name: Canonical source tests
 
 on:
   push:
-    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', '.github/workflows/source-tests.yml']
+    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
   pull_request:
-    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', '.github/workflows/source-tests.yml']
+    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
 
 permissions:
   contents: read

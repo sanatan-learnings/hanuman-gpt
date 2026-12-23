@@ -14,6 +14,19 @@
       "provider": "huggingface"
     },
     {
+      "checksum": "9f6d37931e7840b9f3f6540f84fcee7d0e35d6f7ae88b50b5f69588eb550f51f",
+      "collection": "hanuman-bahuk",
+      "counts": {
+        "en": 44,
+        "hi": 44,
+        "total": 44
+      },
+      "dimensions": 768,
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "path": "hanuman-bahuk.json",
+      "provider": "huggingface"
+    },
+    {
       "checksum": "5fd8b0986244fa1bf398cbbe79cbe5427f079972cbac64b015e898b6341e25b4",
       "collection": "hanuman-chalisa",
       "counts": {
@@ -40,12 +53,12 @@
       "provider": "huggingface"
     },
     {
-      "checksum": "264dade756dc2ddd4a73256c1a4db5bd2ca4ee7f97e787a20f7e4fa961bbfa40",
+      "checksum": "90e8160d594462aebe683b508c6cbaf0dd77027f484cb8639aaf6c8b379abb5a",
       "collection": "sundar-kaand",
       "counts": {
-        "en": 35,
-        "hi": 35,
-        "total": 35
+        "en": 45,
+        "hi": 45,
+        "total": 45
       },
       "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",

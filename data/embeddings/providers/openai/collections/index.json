@@ -31,8 +31,8 @@
       "collection": "sundar-kaand",
       "path": "/data/embeddings/providers/openai/collections/sundar-kaand.json",
       "counts": {
-        "en": 35,
-        "hi": 35
+        "en": 45,
+        "hi": 45
       }
     },
     {

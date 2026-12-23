@@ -53,7 +53,7 @@ function savedEmbeddingModels() {
 
 function resolveRuntimeEmbeddingsConfig() {
     const saved = localStorage.getItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY);
-    const provider = Object.hasOwn(PROVIDER_CONFIG_MAP, saved) ? saved : EMBEDDINGS_CONFIG.provider;
+    const provider = Object.hasOwn(PROVIDER_CONFIG_MAP, saved) && PROVIDER_CONFIG_MAP[saved].enabled !== false ? saved : EMBEDDINGS_CONFIG.provider;
     const model = preferredEmbeddingModel(provider);
     return resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider, model);
 }
@@ -344,17 +344,12 @@ async function loadEmbeddingsFromManifest(indexPath, selection = runtimeEmbeddin
     }
 
     const manifestBasePath = manifestUrl.substring(0, manifestUrl.lastIndexOf('/') + 1);
-    const entries = files.length > 0
-        ? files
-        : collections.map(entry => ({
-            collection: entry.collection,
-            provider: entry.provider,
-            model: entry.model,
-            dimensions: entry.dimensions,
-            path: entry.path?.startsWith('/')
-                ? entry.path
-                : `${manifestBasePath}${entry.path || ''}`
-        }));
+    const entries = (files.length > 0 ? files : collections).map(entry => ({
+        ...entry,
+        path: /^(https?:)?\//.test(entry.path || '')
+            ? entry.path
+            : manifestBasePath + (entry.path || '')
+    }));
 
     const payloads = await Promise.all(entries.map(async (entry) => {
         const response = await fetch(resolveAssetPath(entry.path));
@@ -596,6 +591,7 @@ async function getQueryEmbedding(query) {
         url = WORKER_URL;
         body = { type: config.worker_type, model: selection.model, input: query };
     } else {
+        if (config.requires_worker) throw new Error('This embeddings provider requires the configured Worker');
         if (config.api === 'bedrock_cohere') throw new Error('Bedrock embeddings require the configured Worker');
         const request = buildEmbeddingRequest(selection, query);
         url = request.url;

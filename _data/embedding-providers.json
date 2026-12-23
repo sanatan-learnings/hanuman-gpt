@@ -7,7 +7,12 @@
     "worker_type": "embeddings",
     "default_model": "text-embedding-3-small",
     "models": {
-      "text-embedding-3-small": { "name": "text-embedding-3-small", "dimensions": 1536, "index": "openai-small", "query_options": {} }
+      "text-embedding-3-small": {
+        "name": "text-embedding-3-small",
+        "dimensions": 1536,
+        "index": "openai-small",
+        "query_options": {}
+      }
     }
   },
   "bedrock-cohere": {
@@ -16,7 +21,15 @@
     "worker_type": "bedrock_embeddings",
     "default_model": "cohere.embed-multilingual-v3",
     "models": {
-      "cohere.embed-multilingual-v3": { "name": "Cohere Embed Multilingual v3", "dimensions": 1024, "index": "cohere-multilingual", "query_options": { "input_type": "search_query", "truncate": "END" } }
+      "cohere.embed-multilingual-v3": {
+        "name": "Cohere Embed Multilingual v3",
+        "dimensions": 1024,
+        "index": "cohere-multilingual",
+        "query_options": {
+          "input_type": "search_query",
+          "truncate": "END"
+        }
+      }
     }
   },
   "huggingface": {
@@ -27,7 +40,45 @@
     "worker_type": "hf_embeddings",
     "default_model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
     "models": {
-      "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": { "name": "paraphrase-multilingual-mpnet-base-v2", "dimensions": 768, "index": "huggingface-multilingual", "query_options": { "options": { "wait_for_model": true } } }
+      "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": {
+        "name": "paraphrase-multilingual-mpnet-base-v2",
+        "dimensions": 768,
+        "index": "huggingface-multilingual",
+        "query_options": {
+          "options": {
+            "wait_for_model": true
+          }
+        }
+      }
+    }
+  },
+  "nvidia-api": {
+    "name": "NVIDIA API Catalog",
+    "enabled": false,
+    "requires_worker": true,
+    "api": "openai_embeddings",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "secret": "NVIDIA_API_KEY",
+    "worker_type": "nvidia_embeddings",
+    "default_model": "nvidia/nemotron-3.5-embed-1b",
+    "models": {
+      "nvidia/nemotron-3.5-embed-1b": {
+        "name": "Nemotron 3.5 Embed 1B",
+        "dimensions": 2048,
+        "index": "nemotron-3.5-embed-1b-v1",
+        "query_options": {
+          "dimensions": 2048,
+          "encoding_format": "float",
+          "truncate": "NONE",
+          "input_type": "query"
+        },
+        "passage_options": {
+          "dimensions": 2048,
+          "encoding_format": "float",
+          "truncate": "NONE",
+          "input_type": "passage"
+        }
+      }
     }
   }
 }

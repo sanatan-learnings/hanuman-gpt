@@ -130,3 +130,15 @@ test('query requests use selected model and validate dimensions in Worker and di
         await assert.rejects(b.context.getQueryEmbedding('courage'), /Invalid embedding vector/);
     }
 });
+
+
+test('disabled NVIDIA preferences recover to OpenAI and browser-key mode cannot send it another provider key', async () => {
+    const saved = browser({ hc_embeddings_provider_override: 'nvidia-api' });
+    assert.equal(saved.run('runtimeEmbeddingsConfig.provider'), 'openai');
+    const direct = browser({}, false, true);
+    direct.run("PROVIDER_CONFIG_MAP['nvidia-api'].enabled = true; runtimeEmbeddingsConfig = resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, 'nvidia-api'); apiKey = 'openai-private-key'");
+    let called = false;
+    direct.context.fetch = async () => { called = true; throw Error('Unexpected request'); };
+    await assert.rejects(direct.context.getQueryEmbedding('x'), /requires the configured Worker/);
+    assert.equal(called, false);
+});

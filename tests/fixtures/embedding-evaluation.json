@@ -1,0 +1,191 @@
+[
+  {
+    "id": "knowledge-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Where is Hanuman praised as an ocean of knowledge and virtues?",
+    "expected_urls": [
+      "/chalisa/chaupai-01/"
+    ]
+  },
+  {
+    "id": "knowledge-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "हनुमानजी को ज्ञान और गुणों का सागर किस चौपाई में कहा गया है?",
+    "expected_urls": [
+      "/chalisa/chaupai-01/"
+    ]
+  },
+  {
+    "id": "knowledge-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Hanumanji ko gyaan aur gunon ka saagar kis chaupai mein kaha gaya hai?",
+    "expected_urls": [
+      "/chalisa/chaupai-01/"
+    ]
+  },
+  {
+    "id": "sanjeevani-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Which verse describes Hanuman reviving Lakshmana with Sanjeevani and receiving an embrace from Rama?",
+    "expected_urls": [
+      "/chalisa/chaupai-11/"
+    ]
+  },
+  {
+    "id": "sanjeevani-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "संज़ीवनी लाकर लक्ष्मण के प्राण बचाने और श्रीराम के गले लगाने का वर्णन कहाँ है?",
+    "expected_urls": [
+      "/chalisa/chaupai-11/"
+    ]
+  },
+  {
+    "id": "sanjeevani-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Lakshman ke liye Sanjeevani laane aur Shri Ram ke gale lagaane ka zikr kis verse mein hai?",
+    "expected_urls": [
+      "/chalisa/chaupai-11/"
+    ]
+  },
+  {
+    "id": "siddhis-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Where does Mother Sita grant Hanuman the boon of giving eight siddhis and nine treasures?",
+    "expected_urls": [
+      "/chalisa/chaupai-31/"
+    ]
+  },
+  {
+    "id": "siddhis-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "माता सीता ने हनुमानजी को आठ सिद्धियाँ और नौ निधियाँ देने का वरदान कहाँ दिया है?",
+    "expected_urls": [
+      "/chalisa/chaupai-31/"
+    ]
+  },
+  {
+    "id": "siddhis-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Mata Sita ne Hanumanji ko ashta siddhi aur nau nidhi dene ka vardaan kahan diya?",
+    "expected_urls": [
+      "/chalisa/chaupai-31/"
+    ]
+  },
+  {
+    "id": "bahuk-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Find the Hanuman Bahuk passage that says Hanuman overlooks mistakes in offerings and removes arm pain.",
+    "expected_urls": [
+      "/hanuman-bahuk/ghanakshari-13/"
+    ]
+  },
+  {
+    "id": "bahuk-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "हनुमान बाहुक में वह पद खोजें जिसमें पूजा की भूल पर बुरा न मानने और बाँह की पीड़ा दूर करने का वर्णन है।",
+    "expected_urls": [
+      "/hanuman-bahuk/ghanakshari-13/"
+    ]
+  },
+  {
+    "id": "bahuk-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Hanuman Bahuk ka woh pad dhoondho jisme puja ki galti maaf karne aur baah ki peeda door karne ki baat hai.",
+    "expected_urls": [
+      "/hanuman-bahuk/ghanakshari-13/"
+    ]
+  },
+  {
+    "id": "jambavan-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Find the opening Sundar Kaand chaupai where Jambavan’s encouraging words bring joy to Hanuman.",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-01/"
+    ]
+  },
+  {
+    "id": "jambavan-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "सुंदरकांड की आरंभिक चौपाई खोजें जिसमें जामवंत के वचन सुनकर हनुमानजी प्रसन्न होते हैं।",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-01/"
+    ]
+  },
+  {
+    "id": "jambavan-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Sundar Kaand ki shuru ki chaupai jahan Jambavan ke vachan sunkar Hanumanji khush hote hain.",
+    "expected_urls": [
+      "/sundar-kaand/chaupai-01/"
+    ]
+  },
+  {
+    "id": "petition-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "Find the Bajrang Baan prayer that praises Hanuman as a benefactor of saints and asks him to hear the devotee’s petition.",
+    "expected_urls": [
+      "/bajrang-baan/chaupai-01/"
+    ]
+  },
+  {
+    "id": "petition-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "बजरंग बाण की वह प्रार्थना खोजें जिसमें हनुमानजी को संतों का हितकारी कहकर अरज सुनने को कहा गया है।",
+    "expected_urls": [
+      "/bajrang-baan/chaupai-01/"
+    ]
+  },
+  {
+    "id": "petition-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Bajrang Baan mein santon ke hitkaari Hanumanji se arzi sunne ki prarthana kahan hai?",
+    "expected_urls": [
+      "/bajrang-baan/chaupai-01/"
+    ]
+  },
+  {
+    "id": "sun-en",
+    "language": "en",
+    "retrieval_language": "en",
+    "query": "In Sankat Mochan Hanumanashtak, find the childhood episode where the worlds grow dark and the gods ask Hanuman to release the Sun.",
+    "expected_urls": [
+      "/sankat-mochan-hanumanashtak/pada-01/"
+    ]
+  },
+  {
+    "id": "sun-hi",
+    "language": "hi",
+    "retrieval_language": "hi",
+    "query": "संकटमोचन हनुमानाष्टक में सूर्य निगलने से अंधकार छाने और देवताओं की विनती पर सूर्य छोड़ने वाला बाल्यकाल का प्रसंग खोजें।",
+    "expected_urls": [
+      "/sankat-mochan-hanumanashtak/pada-01/"
+    ]
+  },
+  {
+    "id": "sun-hinglish",
+    "language": "hinglish",
+    "retrieval_language": "en",
+    "query": "Sankat Mochan Hanumanashtak mein bachpan mein Surya nigalne se andhera aur devtaon ki vinati par use chhodne ka prasang.",
+    "expected_urls": [
+      "/sankat-mochan-hanumanashtak/pada-01/"
+    ]
+  }
+]

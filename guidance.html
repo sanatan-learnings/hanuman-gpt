@@ -122,45 +122,52 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
             <span data-lang="hi">कॉन्फ़िग</span>
         </button>
         <div id="runtimeConfigBody" class="runtime-config-body" style="display: none;">
-            <table class="runtime-config-table">
-                <thead><tr>
-                    <th><span class="sr-only"><span data-lang="en">Purpose</span><span data-lang="hi">उपयोग</span></span></th>
-                    <th scope="col"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></th>
-                    <th scope="col"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></th>
-                </tr></thead>
-                <tbody>
-                    <tr>
-                        <th scope="row"><span data-lang="en">Embeddings</span><span data-lang="hi">एम्बेडिंग</span></th>
-                        <td><label class="runtime-mobile-label" for="runtimeProviderSelect"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></label><select id="runtimeProviderSelect">
-{% for provider_hash in embedding_providers %}
-{% assign provider_key = provider_hash[0] %}
-{% assign provider_value = provider_hash[1] %}
-<option value="{{ provider_key }}">{{ provider_value.name }}</option>
-{% endfor %}
-</select></td>
-                        <td><label class="runtime-mobile-label" for="runtimeEmbeddingModelSelect"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></label><select id="runtimeEmbeddingModelSelect">
-{% for model_hash in active_provider.models %}
-<option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
-{% endfor %}
-</select></td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><span data-lang="en">Chat</span><span data-lang="hi">चैट</span></th>
-                        <td><label class="runtime-mobile-label" for="runtimeChatProviderSelect"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></label><select id="runtimeChatProviderSelect">
-{% for provider_hash in chat_providers %}
-{% assign provider_key = provider_hash[0] %}
-{% assign provider_value = provider_hash[1] %}
-<option value="{{ provider_key }}">{{ provider_value.name }}</option>
-{% endfor %}
-</select></td>
-                        <td><label class="runtime-mobile-label" for="runtimeChatModelSelect"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></label><select id="runtimeChatModelSelect">
-{% for model_hash in active_chat_provider.models %}
-<option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
-{% endfor %}
-</select></td>
-                    </tr>
-                </tbody>
-            </table>
+                <fieldset class="runtime-config-group">
+                    <legend><span data-lang="en">Embeddings</span><span data-lang="hi">एम्बेडिंग</span></legend>
+                    <div class="runtime-config-fields">
+                        <div class="runtime-config-field">
+                            <label for="runtimeProviderSelect"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></label>
+                            <select id="runtimeProviderSelect">
+                            {% for provider_hash in embedding_providers %}
+                            {% assign provider_key = provider_hash[0] %}
+                            {% assign provider_value = provider_hash[1] %}
+                            <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                            {% endfor %}
+                            </select>
+                        </div>
+                        <div class="runtime-config-field">
+                            <label for="runtimeEmbeddingModelSelect"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></label>
+                            <select id="runtimeEmbeddingModelSelect">
+                            {% for model_hash in active_provider.models %}
+                            <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
+                            {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset class="runtime-config-group">
+                    <legend><span data-lang="en">Chat</span><span data-lang="hi">चैट</span></legend>
+                    <div class="runtime-config-fields">
+                        <div class="runtime-config-field">
+                            <label for="runtimeChatProviderSelect"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></label>
+                            <select id="runtimeChatProviderSelect">
+                            {% for provider_hash in chat_providers %}
+                            {% assign provider_key = provider_hash[0] %}
+                            {% assign provider_value = provider_hash[1] %}
+                            <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                            {% endfor %}
+                            </select>
+                        </div>
+                        <div class="runtime-config-field">
+                            <label for="runtimeChatModelSelect"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></label>
+                            <select id="runtimeChatModelSelect">
+                            {% for model_hash in active_chat_provider.models %}
+                            <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
+                            {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
             <div id="runtimeConfigStatus" class="runtime-config-status"></div>
         </div>
     </div>
@@ -543,35 +550,42 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     background: #fcfcfc;
 }
 
-.runtime-config-table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
+.runtime-config-group {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
     text-align: left;
 }
 
-.runtime-config-table th,
-.runtime-config-table td {
-    padding: 4px 6px;
-    border: 0;
+.runtime-config-group + .runtime-config-group {
+    margin-top: 10px;
 }
 
-.runtime-config-table th {
-    color: #555;
+.runtime-config-group legend {
+    padding: 0 0 4px;
+    color: #333;
     font-size: 0.9em;
-    font-weight: 500;
+    font-weight: 600;
 }
 
-.runtime-config-table th:first-child {
-    width: 110px;
+.runtime-config-fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 8px 16px;
 }
 
-.runtime-config-table th:nth-child(2) {
-    width: 38%;
+.runtime-config-field {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+    min-width: 0;
 }
 
-.runtime-mobile-label {
-    display: none;
+.runtime-config-field label {
+    color: #555;
+    font-size: 0.85em;
 }
 
 .runtime-config-body select {
@@ -623,42 +637,12 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
         padding: 10px;
     }
 
-    .runtime-config-table,
-    .runtime-config-table tbody,
-    .runtime-config-table tr,
-    .runtime-config-table th,
-    .runtime-config-table td {
-        display: block;
-        width: 100%;
+    .runtime-config-fields {
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .runtime-config-table thead {
-        display: none;
-    }
-
-    .runtime-config-table tr + tr {
-        margin-top: 10px;
-        border-top: 1px solid #ececec;
-        padding-top: 6px;
-    }
-
-    .runtime-config-table th:first-child {
-        width: 100%;
-        font-weight: 600;
-    }
-
-    .runtime-config-table td {
-        display: grid;
+    .runtime-config-field {
         grid-template-columns: 65px minmax(0, 1fr);
-        align-items: center;
-        gap: 8px;
-    }
-
-    .runtime-mobile-label {
-        display: block;
-        text-align: left;
-        font-size: 0.85em;
-        color: #555;
     }
 
     .runtime-summary {

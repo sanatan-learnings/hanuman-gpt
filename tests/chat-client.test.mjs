@@ -5,8 +5,10 @@ import vm from 'node:vm';
 import providers from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
+import { buildSystemPrompt } from '../assets/js/chat-prompt.mjs';
+
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8')
-    .replace(/^import .*?;\n/, '');
+    .replace(/^import .*?;\n/gm, '');
 const defaults = fs.readFileSync(new URL('../_data/chat.yml', import.meta.url), 'utf8');
 const defaultProvider = defaults.match(/^active_provider:\s*(\S+)/m)[1];
 const defaultModel = defaults.match(/^active_model:\s*(\S+)/m)[1];
@@ -26,7 +28,7 @@ function browser(saved = {}, direct = false) {
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
         setTimeout() { return 1; }, clearTimeout() {}, console,
-        resolveChatModel, buildChatRequest, normalizeChatResponse,
+        resolveChatModel, buildChatRequest, normalizeChatResponse, buildSystemPrompt,
         fetch: async () => { throw new Error('Unexpected network call'); }
     });
     vm.runInContext(source, context);
@@ -56,19 +58,19 @@ test('provider/model selectors are independent, remembered per provider, and do 
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
-    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 1);
-    b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3-ultra-550b-a55b';
+    assert.equal(b.elements.get('runtimeChatModelSelect').options.length, 2);
+    b.elements.get('runtimeChatModelSelect').value = 'nvidia/nemotron-3.5-lightning-30b-a3b';
     b.context.applyRuntimeChatModelSelection();
     b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
     assert.equal(b.run('conversationHistory[0].content'), 'पहला प्रश्न');
     assert.equal(b.run('embeddingsData.marker'), true);
     const reloaded = browser(Object.fromEntries(b.storage));
-    assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
 });
 
 test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {

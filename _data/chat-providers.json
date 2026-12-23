@@ -22,6 +22,18 @@
     "secret": "NVIDIA_API_KEY",
     "default_model": "nvidia/nemotron-3-ultra-550b-a55b",
     "models": {
+      "nvidia/nemotron-3.5-lightning-30b-a3b": {
+        "name": "Nemotron 3.5 Lightning",
+        "api": "chat_completions",
+        "token_parameter": "max_tokens",
+        "max_output_tokens": 2048,
+        "options": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "stream": false,
+          "chat_template_kwargs": { "enable_thinking": false }
+        }
+      },
       "nvidia/nemotron-3-ultra-550b-a55b": {
         "name": "Nemotron 3 Ultra",
         "api": "chat_completions",

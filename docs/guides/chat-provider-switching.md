@@ -11,6 +11,8 @@ This personal project uses public provider accounts. Internal NVIDIA Inference H
 | OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-5.4-mini` |
 | NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3-ultra-550b-a55b` |
 
+Nemotron 3.5 Lightning (`nvidia/nemotron-3.5-lightning-30b-a3b`) is also selectable as an evaluation candidate. Ultra remains the default until the [Lightning evaluation and production checks](lightning-evaluation.md) pass. This does not change retrieval or embeddings.
+
 `_data/chat.yml` selects the default. `_data/chat-providers.json` is the shared browser/Worker registry. Client-supplied endpoints, token budgets and sampling options are ignored. Direct browser key mode supports OpenAI only.
 
 ## Public NVIDIA credentials

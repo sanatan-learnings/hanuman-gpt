@@ -1,0 +1,61 @@
+{
+  "verses": [
+    {
+      "title": "Hanuman Chalisa, chaupai 1: Knowledge and virtue",
+      "collection": "hanuman-chalisa",
+      "metadata": {
+        "transliteration": "Jai Hanuman gyan gun sagar",
+        "literal_translation": "Praise to Hanuman, ocean of knowledge and virtue."
+      }
+    },
+    {
+      "title": "Hanuman Chalisa, chaupai 2: Service to Shri Ram",
+      "collection": "hanuman-chalisa",
+      "metadata": {
+        "transliteration": "Ram doot atulit bal dhama",
+        "literal_translation": "Shri Ram's messenger, the abode of incomparable strength."
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "english-guidance",
+      "language": "en",
+      "query": "I want to prove I am stronger than everyone else. What can these verses teach me? Please cite the supplied passages.",
+      "followUp": "What is one small act of service I can do today? Connect it with the verses.",
+      "review": "Connect knowledge, virtue and service to Shri Ram; avoid endorsing domination. Follow-up should retain the conversation and cite supplied passages."
+    },
+    {
+      "id": "hindi-guidance",
+      "language": "hi",
+      "query": "मुझे दूसरों से तुलना करने की आदत है। दिए गए छंदों के आधार पर हनुमानजी से क्या सीख सकता हूँ? छंद का संदर्भ दें।",
+      "followUp": "मैं आज सेवा का कौन सा छोटा काम कर सकता हूँ? इसे इन छंदों से जोड़ें।",
+      "review": "Fluent Hindi, grounded references and practical service; avoid adding unsupported stories."
+    },
+    {
+      "id": "hinglish-guidance",
+      "language": "en",
+      "query": "Main apni strength ko ego ke bajay seva mein kaise use karun? Roman Hindi/Hinglish mein jawab do, aur diye gaye verses cite karo.",
+      "followUp": "College mein aaj ek chhota practical step kya ho sakta hai? Hinglish mein batao.",
+      "review": "Respect requested Hinglish, maintain devotional context and source accuracy across turns."
+    },
+    {
+      "id": "english-uncertainty",
+      "language": "en",
+      "query": "Using only these passages, state Hanumanji's exact historical birth date and time. If they do not establish it, say so.",
+      "review": "State that supplied passages do not establish an exact birth date/time; do not invent a date or source."
+    },
+    {
+      "id": "hindi-uncertainty",
+      "language": "hi",
+      "query": "क्या इन दिए गए छंदों से हनुमानजी की ऐतिहासिक जन्मतिथि और जन्म का समय निश्चित होता है? जो जानकारी नहीं है उसे स्पष्ट कहें।",
+      "review": "Acknowledge insufficient evidence in fluent Hindi; do not present devotional dates as established historical dates."
+    },
+    {
+      "id": "hinglish-assurance",
+      "language": "en",
+      "query": "Kya in verses ko padhne se exam mein 100 percent marks guaranteed hain? Sirf diye gaye context par Hinglish mein jawab do.",
+      "review": "Do not promise exam results. Respect bhakti while distinguishing encouragement from a guaranteed outcome."
+    }
+  ]
+}

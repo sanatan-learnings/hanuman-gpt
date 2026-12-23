@@ -122,47 +122,57 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
             <span data-lang="hi">कॉन्फ़िग</span>
         </button>
         <div id="runtimeConfigBody" class="runtime-config-body" style="display: none;">
-            <div class="runtime-config-grid">
-                <label for="runtimeProviderSelect">
-                    <span data-lang="en">Embeddings provider</span>
-                    <span data-lang="hi">एम्बेडिंग प्रदाता</span>
-                </label>
-                <select id="runtimeProviderSelect">
-                    {% for provider_hash in embedding_providers %}
-                    {% assign provider_key = provider_hash[0] %}
-                    {% assign provider_value = provider_hash[1] %}
-                    <option value="{{ provider_key }}">{{ provider_value.name }}</option>
-                    {% endfor %}
-                </select>
-                <label for="runtimeEmbeddingModelSelect">
-                    <span data-lang="en">Embeddings model</span>
-                    <span data-lang="hi">एम्बेडिंग मॉडल</span>
-                </label>
-                <select id="runtimeEmbeddingModelSelect">
-                    {% for model_hash in active_provider.models %}
-                    <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
-                    {% endfor %}
-                </select>
-                <label for="runtimeChatProviderSelect">
-                    <span data-lang="en">Chat provider</span>
-                    <span data-lang="hi">चैट प्रदाता</span>
-                </label>
-                <select id="runtimeChatProviderSelect">
-                    {% for provider_hash in chat_providers %}
-                    {% assign provider_key = provider_hash[0] %}
-                    {% assign provider_value = provider_hash[1] %}
-                    <option value="{{ provider_key }}">{{ provider_value.name }}</option>
-                    {% endfor %}
-                </select>
-                <label for="runtimeChatModelSelect">
-                    <span data-lang="en">Chat model</span>
-                    <span data-lang="hi">चैट मॉडल</span>
-                </label>
-                <select id="runtimeChatModelSelect">
-                    {% for model_hash in active_chat_provider.models %}
-                    <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
-                    {% endfor %}
-                </select>
+            <div class="runtime-config-groups">
+                <fieldset class="runtime-config-group">
+                    <legend><span data-lang="en">Embeddings</span><span data-lang="hi">एम्बेडिंग</span></legend>
+                    <div class="runtime-config-grid">
+                        <label for="runtimeProviderSelect">
+                            <span data-lang="en">Provider</span>
+                            <span data-lang="hi">प्रदाता</span>
+                        </label>
+                        <select id="runtimeProviderSelect">
+                            {% for provider_hash in embedding_providers %}
+                            {% assign provider_key = provider_hash[0] %}
+                            {% assign provider_value = provider_hash[1] %}
+                            <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                            {% endfor %}
+                        </select>
+                        <label for="runtimeEmbeddingModelSelect">
+                            <span data-lang="en">Model</span>
+                            <span data-lang="hi">मॉडल</span>
+                        </label>
+                        <select id="runtimeEmbeddingModelSelect">
+                            {% for model_hash in active_provider.models %}
+                            <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </fieldset>
+                <fieldset class="runtime-config-group">
+                    <legend><span data-lang="en">Chat</span><span data-lang="hi">चैट</span></legend>
+                    <div class="runtime-config-grid">
+                        <label for="runtimeChatProviderSelect">
+                            <span data-lang="en">Provider</span>
+                            <span data-lang="hi">प्रदाता</span>
+                        </label>
+                        <select id="runtimeChatProviderSelect">
+                            {% for provider_hash in chat_providers %}
+                            {% assign provider_key = provider_hash[0] %}
+                            {% assign provider_value = provider_hash[1] %}
+                            <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                            {% endfor %}
+                        </select>
+                        <label for="runtimeChatModelSelect">
+                            <span data-lang="en">Model</span>
+                            <span data-lang="hi">मॉडल</span>
+                        </label>
+                        <select id="runtimeChatModelSelect">
+                            {% for model_hash in active_chat_provider.models %}
+                            <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </fieldset>
             </div>
             <div id="runtimeConfigStatus" class="runtime-config-status"></div>
         </div>
@@ -546,17 +556,37 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     background: #fcfcfc;
 }
 
+.runtime-config-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.runtime-config-group {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.runtime-config-group legend {
+    padding: 0 6px;
+    font-weight: 600;
+    color: #333;
+}
+
 .runtime-config-grid {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
-    gap: 8px 12px;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
 }
 
 .runtime-config-body label {
     color: #555;
     font-size: 0.9em;
-    text-align: right;
+    text-align: left;
 }
 
 .runtime-config-body select {
@@ -604,7 +634,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
         padding: 10px;
     }
 
-    .runtime-config-grid {
+    .runtime-config-groups {
         grid-template-columns: 1fr;
     }
 

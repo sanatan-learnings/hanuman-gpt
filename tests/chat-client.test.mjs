@@ -7,6 +7,9 @@ import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../as
 
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8')
     .replace(/^import .*?;\n/, '');
+const defaults = fs.readFileSync(new URL('../_data/chat.yml', import.meta.url), 'utf8');
+const defaultProvider = defaults.match(/^active_provider:\s*(\S+)/m)[1];
+const defaultModel = defaults.match(/^active_model:\s*(\S+)/m)[1];
 
 function browser(saved = {}, direct = false) {
     const storage = new Map(Object.entries(saved));
@@ -18,7 +21,7 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
-        window: { CHAT_CONFIG: { provider: 'openai', model: 'gpt-4o', providers,
+        window: { CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
@@ -31,6 +34,22 @@ function browser(saved = {}, direct = false) {
     return { context, elements, storage, run };
 }
 
+test('new visitors use Ultra while direct-key mode uses the supported OpenAI recovery model', () => {
+    const fresh = browser();
+    assert.equal(fresh.run('runtimeChatConfig.provider'), 'nvidia-api');
+    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
+    const direct = browser({}, true);
+    assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
+    assert.equal(direct.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
+});
+
+test('saved OpenAI selections recover from the retired model without losing provider preference', () => {
+    const b = browser({ hc_chat_provider_override: 'openai',
+        hc_chat_model_overrides: JSON.stringify({ openai: 'gpt-4o' }) });
+    assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
+    assert.equal(b.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
+});
+
 test('provider/model selectors are independent, remembered per provider, and do not reset history or embeddings', () => {
     const b = browser();
     b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
@@ -42,7 +61,7 @@ test('provider/model selectors are independent, remembered per provider, and do 
     b.context.applyRuntimeChatModelSelection();
     b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
+    assert.equal(b.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
@@ -55,17 +74,18 @@ test('provider/model selectors are independent, remembered per provider, and do 
 test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {
     for (const value of ['invalid JSON', 'null', '7', '[]', '{"openai":"removed-model"}']) {
         const b = browser({ hc_chat_provider_override: 'inference-hub', hc_chat_model_overrides: value });
-        assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
-        assert.equal(b.run('runtimeChatConfig.model'), 'gpt-4o');
+        assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
+        assert.equal(b.run('runtimeChatConfig.model'), defaultModel);
     }
 });
 
 test('switching during an answer is blocked; direct browser mode cannot select NVIDIA API', () => {
     const b = browser();
     b.run('isProcessing = true');
-    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
+    b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
+    assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
+    assert.equal(b.elements.get('runtimeChatProviderSelect').value, 'nvidia-api');
     const direct = browser({}, true);
     direct.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     direct.context.applyRuntimeChatProviderSelection();
@@ -99,7 +119,10 @@ test('direct OpenAI still uses the user key and model-specific request settings'
     b.context.fetch = async (url, options) => {
         assert.equal(url, 'https://api.openai.com/v1/chat/completions');
         assert.equal(options.headers.Authorization, 'Bearer user-key');
-        assert.equal(JSON.parse(options.body).max_tokens, 300);
+        assert.equal(JSON.parse(options.body).max_completion_tokens, 1024);
+        assert.equal(JSON.parse(options.body).reasoning_effort, 'none');
+        assert.equal(JSON.parse(options.body).max_tokens, undefined);
+        assert.equal(JSON.parse(options.body).temperature, undefined);
         assert.equal(JSON.parse(options.body).type, undefined);
         return Response.json({ choices: [{ message: { content: 'Answer' }, finish_reason: 'stop' }] });
     };

@@ -10,7 +10,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 {% assign chat_providers = site.data['chat-providers'] %}
 {% assign active_provider_key = emb.active_provider | default: 'openai' %}
 {% assign active_provider = emb.providers[active_provider_key] %}
-{% assign active_chat_provider_key = chat.active_provider | default: 'openai' %}
+{% assign active_chat_provider_key = chat.active_provider %}
 {% assign active_chat_provider = chat_providers[active_chat_provider_key] %}
 {% assign active_chat_model = chat.active_model | default: active_chat_provider.default_model %}
 

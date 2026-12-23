@@ -1,6 +1,6 @@
 # Spiritual Guidance API Configuration
 
-The spiritual guidance feature uses configurable chat providers through a Cloudflare Worker proxy. OpenAI remains the production default; NVIDIA API Catalog (build.nvidia.com) provides the selectable Nemotron 3 Ultra option using a separate public NVIDIA key. Internal Inference Hub is not configured. See [chat provider configuration](../guides/chat-provider-switching.md) for setup, model selection and validation. The RAG system searches across enabled collections independently of the chat provider.
+The spiritual guidance feature uses configurable chat providers through a Cloudflare Worker proxy. Nemotron 3 Ultra through NVIDIA API Catalog (build.nvidia.com) is the default; OpenAI GPT-5.4 mini is a manual recovery option. Internal Inference Hub is not configured. OpenAI query embeddings remain unchanged. See [chat provider configuration](../guides/chat-provider-switching.md) for setup, model selection and validation. The RAG system searches across enabled collections independently of the chat provider.
 
 ## Current Setup: Cloudflare Worker
 

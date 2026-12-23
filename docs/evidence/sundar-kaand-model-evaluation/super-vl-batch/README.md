@@ -58,6 +58,11 @@ traces are not included here.
 
 ## Decision after expanding the sample
 
+**Super VL is not selected for the Sundar Kaand enrichment workflow.** This
+decision was recorded following review with the project owner on 2026-12-23.
+The initial preference based on one target was premature; do not generate
+further coverage with this profile without an explicit reevaluation request.
+
 The first target's promising result did **not** generalize across these nine
 entries. Super VL can supply drafts, but this profile is not ready for unattended
 Sundar Kaand enrichment. All nine need editorial work, including substantial

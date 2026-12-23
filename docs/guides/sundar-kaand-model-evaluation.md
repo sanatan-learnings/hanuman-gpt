@@ -1,6 +1,22 @@
 # Sundar Kaand text-generation model evaluation
 
-## Latest result: expanded Super VL pilot needs substantial corrections
+## Decision: Super VL not selected for Sundar Kaand enrichment
+
+On 2026-12-23, following review with the project owner, record
+`nvidia/nemotron-3.5-super-vl-120b-a12b` as **not selected for this workflow**.
+The earlier preference based on one target was premature. Seven of the next
+nine entries had substantive meaning or narrative errors, requiring too much
+manual rewriting for the scalable text-generation goal. All nine needed
+editorial work. Do not use this profile for further coverage generation unless
+an explicit reevaluation is requested.
+
+This finding applies to the tested model/profile, SDK prompt, and Sundar Kaand
+enrichment task. It is not a universal judgment about the model's Hindi ability.
+Evaluate replacements by translation accuracy, source grounding, speaker and
+chronology fidelity, transliteration, and editing effort per accepted entry,
+alongside measured usage and verified account pricing.
+
+### Evidence from the expanded pilot
 
 The remaining nine entries (canonical positions 37–45) were generated with the
 same controlled Super VL profile. **9/9 requests completed**, all source text was
@@ -15,6 +31,39 @@ generation. See the [nine-entry report, preserved outputs, and checks](../eviden
 These drafts remain outside `_verses`; no content was published. SDK PR #158
 still needs release for a supported consumer workflow, independently of the
 model-content corrections.
+
+## Next proposed candidate: GLM-5.3-Flash
+
+As of 2026-12-23, recommend **testing**, not selecting,
+`z-ai/glm-5.3-flash` next through the existing NVIDIA OpenAI-compatible endpoint.
+A read-only authenticated `GET /v1/models` returned HTTP 200 and included this
+exact ID. No GLM generation request has been made and no consumer configuration
+has been changed. Catalog presence does not establish successful inference.
+
+Rationale: a different model family from the rejected candidates, an active
+NVIDIA endpoint, and a model designed for cost-sensitive serving with reasoning
+support. These are reasons to evaluate it, not evidence of Sundar Kaand quality
+or a verified price advantage on this account. NVIDIA's model card does not
+establish Hindi/Awadhi translation accuracy; that remains unproven here.
+
+- [NVIDIA Build page and request examples](https://build.nvidia.com/z-ai/glm-5-3-flash).
+- [NVIDIA model card](https://build.nvidia.com/z-ai/glm-5-3-flash/modelcard).
+  It documents 320B total / 18B active parameters and reasoning controls.
+- The current Build pages for
+  [Llama 3.3 70B](https://build.nvidia.com/meta/llama-3_3-70b-instruct) and
+  [Mistral Medium 3.5](https://build.nvidia.com/mistralai/mistral-medium-3.5-128b)
+  mark their free endpoints deprecated; neither appeared in the live catalog
+  checked for this account. Do not choose one based solely on an old listing.
+
+Start with three known failing cases: `doha-03` (entry versus destruction),
+`chaupai-35` (Lankini as speaker), and `chhanda-03` (guarding, agents, and Rama's
+arrows). Use the same source/context prompt and output budget, validate the
+model-specific request controls, and record any differences in reasoning mode.
+Do not put the expected answers into the generation prompt. Check all requested
+fields and editing effort, not just the three highlighted errors. If the screen
+passes, evaluate the full ten-entry set before making a selection. Keep
+structural checks separate from linguistic review and record token usage;
+verify account pricing before projecting collection-wide cost.
 
 ## Decision: Qwen rejected for the current pilot
 

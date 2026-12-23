@@ -82,9 +82,10 @@ test('stale provider/model preferences and malformed local storage recover to va
 test('switching during an answer is blocked; direct browser mode cannot select NVIDIA API', () => {
     const b = browser();
     b.run('isProcessing = true');
-    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
+    b.elements.get('runtimeChatProviderSelect').value = 'openai';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
+    assert.equal(b.elements.get('runtimeChatProviderSelect').value, 'nvidia-api');
     const direct = browser({}, true);
     direct.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     direct.context.applyRuntimeChatProviderSelection();

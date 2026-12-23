@@ -1,5 +1,5 @@
 {
-  "status": "blocked before generation: configured OpenAI API key returned HTTP 401 on GET /v1/models",
+  "status": "completed generation; initial assistant review; unpublished evaluation drafts",
   "requested_model": "gpt-6.2-sol",
   "sdk_source_commit": "748898e7b7bab3b48c16d0b94cdec215ae08cdca",
   "api": "https://api.openai.com/v1/responses",
@@ -105,6 +105,6 @@
       ]
     }
   ],
-  "authentication_checked_on": "2026-12-23",
-  "generation_requests_made": 0
+  "generation_requests_made": 10,
+  "authentication_status": "resolved: catalog check succeeded and all ten generation requests returned HTTP 200"
 }

@@ -1,8 +1,24 @@
 # Sundar Kaand text-generation model evaluation
 
+## Latest recommendation: GPT-6.2 Sol for a further reviewed batch
+
 The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
-has ten unchanged SDK prompts prepared. It is blocked before generation because
-the configured OpenAI key returned HTTP 401. This is not a quality result.
+completed all ten passages after authentication was corrected. All ten preserve
+source text, populate the requested bilingual sections, and cover every source
+word in both phonetic and meaning lists. Initial assistant review found that
+the seven substantive failure patterns in Super VL's expanded batch were not
+reproduced. Editorial issues remain, including a context reference, an uncertain
+word-level grammatical claim, and an unnecessary recitation aside.
+
+**Recommend `gpt-6.2-sol` for the next reviewed batch among the tested profiles.**
+This is not approval for unattended publication or a finding about all 598
+entries. The comparison used the same SDK prompt/parser via an isolated direct
+Responses adapter; a supported consumer integration still needs verification.
+The [report](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+preserves every unedited snapshot, usage, checks, and limitations. No new verse
+pages were published. The earlier HTTP 401 was an authentication issue, not a
+model-quality result.
+
 The [full NVIDIA catalog review](sundar-kaand-nvidia-model-review.md) found no
 documented Awadhi-specific basis to select a current candidate.
 

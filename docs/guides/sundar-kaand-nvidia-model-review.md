@@ -1,5 +1,10 @@
 # NVIDIA model catalog review for Sundar Kaand
 
+Subsequent result: the [completed OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+supports GPT-6.2 Sol for a further reviewed batch among the tested profiles.
+That model was invoked directly through OpenAI, not through NVIDIA. The NVIDIA
+catalog/language findings below remain a record of this review.
+
 Checked on **2026-12-23** using an authenticated, read-only `GET /v1/models` at
 `https://integrate.api.nvidia.com/v1`. The response returned **33 model IDs**.
 The [catalog snapshot](../evidence/sundar-kaand-model-evaluation/nvidia-catalog-2026-12-23.json)

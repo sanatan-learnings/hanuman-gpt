@@ -206,7 +206,7 @@ See [puranic-context.md](puranic-context.md) for the full two-stage workflow.
 
 ### Pluggable Embeddings Providers
 - Provider-scoped storage: `data/embeddings/providers/{provider}/collections/`
-- Runtime selection from `_data/embeddings.yml` via `active_provider`
+- Runtime selection from `_data/embeddings.yml` via `active_provider` and `active_model`, with separate provider/model selectors and matching registered indexes
 - Build-time generation via `verse-embeddings` with provider/model switches
 - Current providers:
   - OpenAI (`text-embedding-3-small`)
@@ -214,13 +214,13 @@ See [puranic-context.md](puranic-context.md) for the full two-stage workflow.
   - Hugging Face (`sentence-transformers/paraphrase-multilingual-mpnet-base-v2`)
 
 ### Spiritual Guidance (RAG System) (`/guidance`)
-- GPT-4o + verse-embeddings + Cloudflare Worker proxy
+- Configured chat model + verse-embeddings + Cloudflare Worker proxy
 - Semantic retrieval with provider-aware query embeddings where available
 - Runtime provider switching via `_data/embeddings.yml` (OpenAI ↔ Bedrock Cohere ↔ Hugging Face)
 - Bilingual support
 - Puranic source embeddings fetched from Cloudflare R2 (URLs in `window.EMBEDDINGS_CONFIG.puranicSources`)
 
-**Files**: `_data/embeddings.yml`, `data/embeddings/providers/*/collections/index.json`, `assets/js/guidance.js`, `workers/cloudflare-worker.js`
+**Files**: `_data/embeddings.yml`, `_data/embedding-providers.json`, `_data/embedding-indexes.json`, `data/embeddings/providers/*/collections/index.json`, `assets/js/guidance.js`, `workers/cloudflare-worker.js`
 
 ### Cloudflare R2 (`hanuman-gpt-embeddings` bucket)
 Large Puranic embedding files (> 25 MB) cannot be served from Cloudflare Pages. They are stored in R2 with public access:

@@ -1,7 +1,7 @@
 {
   "collection": "sundar-kaand",
   "collection_name": "Sundar Kaand",
-  "dimensions": 384,
+  "dimensions": 768,
   "generated_at": "2026-02-27T18:45:43.964608",
   "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
   "provider": "huggingface",

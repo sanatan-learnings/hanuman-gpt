@@ -1,0 +1,33 @@
+{
+  "openai": {
+    "name": "OpenAI",
+    "api": "openai_embeddings",
+    "base_url": "https://api.openai.com/v1",
+    "secret": "OPENAI_API_KEY",
+    "worker_type": "embeddings",
+    "default_model": "text-embedding-3-small",
+    "models": {
+      "text-embedding-3-small": { "name": "text-embedding-3-small", "dimensions": 1536, "index": "openai-small", "query_options": {} }
+    }
+  },
+  "bedrock-cohere": {
+    "name": "Amazon Bedrock",
+    "api": "bedrock_cohere",
+    "worker_type": "bedrock_embeddings",
+    "default_model": "cohere.embed-multilingual-v3",
+    "models": {
+      "cohere.embed-multilingual-v3": { "name": "Cohere Embed Multilingual v3", "dimensions": 1024, "index": "cohere-multilingual", "query_options": { "input_type": "search_query", "truncate": "END" } }
+    }
+  },
+  "huggingface": {
+    "name": "Hugging Face",
+    "api": "huggingface_features",
+    "base_url": "https://router.huggingface.co/pipeline/feature-extraction",
+    "secret": "HF_TOKEN",
+    "worker_type": "hf_embeddings",
+    "default_model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+    "models": {
+      "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": { "name": "paraphrase-multilingual-mpnet-base-v2", "dimensions": 768, "index": "huggingface-multilingual", "query_options": { "options": { "wait_for_model": true } } }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "openai-small": {
+    "provider": "openai", "model": "text-embedding-3-small", "dimensions": 1536,
+    "index_path": "/data/embeddings/providers/openai/collections/index.json"
+  },
+  "cohere-multilingual": {
+    "provider": "bedrock-cohere", "model": "cohere.embed-multilingual-v3", "dimensions": 1024,
+    "index_path": "/data/embeddings/providers/bedrock-cohere-embed-multilingual-v3/collections/index.json"
+  },
+  "huggingface-multilingual": {
+    "provider": "huggingface", "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2", "dimensions": 768,
+    "index_path": "/data/embeddings/providers/huggingface-paraphrase-multilingual-mpnet-base-v2/collections/index.json"
+  }
+}

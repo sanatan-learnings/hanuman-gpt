@@ -147,9 +147,10 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
    - `data/embeddings/providers/bedrock-cohere-embed-multilingual-v3/collections/`
 2. Set `_data/embeddings.yml`:
    - `active_provider: bedrock-cohere`
+   - `active_model: cohere.embed-multilingual-v3`
 3. Deploy site + worker.
 4. Validate `/guidance`:
-   - Provider badge shows `bedrock-cohere`
+   - Provider badge shows `Amazon Bedrock`
    - Query succeeds without keyword-only fallback behavior
    - Worker returns 200 for `type: bedrock_embeddings` requests
 

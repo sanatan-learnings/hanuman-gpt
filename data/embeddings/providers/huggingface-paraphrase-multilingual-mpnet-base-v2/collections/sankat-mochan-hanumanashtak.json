@@ -1,7 +1,7 @@
 {
   "collection": "sankat-mochan-hanumanashtak",
   "collection_name": "Sankat Mochan Hanumanashtak",
-  "dimensions": 384,
+  "dimensions": 768,
   "generated_at": "2026-02-27T18:36:59.098367",
   "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
   "provider": "huggingface",

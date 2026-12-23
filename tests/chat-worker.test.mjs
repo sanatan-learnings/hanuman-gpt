@@ -145,9 +145,9 @@ test('OpenAI embeddings retain their existing route, model and payload', async t
     t.mock.method(globalThis, 'fetch', async (url, options) => {
         assert.equal(url, 'https://api.openai.com/v1/embeddings');
         assert.deepEqual(JSON.parse(options.body), { model: 'text-embedding-3-small', input: 'courage' });
-        return Response.json({ data: [{ embedding: [0.1, 0.2] }] });
+        return Response.json({ data: [{ embedding: Array(1536).fill(0.1) }] });
     });
     const response = await worker.fetch(request({ type: 'embeddings', input: 'courage' }), env);
     assert.equal(response.status, 200);
-    assert.deepEqual((await response.json()).data[0].embedding, [0.1, 0.2]);
+    assert.deepEqual((await response.json()).data[0].embedding, Array(1536).fill(0.1));
 });

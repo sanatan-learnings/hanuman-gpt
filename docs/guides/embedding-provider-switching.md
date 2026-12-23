@@ -1,31 +1,43 @@
-# Embedding Provider Switching
+# Embedding providers, models and indexes
 
-Switch runtime retrieval between OpenAI, Bedrock Cohere, and Hugging Face using one config file.
+Config has separate **Embeddings provider** and **Embeddings model** selectors, matching the chat selectors. Each model is bound to a registered index; switching models loads that index automatically. There is no independent index picker that could pair unrelated vectors. Chat selection and conversation history are preserved.
 
-## Runtime Config
+## Configuration
 
-Runtime reads `_data/embeddings.yml`.
+`_data/embeddings.yml` selects the site default:
 
-### Canonical Structure
-
-```yml
-active_provider: openai # change only this to switch runtime provider
-
-providers:
-  openai:
-    model: text-embedding-3-small
-    index_path: /data/embeddings/providers/openai/collections/index.json
-  bedrock-cohere:
-    model: cohere.embed-multilingual-v3
-    index_path: /data/embeddings/providers/bedrock-cohere-embed-multilingual-v3/collections/index.json
-  huggingface:
-    model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
-    index_path: /data/embeddings/providers/huggingface-paraphrase-multilingual-mpnet-base-v2/collections/index.json
+```yaml
+active_provider: openai
+active_model: text-embedding-3-small
 ```
 
-After changing the file, rebuild/redeploy the site.
+`_data/embedding-providers.json` defines provider names, endpoints, Worker request types, credential names and model profiles. Each profile specifies dimensions, query options and an index ID. The browser and Worker share the registry and `assets/js/embedding-protocol.mjs` for model resolution, request adapters and response validation. Credentials remain in Worker secrets (or existing user-provided key mode), never in this registry.
 
-## Generate OpenAI Embeddings
+`_data/embedding-indexes.json` maps each index ID to its provider, model, dimensions and manifest path. A model without a matching index cannot be selected. The current choices remain:
+
+| Provider | Model | Dimensions |
+|---|---|---:|
+| OpenAI | `text-embedding-3-small` | 1,536 |
+| Amazon Bedrock | `cohere.embed-multilingual-v3` | 1,024 |
+| Hugging Face | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | 768 |
+
+The existing Hugging Face files contained 768-value vectors but incorrectly labelled them as 384 dimensions. Their dimension metadata and manifest checksums have been corrected; vectors are unchanged.
+
+## Adding a model
+
+1. Generate document vectors with the exact model, dimensions and document/passage settings required by that model. Put a new model's files in a distinct directory; preserve the previous index for rollback.
+2. Register its manifest in `embedding-indexes.json`, including the matching provider, model and dimensions.
+3. Add the model profile to its provider's `models`, pointing to that index. Set its query options to the corresponding retrieval/query mode. A new API format also requires an adapter in `embedding-protocol.mjs`; Bedrock uses the existing signed Worker adapter.
+4. Configure the provider credentials in the Worker, deploy the Worker first, then publish the site. Legacy request types and response shapes remain supported, but unregistered model IDs are rejected. The registry now owns the Bedrock model selection; `BEDROCK_EMBEDDING_MODEL` no longer overrides it.
+5. Check retrieval in English, Hindi and Hinglish before changing the default. #48 owns adding/evaluating public NVIDIA Nemotron embeddings; #41 owns collection coverage parity. This change adds the configuration foundation.
+
+The loader checks metadata for the manifest, every manifest entry and every collection file, and checks each stored vector's dimensions. Query response dimensions are checked before retrieval. Old vectors are cleared while a new index loads, and switching is blocked during loading or an answer. Invalid indexes fail visibly rather than mixing vectors from different models.
+
+Existing `hc_embeddings_provider_override` preferences are preserved. Model choices use `hc_embeddings_model_overrides`, remembered per provider. Removed models or malformed preferences recover to a valid configured selection. Clear both keys to return to site defaults.
+
+## Generate existing indexes
+
+Use the repository virtual environment:
 
 ```bash
 source venv/bin/activate
@@ -33,24 +45,12 @@ verse-embeddings --multi-collection \
   --provider openai \
   --collections-file _data/collections.yml \
   --output-dir data/embeddings/providers/openai/collections
-```
 
-## Generate Bedrock Cohere Embeddings
-
-```bash
-source venv/bin/activate
-unset AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN AWS_DEFAULT_PROFILE AWS_DEFAULT_REGION
-export AWS_PROFILE=default AWS_REGION=us-east-1
 verse-embeddings --multi-collection \
   --provider bedrock-cohere \
   --collections-file _data/collections.yml \
   --output-dir data/embeddings/providers/bedrock-cohere-embed-multilingual-v3/collections
-```
 
-## Generate Hugging Face Multilingual Embeddings
-
-```bash
-source venv/bin/activate
 verse-embeddings --multi-collection \
   --provider huggingface \
   --model sentence-transformers/paraphrase-multilingual-mpnet-base-v2 \
@@ -58,17 +58,12 @@ verse-embeddings --multi-collection \
   --output-dir data/embeddings/providers/huggingface-paraphrase-multilingual-mpnet-base-v2/collections
 ```
 
-## Runtime Notes
+Bedrock generation uses your configured AWS credentials and region. After any generation, verify manifest coverage, dimensions and model metadata before publishing. The runtime's model/index registry does not configure the generation SDK.
 
-1. OpenAI: semantic retrieval works in-browser using OpenAI query embeddings.
-2. Hugging Face: semantic retrieval works in-browser using Hugging Face inference API.
-3. Bedrock Cohere: semantic retrieval works via Cloudflare Worker Bedrock proxy.
-4. Bedrock requires worker secrets: `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, optional `AWS_SESSION_TOKEN`, plus `AWS_REGION`.
-5. Bedrock runtime now fails closed if query embedding cannot be generated (no silent keyword fallback).
+## Local verification and rollout
 
-## Validation Checklist
+Run `node --test tests/*.test.mjs` (Node 22+) and serve Jekyll using the [local Worker instructions](chat-provider-switching.md). In `/guidance/?lang=en`, verify the separate selectors, matching index loading, saved choices and Hindi interface. One available model currently appears under each provider; the selector supports additional registered models.
 
-1. `bundle exec jekyll build` succeeds.
-2. `/guidance` loads without embeddings errors.
-3. Results for a few test queries look reasonable in both English and Hindi.
-4. For Bedrock active provider, a direct worker test with `type: bedrock_embeddings` returns an embedding vector.
+Worker secrets remain `OPENAI_API_KEY`, `HF_TOKEN` and AWS credentials (`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, optional `AWS_SESSION_TOKEN`, plus `AWS_REGION`). A missing secret does not borrow another provider's key. Bedrock requires the Worker and fails if query embeddings are unavailable; OpenAI and Hugging Face retain their existing keyword fallback when live query embedding requests fail.
+
+For rollback, restore the previous `active_provider` and `active_model` and republish the site; retain its Worker adapter and matching index. Browser overrides take precedence, so test defaults in a fresh browser profile. No vectors were regenerated for this separation, and the OpenAI default is unchanged.

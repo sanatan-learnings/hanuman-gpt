@@ -1,3 +1,4 @@
+import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
 import { buildSystemPrompt } from './chat-prompt.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
 
@@ -22,7 +23,6 @@ let isProcessing = false;
 // Configuration
 const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
 const TOP_K = 3; // Number of relevant verses to retrieve
-const DEFAULT_EMBEDDINGS_INDEX_PATH = '/data/embeddings/providers/openai/collections/index.json';
 const EMBEDDINGS_CONFIG = (typeof window !== 'undefined' && window.EMBEDDINGS_CONFIG)
     ? window.EMBEDDINGS_CONFIG
     : {};
@@ -31,6 +31,8 @@ const CHAT_CONFIG = (typeof window !== 'undefined' && window.CHAT_CONFIG)
     : {};
 const HF_API_TOKEN_STORAGE_KEY = 'hc_hf_token';
 const EMBEDDINGS_OVERRIDE_STORAGE_KEY = 'hc_embeddings_provider_override';
+const EMBEDDINGS_MODEL_STORAGE_KEY = 'hc_embeddings_model_overrides';
+let isLoadingEmbeddings = false;
 const CHAT_OVERRIDE_STORAGE_KEY = 'hc_chat_provider_override';
 const CHAT_MODEL_STORAGE_KEY = 'hc_chat_model_overrides';
 const PROVIDER_CONFIG_MAP = EMBEDDINGS_CONFIG.providers || {};
@@ -42,27 +44,45 @@ const WORKER_URL = CHAT_CONFIG.workerUrl || '';
 let runtimeEmbeddingsConfig = resolveRuntimeEmbeddingsConfig();
 let runtimeChatConfig = resolveRuntimeChatConfig();
 
-function resolveRuntimeEmbeddingsConfig() {
-    const baseProvider = EMBEDDINGS_CONFIG.provider || 'openai';
-    const overrideProvider = localStorage.getItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY);
-    const provider = (overrideProvider && PROVIDER_CONFIG_MAP[overrideProvider]) ? overrideProvider : baseProvider;
-    const providerConfig = PROVIDER_CONFIG_MAP[provider] || {};
-
-    return {
-        provider,
-        model: providerConfig.model || EMBEDDINGS_CONFIG.model || 'text-embedding-3-small',
-        indexPath: providerConfig.index_path || EMBEDDINGS_CONFIG.indexPath || DEFAULT_EMBEDDINGS_INDEX_PATH
-    };
+function savedEmbeddingModels() {
+    try {
+        const models = JSON.parse(localStorage.getItem(EMBEDDINGS_MODEL_STORAGE_KEY));
+        return models && typeof models === 'object' && !Array.isArray(models) ? models : {};
+    } catch { return {}; }
 }
 
-function getHuggingFaceApiUrl() {
-    return `https://router.huggingface.co/pipeline/feature-extraction/${encodeURIComponent(runtimeEmbeddingsConfig.model)}`;
+function resolveRuntimeEmbeddingsConfig() {
+    const saved = localStorage.getItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY);
+    const provider = Object.hasOwn(PROVIDER_CONFIG_MAP, saved) ? saved : EMBEDDINGS_CONFIG.provider;
+    const model = preferredEmbeddingModel(provider);
+    return resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider, model);
+}
+
+function preferredEmbeddingModel(provider) {
+    const config = Object.hasOwn(PROVIDER_CONFIG_MAP, provider) ? PROVIDER_CONFIG_MAP[provider] : null;
+    if (!config) throw new Error('Unsupported embeddings provider');
+    const configured = provider === EMBEDDINGS_CONFIG.provider ? EMBEDDINGS_CONFIG.model : null;
+    return [savedEmbeddingModels()[provider], configured, config.default_model]
+        .find(id => typeof id === 'string' && Object.hasOwn(config.models, id));
+}
+
+function populateEmbeddingModels() {
+    const select = document.getElementById('runtimeEmbeddingModelSelect');
+    if (!select) return;
+    select.replaceChildren();
+    Object.entries(runtimeEmbeddingsConfig.providerConfig.models).forEach(([id, profile]) => {
+        const option = document.createElement('option');
+        option.value = id;
+        option.textContent = profile.name;
+        select.appendChild(option);
+    });
+    select.value = runtimeEmbeddingsConfig.model;
 }
 
 function updateRuntimeBadge() {
     const providerEl = document.getElementById('runtimeProviderLabel');
     const modelEl = document.getElementById('runtimeModelLabel');
-    if (providerEl) providerEl.textContent = runtimeEmbeddingsConfig.provider;
+    if (providerEl) providerEl.textContent = runtimeEmbeddingsConfig.providerConfig.name;
     if (modelEl) modelEl.textContent = runtimeEmbeddingsConfig.model;
 }
 
@@ -139,32 +159,44 @@ function initRuntimeConfigPanel() {
     if (chatSelectEl) {
         chatSelectEl.value = runtimeChatConfig.provider;
     }
+    populateEmbeddingModels();
     populateChatModels();
     updateRuntimeBadge();
     updateRuntimeChatBadge();
 }
 
-async function applyRuntimeProviderSelection() {
-    const selectEl = document.getElementById('runtimeProviderSelect');
-    if (!selectEl) return;
+async function applyRuntimeProviderSelection() { return applyEmbeddingSelection(false); }
+async function applyRuntimeEmbeddingModelSelection() { return applyEmbeddingSelection(true); }
 
-    const nextProvider = selectEl.value;
-    const nextConfig = PROVIDER_CONFIG_MAP[nextProvider];
-    if (!nextConfig) {
-        showRuntimeConfigStatus(`Unknown provider: ${nextProvider}`, true);
+async function applyEmbeddingSelection(modelChanged) {
+    const providerSelect = document.getElementById('runtimeProviderSelect');
+    const modelSelect = document.getElementById('runtimeEmbeddingModelSelect');
+    if (!providerSelect || !modelSelect) return;
+    if (isProcessing || isLoadingEmbeddings) {
+        providerSelect.value = runtimeEmbeddingsConfig.provider;
+        modelSelect.value = runtimeEmbeddingsConfig.model;
+        showRuntimeConfigStatus('Wait for loading or the current answer before switching embeddings.', true);
         return;
     }
-
-    runtimeEmbeddingsConfig = {
-        provider: nextProvider,
-        model: nextConfig.model,
-        indexPath: nextConfig.index_path || DEFAULT_EMBEDDINGS_INDEX_PATH
-    };
-
-    localStorage.setItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY, nextProvider);
-    updateRuntimeBadge();
-    showRuntimeConfigStatus('Reloading embeddings...');
-    await loadEmbeddings();
+    try {
+        const provider = modelChanged ? runtimeEmbeddingsConfig.provider : providerSelect.value;
+        const next = modelChanged
+            ? resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider, modelSelect.value)
+            : resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider,
+                preferredEmbeddingModel(provider));
+        const models = savedEmbeddingModels();
+        models[next.provider] = next.model;
+        localStorage.setItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY, next.provider);
+        localStorage.setItem(EMBEDDINGS_MODEL_STORAGE_KEY, JSON.stringify(models));
+        runtimeEmbeddingsConfig = next;
+        populateEmbeddingModels();
+        updateRuntimeBadge();
+        await loadEmbeddings();
+    } catch (error) {
+        providerSelect.value = runtimeEmbeddingsConfig.provider;
+        modelSelect.value = runtimeEmbeddingsConfig.model;
+        showRuntimeConfigStatus(error.message, true);
+    }
 }
 
 function applyRuntimeChatProviderSelection() {
@@ -288,30 +320,15 @@ function mergeEmbeddingsPayload(target, payload, fallbackCollection = null) {
  * Build absolute fetch path from configured index path.
  */
 function resolveAssetPath(path) {
-    if (!path) return `${BASE_URL}${DEFAULT_EMBEDDINGS_INDEX_PATH}`;
+    if (!path) throw new Error('Missing embeddings asset path');
     if (path.startsWith('http://') || path.startsWith('https://')) return path;
     return `${BASE_URL}${path}`;
 }
 
 /**
- * Validate loaded embeddings against active runtime config.
- */
-function validateEmbeddingsCompatibility(payload) {
-    const expectedProvider = runtimeEmbeddingsConfig.provider;
-    const expectedModel = runtimeEmbeddingsConfig.model;
-
-    if (expectedProvider && payload.provider && payload.provider !== expectedProvider) {
-        throw new Error(`Embeddings provider mismatch: expected ${expectedProvider}, got ${payload.provider}`);
-    }
-    if (expectedModel && payload.model && payload.model !== expectedModel) {
-        throw new Error(`Embeddings model mismatch: expected ${expectedModel}, got ${payload.model}`);
-    }
-}
-
-/**
  * Load embeddings from per-collection manifest and files.
  */
-async function loadEmbeddingsFromManifest(indexPath) {
+async function loadEmbeddingsFromManifest(indexPath, selection = runtimeEmbeddingsConfig) {
     const manifestUrl = resolveAssetPath(indexPath);
     const manifestResponse = await fetch(manifestUrl);
     if (!manifestResponse.ok) {
@@ -319,6 +336,7 @@ async function loadEmbeddingsFromManifest(indexPath) {
     }
 
     const manifest = await manifestResponse.json();
+    validateEmbeddingMetadata(selection, manifest);
     const files = Array.isArray(manifest?.files) ? manifest.files : [];
     const collections = Array.isArray(manifest?.collections) ? manifest.collections : [];
     if (files.length === 0 && collections.length === 0) {
@@ -344,6 +362,11 @@ async function loadEmbeddingsFromManifest(indexPath) {
             throw new Error(`Embeddings file HTTP ${response.status}: ${entry.path}`);
         }
         const data = await response.json();
+        validateEmbeddingMetadata(selection, entry);
+        validateEmbeddingMetadata(selection, data, true);
+        for (const verses of Object.values(data.verses || {})) {
+            for (const verse of verses) validateEmbeddingVector(verse.embedding, selection.profile.dimensions);
+        }
         return { entry, data };
     }));
 
@@ -358,7 +381,7 @@ async function loadEmbeddingsFromManifest(indexPath) {
     payloads.forEach(({ entry, data }) => {
         mergeEmbeddingsPayload(merged, data, entry.collection || data.collection || null);
     });
-    validateEmbeddingsCompatibility(merged);
+    validateEmbeddingMetadata(selection, merged, true);
 
     return merged;
 }
@@ -367,6 +390,9 @@ async function loadEmbeddingsFromManifest(indexPath) {
  * Load embeddings data from per-collection manifest/files.
  */
 async function loadEmbeddings() {
+    isLoadingEmbeddings = true;
+    embeddingsData = null;
+    showRuntimeConfigStatus('Loading embeddings...');
     try {
         embeddingsData = await loadEmbeddingsFromManifest(runtimeEmbeddingsConfig.indexPath);
         console.log(`Loaded per-collection embeddings: ${embeddingsData.verses.en.length} English + ${embeddingsData.verses.hi.length} Hindi verses`);
@@ -376,6 +402,8 @@ async function loadEmbeddings() {
         embeddingsData = null;
         showRuntimeConfigStatus('Failed to load embeddings', true);
         showError('Failed to load verse embeddings. Please refresh the page.');
+    } finally {
+        isLoadingEmbeddings = false;
     }
 }
 
@@ -445,7 +473,7 @@ function setupEventListeners() {
     document.getElementById('toggleRuntimeConfig')?.addEventListener('click', () => {
         const body = document.getElementById('runtimeConfigBody');
         if (!body) return;
-        body.style.display = body.style.display === 'none' ? 'flex' : 'none';
+        body.style.display = body.style.display === 'none' ? 'block' : 'none';
     });
 
     document.getElementById('applyRuntimeProvider')?.addEventListener('click', async () => {
@@ -462,6 +490,7 @@ function setupEventListeners() {
 
     document.getElementById('runtimeChatProviderSelect')?.addEventListener('change', applyRuntimeChatProviderSelection);
     document.getElementById('runtimeChatModelSelect')?.addEventListener('change', applyRuntimeChatModelSelection);
+    document.getElementById('runtimeEmbeddingModelSelect')?.addEventListener('change', applyRuntimeEmbeddingModelSelection);
 }
 
 /**
@@ -558,189 +587,29 @@ function cosineSimilarity(vecA, vecB) {
     return dotProduct / (magnitudeA * magnitudeB);
 }
 
-/**
- * Mean-pool token vectors from Hugging Face feature extraction output.
- */
-function meanPoolVectors(vectors) {
-    if (!Array.isArray(vectors) || vectors.length === 0) {
-        return [];
-    }
-
-    if (!Array.isArray(vectors[0])) {
-        return vectors;
-    }
-
-    const dims = vectors[0].length;
-    const pooled = new Array(dims).fill(0);
-    vectors.forEach((tokenVector) => {
-        for (let i = 0; i < dims; i++) {
-            pooled[i] += tokenVector[i];
-        }
-    });
-    return pooled.map((value) => value / vectors.length);
-}
-
-/**
- * Get embedding for user query from OpenAI embeddings endpoint.
- */
-async function getOpenAIQueryEmbedding(query) {
-    const requestBody = {
-        model: runtimeEmbeddingsConfig.model,
-        input: query
-    };
-
-    let response;
-    if (WORKER_URL) {
-        response = await fetch(WORKER_URL, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                type: 'embeddings',
-                ...requestBody
-            })
-        });
-    } else {
-        if (!apiKey) {
-            throw new Error('OpenAI API key required for query embeddings');
-        }
-        response = await fetch('https://api.openai.com/v1/embeddings', {
-            method: 'POST',
-            headers: {
-                'Authorization': `Bearer ${apiKey}`,
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(requestBody)
-        });
-    }
-
-    if (!response.ok) {
-        const error = await response.json();
-        throw new Error(error.error?.message || `OpenAI embedding HTTP ${response.status}`);
-    }
-    const data = await response.json();
-    return data?.data?.[0]?.embedding || null;
-}
-
-/**
- * Get embedding for user query from Hugging Face inference endpoint.
- */
-async function getHuggingFaceQueryEmbedding(query) {
-    if (WORKER_URL) {
-        const response = await fetch(WORKER_URL, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                type: 'hf_embeddings',
-                model: runtimeEmbeddingsConfig.model,
-                input: query
-            })
-        });
-
-        if (!response.ok) {
-            let message = `HuggingFace embedding HTTP ${response.status}`;
-            try {
-                const error = await response.json();
-                message = error?.error?.message || message;
-            } catch (_) {
-                // keep generic status fallback
-            }
-            throw new Error(message);
-        }
-
-        const payload = await response.json();
-        if (!Array.isArray(payload)) {
-            throw new Error('HuggingFace embedding response is not an array');
-        }
-        return meanPoolVectors(payload);
-    }
-
-    const headers = {
-        'Content-Type': 'application/json'
-    };
-    const token = localStorage.getItem(HF_API_TOKEN_STORAGE_KEY);
-    if (token) {
-        headers.Authorization = `Bearer ${token}`;
-    }
-
-    const response = await fetch(getHuggingFaceApiUrl(), {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({
-            inputs: query,
-            options: { wait_for_model: true }
-        })
-    });
-
-    if (!response.ok) {
-        const errorText = await response.text();
-        throw new Error(`HuggingFace embedding HTTP ${response.status}: ${errorText}`);
-    }
-
-    const payload = await response.json();
-    if (!Array.isArray(payload)) {
-        throw new Error('HuggingFace embedding response is not an array');
-    }
-    return meanPoolVectors(payload);
-}
-
-/**
- * Get query embedding based on active runtime embeddings provider.
- */
+/** Get query vectors using the registered adapter and its matching index dimensions. */
 async function getQueryEmbedding(query) {
-    if (runtimeEmbeddingsConfig.provider === 'openai') {
-        return getOpenAIQueryEmbedding(query);
+    const selection = runtimeEmbeddingsConfig;
+    const config = selection.providerConfig;
+    let url, headers = { 'Content-Type': 'application/json' }, body;
+    if (WORKER_URL) {
+        url = WORKER_URL;
+        body = { type: config.worker_type, model: selection.model, input: query };
+    } else {
+        if (config.api === 'bedrock_cohere') throw new Error('Bedrock embeddings require the configured Worker');
+        const request = buildEmbeddingRequest(selection, query);
+        url = request.url;
+        body = request.body;
+        const key = config.api === 'openai_embeddings' ? apiKey : localStorage.getItem(HF_API_TOKEN_STORAGE_KEY);
+        if (config.api === 'openai_embeddings' && !key) throw new Error('OpenAI API key required for query embeddings');
+        if (key) headers.Authorization = 'Bearer ' + key;
     }
-    if (runtimeEmbeddingsConfig.provider === 'bedrock-cohere') {
-        return getBedrockQueryEmbedding(query);
-    }
-    if (runtimeEmbeddingsConfig.provider === 'huggingface') {
-        return getHuggingFaceQueryEmbedding(query);
-    }
-
-    return null;
-}
-
-/**
- * Get embedding for user query from Bedrock (via worker only).
- */
-async function getBedrockQueryEmbedding(query) {
-    if (!WORKER_URL) {
-        throw new Error('Bedrock embeddings require WORKER_URL runtime proxy');
-    }
-
-    const response = await fetch(WORKER_URL, {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-            type: 'bedrock_embeddings',
-            model: runtimeEmbeddingsConfig.model,
-            input: query
-        })
-    });
-
-    if (!response.ok) {
-        let message = `Bedrock embedding HTTP ${response.status}`;
-        try {
-            const error = await response.json();
-            message = error?.error?.message || message;
-        } catch (_) {
-            // keep status-based fallback
-        }
-        throw new Error(message);
-    }
-
+    const response = await fetch(url, { method: 'POST', headers, body: JSON.stringify(body) });
+    if (!response.ok) throw new Error('Embedding request failed (HTTP ' + response.status + ')');
     const payload = await response.json();
-    const embedding = payload?.embedding;
-    if (!Array.isArray(embedding)) {
-        throw new Error('Bedrock embedding response missing embedding array');
-    }
-    return embedding;
+    // Preserve the established Bedrock Worker response shape.
+    const data = config.api === 'bedrock_cohere' && WORKER_URL ? { embeddings: [payload.embedding] } : payload;
+    return normalizeEmbeddingResponse(selection, data);
 }
 
 /**

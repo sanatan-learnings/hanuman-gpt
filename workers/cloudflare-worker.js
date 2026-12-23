@@ -18,6 +18,10 @@
  *   6. Update guidance_worker_url in _config.yml
  */
 
+import embeddingProviders from '../_data/embedding-providers.json' with { type: 'json' };
+import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
+import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse } from '../assets/js/embedding-protocol.mjs';
+
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
@@ -149,7 +153,42 @@ function getAmzDate() {
   };
 }
 
-async function invokeBedrockEmbeddings(env, modelId, inputText) {
+async function handleEmbeddingRequest(body, env) {
+  let selection, request;
+  try {
+    const provider = Object.keys(embeddingProviders).find(id => embeddingProviders[id].worker_type === body.type);
+    selection = resolveEmbeddingModel(embeddingProviders, embeddingIndexes, provider, body.model);
+    request = buildEmbeddingRequest(selection, body.input);
+  } catch (error) {
+    return chatError(error.message, 400, 'invalid_request_error');
+  }
+  const config = selection.providerConfig;
+  const bedrock = config.api === 'bedrock_cohere';
+  if (bedrock ? (!env.AWS_ACCESS_KEY_ID || !env.AWS_SECRET_ACCESS_KEY) : !env[config.secret]) {
+    return chatError('Embedding provider credentials are not configured', 500, 'configuration_error');
+  }
+  try {
+    const response = bedrock
+      ? await invokeBedrockEmbeddings(env, selection.model, request.body)
+      : await fetch(request.url, {
+          method: 'POST', headers: { Authorization: 'Bearer ' + env[config.secret], 'Content-Type': 'application/json' },
+          body: JSON.stringify(request.body), signal: AbortSignal.timeout(45000)
+        });
+    if (!response.ok) {
+      const status = response.status === 429 ? 429 : 502;
+      return chatError('Embedding provider request failed', status, status === 429 ? 'rate_limit_error' : 'upstream_error');
+    }
+    const payload = await response.json();
+    const embedding = normalizeEmbeddingResponse(selection, payload);
+    // Retain existing public response shapes for deployed clients.
+    return Response.json(bedrock ? { provider: selection.provider, model: selection.model, embedding } : payload,
+      { headers: CORS_HEADERS });
+  } catch {
+    return chatError('Embedding provider returned an invalid response or is unavailable', 502, 'upstream_error');
+  }
+}
+
+async function invokeBedrockEmbeddings(env, modelId, queryBody) {
   const accessKeyId = env.AWS_ACCESS_KEY_ID;
   const secretAccessKey = env.AWS_SECRET_ACCESS_KEY;
   const sessionToken = env.AWS_SESSION_TOKEN;
@@ -158,11 +197,7 @@ async function invokeBedrockEmbeddings(env, modelId, inputText) {
   const host = `bedrock-runtime.${region}.amazonaws.com`;
   const canonicalUri = `/model/${encodeURIComponent(modelId)}/invoke`;
   const endpoint = `https://${host}${canonicalUri}`;
-  const requestBody = JSON.stringify({
-    texts: [inputText],
-    input_type: 'search_query',
-    truncate: 'END'
-  });
+  const requestBody = JSON.stringify(queryBody);
   const payloadHash = await sha256Hex(requestBody);
   const { amzDate, dateStamp } = getAmzDate();
 
@@ -259,190 +294,8 @@ async function handleRequest(request, env) {
     // Get request body
     const body = await request.json();
 
-    let upstreamResponse;
-    if (body.type === 'embeddings') {
-      console.log('route=embeddings provider=openai model=', body.model || 'text-embedding-3-small');
-      if (!env.OPENAI_API_KEY) {
-        console.error('OPENAI_API_KEY not set in worker secrets');
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Server configuration error: OPENAI_API_KEY missing',
-            type: 'configuration_error',
-          }
-        }), {
-          status: 500,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      if (!body.input || typeof body.input !== 'string') {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Invalid embeddings request: string input required',
-            type: 'invalid_request_error',
-          }
-        }), {
-          status: 400,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      upstreamResponse = await fetch('https://api.openai.com/v1/embeddings', {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${env.OPENAI_API_KEY}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          model: body.model || 'text-embedding-3-small',
-          input: body.input,
-        }),
-      });
-    } else if (body.type === 'hf_embeddings') {
-      console.log('route=hf_embeddings provider=huggingface model=', body.model || 'sentence-transformers/paraphrase-multilingual-mpnet-base-v2');
-      if (!env.HF_TOKEN) {
-        console.error('HF_TOKEN not set in worker secrets');
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Server configuration error: HF_TOKEN missing',
-            type: 'configuration_error',
-          }
-        }), {
-          status: 500,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      if (!body.input || typeof body.input !== 'string') {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Invalid Hugging Face embeddings request: string input required',
-            type: 'invalid_request_error',
-          }
-        }), {
-          status: 400,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      const model = body.model || 'sentence-transformers/paraphrase-multilingual-mpnet-base-v2';
-      const hfUrl = `https://router.huggingface.co/pipeline/feature-extraction/${encodeURIComponent(model)}`;
-
-      upstreamResponse = await fetch(hfUrl, {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${env.HF_TOKEN}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          inputs: body.input,
-          options: { wait_for_model: true },
-        }),
-      });
-    } else if (body.type === 'bedrock_embeddings') {
-      const modelId = body.model || env.BEDROCK_EMBEDDING_MODEL || 'cohere.embed-multilingual-v3';
-      console.log('route=bedrock_embeddings provider=bedrock-cohere model=', modelId);
-      if (!env.AWS_ACCESS_KEY_ID || !env.AWS_SECRET_ACCESS_KEY) {
-        console.error('AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY not set in worker secrets');
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Server configuration error: AWS Bedrock credentials missing',
-            type: 'configuration_error',
-          }
-        }), {
-          status: 500,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      if (!body.input || typeof body.input !== 'string') {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Invalid Bedrock embeddings request: string input required',
-            type: 'invalid_request_error',
-          }
-        }), {
-          status: 400,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      const bedrockResponse = await invokeBedrockEmbeddings(env, modelId, body.input);
-      const bedrockText = await bedrockResponse.text();
-
-      if (!bedrockResponse.ok) {
-        return new Response(bedrockText, {
-          status: bedrockResponse.status,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      let parsed;
-      try {
-        parsed = JSON.parse(bedrockText);
-      } catch (error) {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Invalid Bedrock response format',
-            type: 'upstream_error',
-          }
-        }), {
-          status: 502,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      const embedding = Array.isArray(parsed?.embeddings) ? parsed.embeddings[0] : null;
-      if (!Array.isArray(embedding)) {
-        return new Response(JSON.stringify({
-          error: {
-            message: 'Bedrock response missing embeddings array',
-            type: 'upstream_error',
-          }
-        }), {
-          status: 502,
-          headers: {
-            ...CORS_HEADERS,
-            'Content-Type': 'application/json',
-          },
-        });
-      }
-
-      return new Response(JSON.stringify({
-        provider: 'bedrock-cohere',
-        model: modelId,
-        embedding
-      }), {
-        status: 200,
-        headers: {
-          ...CORS_HEADERS,
-          'Content-Type': 'application/json',
-        },
-      });
+    if (Object.values(embeddingProviders).some(config => config.worker_type === body.type)) {
+      return handleEmbeddingRequest(body, env);
     } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_nvidia-api') {
       return handleChatRequest(body, env);
     } else {
@@ -460,15 +313,6 @@ async function handleRequest(request, env) {
       });
     }
 
-    // Return upstream response with CORS headers
-    const responseData = await upstreamResponse.text();
-    return new Response(responseData, {
-      status: upstreamResponse.status,
-      headers: {
-        ...CORS_HEADERS,
-        'Content-Type': 'application/json',
-      },
-    });
 
   } catch (error) {
     console.error('Worker error:', error);

@@ -34,6 +34,11 @@ model-content corrections.
 
 ## Next proposed candidate: GLM-5.3-Flash
 
+The subsequent [full NVIDIA catalog/language review](sundar-kaand-nvidia-model-review.md)
+qualifies this proposal: no current candidate has established Awadhi accuracy.
+It proposes a small Gemma 3 12B / GLM comparison, not a language-qualified
+selection, and records the status of NVIDIA's OpenAI gpt-oss endpoints.
+
 As of 2026-12-23, recommend **testing**, not selecting,
 `z-ai/glm-5.3-flash` next through the existing NVIDIA OpenAI-compatible endpoint.
 A read-only authenticated `GET /v1/models` returned HTTP 200 and included this

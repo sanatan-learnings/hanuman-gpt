@@ -97,7 +97,7 @@ word_meanings:
   meaning:
     en: radiance, brilliance
     hi: प्रकाश, चमक
-meaning: '**अति उतंग** means “exceedingly high” and describes Lanka, the city named in the preceding verse. **जलनिधि चहु पासा** means “the ocean on all four sides.” In **कनक कोट कर परम प्रकासा**, **कनक कोट** is “the golden rampart,” **कर** means “of,” and **परम प्रकासा** is “exceptional brilliance.”'
+meaning: अति उतंग means “exceedingly high” and describes Lanka, the city named in the preceding verse. जलनिधि चहु पासा means “the ocean on all four sides.” In कनक कोट कर परम प्रकासा, कनक कोट is “the golden rampart,” कर means “of,” and परम प्रकासा is “exceptional brilliance.”
 literal_translation:
   en: '[Lanka] was exceedingly high, with the ocean on all four sides. The golden rampart shone with exceptional brilliance.'
   hi: '[लंका] बहुत ऊँची थी और उसके चारों ओर समुद्र था। उसके सोने के परकोटे की चमक असाधारण थी।'

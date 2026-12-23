@@ -42,9 +42,10 @@ The [OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-compari
 preserves all ten **unedited** generated snapshots, request hashes, provider
 usage, initial review and comparison limitations. The
 [publication edit log](../evidence/sundar-kaand-model-evaluation/openai-comparison/publication-edits.json)
-records every subsequent text-field change: six fields across three pages.
+records every subsequent text-field change: eight fields across four pages.
 They clarify a context reference, remove an exclusive grammatical claim, and
-remove an unnecessary recitation aside. Source text is unchanged.
+remove an unnecessary recitation aside, and remove Markdown markers from plain-text
+fields. Source text is unchanged.
 
 These were generated through an isolated OpenAI Responses adapter with SDK
 PR #158's prompt/parser checkout at `748898e`. Generation metadata records the

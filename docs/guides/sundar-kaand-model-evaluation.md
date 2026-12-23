@@ -64,3 +64,49 @@ pricing, and evaluate the same canonical target before expanding to the
 A successful API call or a model's advertised Hindi support is not a Sundar
 Kaand quality pass: the source includes Awadhi, and transliteration, word
 meanings, factual context, and interpretations need independent review.
+
+
+## Super VL controlled test — 2026-12-23
+
+- Requested model: `nvidia/nemotron-3.5-super-vl-120b-a12b`.
+- Returned serving alias: `private/nvidia/nemotron-3.5-super-120b-a12b`.
+- Same endpoint and canonical target (`chaupai-31`, position 36), with the
+  SDK PR #158 checkout at `748898e` and canonical neighboring context.
+- Verified outgoing settings: `max_tokens=8192`, `temperature=0.3`,
+  `stream=false`, `reasoning_effort=none`.
+- Evaluation harness: 180-second request timeout, no automatic retries.
+- Completed generation elapsed time: **23.94 seconds**.
+- Usage reported by the provider: **1,177 input tokens, 1,494 output tokens**,
+  including **zero reasoning tokens**.
+- Actual dollar cost has not been established from the account's billing rates.
+
+The first harness attempt loaded the installed SDK instead of the checkout; it
+was stopped and its output was not accepted. The completed run asserted both
+the imported source path and outgoing controls before the API request. The
+23.94-second measurement excludes that aborted attempt and is not a total
+billing or end-to-end experimentation cost measurement.
+
+| Requirement | Raw Super VL result | Review |
+| --- | --- | --- |
+| Canonical source text | Exact match | Passed |
+| Literal meaning | Correctly explained the fortress as beyond description | Usable draft; edited pronoun/wording for clarity |
+| Narrative grounding | Stayed with the mountain viewpoint and Lanka's fortifications; no invented named mountain, lamp, or four gates observed | Substantially better on this target |
+| Bilingual fields | English and Hindi remained separate and all requested bilingual fields were populated | Passed structural checks |
+| Natural Hindi | One Spanish word, `fortificaciones`, appeared in the Hindi story | Required correction |
+| IAST/source fidelity | Used `dekhi` for देखी and Sanskritized बिसेषी as `viśeśī` | Corrected to `dekhī` and `biseṣī` |
+| Word-level coverage | 12 phonetic entries and 12 word meanings, covering every target word | Passed coverage check; gloss for तेहिं edited to reflect the agent pronoun |
+
+The raw output is preserved outside Git. A separate assistant-edited draft fixes
+these localized issues, removes unavailable media references, and retains
+canonical source-line provenance. Its canonical equality, bilingual-field
+presence, and complete source-word coverage were checked. Neither draft is
+published or committed as a verse page.
+
+**Decision:** Super VL is the preferred candidate for a small, reviewed pilot,
+not approved for unattended bulk publication. It performed better on this one
+verse, but this is not evidence of collection-wide quality or lower billed cost.
+The prompt, response length, SDK fixes, and server conditions differ across
+attempts, so elapsed times are observations rather than a reliable speed
+benchmark. Release the SDK fixes before consumer generation, and review the
+remaining verse types before selecting a bulk workflow. Qwen remains rejected
+for this pilot; no further Qwen requests were made.

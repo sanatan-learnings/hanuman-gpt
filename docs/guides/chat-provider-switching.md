@@ -1,14 +1,14 @@
 # Chat providers and models
 
-OpenAI is the production default. **NVIDIA API Catalog (build.nvidia.com)** is the selectable public Nemotron provider. Chat selection does not change query embeddings or collection indexes.
+**Nemotron 3 Ultra through NVIDIA API Catalog (build.nvidia.com) is the chat default.** OpenAI GPT-5.4 mini is a manual recovery option. Chat selection does not change OpenAI query embeddings or collection indexes.
 
 ## Provider decision
 
-This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured OpenAI default.
+This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured Ultra default.
 
 | Provider | Endpoint | Worker secret | Configured model |
 |---|---|---|---|
-| OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-4o` |
+| OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-5.4-mini` |
 | NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3-ultra-550b-a55b` |
 
 `_data/chat.yml` selects the default. `_data/chat-providers.json` is the shared browser/Worker registry. Client-supplied endpoints, token budgets and sampling options are ignored. Direct browser key mode supports OpenAI only.
@@ -57,10 +57,12 @@ npx wrangler@4 deploy --dry-run
 npx wrangler@4 deploy
 ```
 
-Keep OpenAI as the default and preserve its existing secret. Missing NVIDIA credentials return a configuration error without falling back to another provider key. Removed Hub routes return HTTP 400 even if an old secret exists.
+Preserve both provider secrets. Missing NVIDIA credentials return a configuration error without silently switching providers. Removed Hub routes and removed GPT-4o requests return HTTP 400. Deploy the Worker registry before the site so saved OpenAI selections resolve to the new model on both sides.
 
 Verify the public endpoint locally and from Cloudflare before declaring rollout complete. Earlier internal Hub tests do not validate this endpoint. Automated tests mock upstream calls and cover endpoint/key isolation, model parameters, old Hub preference recovery, rejected Hub routes, English/Hindi errors, follow-ups and response handling.
 
-Choose OpenAI under Config to recover, or clear `hc_chat_provider_override` and `hc_chat_model_overrides` to restore defaults. #40 owns GPT-4o replacement before January 14, 2027 and quality/cost comparisons. #41 and #42 own embedding coverage and provider/model separation.
+Choose OpenAI / GPT-5.4 mini under Config for manual recovery. Direct browser key mode also uses this model. There is no automatic cross-provider fallback. Existing valid saved provider selections remain in effect; a saved OpenAI GPT-4o selection resolves to GPT-5.4 mini. Clear `hc_chat_provider_override` and `hc_chat_model_overrides` to use the site-wide Ultra default.
+
+GPT-5.4 mini uses `max_completion_tokens` and `reasoning_effort: none` without sampling overrides. See its [model documentation](https://developers.openai.com/api/docs/models/gpt-5.4-mini). Its request handling has automated coverage; perform a live production recovery check after deploying this registry. #40 tracks default replacement and production verification; Lightning evaluation is separate. #41 and #42 own embedding coverage and provider/model separation.
 
 Chat limits remain 1–40 text messages and 120,000 characters, with a 45-second timeout (up to 60 seconds via `CHAT_TIMEOUT_MS`). IP rate limiting is best-effort. Provider errors and throttling messages are sanitized.

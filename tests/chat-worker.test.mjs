@@ -22,9 +22,11 @@ test('legacy OpenAI route preserves conversation, credentials and response shape
         assert.equal(options.headers.Authorization, 'Bearer openai-test-secret');
         const body = JSON.parse(options.body);
         assert.deepEqual(body.messages, messages);
-        assert.equal(body.model, 'gpt-4o');
-        assert.equal(body.max_tokens, 300);
-        assert.equal(body.temperature, 0.7);
+        assert.equal(body.model, 'gpt-5.4-mini');
+        assert.equal(body.max_completion_tokens, 1024);
+        assert.equal(body.reasoning_effort, 'none');
+        assert.equal(body.max_tokens, undefined);
+        assert.equal(body.temperature, undefined);
         return Response.json(answer('An answer with a verse reference.'));
     });
     const response = await worker.fetch(request({ messages }), env);
@@ -63,6 +65,7 @@ test('unsupported models, providers and invalid messages never reach upstream', 
     for (const body of [
         { type: 'chat_nvidia-api', model: 'arbitrary-expensive-model', messages },
         { type: 'chat_openai', model: 'nvidia/nemotron-3-ultra-550b-a55b', messages },
+        { type: 'chat_openai', model: 'gpt-4o', messages },
         { type: 'chat_unknown', messages },
         { type: 'chat_inference-hub', messages },
         { type: 'chat_openai', messages: [] },

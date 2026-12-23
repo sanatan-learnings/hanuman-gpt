@@ -7,6 +7,11 @@ profile. **Recommend GPT-6.2 Sol for the next reviewed text-generation batch.**
 This recommendation is limited to the tested profiles and passages; it does
 not establish collection-wide accuracy or approve unattended publication.
 
+The proposed content PR now assembles these ten outputs into text-only pages.
+[Every publication edit](publication-edits.json) is recorded separately; the
+generated snapshots below remain unchanged. The [pilot guide](../../../guides/sundar-kaand-text-generation.md)
+describes coverage and publication checks.
+
 The earlier HTTP 401 authentication blocker is resolved. All ten generation
 requests returned HTTP 200 with status `completed`, using the updated local
 credential. Credentials are not included in the evidence.

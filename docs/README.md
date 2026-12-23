@@ -110,7 +110,8 @@ See [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk) 
 
 - **[Local Development](guides/local-development.md)** - Setup and run locally
 - **[Content Generation](guides/content-generation.md)** - Create verses and media
-- **[Sundar Kaand Model Evaluation](guides/sundar-kaand-model-evaluation.md)** - Qwen rejection, observed failures, and replacement criteria
+- **[Sundar Kaand Model Evaluation](guides/sundar-kaand-model-evaluation.md)** - Preserved model trials, GPT-6.2 Sol comparison, and selection limits
+- **[Sundar Kaand Text-Only Pilot](guides/sundar-kaand-text-generation.md)** - Ten reviewed entries, source provenance, editorial changes, and validation
 - **[Cloudflare Worker](guides/cloudflare-worker-setup.md)** - Deploy API proxy
 - **[Embedding Provider Switching](guides/embedding-provider-switching.md)** - OpenAI/Bedrock/Hugging Face setup and runtime switching
 

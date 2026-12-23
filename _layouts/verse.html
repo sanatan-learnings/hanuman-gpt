@@ -79,6 +79,7 @@ layout: default
 
         {% assign collection = page.collection_key | default: "hanuman-chalisa" %}
 
+        {% if page.audio_available != false %}
         {% if collection == "hanuman-chalisa" or collection == "sundar-kaand" or collection == "sankat-mochan-hanumanashtak" or collection == "bajrang-baan" or collection == "hanuman-bahuk" %}
         <h2><span data-lang="en">{{ t_en.sections.pronunciation }}</span><span data-lang="hi">{{ t_hi.sections.pronunciation }}</span></h2>
         {% assign audio_base = page.path | split: "/" | last | split: "." | first %}
@@ -105,6 +106,7 @@ layout: default
             </div>
         </div>
         <p><span data-lang="en">{{ t_en.labels.audio_description }}</span><span data-lang="hi">{{ t_hi.labels.audio_description }}</span></p>
+        {% endif %}
         {% endif %}
 
         <div data-lang="en">

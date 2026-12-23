@@ -6,6 +6,7 @@ collection_key: sundar-kaand
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
 {% assign coll = site.data.collections.sundar-kaand %}
+{% assign verses = site.verses | where: "collection_key", "sundar-kaand" | sort: "verse_number" %}
 
 <div class="hero-section">
     <div class="title-image-container">
@@ -13,11 +14,12 @@ collection_key: sundar-kaand
     </div>
 
     <div class="quick-actions">
-        <a href="{{ '/sundar-kaand/full-text' | relative_url }}" class="btn-primary">📖 <span data-lang="en">Read Complete Sundar Kaand</span><span data-lang="hi">संपूर्ण सुंदर कांड पढ़ें</span></a>
+        <a href="{{ '/sundar-kaand/full-text' | relative_url }}" class="btn-primary">📖 <span data-lang="en">Read Available Sundar Kaand Verses</span><span data-lang="hi">सुंदर कांड के उपलब्ध पद पढ़ें</span></a>
         <a href="{{ '/chalisa/book' | relative_url }}?collection=sundar-kaand" class="btn-secondary">📕 <span data-lang="en">Generate Book</span><span data-lang="hi">पुस्तक बनाएं</span></a>
     </div>
 
     <div class="collection-meta">
+        <p class="coverage-status"><span data-lang="en">{{ verses.size }} of {{ coll.canonical_entries }} entries available. Coverage is in progress.</span><span data-lang="hi">{{ coll.canonical_entries }} में से {{ verses.size }} प्रविष्टियाँ उपलब्ध हैं। शेष पदों पर कार्य जारी है।</span></p>
         <details class="about-section-compact">
             <summary>▶ <span data-lang="en">About</span><span data-lang="hi">परिचय</span></summary>
             <p><span data-lang="en">Sundar Kaand is the fifth chapter of Goswami Tulsidas's Ramcharitmanas, itself a retelling of the ancient Valmiki Ramayana. It narrates Hanuman's journey across the ocean to Lanka in search of Sita — his encounter with demons, his meeting with Sita in the Ashoka garden, and the burning of Lanka.</span><span data-lang="hi">सुंदर कांड गोस्वामी तुलसीदास की रामचरितमानस का पाँचवाँ खंड है। इसमें हनुमान जी की समुद्र पार लंका की यात्रा, सीता माता से भेंट और लंका दहन का वर्णन है।</span></p>
@@ -31,7 +33,6 @@ collection_key: sundar-kaand
 <section class="verse-navigation">
     <h3>🏹 <span data-lang="en">Sundar Kaand</span><span data-lang="hi">सुंदर कांड</span></h3>
 
-    {% assign verses = site.verses | where: "collection_key", "sundar-kaand" | sort: "verse_number" %}
     {% assign prev_type = "" %}
 
     {% for verse in verses %}
@@ -65,6 +66,12 @@ collection_key: sundar-kaand
                     {% elsif verse.verse_type == 'doha' %}
                         <span data-lang="en">💫 Transitional Dohas ({{ section_count }} {% if section_count == 1 %}Verse{% else %}Verses{% endif %})</span>
                         <span data-lang="hi">💫 संक्रमण दोहा ({{ section_count }} पद)</span>
+                    {% elsif verse.verse_type == 'chhanda' %}
+                        <span data-lang="en">Chhanda Stanzas ({{ section_count }})</span>
+                        <span data-lang="hi">छंद ({{ section_count }})</span>
+                    {% elsif verse.verse_type == 'soratha' %}
+                        <span data-lang="en">Soratha ({{ section_count }})</span>
+                        <span data-lang="hi">सोरठा ({{ section_count }})</span>
                     {% endif %}
                 </h4>
                 <div class="verse-grid">
@@ -99,6 +106,12 @@ collection_key: sundar-kaand
                             <span data-lang="en">Doha {{ doha_num }}</span>
                             <span data-lang="hi">दोहा {{ doha_num }}</span>
                         {% endif %}
+                    {% elsif verse.verse_type == 'chhanda' %}
+                        <span data-lang="en">Chhanda {{ verse.section_verse_number }}</span>
+                        <span data-lang="hi">छंद {{ verse.section_verse_number }}</span>
+                    {% elsif verse.verse_type == 'soratha' %}
+                        <span data-lang="en">Soratha {{ verse.section_verse_number }}</span>
+                        <span data-lang="hi">सोरठा {{ verse.section_verse_number }}</span>
                     {% endif %}
                 </div>
                 <div class="verse-title">

@@ -473,7 +473,7 @@ function setupEventListeners() {
     document.getElementById('toggleRuntimeConfig')?.addEventListener('click', () => {
         const body = document.getElementById('runtimeConfigBody');
         if (!body) return;
-        body.style.display = body.style.display === 'none' ? 'flex' : 'none';
+        body.style.display = body.style.display === 'none' ? 'block' : 'none';
     });
 
     document.getElementById('applyRuntimeProvider')?.addEventListener('click', async () => {

@@ -176,8 +176,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     padding: 20px;
     display: flex;
     flex-direction: column;
-    height: calc(100dvh - 160px);
-    min-height: 400px;
+    min-height: max(400px, calc(100dvh - 160px));
 }
 
 .guidance-header {
@@ -291,7 +290,8 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 
 /* Chat Container */
 .chat-container {
-    flex: 1;
+    flex: 1 0 300px;
+    max-height: 60dvh;
     overflow-y: auto;
     background: white;
     border: 2px solid #e0e0e0;
@@ -548,7 +548,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 
 .runtime-config-grid {
     display: grid;
-    grid-template-columns: 220px minmax(260px, 1fr);
+    grid-template-columns: 220px minmax(0, 1fr);
     gap: 8px 12px;
     align-items: center;
 }
@@ -560,6 +560,8 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 }
 
 .runtime-config-body select {
+    width: 100%;
+    min-width: 0;
     padding: 8px 10px;
     border: 1px solid #ddd;
     border-radius: 6px;
@@ -577,7 +579,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 /* Mobile responsive */
 @media (max-width: 768px) {
     .guidance-container {
-        height: calc(100dvh - 120px);
+        min-height: max(400px, calc(100dvh - 120px));
         padding: 12px;
     }
 

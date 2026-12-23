@@ -39,9 +39,9 @@ Full walkthrough: [docs/guides/adding-a-collection.md](docs/guides/adding-a-coll
 
 ## Verse Types & Numbering
 - **Hanuman Chalisa**: doha-01, doha-02, chaupai-01 to chaupai-40, doha-closing
-- **Sundar Kaand**: shloka_01-03, chaupai_01-522, doha_01-58 (underscore in YAML, hyphen in files)
-- `verse_number`: Global sequence number (e.g., 15 for chaupai_11 in Sundar Kaand)
-- `verse_type`: shloka, chaupai, doha
+- **Sundar Kaand**: 598 canonical entries: shloka-01–03, chaupai-01–526, doha-01–62, chhanda-01–06, soratha-01. IDs use hyphens throughout. `source_number` preserves printed references (including multipart dohas); see `data/verses/README.md`.
+- `verse_number`: Global sequence number (e.g., 15 for chaupai-11 in Sundar Kaand)
+- `verse_type`: shloka, chaupai, doha, chhanda, soratha (Sundar Kaand)
 
 ## Generating New Verses
 `verse-generate` (SDK 0.27.0+) creates the verse file, image, audio, embeddings, and nav links in one step, with correct hyphenated names.
@@ -103,6 +103,13 @@ pip install --upgrade sanatan-verse-sdk
 ```
 
 ## Testing
+For Sundar Kaand parsing and canonical data, run these checks without media/API generation:
+```bash
+./venv/bin/python scripts/parse-sundar-kaand.py
+./venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+For website changes:
 ```bash
 bundle exec jekyll serve --force_polling
 # Visit: http://localhost:4000/

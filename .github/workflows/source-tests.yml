@@ -1,0 +1,22 @@
+name: Canonical source tests
+
+on:
+  push:
+    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand_parser.py', '.github/workflows/source-tests.yml']
+  pull_request:
+    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand_parser.py', '.github/workflows/source-tests.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m venv venv
+      - run: ./venv/bin/python -m pip install PyYAML
+      - run: ./venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v

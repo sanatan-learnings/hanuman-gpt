@@ -15,14 +15,17 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Source**: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1
 - **Description**: Sundar Kaand from Ramcharitmanas by Goswami Tulsidas (Wikipedia version)
 - **Format**: Plain text with Devanagari script
-- **Structure**:
+- **Project authority**: This checked-in Wikipedia snapshot is the definitive input for Sundar Kaand. Parse this file faithfully; do not replace its text or force totals from another edition.
+- **Parsed structure**: 598 entries:
   - 3 opening shlokas
-  - 522 chaupais (single lines ending with ॥)
-  - 58 dohas (marked with "दोहा" or "दो०")
-  - 14 chhanda verses (in 3 sections with different meter)
-  - 1 soratha
-  - Closing benediction
-- **⚠️ Known Issue**: Traditional count is 524 chaupais + 60 dohas. This source has 522 + 58. See [Issue #14](https://github.com/sanatan-learnings/hanuman-gpt/issues/14)
+  - 526 chaupais (one source line per entry; both `।` and `॥` endings occur)
+  - 62 two-line doha parts, including separate क/ख entries for source numbers 39, 49, and 56
+  - 6 four-line chhanda stanzas in 3 sections (3 + 2 + 1)
+  - 1 soratha at source number 12
+- **Numbering**: The main source references run from 1 through 60, including the soratha at 12. Excluding that soratha gives 59 doha numbers; the three additional ख parts yield 62 doha entries. These are entry counts under the project's parsing convention, not a claim about other editions.
+- **Non-verse material**: Provenance header, श्लोक heading, and four closing lines are retained in canonical `_meta.nonverse` with source line references.
+- **Editorial notes**: Preserve the source unchanged, including apparent transcription artifacts such as `देखेउँûमैं` and `गर्जéा`. Any wording correction requires a separate documented editorial decision.
+- **Parsing audit**: [Issue #14](https://github.com/sanatan-learnings/hanuman-gpt/issues/14) concerns source-to-YAML fidelity. The old 522/58 counts came from a lossy parser and are not evidence of missing source verses.
 
 ### hanuman-bahuk.txt
 - **Source**: https://navbharattimes.indiatimes.com/astro/religion-rituals/arti-bhajan/hanuman-bahuk-path-lyrics-in-hindi/articleshow/120234026.cms
@@ -56,13 +59,21 @@ When adding a new source text:
 To parse a source text into structured YAML:
 
 ```bash
-python scripts/parse-sundar-kaand.py
+./venv/bin/python scripts/parse-sundar-kaand.py
 ```
 
 The parser will:
-1. Read from `data/sources/<collection>.txt`
-2. Parse verses according to the collection's structure
-3. Generate `data/verses/<collection>.yml`
+1. Read the checked-in `data/sources/sundar-kaand-wikipedia.txt`.
+2. Parse every verse in source order, retaining original numbering and source line ranges.
+3. Generate `data/verses/sundar-kaand.yml`; fail on unknown lines or incomplete structures before writing output.
+
+Run the source fidelity and regression checks with:
+
+```bash
+./venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+The parser and tests require PyYAML (`./venv/bin/python -m pip install PyYAML`), also supplied by the verse SDK.
 
 ## Quality Assurance
 

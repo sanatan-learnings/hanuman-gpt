@@ -1,12 +1,48 @@
-# Sundar Kaand - Canonical Verse Texts
-# Parsed from Wikipedia definitive source
-# Structure: 3 opening shlokas, then alternating chaupais and dohas (~60 sets)
+# Sundar Kaand - parsed from the checked-in definitive Wikipedia source
 
 _meta:
   collection: sundar-kaand
-  source: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1
+  source: https://hi.wikipedia.org/wiki/सुन्दरकाण्ड
+  source_file: data/sources/sundar-kaand-wikipedia.txt
   description: Sundar Kaand from Ramcharitmanas by Goswami Tulsidas
-  note: 'DISCREPANCY: Traditional Ramcharitmanas has 524 chaupais + 60 dohas. This Wikipedia source has 522 chaupais + 58 dohas. See Issue #14.'
+  counting: Each source chaupai line, opening shloka, two-line doha part, soratha, and four-line chhanda stanza is one entry. IDs count entries by meter; source_number preserves printed numbering. Source wording, including apparent transcription artifacts, is unchanged.
+  counts:
+    shloka: 3
+    chaupai: 526
+    doha: 62
+    chhanda: 6
+    soratha: 1
+  nonverse:
+  - kind: provenance
+    source_lines:
+    - 1
+    - 1
+    text: Sunder Kaand Definitive Text from https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1
+  - kind: heading
+    source_lines:
+    - 3
+    - 3
+    text: श्लोक
+  - kind: closing
+    source_lines:
+    - 805
+    - 805
+    text: मासपारायण, चौबीसवाँ विश्राम
+  - kind: closing
+    source_lines:
+    - 807
+    - 807
+    text: इति श्रीमद्रामचरितमानसे सकलकलिकलुषविध्वंसने
+  - kind: closing
+    source_lines:
+    - 808
+    - 808
+    text: पञ्चमः सोपानः समाप्तः।
+  - kind: closing
+    source_lines:
+    - 809
+    - 809
+    text: (सुन्दरकाण्ड समाप्त)
   sequence:
   - shloka-01
   - shloka-02
@@ -45,6 +81,9 @@ _meta:
   - chaupai-30
   - chaupai-31
   - chaupai-32
+  - chhanda-01
+  - chhanda-02
+  - chhanda-03
   - doha-03
   - chaupai-33
   - chaupai-34
@@ -132,7 +171,7 @@ _meta:
   - chaupai-108
   - chaupai-109
   - chaupai-110
-  - soratha_01
+  - soratha-01
   - chaupai-111
   - chaupai-112
   - chaupai-113
@@ -204,8 +243,8 @@ _meta:
   - chaupai-173
   - chaupai-174
   - chaupai-175
-  - doha-18
   - chaupai-176
+  - doha-18
   - chaupai-177
   - chaupai-178
   - chaupai-179
@@ -213,18 +252,18 @@ _meta:
   - chaupai-181
   - chaupai-182
   - chaupai-183
-  - doha-19
   - chaupai-184
+  - doha-19
   - chaupai-185
   - chaupai-186
   - chaupai-187
   - chaupai-188
   - chaupai-189
   - chaupai-190
-  - doha-20
   - chaupai-191
   - chaupai-192
   - chaupai-193
+  - doha-20
   - chaupai-194
   - chaupai-195
   - chaupai-196
@@ -232,19 +271,19 @@ _meta:
   - chaupai-198
   - chaupai-199
   - chaupai-200
-  - doha-21
   - chaupai-201
   - chaupai-202
   - chaupai-203
+  - doha-21
   - chaupai-204
   - chaupai-205
   - chaupai-206
   - chaupai-207
   - chaupai-208
-  - doha-22
   - chaupai-209
   - chaupai-210
   - chaupai-211
+  - doha-22
   - chaupai-212
   - chaupai-213
   - chaupai-214
@@ -254,308 +293,314 @@ _meta:
   - chaupai-218
   - chaupai-219
   - chaupai-220
+  - doha-23
   - chaupai-221
   - chaupai-222
   - chaupai-223
   - chaupai-224
   - chaupai-225
   - chaupai-226
-  - doha-23
   - chaupai-227
   - chaupai-228
   - chaupai-229
+  - doha-24
   - chaupai-230
   - chaupai-231
   - chaupai-232
   - chaupai-233
   - chaupai-234
-  - doha-24
   - chaupai-235
   - chaupai-236
   - chaupai-237
+  - doha-25
   - chaupai-238
   - chaupai-239
   - chaupai-240
   - chaupai-241
   - chaupai-242
-  - doha-25
   - chaupai-243
   - chaupai-244
   - chaupai-245
+  - doha-26
   - chaupai-246
   - chaupai-247
   - chaupai-248
   - chaupai-249
   - chaupai-250
-  - doha-26
   - chaupai-251
   - chaupai-252
   - chaupai-253
+  - doha-27
   - chaupai-254
   - chaupai-255
   - chaupai-256
   - chaupai-257
-  - doha-27
   - chaupai-258
   - chaupai-259
   - chaupai-260
   - chaupai-261
+  - doha-28
   - chaupai-262
   - chaupai-263
   - chaupai-264
   - chaupai-265
-  - doha-28
   - chaupai-266
   - chaupai-267
   - chaupai-268
   - chaupai-269
+  - doha-29
   - chaupai-270
   - chaupai-271
   - chaupai-272
   - chaupai-273
-  - doha-29
   - chaupai-274
   - chaupai-275
   - chaupai-276
   - chaupai-277
   - chaupai-278
+  - doha-30
   - chaupai-279
   - chaupai-280
   - chaupai-281
-  - doha-30
   - chaupai-282
   - chaupai-283
   - chaupai-284
   - chaupai-285
   - chaupai-286
+  - doha-31
   - chaupai-287
   - chaupai-288
   - chaupai-289
-  - doha-31
   - chaupai-290
   - chaupai-291
   - chaupai-292
   - chaupai-293
   - chaupai-294
   - chaupai-295
+  - doha-32
   - chaupai-296
   - chaupai-297
-  - doha-32
   - chaupai-298
   - chaupai-299
   - chaupai-300
   - chaupai-301
   - chaupai-302
   - chaupai-303
+  - doha-33
   - chaupai-304
   - chaupai-305
   - chaupai-306
   - chaupai-307
-  - doha-33
   - chaupai-308
   - chaupai-309
   - chaupai-310
   - chaupai-311
   - chaupai-312
   - chaupai-313
+  - chhanda-04
+  - chhanda-05
+  - doha-34
   - chaupai-314
   - chaupai-315
   - chaupai-316
   - chaupai-317
-  - doha-34
   - chaupai-318
   - chaupai-319
   - chaupai-320
   - chaupai-321
   - chaupai-322
   - chaupai-323
+  - doha-35
   - chaupai-324
   - chaupai-325
   - chaupai-326
-  - doha-35
   - chaupai-327
   - chaupai-328
   - chaupai-329
   - chaupai-330
   - chaupai-331
   - chaupai-332
+  - doha-36
   - chaupai-333
   - chaupai-334
-  - doha-36
   - chaupai-335
   - chaupai-336
   - chaupai-337
   - chaupai-338
   - chaupai-339
   - chaupai-340
+  - doha-37
   - chaupai-341
   - chaupai-342
-  - doha-37
   - chaupai-343
   - chaupai-344
   - chaupai-345
   - chaupai-346
   - chaupai-347
   - chaupai-348
+  - doha-38
+  - doha-39
   - chaupai-349
   - chaupai-350
   - chaupai-351
-  - doha-38
   - chaupai-352
   - chaupai-353
   - chaupai-354
   - chaupai-355
   - chaupai-356
+  - doha-40
   - chaupai-357
   - chaupai-358
   - chaupai-359
   - chaupai-360
-  - doha-39
   - chaupai-361
   - chaupai-362
   - chaupai-363
   - chaupai-364
   - chaupai-365
+  - doha-41
   - chaupai-366
   - chaupai-367
   - chaupai-368
-  - doha-40
   - chaupai-369
   - chaupai-370
   - chaupai-371
   - chaupai-372
   - chaupai-373
+  - doha-42
   - chaupai-374
   - chaupai-375
   - chaupai-376
   - chaupai-377
-  - doha-41
   - chaupai-378
   - chaupai-379
   - chaupai-380
   - chaupai-381
   - chaupai-382
+  - doha-43
   - chaupai-383
   - chaupai-384
   - chaupai-385
-  - doha-42
   - chaupai-386
   - chaupai-387
   - chaupai-388
   - chaupai-389
   - chaupai-390
+  - doha-44
   - chaupai-391
   - chaupai-392
   - chaupai-393
-  - doha-43
   - chaupai-394
   - chaupai-395
   - chaupai-396
   - chaupai-397
   - chaupai-398
+  - doha-45
   - chaupai-399
   - chaupai-400
   - chaupai-401
-  - doha-44
   - chaupai-402
   - chaupai-403
   - chaupai-404
   - chaupai-405
   - chaupai-406
+  - doha-46
   - chaupai-407
   - chaupai-408
   - chaupai-409
-  - doha-45
   - chaupai-410
   - chaupai-411
   - chaupai-412
   - chaupai-413
   - chaupai-414
+  - doha-47
   - chaupai-415
   - chaupai-416
   - chaupai-417
-  - doha-46
   - chaupai-418
   - chaupai-419
   - chaupai-420
   - chaupai-421
   - chaupai-422
+  - doha-48
   - chaupai-423
   - chaupai-424
   - chaupai-425
   - chaupai-426
   - chaupai-427
-  - doha-47
   - chaupai-428
   - chaupai-429
   - chaupai-430
   - chaupai-431
   - chaupai-432
+  - doha-49
+  - doha-50
   - chaupai-433
   - chaupai-434
   - chaupai-435
   - chaupai-436
-  - doha-48
   - chaupai-437
   - chaupai-438
   - chaupai-439
   - chaupai-440
+  - doha-51
   - chaupai-441
   - chaupai-442
   - chaupai-443
   - chaupai-444
-  - doha-49
   - chaupai-445
   - chaupai-446
   - chaupai-447
   - chaupai-448
+  - doha-52
   - chaupai-449
   - chaupai-450
   - chaupai-451
   - chaupai-452
-  - doha-50
   - chaupai-453
   - chaupai-454
   - chaupai-455
   - chaupai-456
+  - doha-53
   - chaupai-457
   - chaupai-458
   - chaupai-459
   - chaupai-460
-  - doha-51
   - chaupai-461
   - chaupai-462
   - chaupai-463
   - chaupai-464
+  - doha-54
   - chaupai-465
   - chaupai-466
   - chaupai-467
   - chaupai-468
-  - doha-52
   - chaupai-469
   - chaupai-470
   - chaupai-471
   - chaupai-472
+  - doha-55
   - chaupai-473
   - chaupai-474
   - chaupai-475
   - chaupai-476
-  - doha-53
   - chaupai-477
   - chaupai-478
   - chaupai-479
   - chaupai-480
+  - doha-56
   - chaupai-481
   - chaupai-482
   - chaupai-483
   - chaupai-484
   - chaupai-485
   - chaupai-486
-  - doha-54
   - chaupai-487
   - chaupai-488
   - chaupai-489
   - chaupai-490
+  - doha-57
+  - doha-58
   - chaupai-491
   - chaupai-492
   - chaupai-493
@@ -564,34 +609,39 @@ _meta:
   - chaupai-496
   - chaupai-497
   - chaupai-498
-  - doha-55
   - chaupai-499
   - chaupai-500
   - chaupai-501
   - chaupai-502
+  - doha-59
   - chaupai-503
   - chaupai-504
   - chaupai-505
   - chaupai-506
-  - doha-56
   - chaupai-507
   - chaupai-508
   - chaupai-509
   - chaupai-510
+  - doha-60
   - chaupai-511
   - chaupai-512
   - chaupai-513
   - chaupai-514
-  - doha-57
   - chaupai-515
   - chaupai-516
   - chaupai-517
   - chaupai-518
+  - doha-61
   - chaupai-519
   - chaupai-520
   - chaupai-521
   - chaupai-522
-  - doha-58
+  - chaupai-523
+  - chaupai-524
+  - chaupai-525
+  - chaupai-526
+  - chhanda-06
+  - doha-62
 shloka-01:
   devanagari: 'शान्तं शाश्वतमप्रमेयमनघं निर्वाणशान्तिप्रदं
 
@@ -600,6 +650,11 @@ shloka-01:
     रामाख्यं जगदीश्वरं सुरगुरुं मायामनुष्यं हरिं
 
     वन्देऽहं करुणाकरं रघुवरं भूपालचूड़ामणिम्'
+  verse_type: shloka
+  source_lines:
+  - 4
+  - 7
+  source_number: १
 shloka-02:
   devanagari: 'नान्या स्पृहा रघुपते हृदयेऽस्मदीये
 
@@ -608,6 +663,11 @@ shloka-02:
     भक्तिं प्रयच्छ रघुपुङ्गव निर्भरां मे
 
     कामादिदोषरहितं कुरु मानसं च'
+  verse_type: shloka
+  source_lines:
+  - 9
+  - 12
+  source_number: २
 shloka-03:
   devanagari: 'अतुलितबलधामं हेमशैलाभदेहं
 
@@ -616,1283 +676,3814 @@ shloka-03:
     सकलगुणनिधानं वानराणामधीशं
 
     रघुपतिप्रियभक्तं वातजातं नमामि'
+  verse_type: shloka
+  source_lines:
+  - 14
+  - 17
+  source_number: ३
 chaupai-01:
   devanagari: जामवंत के बचन सुहाए। सुनि हनुमंत हृदय अति भाए॥
+  verse_type: chaupai
+  source_lines:
+  - 19
+  - 19
 chaupai-02:
   devanagari: तब लगि मोहि परिखेहु तुम्ह भाई। सहि दुख कंद मूल फल खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 20
+  - 20
 chaupai-03:
   devanagari: जब लगि आवौं सीतहि देखी। होइहि काजु मोहि हरष बिसेषी॥
+  verse_type: chaupai
+  source_lines:
+  - 21
+  - 21
 chaupai-04:
   devanagari: यह कहि नाइ सबन्हि कहुँ माथा। चलेउ हरषि हियँ धरि रघुनाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 22
+  - 22
 chaupai-05:
   devanagari: सिंधु तीर एक भूधर सुंदर। कौतुक कूदि चढ़ेउ ता ऊपर॥
+  verse_type: chaupai
+  source_lines:
+  - 23
+  - 23
 chaupai-06:
   devanagari: बार बार रघुबीर सँभारी। तरकेउ पवनतनय बल भारी॥
+  verse_type: chaupai
+  source_lines:
+  - 24
+  - 24
 chaupai-07:
   devanagari: जेहिं गिरि चरन देइ हनुमंता। चलेउ सो गा पाताल तुरंता॥
+  verse_type: chaupai
+  source_lines:
+  - 25
+  - 25
 chaupai-08:
   devanagari: जिमि अमोघ रघुपति कर बाना। एही भाँति चलेउ हनुमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 26
+  - 26
 chaupai-09:
   devanagari: जलनिधि रघुपति दूत बिचारी। तैं मैनाक होहि श्रमहारी॥
+  verse_type: chaupai
+  source_lines:
+  - 27
+  - 27
 doha-01:
   devanagari: 'हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम।
 
     राम काजु कीन्हें बिनु मोहि कहाँ बिश्राम'
+  verse_type: doha
+  source_lines:
+  - 29
+  - 30
+  source_number: १
 chaupai-10:
   devanagari: जात पवनसुत देवन्ह देखा। जानैं कहुँ बल बुद्धि बिसेषा॥
+  verse_type: chaupai
+  source_lines:
+  - 32
+  - 32
 chaupai-11:
   devanagari: सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता॥
+  verse_type: chaupai
+  source_lines:
+  - 33
+  - 33
 chaupai-12:
   devanagari: आजु सुरन्ह मोहि दीन्ह अहारा। सुनत बचन कह पवनकुमारा॥
+  verse_type: chaupai
+  source_lines:
+  - 34
+  - 34
 chaupai-13:
   devanagari: राम काजु करि फिरि मैं आवौं। सीता कइ सुधि प्रभुहि सुनावौं॥
+  verse_type: chaupai
+  source_lines:
+  - 35
+  - 35
 chaupai-14:
   devanagari: तब तव बदन पैठिहउँ आई। सत्य कहउँ मोहि जान दे माई॥
+  verse_type: chaupai
+  source_lines:
+  - 36
+  - 36
 chaupai-15:
   devanagari: कबनेहुँ जतन देइ नहिं जाना। ग्रससि न मोहि कहेउ हनुमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 37
+  - 37
 chaupai-16:
   devanagari: जोजन भरि तेहिं बदनु पसारा। कपि तनु कीन्ह दुगुन बिस्तारा॥
+  verse_type: chaupai
+  source_lines:
+  - 38
+  - 38
 chaupai-17:
   devanagari: सोरह जोजन मुख तेहिं ठयऊ। तुरत पवनसुत बत्तिस भयऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 39
+  - 39
 chaupai-18:
   devanagari: जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा॥
+  verse_type: chaupai
+  source_lines:
+  - 40
+  - 40
 chaupai-19:
   devanagari: सत जोजन तेहिं आनन कीन्हा। अति लघु रूप पवनसुत लीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 41
+  - 41
 chaupai-20:
   devanagari: बदन पइठि पुनि बाहेर आवा। मागा बिदा ताहि सिरु नावा॥
+  verse_type: chaupai
+  source_lines:
+  - 42
+  - 42
 chaupai-21:
   devanagari: मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा॥
+  verse_type: chaupai
+  source_lines:
+  - 43
+  - 43
 doha-02:
   devanagari: 'राम काजु सबु करिहहु तुम्ह बल बुद्धि निधान।
 
     आसिष देह गई सो हरषि चलेउ हनुमान'
+  verse_type: doha
+  source_lines:
+  - 45
+  - 46
+  source_number: २
 chaupai-22:
   devanagari: निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई॥
+  verse_type: chaupai
+  source_lines:
+  - 48
+  - 48
 chaupai-23:
   devanagari: जीव जंतु जे गगन उड़ाहीं। जल बिलोकि तिन्ह कै परिछाहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 49
+  - 49
 chaupai-24:
   devanagari: गहइ छाहँ सक सो न उड़ाई। एहि बिधि सदा गगनचर खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 50
+  - 50
 chaupai-25:
   devanagari: सोइ छल हनूमान कहँ कीन्हा। तासु कपटु कपि तुरतहिं चीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 51
+  - 51
 chaupai-26:
   devanagari: ताहि मारि मारुतसुत बीरा। बारिधि पार गयउ मतिधीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 52
+  - 52
 chaupai-27:
   devanagari: तहाँ जाइ देखी बन सोभा। गुंजत चंचरीक मधु लोभा॥
+  verse_type: chaupai
+  source_lines:
+  - 53
+  - 53
 chaupai-28:
   devanagari: नाना तरु फल फूल सुहाए। खग मृग बृंद देखि मन भाए॥
+  verse_type: chaupai
+  source_lines:
+  - 54
+  - 54
 chaupai-29:
   devanagari: सैल बिसाल देखि एक आगें। ता पर धाइ चढेउ भय त्यागें॥
+  verse_type: chaupai
+  source_lines:
+  - 55
+  - 55
 chaupai-30:
   devanagari: उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 56
+  - 56
 chaupai-31:
   devanagari: गिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी॥
+  verse_type: chaupai
+  source_lines:
+  - 57
+  - 57
 chaupai-32:
   devanagari: अति उतंग जलनिधि चहु पासा। कनक कोट कर परम प्रकासा॥
+  verse_type: chaupai
+  source_lines:
+  - 58
+  - 58
+chhanda-01:
+  devanagari: 'कनक कोट बिचित्र मनि कृत सुंदरायतना घना।
+
+    चउहट्ट हट्ट सुबट्ट बीथीं चारु पुर बहु बिधि बना॥
+
+    गज बाजि खच्चर निकर पदचर रथ बरूथिन्ह को गनै॥
+
+    बहुरूप निसिचर जूथ अतिबल सेन बरनत नहिं बनै'
+  verse_type: chhanda
+  source_lines:
+  - 59
+  - 62
+  source_number: १
+  source_section: 1
+chhanda-02:
+  devanagari: 'बन बाग उपबन बाटिका सर कूप बापीं सोहहीं।
+
+    नर नाग सुर गंधर्ब कन्या रूप मुनि मन मोहहीं॥
+
+    कहुँ माल देह बिसाल सैल समान अतिबल गर्जहीं।
+
+    नाना अखारेन्ह भिरहिं बहु बिधि एक एकन्ह तर्जहीं'
+  verse_type: chhanda
+  source_lines:
+  - 63
+  - 66
+  source_number: २
+  source_section: 1
+chhanda-03:
+  devanagari: 'करि जतन भट कोटिन्ह बिकट तन नगर चहुँ दिसि रच्छहीं।
+
+    कहुँ महिष मानषु धेनु खर अज खल निसाचर भच्छहीं॥
+
+    एहि लागि तुलसीदास इन्ह की कथा कछु एक है कही।
+
+    रघुबीर सर तीरथ सरीरन्हि त्यागि गति पैहहिं सही'
+  verse_type: chhanda
+  source_lines:
+  - 67
+  - 70
+  source_number: ३
+  source_section: 1
 doha-03:
   devanagari: 'पुर रखवारे देखि बहु कपि मन कीन्ह बिचार।
 
     अति लघु रूप धरौं निसि नगर करौं पइसार'
+  verse_type: doha
+  source_lines:
+  - 72
+  - 73
+  source_number: ३
 chaupai-33:
   devanagari: मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी॥
+  verse_type: chaupai
+  source_lines:
+  - 75
+  - 75
 chaupai-34:
   devanagari: नाम लंकिनी एक निसिचरी। सो कह चलेसि मोहि निंदरी॥
+  verse_type: chaupai
+  source_lines:
+  - 76
+  - 76
 chaupai-35:
   devanagari: जानेहि नहीं मरमु सठ मोरा। मोर अहार जहाँ लगि चोरा॥
+  verse_type: chaupai
+  source_lines:
+  - 77
+  - 77
 chaupai-36:
   devanagari: मुठिका एक महा कपि हनी। रुधिर बमत धरनीं ढनमनी॥
+  verse_type: chaupai
+  source_lines:
+  - 78
+  - 78
 chaupai-37:
   devanagari: पुनि संभारि उठि सो लंका। जोरि पानि कर बिनय संसका॥
+  verse_type: chaupai
+  source_lines:
+  - 79
+  - 79
 chaupai-38:
   devanagari: जब रावनहि ब्रह्म बर दीन्हा। चलत बिरंचि कहा मोहि चीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 80
+  - 80
 chaupai-39:
   devanagari: बिकल होसि तैं कपि कें मारे। तब जानेसु निसिचर संघारे॥
+  verse_type: chaupai
+  source_lines:
+  - 81
+  - 81
 chaupai-40:
   devanagari: तात मोर अति पुन्य बहूता। देखेउँ नयन राम कर दूता॥
+  verse_type: chaupai
+  source_lines:
+  - 82
+  - 82
 doha-04:
   devanagari: 'तात स्वर्ग अपबर्ग सुख धरिअ तुला एक अंग।
 
     तूल न ताहि सकल मिलि जो सुख लव सतसंग'
+  verse_type: doha
+  source_lines:
+  - 84
+  - 85
+  source_number: ४
 chaupai-41:
   devanagari: प्रबिसि नगर कीजे सब काजा। हृदयँ राखि कौसलपुर राजा॥
+  verse_type: chaupai
+  source_lines:
+  - 87
+  - 87
 chaupai-42:
   devanagari: गरल सुधा रिपु करहिं मिताई। गोपद सिंधु अनल सितलाई॥
+  verse_type: chaupai
+  source_lines:
+  - 88
+  - 88
 chaupai-43:
   devanagari: गरुड़ सुमेरु रेनू सम ताही। राम कृपा करि चितवा जाही॥
+  verse_type: chaupai
+  source_lines:
+  - 89
+  - 89
 chaupai-44:
   devanagari: अति लघु रूप धरेउ हनुमाना। पैठा नगर सुमिरि भगवाना॥
+  verse_type: chaupai
+  source_lines:
+  - 90
+  - 90
 chaupai-45:
   devanagari: मंदिर मंदिर प्रति करि सोधा। देखे जहँ तहँ अगनित जोधा॥
+  verse_type: chaupai
+  source_lines:
+  - 91
+  - 91
 chaupai-46:
   devanagari: गयउ दसानन मंदिर माहीं। अति बिचित्र कहि जात सो नाहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 92
+  - 92
 chaupai-47:
   devanagari: सयन किए देखा कपि तेही। मंदिर महुँ न दीखि बैदेही॥
+  verse_type: chaupai
+  source_lines:
+  - 93
+  - 93
 chaupai-48:
   devanagari: भवन एक पुनि दीख सुहावा। हरि मंदिर तहँ भिन्न बनावा॥
+  verse_type: chaupai
+  source_lines:
+  - 94
+  - 94
 doha-05:
   devanagari: 'रामायुध अंकित गृह सोभा बरनि न जाइ।
 
     नव तुलसिका बृंद तहँ देखि हरषि कपिराइ'
+  verse_type: doha
+  source_lines:
+  - 96
+  - 97
+  source_number: ५
 chaupai-49:
   devanagari: लंका निसिचर निकर निवासा। इहाँ कहाँ सज्जन कर बासा॥
+  verse_type: chaupai
+  source_lines:
+  - 99
+  - 99
 chaupai-50:
   devanagari: मन महुँ तरक करै कपि लागा। तेहीं समय बिभीषनु जागा॥
+  verse_type: chaupai
+  source_lines:
+  - 100
+  - 100
 chaupai-51:
   devanagari: राम राम तेहिं सुमिरन कीन्हा। हृदयँ हरष कपि सज्जन चीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 101
+  - 101
 chaupai-52:
   devanagari: एहि सन हठि करिहउँ पहिचानी। साधु ते होइ न कारज हानी॥
+  verse_type: chaupai
+  source_lines:
+  - 102
+  - 102
 chaupai-53:
   devanagari: बिप्र रुप धरि बचन सुनाए। सुनत बिभीषण उठि तहँ आए॥
+  verse_type: chaupai
+  source_lines:
+  - 103
+  - 103
 chaupai-54:
   devanagari: करि प्रनाम पूँछी कुसलाई। बिप्र कहहु निज कथा बुझाई॥
+  verse_type: chaupai
+  source_lines:
+  - 104
+  - 104
 chaupai-55:
   devanagari: की तुम्ह हरि दासन्ह महँ कोई। मोरें हृदय प्रीति अति होई॥
+  verse_type: chaupai
+  source_lines:
+  - 105
+  - 105
 chaupai-56:
   devanagari: की तुम्ह रामु दीन अनुरागी। आयहु मोहि करन बड़भागी॥
+  verse_type: chaupai
+  source_lines:
+  - 106
+  - 106
 doha-06:
   devanagari: 'तब हनुमंत कही सब राम कथा निज नाम।
 
     सुनत जुगल तन पुलक मन मगन सुमिरि गुन ग्राम'
+  verse_type: doha
+  source_lines:
+  - 108
+  - 109
+  source_number: ६
 chaupai-57:
   devanagari: सुनहु पवनसुत रहनि हमारी। जिमि दसनन्हि महुँ जीभ बिचारी॥
+  verse_type: chaupai
+  source_lines:
+  - 111
+  - 111
 chaupai-58:
   devanagari: तात कबहुँ मोहि जानि अनाथा। करिहहिं कृपा भानुकुल नाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 112
+  - 112
 chaupai-59:
   devanagari: तामस तनु कछु साधन नाहीं। प्रीति न पद सरोज मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 113
+  - 113
 chaupai-60:
   devanagari: अब मोहि भा भरोस हनुमंता। बिनु हरिकृपा मिलहिं नहिं संता॥
+  verse_type: chaupai
+  source_lines:
+  - 114
+  - 114
 chaupai-61:
   devanagari: जौ रघुबीर अनुग्रह कीन्हा। तौ तुम्ह मोहि दरसु हठि दीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 115
+  - 115
 chaupai-62:
   devanagari: सुनहु बिभीषन प्रभु कै रीती। करहिं सदा सेवक पर प्रीती॥
+  verse_type: chaupai
+  source_lines:
+  - 116
+  - 116
 chaupai-63:
   devanagari: कहहु कवन मैं परम कुलीना। कपि चंचल सबहीं बिधि हीना॥
+  verse_type: chaupai
+  source_lines:
+  - 117
+  - 117
 chaupai-64:
   devanagari: प्रात लेइ जो नाम हमारा। तेहि दिन ताहि न मिलै अहारा॥
+  verse_type: chaupai
+  source_lines:
+  - 118
+  - 118
 doha-07:
   devanagari: 'अस मैं अधम सखा सुनु मोहू पर रघुबीर।
 
     कीन्ही कृपा सुमिरि गुन भरे बिलोचन नीर'
+  verse_type: doha
+  source_lines:
+  - 120
+  - 121
+  source_number: ७
 chaupai-65:
   devanagari: जानतहूँ अस स्वामि बिसारी। फिरहिं ते काहे न होहिं दुखारी॥
+  verse_type: chaupai
+  source_lines:
+  - 123
+  - 123
 chaupai-66:
   devanagari: एहि बिधि कहत राम गुन ग्रामा। पावा अनिर्बाच्य बिश्रामा॥
+  verse_type: chaupai
+  source_lines:
+  - 124
+  - 124
 chaupai-67:
   devanagari: पुनि सब कथा बिभीषन कही। जेहि बिधि जनकसुता तहँ रही॥
+  verse_type: chaupai
+  source_lines:
+  - 125
+  - 125
 chaupai-68:
   devanagari: तब हनुमंत कहा सुनु भ्राता। देखी चहउँ जानकी माता॥
+  verse_type: chaupai
+  source_lines:
+  - 126
+  - 126
 chaupai-69:
   devanagari: जुगुति बिभीषन सकल सुनाई। चलेउ पवनसुत बिदा कराई॥
+  verse_type: chaupai
+  source_lines:
+  - 127
+  - 127
 chaupai-70:
   devanagari: करि सोइ रूप गयउ पुनि तहवाँ। बन असोक सीता रह जहवाँ॥
+  verse_type: chaupai
+  source_lines:
+  - 128
+  - 128
 chaupai-71:
   devanagari: देखि मनहि महुँ कीन्ह प्रनामा। बैठेहिं बीति जात निसि जामा॥
+  verse_type: chaupai
+  source_lines:
+  - 129
+  - 129
 chaupai-72:
   devanagari: कृस तन सीस जटा एक बेनी। जपति हृदयँ रघुपति गुन श्रेनी॥
+  verse_type: chaupai
+  source_lines:
+  - 130
+  - 130
 doha-08:
   devanagari: 'निज पद नयन दिएँ मन राम पद कमल लीन।
 
     परम दुखी भा पवनसुत देखि जानकी दीन'
+  verse_type: doha
+  source_lines:
+  - 132
+  - 133
+  source_number: ८
 chaupai-73:
   devanagari: तरु पल्लव महुँ रहा लुकाई। करइ बिचार करौं का भाई॥
+  verse_type: chaupai
+  source_lines:
+  - 135
+  - 135
 chaupai-74:
   devanagari: तेहि अवसर रावनु तहँ आवा। संग नारि बहु किएँ बनावा॥
+  verse_type: chaupai
+  source_lines:
+  - 136
+  - 136
 chaupai-75:
   devanagari: बहु बिधि खल सीतहि समुझावा। साम दान भय भेद देखावा॥
+  verse_type: chaupai
+  source_lines:
+  - 137
+  - 137
 chaupai-76:
   devanagari: कह रावनु सुनु सुमुखि सयानी। मंदोदरी आदि सब रानी॥
+  verse_type: chaupai
+  source_lines:
+  - 138
+  - 138
 chaupai-77:
   devanagari: तव अनुचरीं करउँ पन मोरा। एक बार बिलोकु मम ओरा॥
+  verse_type: chaupai
+  source_lines:
+  - 139
+  - 139
 chaupai-78:
   devanagari: तृन धरि ओट कहति बैदेही। सुमिरि अवधपति परम सनेही॥
+  verse_type: chaupai
+  source_lines:
+  - 140
+  - 140
 chaupai-79:
   devanagari: सुनु दसमुख खद्योत प्रकासा। कबहुँ कि नलिनी करइ बिकासा॥
+  verse_type: chaupai
+  source_lines:
+  - 141
+  - 141
 chaupai-80:
   devanagari: अस मन समुझु कहति जानकी। खल सुधि नहिं रघुबीर बान की॥
+  verse_type: chaupai
+  source_lines:
+  - 142
+  - 142
 chaupai-81:
   devanagari: सठ सूने हरि आनेहि मोहि। अधम निलज्ज लाज नहिं तोही॥
+  verse_type: chaupai
+  source_lines:
+  - 143
+  - 143
 doha-09:
   devanagari: 'आपुहि सुनि खद्योत सम रामहि भानु समान।
 
     परुष बचन सुनि काढ़ि असि बोला अति खिसिआन'
+  verse_type: doha
+  source_lines:
+  - 145
+  - 146
+  source_number: ९
 chaupai-82:
   devanagari: सीता तैं मम कृत अपमाना। कटिहउँ तव सिर कठिन कृपाना॥
+  verse_type: chaupai
+  source_lines:
+  - 148
+  - 148
 chaupai-83:
   devanagari: नाहिं त सपदि मानु मम बानी। सुमुखि होति न त जीवन हानी॥
+  verse_type: chaupai
+  source_lines:
+  - 149
+  - 149
 chaupai-84:
   devanagari: स्याम सरोज दाम सम सुंदर। प्रभु भुज करि कर सम दसकंधर॥
+  verse_type: chaupai
+  source_lines:
+  - 150
+  - 150
 chaupai-85:
   devanagari: सो भुज कंठ कि तव असि घोरा। सुनु सठ अस प्रवान पन मोरा॥
+  verse_type: chaupai
+  source_lines:
+  - 151
+  - 151
 chaupai-86:
   devanagari: चंद्रहास हरु मम परितापं। रघुपति बिरह अनल संजातं॥
+  verse_type: chaupai
+  source_lines:
+  - 152
+  - 152
 chaupai-87:
   devanagari: सीतल निसित बहसि बर धारा। कह सीता हरु मम दुख भारा॥
+  verse_type: chaupai
+  source_lines:
+  - 153
+  - 153
 chaupai-88:
   devanagari: सुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा॥
+  verse_type: chaupai
+  source_lines:
+  - 154
+  - 154
 chaupai-89:
   devanagari: कहेसि सकल निसिचरिन्ह बोलाई। सीतहि बहु बिधि त्रासहु जाई॥
+  verse_type: chaupai
+  source_lines:
+  - 155
+  - 155
 chaupai-90:
   devanagari: मास दिवस महुँ कहा न माना। तौ मैं मारबि काढ़ि कृपाना॥
+  verse_type: chaupai
+  source_lines:
+  - 156
+  - 156
 doha-10:
   devanagari: 'भवन गयउ दसकंधर इहाँ पिसाचिनि बृंद।
 
     सीतहि त्रास देखावहि धरहिं रूप बहु मंद'
+  verse_type: doha
+  source_lines:
+  - 158
+  - 159
+  source_number: १०
 chaupai-91:
   devanagari: त्रिजटा नाम राच्छसी एका। राम चरन रति निपुन बिबेका॥
+  verse_type: chaupai
+  source_lines:
+  - 161
+  - 161
 chaupai-92:
   devanagari: सबन्हौ बोलि सुनाएसि सपना। सीतहि सेइ करहु हित अपना॥
+  verse_type: chaupai
+  source_lines:
+  - 162
+  - 162
 chaupai-93:
   devanagari: सपनें बानर लंका जारी। जातुधान सेना सब मारी॥
+  verse_type: chaupai
+  source_lines:
+  - 163
+  - 163
 chaupai-94:
   devanagari: खर आरूढ़ नगन दससीसा। मुंडित सिर खंडित भुज बीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 164
+  - 164
 chaupai-95:
   devanagari: एहि बिधि सो दच्छिन दिसि जाई। लंका मनहुँ बिभीषन पाई॥
+  verse_type: chaupai
+  source_lines:
+  - 165
+  - 165
 chaupai-96:
   devanagari: नगर फिरी रघुबीर दोहाई। तब प्रभु सीता बोलि पठाई॥
+  verse_type: chaupai
+  source_lines:
+  - 166
+  - 166
 chaupai-97:
   devanagari: यह सपना में कहउँ पुकारी। होइहि सत्य गएँ दिन चारी॥
+  verse_type: chaupai
+  source_lines:
+  - 167
+  - 167
 chaupai-98:
   devanagari: तासु बचन सुनि ते सब डरीं। जनकसुता के चरनन्हि परीं॥
+  verse_type: chaupai
+  source_lines:
+  - 168
+  - 168
 doha-11:
   devanagari: 'जहँ तहँ गईं सकल तब सीता कर मन सोच।
 
     मास दिवस बीतें मोहि मारिहि निसिचर पोच'
+  verse_type: doha
+  source_lines:
+  - 170
+  - 171
+  source_number: ११
 chaupai-99:
   devanagari: त्रिजटा सन बोली कर जोरी। मातु बिपति संगिनि तैं मोरी॥
+  verse_type: chaupai
+  source_lines:
+  - 173
+  - 173
 chaupai-100:
   devanagari: तजौं देह करु बेगि उपाई। दुसहु बिरहु अब नहिं सहि जाई॥
+  verse_type: chaupai
+  source_lines:
+  - 174
+  - 174
 chaupai-101:
   devanagari: आनि काठ रचु चिता बनाई। मातु अनल पुनि देहि लगाई॥
+  verse_type: chaupai
+  source_lines:
+  - 175
+  - 175
 chaupai-102:
   devanagari: सत्य करहि मम प्रीति सयानी। सुनै को श्रवन सूल सम बानी॥
+  verse_type: chaupai
+  source_lines:
+  - 176
+  - 176
 chaupai-103:
   devanagari: सुनत बचन पद गहि समुझाएसि। प्रभु प्रताप बल सुजसु सुनाएसि॥
+  verse_type: chaupai
+  source_lines:
+  - 177
+  - 177
 chaupai-104:
   devanagari: निसि न अनल मिल सुनु सुकुमारी। अस कहि सो निज भवन सिधारी॥
+  verse_type: chaupai
+  source_lines:
+  - 178
+  - 178
 chaupai-105:
   devanagari: कह सीता बिधि भा प्रतिकूला। मिलहि न पावक मिटिहि न सूला॥
+  verse_type: chaupai
+  source_lines:
+  - 179
+  - 179
 chaupai-106:
   devanagari: देखिअत प्रगट गगन अंगारा। अवनि न आवत एकउ तारा॥
+  verse_type: chaupai
+  source_lines:
+  - 180
+  - 180
 chaupai-107:
   devanagari: पावकमय ससि स्त्रवत न आगी। मानहुँ मोहि जानि हतभागी॥
+  verse_type: chaupai
+  source_lines:
+  - 181
+  - 181
 chaupai-108:
   devanagari: सुनहि बिनय मम बिटप असोका। सत्य नाम करु हरु मम सोका॥
+  verse_type: chaupai
+  source_lines:
+  - 182
+  - 182
 chaupai-109:
   devanagari: नूतन किसलय अनल समाना। देहि अगिनि जनि करहि निदाना॥
+  verse_type: chaupai
+  source_lines:
+  - 183
+  - 183
 chaupai-110:
   devanagari: देखि परम बिरहाकुल सीता। सो छन कपिहि कलप सम बीता॥
-soratha_01:
+  verse_type: chaupai
+  source_lines:
+  - 184
+  - 184
+soratha-01:
   devanagari: '-कपि करि हृदयँ बिचार दीन्हि मुद्रिका डारी तब।
 
     जनु असोक अंगार दीन्हि हरषि उठि कर गहेउ'
+  verse_type: soratha
+  source_lines:
+  - 186
+  - 187
+  source_number: १२
 chaupai-111:
   devanagari: तब देखी मुद्रिका मनोहर। राम नाम अंकित अति सुंदर॥
+  verse_type: chaupai
+  source_lines:
+  - 188
+  - 188
 chaupai-112:
   devanagari: चकित चितव मुदरी पहिचानी। हरष बिषाद हृदयँ अकुलानी॥
+  verse_type: chaupai
+  source_lines:
+  - 189
+  - 189
 chaupai-113:
   devanagari: जीति को सकइ अजय रघुराई। माया तें असि रचि नहिं जाई॥
+  verse_type: chaupai
+  source_lines:
+  - 190
+  - 190
 chaupai-114:
   devanagari: सीता मन बिचार कर नाना। मधुर बचन बोलेउ हनुमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 191
+  - 191
 chaupai-115:
   devanagari: रामचंद्र गुन बरनैं लागा। सुनतहिं सीता कर दुख भागा॥
+  verse_type: chaupai
+  source_lines:
+  - 192
+  - 192
 chaupai-116:
   devanagari: लागीं सुनैं श्रवन मन लाई। आदिहु तें सब कथा सुनाई॥
+  verse_type: chaupai
+  source_lines:
+  - 193
+  - 193
 chaupai-117:
   devanagari: श्रवनामृत जेहिं कथा सुहाई। कहि सो प्रगट होति किन भाई॥
+  verse_type: chaupai
+  source_lines:
+  - 194
+  - 194
 chaupai-118:
   devanagari: तब हनुमंत निकट चलि गयऊ। फिरि बैंठीं मन बिसमय भयऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 195
+  - 195
 chaupai-119:
   devanagari: राम दूत मैं मातु जानकी। सत्य सपथ करुनानिधान की॥
+  verse_type: chaupai
+  source_lines:
+  - 196
+  - 196
 chaupai-120:
   devanagari: यह मुद्रिका मातु मैं आनी। दीन्हि राम तुम्ह कहँ सहिदानी॥
+  verse_type: chaupai
+  source_lines:
+  - 197
+  - 197
 chaupai-121:
   devanagari: नर बानरहि संग कहु कैसें। कहि कथा भइ संगति जैसें॥
+  verse_type: chaupai
+  source_lines:
+  - 198
+  - 198
 doha-12:
   devanagari: 'कपि के बचन सप्रेम सुनि उपजा मन बिस्वास॥
 
     जाना मन क्रम बचन यह कृपासिंधु कर दास'
+  verse_type: doha
+  source_lines:
+  - 200
+  - 201
+  source_number: १३
 chaupai-122:
   devanagari: हरिजन जानि प्रीति अति गाढ़ी। सजल नयन पुलकावलि बाढ़ी॥
+  verse_type: chaupai
+  source_lines:
+  - 203
+  - 203
 chaupai-123:
   devanagari: बूड़त बिरह जलधि हनुमाना। भयउ तात मों कहुँ जलजाना॥
+  verse_type: chaupai
+  source_lines:
+  - 204
+  - 204
 chaupai-124:
   devanagari: अब कहु कुसल जाउँ बलिहारी। अनुज सहित सुख भवन खरारी॥
+  verse_type: chaupai
+  source_lines:
+  - 205
+  - 205
 chaupai-125:
   devanagari: कोमलचित कृपाल रघुराई। कपि केहि हेतु धरी निठुराई॥
+  verse_type: chaupai
+  source_lines:
+  - 206
+  - 206
 chaupai-126:
   devanagari: सहज बानि सेवक सुख दायक। कबहुँक सुरति करत रघुनायक॥
+  verse_type: chaupai
+  source_lines:
+  - 207
+  - 207
 chaupai-127:
   devanagari: कबहुँ नयन मम सीतल ताता। होइहहि निरखि स्याम मृदु गाता॥
+  verse_type: chaupai
+  source_lines:
+  - 208
+  - 208
 chaupai-128:
   devanagari: बचनु न आव नयन भरे बारी। अहह नाथ हौं निपट बिसारी॥
+  verse_type: chaupai
+  source_lines:
+  - 209
+  - 209
 chaupai-129:
   devanagari: देखि परम बिरहाकुल सीता। बोला कपि मृदु बचन बिनीता॥
+  verse_type: chaupai
+  source_lines:
+  - 210
+  - 210
 chaupai-130:
   devanagari: मातु कुसल प्रभु अनुज समेता। तव दुख दुखी सुकृपा निकेता॥
+  verse_type: chaupai
+  source_lines:
+  - 211
+  - 211
 chaupai-131:
   devanagari: जनि जननी मानहु जियँ ऊना। तुम्ह ते प्रेमु राम कें दूना॥
+  verse_type: chaupai
+  source_lines:
+  - 212
+  - 212
 doha-13:
   devanagari: 'रघुपति कर संदेसु अब सुनु जननी धरि धीर।
 
     अस कहि कपि गद गद भयउ भरे बिलोचन नीर'
+  verse_type: doha
+  source_lines:
+  - 214
+  - 215
+  source_number: १४
 chaupai-132:
   devanagari: कहेउ राम बियोग तव सीता। मो कहुँ सकल भए बिपरीता॥
+  verse_type: chaupai
+  source_lines:
+  - 217
+  - 217
 chaupai-133:
   devanagari: नव तरु किसलय मनहुँ कृसानू। कालनिसा सम निसि ससि भानू॥
+  verse_type: chaupai
+  source_lines:
+  - 218
+  - 218
 chaupai-134:
   devanagari: कुबलय बिपिन कुंत बन सरिसा। बारिद तपत तेल जनु बरिसा॥
+  verse_type: chaupai
+  source_lines:
+  - 219
+  - 219
 chaupai-135:
   devanagari: जे हित रहे करत तेइ पीरा। उरग स्वास सम त्रिबिध समीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 220
+  - 220
 chaupai-136:
   devanagari: कहेहू तें कछु दुख घटि होई। काहि कहौं यह जान न कोई॥
+  verse_type: chaupai
+  source_lines:
+  - 221
+  - 221
 chaupai-137:
   devanagari: तत्व प्रेम कर मम अरु तोरा। जानत प्रिया एकु मनु मोरा॥
+  verse_type: chaupai
+  source_lines:
+  - 222
+  - 222
 chaupai-138:
   devanagari: सो मनु सदा रहत तोहि पाहीं। जानु प्रीति रसु एतेनहि माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 223
+  - 223
 chaupai-139:
   devanagari: प्रभु संदेसु सुनत बैदेही। मगन प्रेम तन सुधि नहिं तेही॥
+  verse_type: chaupai
+  source_lines:
+  - 224
+  - 224
 chaupai-140:
   devanagari: कह कपि हृदयँ धीर धरु माता। सुमिरु राम सेवक सुखदाता॥
+  verse_type: chaupai
+  source_lines:
+  - 225
+  - 225
 chaupai-141:
   devanagari: उर आनहु रघुपति प्रभुताई। सुनि मम बचन तजहु कदराई॥
+  verse_type: chaupai
+  source_lines:
+  - 226
+  - 226
 doha-14:
   devanagari: 'निसिचर निकर पतंग सम रघुपति बान कृसानु।
 
     जननी हृदयँ धीर धरु जरे निसाचर जानु'
+  verse_type: doha
+  source_lines:
+  - 228
+  - 229
+  source_number: १५
 chaupai-142:
   devanagari: जौं रघुबीर होति सुधि पाई। करते नहिं बिलंबु रघुराई॥
+  verse_type: chaupai
+  source_lines:
+  - 231
+  - 231
 chaupai-143:
   devanagari: रामबान रबि उएँ जानकी। तम बरूथ कहँ जातुधान की॥
+  verse_type: chaupai
+  source_lines:
+  - 232
+  - 232
 chaupai-144:
   devanagari: अबहिं मातु मैं जाउँ लवाई। प्रभु आयसु नहिं राम दोहाई॥
+  verse_type: chaupai
+  source_lines:
+  - 233
+  - 233
 chaupai-145:
   devanagari: कछुक दिवस जननी धरु धीरा। कपिन्ह सहित अइहहिं रघुबीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 234
+  - 234
 chaupai-146:
   devanagari: निसिचर मारि तोहि लै जैहहिं। तिहुँ पुर नारदादि जसु गैहहिं॥
+  verse_type: chaupai
+  source_lines:
+  - 235
+  - 235
 chaupai-147:
   devanagari: हैं सुत कपि सब तुम्हहि समाना। जातुधान अति भट बलवाना॥
+  verse_type: chaupai
+  source_lines:
+  - 236
+  - 236
 chaupai-148:
   devanagari: मोरें हृदय परम संदेहा। सुनि कपि प्रगट कीन्ह निज देहा॥
+  verse_type: chaupai
+  source_lines:
+  - 237
+  - 237
 chaupai-149:
   devanagari: कनक भूधराकार सरीरा। समर भयंकर अतिबल बीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 238
+  - 238
 chaupai-150:
   devanagari: सीता मन भरोस तब भयऊ। पुनि लघु रूप पवनसुत लयऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 239
+  - 239
 doha-15:
   devanagari: 'सुनु माता साखामृग नहिं बल बुद्धि बिसाल।
 
     प्रभु प्रताप तें गरुड़हि खाइ परम लघु ब्याल'
+  verse_type: doha
+  source_lines:
+  - 241
+  - 242
+  source_number: १६
 chaupai-151:
   devanagari: मन संतोष सुनत कपि बानी। भगति प्रताप तेज बल सानी॥
+  verse_type: chaupai
+  source_lines:
+  - 244
+  - 244
 chaupai-152:
   devanagari: आसिष दीन्हि रामप्रिय जाना। होहु तात बल सील निधाना॥
+  verse_type: chaupai
+  source_lines:
+  - 245
+  - 245
 chaupai-153:
   devanagari: अजर अमर गुननिधि सुत होहू। करहुँ बहुत रघुनायक छोहू॥
+  verse_type: chaupai
+  source_lines:
+  - 246
+  - 246
 chaupai-154:
   devanagari: करहुँ कृपा प्रभु अस सुनि काना। निर्भर प्रेम मगन हनुमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 247
+  - 247
 chaupai-155:
   devanagari: बार बार नाएसि पद सीसा। बोला बचन जोरि कर कीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 248
+  - 248
 chaupai-156:
   devanagari: अब कृतकृत्य भयउँ मैं माता। आसिष तव अमोघ बिख्याता॥
+  verse_type: chaupai
+  source_lines:
+  - 249
+  - 249
 chaupai-157:
   devanagari: सुनहु मातु मोहि अतिसय भूखा। लागि देखि सुंदर फल रूखा॥
+  verse_type: chaupai
+  source_lines:
+  - 250
+  - 250
 chaupai-158:
   devanagari: सुनु सुत करहिं बिपिन रखवारी। परम सुभट रजनीचर भारी॥
+  verse_type: chaupai
+  source_lines:
+  - 251
+  - 251
 chaupai-159:
   devanagari: तिन्ह कर भय माता मोहि नाहीं। जौं तुम्ह सुख मानहु मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 252
+  - 252
 doha-16:
   devanagari: 'देखि बुद्धि बल निपुन कपि कहेउ जानकीं जाहु।
 
     रघुपति चरन हृदयँ धरि तात मधुर फल खाहु'
+  verse_type: doha
+  source_lines:
+  - 254
+  - 255
+  source_number: १७
 chaupai-160:
   devanagari: चलेउ नाइ सिरु पैठेउ बागा। फल खाएसि तरु तोरैं लागा॥
+  verse_type: chaupai
+  source_lines:
+  - 257
+  - 257
 chaupai-161:
   devanagari: रहे तहाँ बहु भट रखवारे। कछु मारेसि कछु जाइ पुकारे॥
+  verse_type: chaupai
+  source_lines:
+  - 258
+  - 258
 chaupai-162:
   devanagari: नाथ एक आवा कपि भारी। तेहिं असोक बाटिका उजारी॥
+  verse_type: chaupai
+  source_lines:
+  - 259
+  - 259
 chaupai-163:
   devanagari: खाएसि फल अरु बिटप उपारे। रच्छक मर्दि मर्दि महि डारे॥
+  verse_type: chaupai
+  source_lines:
+  - 260
+  - 260
 chaupai-164:
   devanagari: सुनि रावन पठए भट नाना। तिन्हहि देखि गर्जेउ हनुमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 261
+  - 261
 chaupai-165:
   devanagari: सब रजनीचर कपि संघारे। गए पुकारत कछु अधमारे॥
+  verse_type: chaupai
+  source_lines:
+  - 262
+  - 262
 chaupai-166:
   devanagari: पुनि पठयउ तेहिं अच्छकुमारा। चला संग लै सुभट अपारा॥
+  verse_type: chaupai
+  source_lines:
+  - 263
+  - 263
 chaupai-167:
   devanagari: आवत देखि बिटप गहि तर्जा। ताहि निपाति महाधुनि गर्जा॥
+  verse_type: chaupai
+  source_lines:
+  - 264
+  - 264
 doha-17:
   devanagari: 'कछु मारेसि कछु मर्देसि कछु मिलएसि धरि धूरि।
 
     कछु पुनि जाइ पुकारे प्रभु मर्कट बल भूरि'
+  verse_type: doha
+  source_lines:
+  - 266
+  - 267
+  source_number: १८
 chaupai-168:
   devanagari: सुनि सुत बध लंकेस रिसाना। पठएसि मेघनाद बलवाना॥
+  verse_type: chaupai
+  source_lines:
+  - 269
+  - 269
 chaupai-169:
   devanagari: मारसि जनि सुत बांधेसु ताही। देखिअ कपिहि कहाँ कर आही॥
+  verse_type: chaupai
+  source_lines:
+  - 270
+  - 270
 chaupai-170:
   devanagari: चला इंद्रजित अतुलित जोधा। बंधु निधन सुनि उपजा क्रोधा॥
+  verse_type: chaupai
+  source_lines:
+  - 271
+  - 271
 chaupai-171:
   devanagari: कपि देखा दारुन भट आवा। कटकटाइ गर्जा अरु धावा॥
+  verse_type: chaupai
+  source_lines:
+  - 272
+  - 272
 chaupai-172:
   devanagari: अति बिसाल तरु एक उपारा। बिरथ कीन्ह लंकेस कुमारा॥
+  verse_type: chaupai
+  source_lines:
+  - 273
+  - 273
 chaupai-173:
   devanagari: रहे महाभट ताके संगा। गहि गहि कपि मर्दइ निज अंगा॥
+  verse_type: chaupai
+  source_lines:
+  - 274
+  - 274
 chaupai-174:
-  devanagari: मुठिका मारि चढ़ा तरु जाई। ताहि एक छन मुरुछा आई॥
+  devanagari: तिन्हहि निपाति ताहि सन बाजा। भिरे जुगल मानहुँ गजराजा।
+  verse_type: chaupai
+  source_lines:
+  - 275
+  - 275
 chaupai-175:
+  devanagari: मुठिका मारि चढ़ा तरु जाई। ताहि एक छन मुरुछा आई॥
+  verse_type: chaupai
+  source_lines:
+  - 276
+  - 276
+chaupai-176:
   devanagari: उठि बहोरि कीन्हिसि बहु माया। जीति न जाइ प्रभंजन जाया॥
+  verse_type: chaupai
+  source_lines:
+  - 277
+  - 277
 doha-18:
   devanagari: 'ब्रह्म अस्त्र तेहिं साँधा कपि मन कीन्ह बिचार।
 
     जौं न ब्रह्मसर मानउँ महिमा मिटइ अपार'
-chaupai-176:
-  devanagari: ब्रह्मबान कपि कहुँ तेहि मारा। परतिहुँ बार कटकु संघारा॥
+  verse_type: doha
+  source_lines:
+  - 279
+  - 280
+  source_number: १९
 chaupai-177:
-  devanagari: तेहि देखा कपि मुरुछित भयऊ। नागपास बाँधेसि लै गयऊ॥
+  devanagari: ब्रह्मबान कपि कहुँ तेहि मारा। परतिहुँ बार कटकु संघारा॥
+  verse_type: chaupai
+  source_lines:
+  - 282
+  - 282
 chaupai-178:
-  devanagari: जासु नाम जपि सुनहु भवानी। भव बंधन काटहिं नर ग्यानी॥
+  devanagari: तेहि देखा कपि मुरुछित भयऊ। नागपास बाँधेसि लै गयऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 283
+  - 283
 chaupai-179:
-  devanagari: तासु दूत कि बंध तरु आवा। प्रभु कारज लगि कपिहिं बँधावा॥
+  devanagari: जासु नाम जपि सुनहु भवानी। भव बंधन काटहिं नर ग्यानी॥
+  verse_type: chaupai
+  source_lines:
+  - 284
+  - 284
 chaupai-180:
-  devanagari: कपि बंधन सुनि निसिचर धाए। कौतुक लागि सभाँ सब आए॥
+  devanagari: तासु दूत कि बंध तरु आवा। प्रभु कारज लगि कपिहिं बँधावा॥
+  verse_type: chaupai
+  source_lines:
+  - 285
+  - 285
 chaupai-181:
-  devanagari: दसमुख सभा दीखि कपि जाई। कहि न जाइ कछु अति प्रभुताई॥
+  devanagari: कपि बंधन सुनि निसिचर धाए। कौतुक लागि सभाँ सब आए॥
+  verse_type: chaupai
+  source_lines:
+  - 286
+  - 286
 chaupai-182:
-  devanagari: कर जोरें सुर दिसिप बिनीता। भृकुटि बिलोकत सकल सभीता॥
+  devanagari: दसमुख सभा दीखि कपि जाई। कहि न जाइ कछु अति प्रभुताई॥
+  verse_type: chaupai
+  source_lines:
+  - 287
+  - 287
 chaupai-183:
+  devanagari: कर जोरें सुर दिसिप बिनीता। भृकुटि बिलोकत सकल सभीता॥
+  verse_type: chaupai
+  source_lines:
+  - 288
+  - 288
+chaupai-184:
   devanagari: देखि प्रताप न कपि मन संका। जिमि अहिगन महुँ गरुड़ असंका॥
+  verse_type: chaupai
+  source_lines:
+  - 289
+  - 289
 doha-19:
   devanagari: 'कपिहि बिलोकि दसानन बिहसा कहि दुर्बाद।
 
     सुत बध सुरति कीन्हि पुनि उपजा हृदयँ बिषाद'
-chaupai-184:
-  devanagari: कह लंकेस कवन तैं कीसा। केहिं के बल घालेहि बन खीसा॥
+  verse_type: doha
+  source_lines:
+  - 291
+  - 292
+  source_number: २०
 chaupai-185:
-  devanagari: की धौं श्रवन सुनेहि नहिं मोही। देखउँ अति असंक सठ तोही॥
+  devanagari: कह लंकेस कवन तैं कीसा। केहिं के बल घालेहि बन खीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 294
+  - 294
 chaupai-186:
-  devanagari: मारे निसिचर केहिं अपराधा। कहु सठ तोहि न प्रान कइ बाधा॥
+  devanagari: की धौं श्रवन सुनेहि नहिं मोही। देखउँ अति असंक सठ तोही॥
+  verse_type: chaupai
+  source_lines:
+  - 295
+  - 295
 chaupai-187:
-  devanagari: सुन रावन ब्रह्मांड निकाया। पाइ जासु बल बिरचित माया॥
+  devanagari: मारे निसिचर केहिं अपराधा। कहु सठ तोहि न प्रान कइ बाधा॥
+  verse_type: chaupai
+  source_lines:
+  - 296
+  - 296
 chaupai-188:
-  devanagari: जा बल सीस धरत सहसानन। अंडकोस समेत गिरि कानन॥
+  devanagari: सुन रावन ब्रह्मांड निकाया। पाइ जासु बल बिरचित माया॥
+  verse_type: chaupai
+  source_lines:
+  - 297
+  - 297
 chaupai-189:
-  devanagari: हर कोदंड कठिन जेहि भंजा। तेहि समेत नृप दल मद गंजा॥
+  devanagari: जाकें बल बिरंचि हरि ईसा। पालत सृजत हरत दससीसा।
+  verse_type: chaupai
+  source_lines:
+  - 298
+  - 298
 chaupai-190:
+  devanagari: जा बल सीस धरत सहसानन। अंडकोस समेत गिरि कानन॥
+  verse_type: chaupai
+  source_lines:
+  - 299
+  - 299
+chaupai-191:
+  devanagari: धरइ जो बिबिध देह सुरत्राता। तुम्ह ते सठन्ह सिखावनु दाता।
+  verse_type: chaupai
+  source_lines:
+  - 300
+  - 300
+chaupai-192:
+  devanagari: हर कोदंड कठिन जेहि भंजा। तेहि समेत नृप दल मद गंजा॥
+  verse_type: chaupai
+  source_lines:
+  - 301
+  - 301
+chaupai-193:
   devanagari: खर दूषन त्रिसिरा अरु बाली। बधे सकल अतुलित बलसाली॥
+  verse_type: chaupai
+  source_lines:
+  - 302
+  - 302
 doha-20:
   devanagari: 'जाके बल लवलेस तें जितेहु चराचर झारि।
 
     तासु दूत मैं जा करि हरि आनेहु प्रिय नारि'
-chaupai-191:
-  devanagari: जानउँ मैं तुम्हारि प्रभुताई। सहसबाहु सन परी लराई॥
-chaupai-192:
-  devanagari: समर बालि सन करि जसु पावा। सुनि कपि बचन बिहसि बिहरावा॥
-chaupai-193:
-  devanagari: खायउँ फल प्रभु लागी भूँखा। कपि सुभाव तें तोरेउँ रूखा॥
+  verse_type: doha
+  source_lines:
+  - 304
+  - 305
+  source_number: २१
 chaupai-194:
-  devanagari: सब कें देह परम प्रिय स्वामी। मारहिं मोहि कुमारग गामी॥
+  devanagari: जानउँ मैं तुम्हारि प्रभुताई। सहसबाहु सन परी लराई॥
+  verse_type: chaupai
+  source_lines:
+  - 307
+  - 307
 chaupai-195:
-  devanagari: जिन्ह मोहि मारा ते मैं मारे। तेहि पर बाँधेउ तनयँ तुम्हारे॥
+  devanagari: समर बालि सन करि जसु पावा। सुनि कपि बचन बिहसि बिहरावा॥
+  verse_type: chaupai
+  source_lines:
+  - 308
+  - 308
 chaupai-196:
-  devanagari: मोहि न कछु बाँधे कइ लाजा। कीन्ह चहउँ निज प्रभु कर काजा॥
+  devanagari: खायउँ फल प्रभु लागी भूँखा। कपि सुभाव तें तोरेउँ रूखा॥
+  verse_type: chaupai
+  source_lines:
+  - 309
+  - 309
 chaupai-197:
-  devanagari: बिनती करउँ जोरि कर रावन। सुनहु मान तजि मोर सिखावन॥
+  devanagari: सब कें देह परम प्रिय स्वामी। मारहिं मोहि कुमारग गामी॥
+  verse_type: chaupai
+  source_lines:
+  - 310
+  - 310
 chaupai-198:
-  devanagari: देखहु तुम्ह निज कुलहि बिचारी। भ्रम तजि भजहु भगत भय हारी॥
+  devanagari: जिन्ह मोहि मारा ते मैं मारे। तेहि पर बाँधेउ तनयँ तुम्हारे॥
+  verse_type: chaupai
+  source_lines:
+  - 311
+  - 311
 chaupai-199:
-  devanagari: जाकें डर अति काल डेराई। जो सुर असुर चराचर खाई॥
+  devanagari: मोहि न कछु बाँधे कइ लाजा। कीन्ह चहउँ निज प्रभु कर काजा॥
+  verse_type: chaupai
+  source_lines:
+  - 312
+  - 312
 chaupai-200:
+  devanagari: बिनती करउँ जोरि कर रावन। सुनहु मान तजि मोर सिखावन॥
+  verse_type: chaupai
+  source_lines:
+  - 313
+  - 313
+chaupai-201:
+  devanagari: देखहु तुम्ह निज कुलहि बिचारी। भ्रम तजि भजहु भगत भय हारी॥
+  verse_type: chaupai
+  source_lines:
+  - 314
+  - 314
+chaupai-202:
+  devanagari: जाकें डर अति काल डेराई। जो सुर असुर चराचर खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 315
+  - 315
+chaupai-203:
   devanagari: तासों बयरु कबहुँ नहिं कीजै। मोरे कहें जानकी दीजै॥
+  verse_type: chaupai
+  source_lines:
+  - 316
+  - 316
 doha-21:
   devanagari: 'प्रनतपाल रघुनायक करुना सिंधु खरारि।
 
     गएँ सरन प्रभु राखिहैं तव अपराध बिसारि'
-chaupai-201:
-  devanagari: राम चरन पंकज उर धरहू। लंका अचल राज तुम्ह करहू॥
-chaupai-202:
-  devanagari: रिषि पुलिस्त जसु बिमल मंयका। तेहि ससि महुँ जनि होहु कलंका॥
-chaupai-203:
-  devanagari: राम नाम बिनु गिरा न सोहा। देखु बिचारि त्यागि मद मोहा॥
+  verse_type: doha
+  source_lines:
+  - 318
+  - 319
+  source_number: २२
 chaupai-204:
-  devanagari: बसन हीन नहिं सोह सुरारी। सब भूषण भूषित बर नारी॥
+  devanagari: राम चरन पंकज उर धरहू। लंका अचल राज तुम्ह करहू॥
+  verse_type: chaupai
+  source_lines:
+  - 321
+  - 321
 chaupai-205:
-  devanagari: राम बिमुख संपति प्रभुताई। जाइ रही पाई बिनु पाई॥
+  devanagari: रिषि पुलिस्त जसु बिमल मंयका। तेहि ससि महुँ जनि होहु कलंका॥
+  verse_type: chaupai
+  source_lines:
+  - 322
+  - 322
 chaupai-206:
-  devanagari: सजल मूल जिन्ह सरितन्ह नाहीं। बरषि गए पुनि तबहिं सुखाहीं॥
+  devanagari: राम नाम बिनु गिरा न सोहा। देखु बिचारि त्यागि मद मोहा॥
+  verse_type: chaupai
+  source_lines:
+  - 323
+  - 323
 chaupai-207:
-  devanagari: सुनु दसकंठ कहउँ पन रोपी। बिमुख राम त्राता नहिं कोपी॥
+  devanagari: बसन हीन नहिं सोह सुरारी। सब भूषण भूषित बर नारी॥
+  verse_type: chaupai
+  source_lines:
+  - 324
+  - 324
 chaupai-208:
+  devanagari: राम बिमुख संपति प्रभुताई। जाइ रही पाई बिनु पाई॥
+  verse_type: chaupai
+  source_lines:
+  - 325
+  - 325
+chaupai-209:
+  devanagari: सजल मूल जिन्ह सरितन्ह नाहीं। बरषि गए पुनि तबहिं सुखाहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 326
+  - 326
+chaupai-210:
+  devanagari: सुनु दसकंठ कहउँ पन रोपी। बिमुख राम त्राता नहिं कोपी॥
+  verse_type: chaupai
+  source_lines:
+  - 327
+  - 327
+chaupai-211:
   devanagari: संकर सहस बिष्नु अज तोही। सकहिं न राखि राम कर द्रोही॥
+  verse_type: chaupai
+  source_lines:
+  - 328
+  - 328
 doha-22:
   devanagari: 'मोहमूल बहु सूल प्रद त्यागहु तम अभिमान।
 
     भजहु राम रघुनायक कृपा सिंधु भगवान'
-chaupai-209:
-  devanagari: जदपि कहि कपि अति हित बानी। भगति बिबेक बिरति नय सानी॥
-chaupai-210:
-  devanagari: बोला बिहसि महा अभिमानी। मिला हमहि कपि गुर बड़ ग्यानी॥
-chaupai-211:
-  devanagari: मृत्यु निकट आई खल तोही। लागेसि अधम सिखावन मोही॥
+  verse_type: doha
+  source_lines:
+  - 330
+  - 331
+  source_number: २३
 chaupai-212:
-  devanagari: उलटा होइहि कह हनुमाना। मतिभ्रम तोर प्रगट मैं जाना॥
+  devanagari: जदपि कहि कपि अति हित बानी। भगति बिबेक बिरति नय सानी॥
+  verse_type: chaupai
+  source_lines:
+  - 333
+  - 333
 chaupai-213:
-  devanagari: सुनि कपि बचन बहुत खिसिआना। बेगि न हरहुँ मूढ़ कर प्राना॥
+  devanagari: बोला बिहसि महा अभिमानी। मिला हमहि कपि गुर बड़ ग्यानी॥
+  verse_type: chaupai
+  source_lines:
+  - 334
+  - 334
 chaupai-214:
-  devanagari: नाइ सीस करि बिनय बहूता। नीति बिरोध न मारिअ दूता॥
+  devanagari: मृत्यु निकट आई खल तोही। लागेसि अधम सिखावन मोही॥
+  verse_type: chaupai
+  source_lines:
+  - 335
+  - 335
 chaupai-215:
-  devanagari: आन दंड कछु करिअ गोसाँई। सबहीं कहा मंत्र भल भाई॥
+  devanagari: उलटा होइहि कह हनुमाना। मतिभ्रम तोर प्रगट मैं जाना॥
+  verse_type: chaupai
+  source_lines:
+  - 336
+  - 336
 chaupai-216:
-  devanagari: सुनत बिहसि बोला दसकंधर। अंग भंग करि पठइअ बंदर॥
+  devanagari: सुनि कपि बचन बहुत खिसिआना। बेगि न हरहुँ मूढ़ कर प्राना॥
+  verse_type: chaupai
+  source_lines:
+  - 337
+  - 337
 chaupai-217:
-  devanagari: तेल बोरि पट बाँधि पुनि पावक देहु लगाइ
+  devanagari: सुनत निसाचर मारन धाए। सचिवन्ह सहित बिभीषनु आए।
+  verse_type: chaupai
+  source_lines:
+  - 338
+  - 338
 chaupai-218:
-  devanagari: पूँछहीन बानर तहँ जाइहि। तब सठ निज नाथहि लइ आइहि॥
+  devanagari: नाइ सीस करि बिनय बहूता। नीति बिरोध न मारिअ दूता॥
+  verse_type: chaupai
+  source_lines:
+  - 339
+  - 339
 chaupai-219:
-  devanagari: जिन्ह कै कीन्हसि बहुत बड़ाई। देखेउँûमैं तिन्ह कै प्रभुताई॥
+  devanagari: आन दंड कछु करिअ गोसाँई। सबहीं कहा मंत्र भल भाई॥
+  verse_type: chaupai
+  source_lines:
+  - 340
+  - 340
 chaupai-220:
-  devanagari: बचन सुनत कपि मन मुसुकाना। भइ सहाय सारद मैं जाना॥
-chaupai-221:
-  devanagari: जातुधान सुनि रावन बचना। लागे रचैं मूढ़ सोइ रचना॥
-chaupai-222:
-  devanagari: रहा न नगर बसन घृत तेला। बाढ़ी पूँछ कीन्ह कपि खेला॥
-chaupai-223:
-  devanagari: कौतुक कहँ आए पुरबासी। मारहिं चरन करहिं बहु हाँसी॥
-chaupai-224:
-  devanagari: बाजहिं ढोल देहिं सब तारी। नगर फेरि पुनि पूँछ प्रजारी॥
-chaupai-225:
-  devanagari: पावक जरत देखि हनुमंता। भयउ परम लघु रुप तुरंता॥
-chaupai-226:
-  devanagari: निबुकि चढ़ेउ कपि कनक अटारीं। भई सभीत निसाचर नारीं॥
+  devanagari: सुनत बिहसि बोला दसकंधर। अंग भंग करि पठइअ बंदर॥
+  verse_type: chaupai
+  source_lines:
+  - 341
+  - 341
 doha-23:
+  devanagari: 'कपि कें ममता पूँछ पर सबहि कहउँ समुझाइ।
+
+    तेल बोरि पट बाँधि पुनि पावक देहु लगाइ'
+  verse_type: doha
+  source_lines:
+  - 342
+  - 343
+  source_number: २४
+chaupai-221:
+  devanagari: पूँछहीन बानर तहँ जाइहि। तब सठ निज नाथहि लइ आइहि॥
+  verse_type: chaupai
+  source_lines:
+  - 344
+  - 344
+chaupai-222:
+  devanagari: जिन्ह कै कीन्हसि बहुत बड़ाई। देखेउँûमैं तिन्ह कै प्रभुताई॥
+  verse_type: chaupai
+  source_lines:
+  - 345
+  - 345
+chaupai-223:
+  devanagari: बचन सुनत कपि मन मुसुकाना। भइ सहाय सारद मैं जाना॥
+  verse_type: chaupai
+  source_lines:
+  - 346
+  - 346
+chaupai-224:
+  devanagari: जातुधान सुनि रावन बचना। लागे रचैं मूढ़ सोइ रचना॥
+  verse_type: chaupai
+  source_lines:
+  - 347
+  - 347
+chaupai-225:
+  devanagari: रहा न नगर बसन घृत तेला। बाढ़ी पूँछ कीन्ह कपि खेला॥
+  verse_type: chaupai
+  source_lines:
+  - 348
+  - 348
+chaupai-226:
+  devanagari: कौतुक कहँ आए पुरबासी। मारहिं चरन करहिं बहु हाँसी॥
+  verse_type: chaupai
+  source_lines:
+  - 349
+  - 349
+chaupai-227:
+  devanagari: बाजहिं ढोल देहिं सब तारी। नगर फेरि पुनि पूँछ प्रजारी॥
+  verse_type: chaupai
+  source_lines:
+  - 350
+  - 350
+chaupai-228:
+  devanagari: पावक जरत देखि हनुमंता। भयउ परम लघु रुप तुरंता॥
+  verse_type: chaupai
+  source_lines:
+  - 351
+  - 351
+chaupai-229:
+  devanagari: निबुकि चढ़ेउ कपि कनक अटारीं। भई सभीत निसाचर नारीं॥
+  verse_type: chaupai
+  source_lines:
+  - 352
+  - 352
+doha-24:
   devanagari: 'हरि प्रेरित तेहि अवसर चले मरुत उनचास।
 
     अट्टहास करि गर्जéा कपि बढ़ि लाग अकास'
-chaupai-227:
-  devanagari: देह बिसाल परम हरुआई। मंदिर तें मंदिर चढ़ धाई॥
-chaupai-228:
-  devanagari: जरइ नगर भा लोग बिहाला। झपट लपट बहु कोटि कराला॥
-chaupai-229:
-  devanagari: तात मातु हा सुनिअ पुकारा। एहि अवसर को हमहि उबारा॥
+  verse_type: doha
+  source_lines:
+  - 354
+  - 355
+  source_number: २५
 chaupai-230:
-  devanagari: हम जो कहा यह कपि नहिं होई। बानर रूप धरें सुर कोई॥
+  devanagari: देह बिसाल परम हरुआई। मंदिर तें मंदिर चढ़ धाई॥
+  verse_type: chaupai
+  source_lines:
+  - 357
+  - 357
 chaupai-231:
-  devanagari: साधु अवग्या कर फलु ऐसा। जरइ नगर अनाथ कर जैसा॥
+  devanagari: जरइ नगर भा लोग बिहाला। झपट लपट बहु कोटि कराला॥
+  verse_type: chaupai
+  source_lines:
+  - 358
+  - 358
 chaupai-232:
-  devanagari: जारा नगरु निमिष एक माहीं। एक बिभीषन कर गृह नाहीं॥
+  devanagari: तात मातु हा सुनिअ पुकारा। एहि अवसर को हमहि उबारा॥
+  verse_type: chaupai
+  source_lines:
+  - 359
+  - 359
 chaupai-233:
-  devanagari: ता कर दूत अनल जेहिं सिरिजा। जरा न सो तेहि कारन गिरिजा॥
+  devanagari: हम जो कहा यह कपि नहिं होई। बानर रूप धरें सुर कोई॥
+  verse_type: chaupai
+  source_lines:
+  - 360
+  - 360
 chaupai-234:
+  devanagari: साधु अवग्या कर फलु ऐसा। जरइ नगर अनाथ कर जैसा॥
+  verse_type: chaupai
+  source_lines:
+  - 361
+  - 361
+chaupai-235:
+  devanagari: जारा नगरु निमिष एक माहीं। एक बिभीषन कर गृह नाहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 362
+  - 362
+chaupai-236:
+  devanagari: ता कर दूत अनल जेहिं सिरिजा। जरा न सो तेहि कारन गिरिजा॥
+  verse_type: chaupai
+  source_lines:
+  - 363
+  - 363
+chaupai-237:
   devanagari: उलटि पलटि लंका सब जारी। कूदि परा पुनि सिंधु मझारी॥
-doha-24:
+  verse_type: chaupai
+  source_lines:
+  - 364
+  - 364
+doha-25:
   devanagari: 'पूँछ बुझाइ खोइ श्रम धरि लघु रूप बहोरि।
 
     जनकसुता के आगें ठाढ़ भयउ कर जोरि'
-chaupai-235:
-  devanagari: मातु मोहि दीजे कछु चीन्हा। जैसें रघुनायक मोहि दीन्हा॥
-chaupai-236:
-  devanagari: चूड़ामनि उतारि तब दयऊ। हरष समेत पवनसुत लयऊ॥
-chaupai-237:
-  devanagari: कहेहु तात अस मोर प्रनामा। सब प्रकार प्रभु पूरनकामा॥
+  verse_type: doha
+  source_lines:
+  - 366
+  - 367
+  source_number: २६
 chaupai-238:
-  devanagari: दीन दयाल बिरिदु संभारी। हरहु नाथ मम संकट भारी॥
+  devanagari: मातु मोहि दीजे कछु चीन्हा। जैसें रघुनायक मोहि दीन्हा॥
+  verse_type: chaupai
+  source_lines:
+  - 369
+  - 369
 chaupai-239:
-  devanagari: तात सक्रसुत कथा सुनाएहु। बान प्रताप प्रभुहि समुझाएहु॥
+  devanagari: चूड़ामनि उतारि तब दयऊ। हरष समेत पवनसुत लयऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 370
+  - 370
 chaupai-240:
-  devanagari: मास दिवस महुँ नाथु न आवा। तौ पुनि मोहि जिअत नहिं पावा॥
+  devanagari: कहेहु तात अस मोर प्रनामा। सब प्रकार प्रभु पूरनकामा॥
+  verse_type: chaupai
+  source_lines:
+  - 371
+  - 371
 chaupai-241:
-  devanagari: कहु कपि केहि बिधि राखौं प्राना। तुम्हहू तात कहत अब जाना॥
+  devanagari: दीन दयाल बिरिदु संभारी। हरहु नाथ मम संकट भारी॥
+  verse_type: chaupai
+  source_lines:
+  - 372
+  - 372
 chaupai-242:
+  devanagari: तात सक्रसुत कथा सुनाएहु। बान प्रताप प्रभुहि समुझाएहु॥
+  verse_type: chaupai
+  source_lines:
+  - 373
+  - 373
+chaupai-243:
+  devanagari: मास दिवस महुँ नाथु न आवा। तौ पुनि मोहि जिअत नहिं पावा॥
+  verse_type: chaupai
+  source_lines:
+  - 374
+  - 374
+chaupai-244:
+  devanagari: कहु कपि केहि बिधि राखौं प्राना। तुम्हहू तात कहत अब जाना॥
+  verse_type: chaupai
+  source_lines:
+  - 375
+  - 375
+chaupai-245:
   devanagari: तोहि देखि सीतलि भइ छाती। पुनि मो कहुँ सोइ दिनु सो राती॥
-doha-25:
+  verse_type: chaupai
+  source_lines:
+  - 376
+  - 376
+doha-26:
   devanagari: 'जनकसुतहि समुझाइ करि बहु बिधि धीरजु दीन्ह।
 
     चरन कमल सिरु नाइ कपि गवनु राम पहिं कीन्ह'
-chaupai-243:
-  devanagari: चलत महाधुनि गर्जेसि भारी। गर्भ स्त्रवहिं सुनि निसिचर नारी॥
-chaupai-244:
-  devanagari: नाघि सिंधु एहि पारहि आवा। सबद किलकिला कपिन्ह सुनावा॥
-chaupai-245:
-  devanagari: हरषे सब बिलोकि हनुमाना। नूतन जन्म कपिन्ह तब जाना॥
+  verse_type: doha
+  source_lines:
+  - 378
+  - 379
+  source_number: २७
 chaupai-246:
-  devanagari: मुख प्रसन्न तन तेज बिराजा। कीन्हेसि रामचन्द्र कर काजा॥
+  devanagari: चलत महाधुनि गर्जेसि भारी। गर्भ स्त्रवहिं सुनि निसिचर नारी॥
+  verse_type: chaupai
+  source_lines:
+  - 381
+  - 381
 chaupai-247:
-  devanagari: मिले सकल अति भए सुखारी। तलफत मीन पाव जिमि बारी॥
+  devanagari: नाघि सिंधु एहि पारहि आवा। सबद किलकिला कपिन्ह सुनावा॥
+  verse_type: chaupai
+  source_lines:
+  - 382
+  - 382
 chaupai-248:
-  devanagari: चले हरषि रघुनायक पासा। पूँछत कहत नवल इतिहासा॥
+  devanagari: हरषे सब बिलोकि हनुमाना। नूतन जन्म कपिन्ह तब जाना॥
+  verse_type: chaupai
+  source_lines:
+  - 383
+  - 383
 chaupai-249:
-  devanagari: तब मधुबन भीतर सब आए। अंगद संमत मधु फल खाए॥
+  devanagari: मुख प्रसन्न तन तेज बिराजा। कीन्हेसि रामचन्द्र कर काजा॥
+  verse_type: chaupai
+  source_lines:
+  - 384
+  - 384
 chaupai-250:
+  devanagari: मिले सकल अति भए सुखारी। तलफत मीन पाव जिमि बारी॥
+  verse_type: chaupai
+  source_lines:
+  - 385
+  - 385
+chaupai-251:
+  devanagari: चले हरषि रघुनायक पासा। पूँछत कहत नवल इतिहासा॥
+  verse_type: chaupai
+  source_lines:
+  - 386
+  - 386
+chaupai-252:
+  devanagari: तब मधुबन भीतर सब आए। अंगद संमत मधु फल खाए॥
+  verse_type: chaupai
+  source_lines:
+  - 387
+  - 387
+chaupai-253:
   devanagari: रखवारे जब बरजन लागे। मुष्टि प्रहार हनत सब भागे॥
-doha-26:
+  verse_type: chaupai
+  source_lines:
+  - 388
+  - 388
+doha-27:
   devanagari: 'जाइ पुकारे ते सब बन उजार जुबराज।
 
     सुनि सुग्रीव हरष कपि करि आए प्रभु काज'
-chaupai-251:
-  devanagari: जौं न होति सीता सुधि पाई। मधुबन के फल सकहिं कि खाई॥
-chaupai-252:
-  devanagari: एहि बिधि मन बिचार कर राजा। आइ गए कपि सहित समाजा॥
-chaupai-253:
-  devanagari: आइ सबन्हि नावा पद सीसा। मिलेउ सबन्हि अति प्रेम कपीसा॥
+  verse_type: doha
+  source_lines:
+  - 390
+  - 391
+  source_number: २८
 chaupai-254:
-  devanagari: पूँछी कुसल कुसल पद देखी। राम कृपाँ भा काजु बिसेषी॥
+  devanagari: जौं न होति सीता सुधि पाई। मधुबन के फल सकहिं कि खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 393
+  - 393
 chaupai-255:
-  devanagari: नाथ काजु कीन्हेउ हनुमाना। राखे सकल कपिन्ह के प्राना॥
+  devanagari: एहि बिधि मन बिचार कर राजा। आइ गए कपि सहित समाजा॥
+  verse_type: chaupai
+  source_lines:
+  - 394
+  - 394
 chaupai-256:
-  devanagari: राम कपिन्ह जब आवत देखा। किएँ काजु मन हरष बिसेषा॥
+  devanagari: आइ सबन्हि नावा पद सीसा। मिलेउ सबन्हि अति प्रेम कपीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 395
+  - 395
 chaupai-257:
+  devanagari: पूँछी कुसल कुसल पद देखी। राम कृपाँ भा काजु बिसेषी॥
+  verse_type: chaupai
+  source_lines:
+  - 396
+  - 396
+chaupai-258:
+  devanagari: नाथ काजु कीन्हेउ हनुमाना। राखे सकल कपिन्ह के प्राना॥
+  verse_type: chaupai
+  source_lines:
+  - 397
+  - 397
+chaupai-259:
+  devanagari: सुनि सुग्रीव बहुरि तेहि मिलेऊ। कपिन्ह सहित रघुपति पहिं चलेऊ।
+  verse_type: chaupai
+  source_lines:
+  - 398
+  - 398
+chaupai-260:
+  devanagari: राम कपिन्ह जब आवत देखा। किएँ काजु मन हरष बिसेषा॥
+  verse_type: chaupai
+  source_lines:
+  - 399
+  - 399
+chaupai-261:
   devanagari: फटिक सिला बैठे द्वौ भाई। परे सकल कपि चरनन्हि जाई॥
-doha-27:
+  verse_type: chaupai
+  source_lines:
+  - 400
+  - 400
+doha-28:
   devanagari: 'प्रीति सहित सब भेटे रघुपति करुना पुंज।
 
     पूँछी कुसल नाथ अब कुसल देखि पद कंज'
-chaupai-258:
-  devanagari: जामवंत कह सुनु रघुराया। जा पर नाथ करहु तुम्ह दाया॥
-chaupai-259:
-  devanagari: ताहि सदा सुभ कुसल निरंतर। सुर नर मुनि प्रसन्न ता ऊपर॥
-chaupai-260:
-  devanagari: सोइ बिजई बिनई गुन सागर। तासु सुजसु त्रेलोक उजागर॥
-chaupai-261:
-  devanagari: प्रभु कीं कृपा भयउ सबु काजू। जन्म हमार सुफल भा आजू॥
+  verse_type: doha
+  source_lines:
+  - 402
+  - 403
+  source_number: २९
 chaupai-262:
-  devanagari: नाथ पवनसुत कीन्हि जो करनी। सहसहुँ मुख न जाइ सो बरनी॥
+  devanagari: जामवंत कह सुनु रघुराया। जा पर नाथ करहु तुम्ह दाया॥
+  verse_type: chaupai
+  source_lines:
+  - 405
+  - 405
 chaupai-263:
-  devanagari: पवनतनय के चरित सुहाए। जामवंत रघुपतिहि सुनाए॥
+  devanagari: ताहि सदा सुभ कुसल निरंतर। सुर नर मुनि प्रसन्न ता ऊपर॥
+  verse_type: chaupai
+  source_lines:
+  - 406
+  - 406
 chaupai-264:
-  devanagari: सुनत कृपानिधि मन अति भाए। पुनि हनुमान हरषि हियँ लाए॥
+  devanagari: सोइ बिजई बिनई गुन सागर। तासु सुजसु त्रेलोक उजागर॥
+  verse_type: chaupai
+  source_lines:
+  - 407
+  - 407
 chaupai-265:
+  devanagari: प्रभु कीं कृपा भयउ सबु काजू। जन्म हमार सुफल भा आजू॥
+  verse_type: chaupai
+  source_lines:
+  - 408
+  - 408
+chaupai-266:
+  devanagari: नाथ पवनसुत कीन्हि जो करनी। सहसहुँ मुख न जाइ सो बरनी॥
+  verse_type: chaupai
+  source_lines:
+  - 409
+  - 409
+chaupai-267:
+  devanagari: पवनतनय के चरित सुहाए। जामवंत रघुपतिहि सुनाए॥
+  verse_type: chaupai
+  source_lines:
+  - 410
+  - 410
+chaupai-268:
+  devanagari: सुनत कृपानिधि मन अति भाए। पुनि हनुमान हरषि हियँ लाए॥
+  verse_type: chaupai
+  source_lines:
+  - 411
+  - 411
+chaupai-269:
   devanagari: कहहु तात केहि भाँति जानकी। रहति करति रच्छा स्वप्रान की॥
-doha-28:
+  verse_type: chaupai
+  source_lines:
+  - 412
+  - 412
+doha-29:
   devanagari: 'नाम पाहरु दिवस निसि ध्यान तुम्हार कपाट।
 
     लोचन निज पद जंत्रित जाहिं प्रान केहिं बाट'
-chaupai-266:
-  devanagari: चलत मोहि चूड़ामनि दीन्ही। रघुपति हृदयँ लाइ सोइ लीन्ही॥
-chaupai-267:
-  devanagari: नाथ जुगल लोचन भरि बारी। बचन कहे कछु जनककुमारी॥
-chaupai-268:
-  devanagari: अनुज समेत गहेहु प्रभु चरना। दीन बंधु प्रनतारति हरना॥
-chaupai-269:
-  devanagari: मन क्रम बचन चरन अनुरागी। केहि अपराध नाथ हौं त्यागी॥
+  verse_type: doha
+  source_lines:
+  - 414
+  - 415
+  source_number: ३०
 chaupai-270:
-  devanagari: अवगुन एक मोर मैं माना। बिछुरत प्रान न कीन्ह पयाना॥
+  devanagari: चलत मोहि चूड़ामनि दीन्ही। रघुपति हृदयँ लाइ सोइ लीन्ही॥
+  verse_type: chaupai
+  source_lines:
+  - 417
+  - 417
 chaupai-271:
-  devanagari: नाथ सो नयनन्हि को अपराधा। निसरत प्रान करिहिं हठि बाधा॥
+  devanagari: नाथ जुगल लोचन भरि बारी। बचन कहे कछु जनककुमारी॥
+  verse_type: chaupai
+  source_lines:
+  - 418
+  - 418
 chaupai-272:
-  devanagari: बिरह अगिनि तनु तूल समीरा। स्वास जरइ छन माहिं सरीरा॥
+  devanagari: अनुज समेत गहेहु प्रभु चरना। दीन बंधु प्रनतारति हरना॥
+  verse_type: chaupai
+  source_lines:
+  - 419
+  - 419
 chaupai-273:
+  devanagari: मन क्रम बचन चरन अनुरागी। केहि अपराध नाथ हौं त्यागी॥
+  verse_type: chaupai
+  source_lines:
+  - 420
+  - 420
+chaupai-274:
+  devanagari: अवगुन एक मोर मैं माना। बिछुरत प्रान न कीन्ह पयाना॥
+  verse_type: chaupai
+  source_lines:
+  - 421
+  - 421
+chaupai-275:
+  devanagari: नाथ सो नयनन्हि को अपराधा। निसरत प्रान करिहिं हठि बाधा॥
+  verse_type: chaupai
+  source_lines:
+  - 422
+  - 422
+chaupai-276:
+  devanagari: बिरह अगिनि तनु तूल समीरा। स्वास जरइ छन माहिं सरीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 423
+  - 423
+chaupai-277:
+  devanagari: नयन स्त्रवहि जलु निज हित लागी। जरैं न पाव देह बिरहागी।
+  verse_type: chaupai
+  source_lines:
+  - 424
+  - 424
+chaupai-278:
   devanagari: सीता के अति बिपति बिसाला। बिनहिं कहें भलि दीनदयाला॥
-doha-29:
+  verse_type: chaupai
+  source_lines:
+  - 425
+  - 425
+doha-30:
   devanagari: 'निमिष निमिष करुनानिधि जाहिं कलप सम बीति।
 
     बेगि चलिय प्रभु आनिअ भुज बल खल दल जीति'
-chaupai-274:
-  devanagari: सुनि सीता दुख प्रभु सुख अयना। भरि आए जल राजिव नयना॥
-chaupai-275:
-  devanagari: बचन काँय मन मम गति जाही। सपनेहुँ बूझिअ बिपति कि ताही॥
-chaupai-276:
-  devanagari: कह हनुमंत बिपति प्रभु सोई। जब तव सुमिरन भजन न होई॥
-chaupai-277:
-  devanagari: केतिक बात प्रभु जातुधान की। रिपुहि जीति आनिबी जानकी॥
-chaupai-278:
-  devanagari: सुनु कपि तोहि समान उपकारी। नहिं कोउ सुर नर मुनि तनुधारी॥
+  verse_type: doha
+  source_lines:
+  - 427
+  - 428
+  source_number: ३१
 chaupai-279:
-  devanagari: प्रति उपकार करौं का तोरा। सनमुख होइ न सकत मन मोरा॥
+  devanagari: सुनि सीता दुख प्रभु सुख अयना। भरि आए जल राजिव नयना॥
+  verse_type: chaupai
+  source_lines:
+  - 430
+  - 430
 chaupai-280:
-  devanagari: सुनु सुत उरिन मैं नाहीं। देखेउँ करि बिचार मन माहीं॥
+  devanagari: बचन काँय मन मम गति जाही। सपनेहुँ बूझिअ बिपति कि ताही॥
+  verse_type: chaupai
+  source_lines:
+  - 431
+  - 431
 chaupai-281:
+  devanagari: कह हनुमंत बिपति प्रभु सोई। जब तव सुमिरन भजन न होई॥
+  verse_type: chaupai
+  source_lines:
+  - 432
+  - 432
+chaupai-282:
+  devanagari: केतिक बात प्रभु जातुधान की। रिपुहि जीति आनिबी जानकी॥
+  verse_type: chaupai
+  source_lines:
+  - 433
+  - 433
+chaupai-283:
+  devanagari: सुनु कपि तोहि समान उपकारी। नहिं कोउ सुर नर मुनि तनुधारी॥
+  verse_type: chaupai
+  source_lines:
+  - 434
+  - 434
+chaupai-284:
+  devanagari: प्रति उपकार करौं का तोरा। सनमुख होइ न सकत मन मोरा॥
+  verse_type: chaupai
+  source_lines:
+  - 435
+  - 435
+chaupai-285:
+  devanagari: सुनु सुत उरिन मैं नाहीं। देखेउँ करि बिचार मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 436
+  - 436
+chaupai-286:
   devanagari: पुनि पुनि कपिहि चितव सुरत्राता। लोचन नीर पुलक अति गाता॥
-doha-30:
+  verse_type: chaupai
+  source_lines:
+  - 437
+  - 437
+doha-31:
   devanagari: 'सुनि प्रभु बचन बिलोकि मुख गात हरषि हनुमंत।
 
     चरन परेउ प्रेमाकुल त्राहि त्राहि भगवंत'
-chaupai-282:
-  devanagari: बार बार प्रभु चहइ उठावा। प्रेम मगन तेहि उठब न भावा॥
-chaupai-283:
-  devanagari: प्रभु कर पंकज कपि कें सीसा। सुमिरि सो दसा मगन गौरीसा॥
-chaupai-284:
-  devanagari: सावधान मन करि पुनि संकर। लागे कहन कथा अति सुंदर॥
-chaupai-285:
-  devanagari: कपि उठाइ प्रभु हृदयँ लगावा। कर गहि परम निकट बैठावा॥
-chaupai-286:
-  devanagari: कहु कपि रावन पालित लंका। केहि बिधि दहेउ दुर्ग अति बंका॥
+  verse_type: doha
+  source_lines:
+  - 439
+  - 440
+  source_number: ३२
 chaupai-287:
-  devanagari: प्रभु प्रसन्न जाना हनुमाना। बोला बचन बिगत अभिमाना॥
+  devanagari: बार बार प्रभु चहइ उठावा। प्रेम मगन तेहि उठब न भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 442
+  - 442
 chaupai-288:
-  devanagari: साखामृग के बड़ि मनुसाई। साखा तें साखा पर जाई॥
+  devanagari: प्रभु कर पंकज कपि कें सीसा। सुमिरि सो दसा मगन गौरीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 443
+  - 443
 chaupai-289:
+  devanagari: सावधान मन करि पुनि संकर। लागे कहन कथा अति सुंदर॥
+  verse_type: chaupai
+  source_lines:
+  - 444
+  - 444
+chaupai-290:
+  devanagari: कपि उठाइ प्रभु हृदयँ लगावा। कर गहि परम निकट बैठावा॥
+  verse_type: chaupai
+  source_lines:
+  - 445
+  - 445
+chaupai-291:
+  devanagari: कहु कपि रावन पालित लंका। केहि बिधि दहेउ दुर्ग अति बंका॥
+  verse_type: chaupai
+  source_lines:
+  - 446
+  - 446
+chaupai-292:
+  devanagari: प्रभु प्रसन्न जाना हनुमाना। बोला बचन बिगत अभिमाना॥
+  verse_type: chaupai
+  source_lines:
+  - 447
+  - 447
+chaupai-293:
+  devanagari: साखामृग के बड़ि मनुसाई। साखा तें साखा पर जाई॥
+  verse_type: chaupai
+  source_lines:
+  - 448
+  - 448
+chaupai-294:
+  devanagari: नाघि सिंधु हाटकपुर जारा। निसिचर गन बिधि बिपिन उजारा।
+  verse_type: chaupai
+  source_lines:
+  - 449
+  - 449
+chaupai-295:
   devanagari: सो सब तव प्रताप रघुराई। नाथ न कछू मोरि प्रभुताई॥
-doha-31:
+  verse_type: chaupai
+  source_lines:
+  - 450
+  - 450
+doha-32:
   devanagari: 'ता कहुँ प्रभु कछु अगम नहिं जा पर तुम्ह अनुकुल।
 
     तब प्रभावँ बड़वानलहिं जारि सकइ खलु तूल'
-chaupai-290:
-  devanagari: नाथ भगति अति सुखदायनी। देहु कृपा करि अनपायनी॥
-chaupai-291:
-  devanagari: सुनि प्रभु परम सरल कपि बानी। एवमस्तु तब कहेउ भवानी॥
-chaupai-292:
-  devanagari: उमा राम सुभाउ जेहिं जाना। ताहि भजनु तजि भाव न आना॥
-chaupai-293:
-  devanagari: यह संवाद जासु उर आवा। रघुपति चरन भगति सोइ पावा॥
-chaupai-294:
-  devanagari: सुनि प्रभु बचन कहहिं कपिबृंदा। जय जय जय कृपाल सुखकंदा॥
-chaupai-295:
-  devanagari: तब रघुपति कपिपतिहि बोलावा। कहा चलैं कर करहु बनावा॥
+  verse_type: doha
+  source_lines:
+  - 452
+  - 453
+  source_number: ३३
 chaupai-296:
-  devanagari: अब बिलंबु केहि कारन कीजे। तुरत कपिन्ह कहुँ आयसु दीजे॥
+  devanagari: नाथ भगति अति सुखदायनी। देहु कृपा करि अनपायनी॥
+  verse_type: chaupai
+  source_lines:
+  - 455
+  - 455
 chaupai-297:
+  devanagari: सुनि प्रभु परम सरल कपि बानी। एवमस्तु तब कहेउ भवानी॥
+  verse_type: chaupai
+  source_lines:
+  - 456
+  - 456
+chaupai-298:
+  devanagari: उमा राम सुभाउ जेहिं जाना। ताहि भजनु तजि भाव न आना॥
+  verse_type: chaupai
+  source_lines:
+  - 457
+  - 457
+chaupai-299:
+  devanagari: यह संवाद जासु उर आवा। रघुपति चरन भगति सोइ पावा॥
+  verse_type: chaupai
+  source_lines:
+  - 458
+  - 458
+chaupai-300:
+  devanagari: सुनि प्रभु बचन कहहिं कपिबृंदा। जय जय जय कृपाल सुखकंदा॥
+  verse_type: chaupai
+  source_lines:
+  - 459
+  - 459
+chaupai-301:
+  devanagari: तब रघुपति कपिपतिहि बोलावा। कहा चलैं कर करहु बनावा॥
+  verse_type: chaupai
+  source_lines:
+  - 460
+  - 460
+chaupai-302:
+  devanagari: अब बिलंबु केहि कारन कीजे। तुरत कपिन्ह कहुँ आयसु दीजे॥
+  verse_type: chaupai
+  source_lines:
+  - 461
+  - 461
+chaupai-303:
   devanagari: कौतुक देखि सुमन बहु बरषी। नभ तें भवन चले सुर हरषी॥
-doha-32:
+  verse_type: chaupai
+  source_lines:
+  - 462
+  - 462
+doha-33:
   devanagari: 'कपिपति बेगि बोलाए आए जूथप जूथ।
 
     नाना बरन अतुल बल बानर भालु बरूथ'
-chaupai-298:
-  devanagari: प्रभु पद पंकज नावहिं सीसा। गरजहिं भालु महाबल कीसा॥
-chaupai-299:
-  devanagari: देखी राम सकल कपि सेना। चितइ कृपा करि राजिव नैना॥
-chaupai-300:
-  devanagari: राम कृपा बल पाइ कपिंदा। भए पच्छजुत मनहुँ गिरिंदा॥
-chaupai-301:
-  devanagari: हरषि राम तब कीन्ह पयाना। सगुन भए सुंदर सुभ नाना॥
-chaupai-302:
-  devanagari: जासु सकल मंगलमय कीती। तासु पयान सगुन यह नीती॥
-chaupai-303:
-  devanagari: प्रभु पयान जाना बैदेहीं। फरकि बाम अँग जनु कहि देहीं॥
+  verse_type: doha
+  source_lines:
+  - 464
+  - 465
+  source_number: ३४
 chaupai-304:
-  devanagari: जोइ जोइ सगुन जानकिहि होई। असगुन भयउ रावनहि सोई॥
+  devanagari: प्रभु पद पंकज नावहिं सीसा। गरजहिं भालु महाबल कीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 467
+  - 467
 chaupai-305:
-  devanagari: चला कटकु को बरनैं पारा। गर्जहि बानर भालु अपारा॥
+  devanagari: देखी राम सकल कपि सेना। चितइ कृपा करि राजिव नैना॥
+  verse_type: chaupai
+  source_lines:
+  - 468
+  - 468
 chaupai-306:
-  devanagari: नख आयुध गिरि पादपधारी। चले गगन महि इच्छाचारी॥
+  devanagari: राम कृपा बल पाइ कपिंदा। भए पच्छजुत मनहुँ गिरिंदा॥
+  verse_type: chaupai
+  source_lines:
+  - 469
+  - 469
 chaupai-307:
+  devanagari: हरषि राम तब कीन्ह पयाना। सगुन भए सुंदर सुभ नाना॥
+  verse_type: chaupai
+  source_lines:
+  - 470
+  - 470
+chaupai-308:
+  devanagari: जासु सकल मंगलमय कीती। तासु पयान सगुन यह नीती॥
+  verse_type: chaupai
+  source_lines:
+  - 471
+  - 471
+chaupai-309:
+  devanagari: प्रभु पयान जाना बैदेहीं। फरकि बाम अँग जनु कहि देहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 472
+  - 472
+chaupai-310:
+  devanagari: जोइ जोइ सगुन जानकिहि होई। असगुन भयउ रावनहि सोई॥
+  verse_type: chaupai
+  source_lines:
+  - 473
+  - 473
+chaupai-311:
+  devanagari: चला कटकु को बरनैं पारा। गर्जहि बानर भालु अपारा॥
+  verse_type: chaupai
+  source_lines:
+  - 474
+  - 474
+chaupai-312:
+  devanagari: नख आयुध गिरि पादपधारी। चले गगन महि इच्छाचारी॥
+  verse_type: chaupai
+  source_lines:
+  - 475
+  - 475
+chaupai-313:
   devanagari: केहरिनाद भालु कपि करहीं। डगमगाहिं दिग्गज चिक्करहीं॥
-doha-33:
+  verse_type: chaupai
+  source_lines:
+  - 476
+  - 476
+chhanda-04:
+  devanagari: 'चिक्करहिं दिग्गज डोल महि गिरि लोल सागर खरभरे।
+
+    मन हरष सभ गंधर्ब सुर मुनि नाग किन्नर दुख टरे॥
+
+    कटकटहिं मर्कट बिकट भट बहु कोटि कोटिन्ह धावहीं।
+
+    जय राम प्रबल प्रताप कोसलनाथ गुन गन गावहीं'
+  verse_type: chhanda
+  source_lines:
+  - 478
+  - 481
+  source_number: १
+  source_section: 2
+chhanda-05:
+  devanagari: 'सहि सक न भार उदार अहिपति बार बारहिं मोहई।
+
+    गह दसन पुनि पुनि कमठ पृष्ट कठोर सो किमि सोहई॥
+
+    रघुबीर रुचिर प्रयान प्रस्थिति जानि परम सुहावनी।
+
+    जनु कमठ खर्पर सर्पराज सो लिखत अबिचल पावनी'
+  verse_type: chhanda
+  source_lines:
+  - 482
+  - 485
+  source_number: २
+  source_section: 2
+doha-34:
   devanagari: 'एहि बिधि जाइ कृपानिधि उतरे सागर तीर।
 
     जहँ तहँ लागे खान फल भालु बिपुल कपि बीर'
-chaupai-308:
-  devanagari: उहाँ निसाचर रहहिं ससंका। जब ते जारि गयउ कपि लंका॥
-chaupai-309:
-  devanagari: निज निज गृहँ सब करहिं बिचारा। नहिं निसिचर कुल केर उबारा॥
-chaupai-310:
-  devanagari: जासु दूत बल बरनि न जाई। तेहि आएँ पुर कवन भलाई॥
-chaupai-311:
-  devanagari: दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी॥
-chaupai-312:
-  devanagari: रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी॥
-chaupai-313:
-  devanagari: कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु॥
+  verse_type: doha
+  source_lines:
+  - 487
+  - 488
+  source_number: ३५
 chaupai-314:
-  devanagari: समुझत जासु दूत कइ करनी। स्त्रवहीं गर्भ रजनीचर धरनी॥
+  devanagari: उहाँ निसाचर रहहिं ससंका। जब ते जारि गयउ कपि लंका॥
+  verse_type: chaupai
+  source_lines:
+  - 490
+  - 490
 chaupai-315:
-  devanagari: तासु नारि निज सचिव बोलाई। पठवहु कंत जो चहहु भलाई॥
+  devanagari: निज निज गृहँ सब करहिं बिचारा। नहिं निसिचर कुल केर उबारा॥
+  verse_type: chaupai
+  source_lines:
+  - 491
+  - 491
 chaupai-316:
-  devanagari: तब कुल कमल बिपिन दुखदाई। सीता सीत निसा सम आई॥
+  devanagari: जासु दूत बल बरनि न जाई। तेहि आएँ पुर कवन भलाई॥
+  verse_type: chaupai
+  source_lines:
+  - 492
+  - 492
 chaupai-317:
+  devanagari: दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी॥
+  verse_type: chaupai
+  source_lines:
+  - 493
+  - 493
+chaupai-318:
+  devanagari: रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी॥
+  verse_type: chaupai
+  source_lines:
+  - 494
+  - 494
+chaupai-319:
+  devanagari: कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु॥
+  verse_type: chaupai
+  source_lines:
+  - 495
+  - 495
+chaupai-320:
+  devanagari: समुझत जासु दूत कइ करनी। स्त्रवहीं गर्भ रजनीचर धरनी॥
+  verse_type: chaupai
+  source_lines:
+  - 496
+  - 496
+chaupai-321:
+  devanagari: तासु नारि निज सचिव बोलाई। पठवहु कंत जो चहहु भलाई॥
+  verse_type: chaupai
+  source_lines:
+  - 497
+  - 497
+chaupai-322:
+  devanagari: तब कुल कमल बिपिन दुखदाई। सीता सीत निसा सम आई॥
+  verse_type: chaupai
+  source_lines:
+  - 498
+  - 498
+chaupai-323:
   devanagari: सुनहु नाथ सीता बिनु दीन्हें। हित न तुम्हार संभु अज कीन्हें॥
-doha-34:
-  devanagari: '–राम बान अहि गन सरिस निकर निसाचर भेक।
+  verse_type: chaupai
+  source_lines:
+  - 499
+  - 499
+doha-35:
+  devanagari: 'राम बान अहि गन सरिस निकर निसाचर भेक।
 
     जब लगि ग्रसत न तब लगि जतनु करहु तजि टेक'
-chaupai-318:
-  devanagari: श्रवन सुनी सठ ता करि बानी। बिहसा जगत बिदित अभिमानी॥
-chaupai-319:
-  devanagari: सभय सुभाउ नारि कर साचा। मंगल महुँ भय मन अति काचा॥
-chaupai-320:
-  devanagari: जौं आवइ मर्कट कटकाई। जिअहिं बिचारे निसिचर खाई॥
-chaupai-321:
-  devanagari: कंपहिं लोकप जाकी त्रासा। तासु नारि सभीत बड़ि हासा॥
-chaupai-322:
-  devanagari: अस कहि बिहसि ताहि उर लाई। चलेउ सभाँ ममता अधिकाई॥
-chaupai-323:
-  devanagari: मंदोदरी हृदयँ कर चिंता। भयउ कंत पर बिधि बिपरीता॥
+  verse_type: doha
+  source_lines:
+  - 500
+  - 501
+  source_number: ३६
 chaupai-324:
-  devanagari: बैठेउ सभाँ खबरि असि पाई। सिंधु पार सेना सब आई॥
+  devanagari: श्रवन सुनी सठ ता करि बानी। बिहसा जगत बिदित अभिमानी॥
+  verse_type: chaupai
+  source_lines:
+  - 503
+  - 503
 chaupai-325:
-  devanagari: बूझेसि सचिव उचित मत कहहू। ते सब हँसे मष्ट करि रहहू॥
+  devanagari: सभय सुभाउ नारि कर साचा। मंगल महुँ भय मन अति काचा॥
+  verse_type: chaupai
+  source_lines:
+  - 504
+  - 504
 chaupai-326:
+  devanagari: जौं आवइ मर्कट कटकाई। जिअहिं बिचारे निसिचर खाई॥
+  verse_type: chaupai
+  source_lines:
+  - 505
+  - 505
+chaupai-327:
+  devanagari: कंपहिं लोकप जाकी त्रासा। तासु नारि सभीत बड़ि हासा॥
+  verse_type: chaupai
+  source_lines:
+  - 506
+  - 506
+chaupai-328:
+  devanagari: अस कहि बिहसि ताहि उर लाई। चलेउ सभाँ ममता अधिकाई॥
+  verse_type: chaupai
+  source_lines:
+  - 507
+  - 507
+chaupai-329:
+  devanagari: मंदोदरी हृदयँ कर चिंता। भयउ कंत पर बिधि बिपरीता॥
+  verse_type: chaupai
+  source_lines:
+  - 508
+  - 508
+chaupai-330:
+  devanagari: बैठेउ सभाँ खबरि असि पाई। सिंधु पार सेना सब आई॥
+  verse_type: chaupai
+  source_lines:
+  - 509
+  - 509
+chaupai-331:
+  devanagari: बूझेसि सचिव उचित मत कहहू। ते सब हँसे मष्ट करि रहहू॥
+  verse_type: chaupai
+  source_lines:
+  - 510
+  - 510
+chaupai-332:
   devanagari: जितेहु सुरासुर तब श्रम नाहीं। नर बानर केहि लेखे माही॥
-doha-35:
+  verse_type: chaupai
+  source_lines:
+  - 511
+  - 511
+doha-36:
   devanagari: 'सचिव बैद गुर तीनि जौं प्रिय बोलहिं भय आस।
 
     राज धर्म तन तीनि कर होइ बेगिहीं नास'
-chaupai-327:
-  devanagari: सोइ रावन कहुँ बनि सहाई। अस्तुति करहिं सुनाइ सुनाई॥
-chaupai-328:
-  devanagari: अवसर जानि बिभीषनु आवा। भ्राता चरन सीसु तेहिं नावा॥
-chaupai-329:
-  devanagari: पुनि सिरु नाइ बैठ निज आसन। बोला बचन पाइ अनुसासन॥
-chaupai-330:
-  devanagari: जौ कृपाल पूँछिहु मोहि बाता। मति अनुरुप कहउँ हित ताता॥
-chaupai-331:
-  devanagari: जो आपन चाहै कल्याना। सुजसु सुमति सुभ गति सुख नाना॥
-chaupai-332:
-  devanagari: सो परनारि लिलार गोसाईं। तजउ चउथि के चंद कि नाई॥
+  verse_type: doha
+  source_lines:
+  - 513
+  - 514
+  source_number: ३७
 chaupai-333:
-  devanagari: चौदह भुवन एक पति होई। भूतद्रोह तिष्टइ नहिं सोई॥
+  devanagari: सोइ रावन कहुँ बनि सहाई। अस्तुति करहिं सुनाइ सुनाई॥
+  verse_type: chaupai
+  source_lines:
+  - 516
+  - 516
 chaupai-334:
+  devanagari: अवसर जानि बिभीषनु आवा। भ्राता चरन सीसु तेहिं नावा॥
+  verse_type: chaupai
+  source_lines:
+  - 517
+  - 517
+chaupai-335:
+  devanagari: पुनि सिरु नाइ बैठ निज आसन। बोला बचन पाइ अनुसासन॥
+  verse_type: chaupai
+  source_lines:
+  - 518
+  - 518
+chaupai-336:
+  devanagari: जौ कृपाल पूँछिहु मोहि बाता। मति अनुरुप कहउँ हित ताता॥
+  verse_type: chaupai
+  source_lines:
+  - 519
+  - 519
+chaupai-337:
+  devanagari: जो आपन चाहै कल्याना। सुजसु सुमति सुभ गति सुख नाना॥
+  verse_type: chaupai
+  source_lines:
+  - 520
+  - 520
+chaupai-338:
+  devanagari: सो परनारि लिलार गोसाईं। तजउ चउथि के चंद कि नाई॥
+  verse_type: chaupai
+  source_lines:
+  - 521
+  - 521
+chaupai-339:
+  devanagari: चौदह भुवन एक पति होई। भूतद्रोह तिष्टइ नहिं सोई॥
+  verse_type: chaupai
+  source_lines:
+  - 522
+  - 522
+chaupai-340:
   devanagari: गुन सागर नागर नर जोऊ। अलप लोभ भल कहइ न कोऊ॥
-doha-36:
+  verse_type: chaupai
+  source_lines:
+  - 523
+  - 523
+doha-37:
   devanagari: 'काम क्रोध मद लोभ सब नाथ नरक के पंथ।
 
     सब परिहरि रघुबीरहि भजहु भजहिं जेहि संत'
-chaupai-335:
-  devanagari: तात राम नहिं नर भूपाला। भुवनेस्वर कालहु कर काला॥
-chaupai-336:
-  devanagari: ब्रह्म अनामय अज भगवंता। ब्यापक अजित अनादि अनंता॥
-chaupai-337:
-  devanagari: गो द्विज धेनु देव हितकारी। कृपासिंधु मानुष तनुधारी॥
-chaupai-338:
-  devanagari: जन रंजन भंजन खल ब्राता। बेद धर्म रच्छक सुनु भ्राता॥
-chaupai-339:
-  devanagari: ताहि बयरु तजि नाइअ माथा। प्रनतारति भंजन रघुनाथा॥
-chaupai-340:
-  devanagari: देहु नाथ प्रभु कहुँ बैदेही। भजहु राम बिनु हेतु सनेही॥
+  verse_type: doha
+  source_lines:
+  - 525
+  - 526
+  source_number: ३८
 chaupai-341:
-  devanagari: सरन गएँ प्रभु ताहु न त्यागा। बिस्व द्रोह कृत अघ जेहि लागा॥
+  devanagari: तात राम नहिं नर भूपाला। भुवनेस्वर कालहु कर काला॥
+  verse_type: chaupai
+  source_lines:
+  - 528
+  - 528
 chaupai-342:
+  devanagari: ब्रह्म अनामय अज भगवंता। ब्यापक अजित अनादि अनंता॥
+  verse_type: chaupai
+  source_lines:
+  - 529
+  - 529
+chaupai-343:
+  devanagari: गो द्विज धेनु देव हितकारी। कृपासिंधु मानुष तनुधारी॥
+  verse_type: chaupai
+  source_lines:
+  - 530
+  - 530
+chaupai-344:
+  devanagari: जन रंजन भंजन खल ब्राता। बेद धर्म रच्छक सुनु भ्राता॥
+  verse_type: chaupai
+  source_lines:
+  - 531
+  - 531
+chaupai-345:
+  devanagari: ताहि बयरु तजि नाइअ माथा। प्रनतारति भंजन रघुनाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 532
+  - 532
+chaupai-346:
+  devanagari: देहु नाथ प्रभु कहुँ बैदेही। भजहु राम बिनु हेतु सनेही॥
+  verse_type: chaupai
+  source_lines:
+  - 533
+  - 533
+chaupai-347:
+  devanagari: सरन गएँ प्रभु ताहु न त्यागा। बिस्व द्रोह कृत अघ जेहि लागा॥
+  verse_type: chaupai
+  source_lines:
+  - 534
+  - 534
+chaupai-348:
   devanagari: जासु नाम त्रय ताप नसावन। सोइ प्रभु प्रगट समुझु जियँ रावन॥
-doha-37:
+  verse_type: chaupai
+  source_lines:
+  - 535
+  - 535
+doha-38:
   devanagari: 'बार बार पद लागउँ बिनय करउँ दससीस।
 
-    परिहरि मान मोह मद भजहु कोसलाधीस॥३९(क)॥'
-chaupai-343:
-  devanagari: तुरत सो मैं प्रभु सन कही पाइ सुअवसरु तात॥३९(ख)॥
-chaupai-344:
-  devanagari: माल्यवंत अति सचिव सयाना। तासु बचन सुनि अति सुख माना॥
-chaupai-345:
-  devanagari: तात अनुज तव नीति बिभूषन। सो उर धरहु जो कहत बिभीषन॥
-chaupai-346:
-  devanagari: रिपु उतकरष कहत सठ दोऊ। दूरि न करहु इहाँ हइ कोऊ॥
-chaupai-347:
-  devanagari: माल्यवंत गृह गयउ बहोरी। कहइ बिभीषनु पुनि कर जोरी॥
-chaupai-348:
-  devanagari: सुमति कुमति सब कें उर रहहीं। नाथ पुरान निगम अस कहहीं॥
+    परिहरि मान मोह मद भजहु कोसलाधीस'
+  verse_type: doha
+  source_lines:
+  - 537
+  - 538
+  source_number: ३९(क)
+doha-39:
+  devanagari: 'मुनि पुलस्ति निज सिष्य सन कहि पठई यह बात।
+
+    तुरत सो मैं प्रभु सन कही पाइ सुअवसरु तात'
+  verse_type: doha
+  source_lines:
+  - 539
+  - 540
+  source_number: ३९(ख)
 chaupai-349:
-  devanagari: जहाँ सुमति तहँ संपति नाना। जहाँ कुमति तहँ बिपति निदाना॥
+  devanagari: माल्यवंत अति सचिव सयाना। तासु बचन सुनि अति सुख माना॥
+  verse_type: chaupai
+  source_lines:
+  - 542
+  - 542
 chaupai-350:
-  devanagari: तव उर कुमति बसी बिपरीता। हित अनहित मानहु रिपु प्रीता॥
+  devanagari: तात अनुज तव नीति बिभूषन। सो उर धरहु जो कहत बिभीषन॥
+  verse_type: chaupai
+  source_lines:
+  - 543
+  - 543
 chaupai-351:
+  devanagari: रिपु उतकरष कहत सठ दोऊ। दूरि न करहु इहाँ हइ कोऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 544
+  - 544
+chaupai-352:
+  devanagari: माल्यवंत गृह गयउ बहोरी। कहइ बिभीषनु पुनि कर जोरी॥
+  verse_type: chaupai
+  source_lines:
+  - 545
+  - 545
+chaupai-353:
+  devanagari: सुमति कुमति सब कें उर रहहीं। नाथ पुरान निगम अस कहहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 546
+  - 546
+chaupai-354:
+  devanagari: जहाँ सुमति तहँ संपति नाना। जहाँ कुमति तहँ बिपति निदाना॥
+  verse_type: chaupai
+  source_lines:
+  - 547
+  - 547
+chaupai-355:
+  devanagari: तव उर कुमति बसी बिपरीता। हित अनहित मानहु रिपु प्रीता॥
+  verse_type: chaupai
+  source_lines:
+  - 548
+  - 548
+chaupai-356:
   devanagari: कालराति निसिचर कुल केरी। तेहि सीता पर प्रीति घनेरी॥
-doha-38:
+  verse_type: chaupai
+  source_lines:
+  - 549
+  - 549
+doha-40:
   devanagari: 'तात चरन गहि मागउँ राखहु मोर दुलार।
 
     सीत देहु राम कहुँ अहित न होइ तुम्हार'
-chaupai-352:
-  devanagari: बुध पुरान श्रुति संमत बानी। कही बिभीषन नीति बखानी॥
-chaupai-353:
-  devanagari: सुनत दसानन उठा रिसाई। खल तोहि निकट मुत्यु अब आई॥
-chaupai-354:
-  devanagari: जिअसि सदा सठ मोर जिआवा। रिपु कर पच्छ मूढ़ तोहि भावा॥
-chaupai-355:
-  devanagari: कहसि न खल अस को जग माहीं। भुज बल जाहि जिता मैं नाही॥
-chaupai-356:
-  devanagari: मम पुर बसि तपसिन्ह पर प्रीती। सठ मिलु जाइ तिन्हहि कहु नीती॥
+  verse_type: doha
+  source_lines:
+  - 551
+  - 552
+  source_number: ४०
 chaupai-357:
-  devanagari: अस कहि कीन्हेसि चरन प्रहारा। अनुज गहे पद बारहिं बारा॥
+  devanagari: बुध पुरान श्रुति संमत बानी। कही बिभीषन नीति बखानी॥
+  verse_type: chaupai
+  source_lines:
+  - 554
+  - 554
 chaupai-358:
-  devanagari: उमा संत कइ इहइ बड़ाई। मंद करत जो करइ भलाई॥
+  devanagari: सुनत दसानन उठा रिसाई। खल तोहि निकट मुत्यु अब आई॥
+  verse_type: chaupai
+  source_lines:
+  - 555
+  - 555
 chaupai-359:
-  devanagari: तुम्ह पितु सरिस भलेहिं मोहि मारा। रामु भजें हित नाथ तुम्हारा॥
+  devanagari: जिअसि सदा सठ मोर जिआवा। रिपु कर पच्छ मूढ़ तोहि भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 556
+  - 556
 chaupai-360:
+  devanagari: कहसि न खल अस को जग माहीं। भुज बल जाहि जिता मैं नाही॥
+  verse_type: chaupai
+  source_lines:
+  - 557
+  - 557
+chaupai-361:
+  devanagari: मम पुर बसि तपसिन्ह पर प्रीती। सठ मिलु जाइ तिन्हहि कहु नीती॥
+  verse_type: chaupai
+  source_lines:
+  - 558
+  - 558
+chaupai-362:
+  devanagari: अस कहि कीन्हेसि चरन प्रहारा। अनुज गहे पद बारहिं बारा॥
+  verse_type: chaupai
+  source_lines:
+  - 559
+  - 559
+chaupai-363:
+  devanagari: उमा संत कइ इहइ बड़ाई। मंद करत जो करइ भलाई॥
+  verse_type: chaupai
+  source_lines:
+  - 560
+  - 560
+chaupai-364:
+  devanagari: तुम्ह पितु सरिस भलेहिं मोहि मारा। रामु भजें हित नाथ तुम्हारा॥
+  verse_type: chaupai
+  source_lines:
+  - 561
+  - 561
+chaupai-365:
   devanagari: सचिव संग लै नभ पथ गयऊ। सबहि सुनाइ कहत अस भयऊ॥
-doha-39:
+  verse_type: chaupai
+  source_lines:
+  - 562
+  - 562
+doha-41:
   devanagari: 'रामु सत्यसंकल्प प्रभु सभा कालबस तोरि।
 
     मै रघुबीर सरन अब जाउँ देहु जनि खोरि'
-chaupai-361:
-  devanagari: अस कहि चला बिभीषनु जबहीं। आयूहीन भए सब तबहीं॥
-chaupai-362:
-  devanagari: साधु अवग्या तुरत भवानी। कर कल्यान अखिल कै हानी॥
-chaupai-363:
-  devanagari: रावन जबहिं बिभीषन त्यागा। भयउ बिभव बिनु तबहिं अभागा॥
-chaupai-364:
-  devanagari: चलेउ हरषि रघुनायक पाहीं। करत मनोरथ बहु मन माहीं॥
-chaupai-365:
-  devanagari: देखिहउँ जाइ चरन जलजाता। अरुन मृदुल सेवक सुखदाता॥
+  verse_type: doha
+  source_lines:
+  - 563
+  - 564
+  source_number: ४१
 chaupai-366:
-  devanagari: जे पद परसि तरी रिषिनारी। दंडक कानन पावनकारी॥
+  devanagari: अस कहि चला बिभीषनु जबहीं। आयूहीन भए सब तबहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 566
+  - 566
 chaupai-367:
-  devanagari: जे पद जनकसुताँ उर लाए। कपट कुरंग संग धर धाए॥
+  devanagari: साधु अवग्या तुरत भवानी। कर कल्यान अखिल कै हानी॥
+  verse_type: chaupai
+  source_lines:
+  - 567
+  - 567
 chaupai-368:
+  devanagari: रावन जबहिं बिभीषन त्यागा। भयउ बिभव बिनु तबहिं अभागा॥
+  verse_type: chaupai
+  source_lines:
+  - 568
+  - 568
+chaupai-369:
+  devanagari: चलेउ हरषि रघुनायक पाहीं। करत मनोरथ बहु मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 569
+  - 569
+chaupai-370:
+  devanagari: देखिहउँ जाइ चरन जलजाता। अरुन मृदुल सेवक सुखदाता॥
+  verse_type: chaupai
+  source_lines:
+  - 570
+  - 570
+chaupai-371:
+  devanagari: जे पद परसि तरी रिषिनारी। दंडक कानन पावनकारी॥
+  verse_type: chaupai
+  source_lines:
+  - 571
+  - 571
+chaupai-372:
+  devanagari: जे पद जनकसुताँ उर लाए। कपट कुरंग संग धर धाए॥
+  verse_type: chaupai
+  source_lines:
+  - 572
+  - 572
+chaupai-373:
   devanagari: हर उर सर सरोज पद जेई। अहोभाग्य मै देखिहउँ तेई॥
-doha-40:
+  verse_type: chaupai
+  source_lines:
+  - 573
+  - 573
+doha-42:
   devanagari: 'जिन्ह पायन्ह के पादुकन्हि भरतु रहे मन लाइ।
 
     ते पद आजु बिलोकिहउँ इन्ह नयनन्हि अब जाइ'
-chaupai-369:
-  devanagari: एहि बिधि करत सप्रेम बिचारा। आयउ सपदि सिंधु एहिं पारा॥
-chaupai-370:
-  devanagari: कपिन्ह बिभीषनु आवत देखा। जाना कोउ रिपु दूत बिसेषा॥
-chaupai-371:
-  devanagari: ताहि राखि कपीस पहिं आए। समाचार सब ताहि सुनाए॥
-chaupai-372:
-  devanagari: कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई॥
-chaupai-373:
-  devanagari: कह प्रभु सखा बूझिऐ काहा। कहइ कपीस सुनहु नरनाहा॥
+  verse_type: doha
+  source_lines:
+  - 574
+  - 575
+  source_number: ४२
 chaupai-374:
-  devanagari: जानि न जाइ निसाचर माया। कामरूप केहि कारन आया॥
+  devanagari: एहि बिधि करत सप्रेम बिचारा। आयउ सपदि सिंधु एहिं पारा॥
+  verse_type: chaupai
+  source_lines:
+  - 577
+  - 577
 chaupai-375:
-  devanagari: भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा॥
+  devanagari: कपिन्ह बिभीषनु आवत देखा। जाना कोउ रिपु दूत बिसेषा॥
+  verse_type: chaupai
+  source_lines:
+  - 578
+  - 578
 chaupai-376:
-  devanagari: सखा नीति तुम्ह नीकि बिचारी। मम पन सरनागत भयहारी॥
+  devanagari: ताहि राखि कपीस पहिं आए। समाचार सब ताहि सुनाए॥
+  verse_type: chaupai
+  source_lines:
+  - 579
+  - 579
 chaupai-377:
+  devanagari: कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई॥
+  verse_type: chaupai
+  source_lines:
+  - 580
+  - 580
+chaupai-378:
+  devanagari: कह प्रभु सखा बूझिऐ काहा। कहइ कपीस सुनहु नरनाहा॥
+  verse_type: chaupai
+  source_lines:
+  - 581
+  - 581
+chaupai-379:
+  devanagari: जानि न जाइ निसाचर माया। कामरूप केहि कारन आया॥
+  verse_type: chaupai
+  source_lines:
+  - 582
+  - 582
+chaupai-380:
+  devanagari: भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 583
+  - 583
+chaupai-381:
+  devanagari: सखा नीति तुम्ह नीकि बिचारी। मम पन सरनागत भयहारी॥
+  verse_type: chaupai
+  source_lines:
+  - 584
+  - 584
+chaupai-382:
   devanagari: सुनि प्रभु बचन हरष हनुमाना। सरनागत बच्छल भगवाना॥
-doha-41:
+  verse_type: chaupai
+  source_lines:
+  - 585
+  - 585
+doha-43:
   devanagari: 'सरनागत कहुँ जे तजहिं निज अनहित अनुमानि।
 
     ते नर पावँर पापमय तिन्हहि बिलोकत हानि'
-chaupai-378:
-  devanagari: कोटि बिप्र बध लागहिं जाहू। आएँ सरन तजउँ नहिं ताहू॥
-chaupai-379:
-  devanagari: सनमुख होइ जीव मोहि जबहीं। जन्म कोटि अघ नासहिं तबहीं॥
-chaupai-380:
-  devanagari: पापवंत कर सहज सुभाऊ। भजनु मोर तेहि भाव न काऊ॥
-chaupai-381:
-  devanagari: जौं पै दुष्टहदय सोइ होई। मोरें सनमुख आव कि सोई॥
-chaupai-382:
-  devanagari: निर्मल मन जन सो मोहि पावा। मोहि कपट छल छिद्र न भावा॥
+  verse_type: doha
+  source_lines:
+  - 586
+  - 587
+  source_number: ४३
 chaupai-383:
-  devanagari: भेद लेन पठवा दससीसा। तबहुँ न कछु भय हानि कपीसा॥
+  devanagari: कोटि बिप्र बध लागहिं जाहू। आएँ सरन तजउँ नहिं ताहू॥
+  verse_type: chaupai
+  source_lines:
+  - 589
+  - 589
 chaupai-384:
-  devanagari: जग महुँ सखा निसाचर जेते। लछिमनु हनइ निमिष महुँ तेते॥
+  devanagari: सनमुख होइ जीव मोहि जबहीं। जन्म कोटि अघ नासहिं तबहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 590
+  - 590
 chaupai-385:
+  devanagari: पापवंत कर सहज सुभाऊ। भजनु मोर तेहि भाव न काऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 591
+  - 591
+chaupai-386:
+  devanagari: जौं पै दुष्टहदय सोइ होई। मोरें सनमुख आव कि सोई॥
+  verse_type: chaupai
+  source_lines:
+  - 592
+  - 592
+chaupai-387:
+  devanagari: निर्मल मन जन सो मोहि पावा। मोहि कपट छल छिद्र न भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 593
+  - 593
+chaupai-388:
+  devanagari: भेद लेन पठवा दससीसा। तबहुँ न कछु भय हानि कपीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 594
+  - 594
+chaupai-389:
+  devanagari: जग महुँ सखा निसाचर जेते। लछिमनु हनइ निमिष महुँ तेते॥
+  verse_type: chaupai
+  source_lines:
+  - 595
+  - 595
+chaupai-390:
   devanagari: जौं सभीत आवा सरनाई। रखिहउँ ताहि प्रान की नाई॥
-doha-42:
+  verse_type: chaupai
+  source_lines:
+  - 596
+  - 596
+doha-44:
   devanagari: 'उभय भाँति तेहि आनहु हँसि कह कृपानिकेत।
 
     जय कृपाल कहि चले अंगद हनू समेत'
-chaupai-386:
-  devanagari: सादर तेहि आगें करि बानर। चले जहाँ रघुपति करुनाकर॥
-chaupai-387:
-  devanagari: दूरिहि ते देखे द्वौ भ्राता। नयनानंद दान के दाता॥
-chaupai-388:
-  devanagari: बहुरि राम छबिधाम बिलोकी। रहेउ ठटुकि एकटक पल रोकी॥
-chaupai-389:
-  devanagari: भुज प्रलंब कंजारुन लोचन। स्यामल गात प्रनत भय मोचन॥
-chaupai-390:
-  devanagari: सिंघ कंध आयत उर सोहा। आनन अमित मदन मन मोहा॥
+  verse_type: doha
+  source_lines:
+  - 597
+  - 598
+  source_number: ४४
 chaupai-391:
-  devanagari: नयन नीर पुलकित अति गाता। मन धरि धीर कही मृदु बाता॥
+  devanagari: सादर तेहि आगें करि बानर। चले जहाँ रघुपति करुनाकर॥
+  verse_type: chaupai
+  source_lines:
+  - 600
+  - 600
 chaupai-392:
-  devanagari: नाथ दसानन कर मैं भ्राता। निसिचर बंस जनम सुरत्राता॥
+  devanagari: दूरिहि ते देखे द्वौ भ्राता। नयनानंद दान के दाता॥
+  verse_type: chaupai
+  source_lines:
+  - 601
+  - 601
 chaupai-393:
+  devanagari: बहुरि राम छबिधाम बिलोकी। रहेउ ठटुकि एकटक पल रोकी॥
+  verse_type: chaupai
+  source_lines:
+  - 602
+  - 602
+chaupai-394:
+  devanagari: भुज प्रलंब कंजारुन लोचन। स्यामल गात प्रनत भय मोचन॥
+  verse_type: chaupai
+  source_lines:
+  - 603
+  - 603
+chaupai-395:
+  devanagari: सिंघ कंध आयत उर सोहा। आनन अमित मदन मन मोहा॥
+  verse_type: chaupai
+  source_lines:
+  - 604
+  - 604
+chaupai-396:
+  devanagari: नयन नीर पुलकित अति गाता। मन धरि धीर कही मृदु बाता॥
+  verse_type: chaupai
+  source_lines:
+  - 605
+  - 605
+chaupai-397:
+  devanagari: नाथ दसानन कर मैं भ्राता। निसिचर बंस जनम सुरत्राता॥
+  verse_type: chaupai
+  source_lines:
+  - 606
+  - 606
+chaupai-398:
   devanagari: सहज पापप्रिय तामस देहा। जथा उलूकहि तम पर नेहा॥
-doha-43:
+  verse_type: chaupai
+  source_lines:
+  - 607
+  - 607
+doha-45:
   devanagari: 'श्रवन सुजसु सुनि आयउँ प्रभु भंजन भव भीर।
 
     त्राहि त्राहि आरति हरन सरन सुखद रघुबीर'
-chaupai-394:
-  devanagari: अस कहि करत दंडवत देखा। तुरत उठे प्रभु हरष बिसेषा॥
-chaupai-395:
-  devanagari: दीन बचन सुनि प्रभु मन भावा। भुज बिसाल गहि हृदयँ लगावा॥
-chaupai-396:
-  devanagari: अनुज सहित मिलि ढिग बैठारी। बोले बचन भगत भयहारी॥
-chaupai-397:
-  devanagari: कहु लंकेस सहित परिवारा। कुसल कुठाहर बास तुम्हारा॥
-chaupai-398:
-  devanagari: खल मंडलीं बसहु दिनु राती। सखा धरम निबहइ केहि भाँती॥
+  verse_type: doha
+  source_lines:
+  - 609
+  - 610
+  source_number: ४५
 chaupai-399:
-  devanagari: मैं जानउँ तुम्हारि सब रीती। अति नय निपुन न भाव अनीती॥
+  devanagari: अस कहि करत दंडवत देखा। तुरत उठे प्रभु हरष बिसेषा॥
+  verse_type: chaupai
+  source_lines:
+  - 612
+  - 612
 chaupai-400:
-  devanagari: बरु भल बास नरक कर ताता। दुष्ट संग जनि देइ बिधाता॥
+  devanagari: दीन बचन सुनि प्रभु मन भावा। भुज बिसाल गहि हृदयँ लगावा॥
+  verse_type: chaupai
+  source_lines:
+  - 613
+  - 613
 chaupai-401:
+  devanagari: अनुज सहित मिलि ढिग बैठारी। बोले बचन भगत भयहारी॥
+  verse_type: chaupai
+  source_lines:
+  - 614
+  - 614
+chaupai-402:
+  devanagari: कहु लंकेस सहित परिवारा। कुसल कुठाहर बास तुम्हारा॥
+  verse_type: chaupai
+  source_lines:
+  - 615
+  - 615
+chaupai-403:
+  devanagari: खल मंडलीं बसहु दिनु राती। सखा धरम निबहइ केहि भाँती॥
+  verse_type: chaupai
+  source_lines:
+  - 616
+  - 616
+chaupai-404:
+  devanagari: मैं जानउँ तुम्हारि सब रीती। अति नय निपुन न भाव अनीती॥
+  verse_type: chaupai
+  source_lines:
+  - 617
+  - 617
+chaupai-405:
+  devanagari: बरु भल बास नरक कर ताता। दुष्ट संग जनि देइ बिधाता॥
+  verse_type: chaupai
+  source_lines:
+  - 618
+  - 618
+chaupai-406:
   devanagari: अब पद देखि कुसल रघुराया। जौं तुम्ह कीन्ह जानि जन दाया॥
-doha-44:
+  verse_type: chaupai
+  source_lines:
+  - 619
+  - 619
+doha-46:
   devanagari: 'तब लगि कुसल न जीव कहुँ सपनेहुँ मन बिश्राम।
 
     जब लगि भजत न राम कहुँ सोक धाम तजि काम'
-chaupai-402:
-  devanagari: तब लगि हृदयँ बसत खल नाना। लोभ मोह मच्छर मद माना॥
-chaupai-403:
-  devanagari: जब लगि उर न बसत रघुनाथा। धरें चाप सायक कटि भाथा॥
-chaupai-404:
-  devanagari: ममता तरुन तमी अँधिआरी। राग द्वेष उलूक सुखकारी॥
-chaupai-405:
-  devanagari: तब लगि बसति जीव मन माहीं। जब लगि प्रभु प्रताप रबि नाहीं॥
-chaupai-406:
-  devanagari: अब मैं कुसल मिटे भय भारे। देखि राम पद कमल तुम्हारे॥
+  verse_type: doha
+  source_lines:
+  - 621
+  - 622
+  source_number: ४६
 chaupai-407:
-  devanagari: तुम्ह कृपाल जा पर अनुकूला। ताहि न ब्याप त्रिबिध भव सूला॥
+  devanagari: तब लगि हृदयँ बसत खल नाना। लोभ मोह मच्छर मद माना॥
+  verse_type: chaupai
+  source_lines:
+  - 624
+  - 624
 chaupai-408:
-  devanagari: मैं निसिचर अति अधम सुभाऊ। सुभ आचरनु कीन्ह नहिं काऊ॥
+  devanagari: जब लगि उर न बसत रघुनाथा। धरें चाप सायक कटि भाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 625
+  - 625
 chaupai-409:
+  devanagari: ममता तरुन तमी अँधिआरी। राग द्वेष उलूक सुखकारी॥
+  verse_type: chaupai
+  source_lines:
+  - 626
+  - 626
+chaupai-410:
+  devanagari: तब लगि बसति जीव मन माहीं। जब लगि प्रभु प्रताप रबि नाहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 627
+  - 627
+chaupai-411:
+  devanagari: अब मैं कुसल मिटे भय भारे। देखि राम पद कमल तुम्हारे॥
+  verse_type: chaupai
+  source_lines:
+  - 628
+  - 628
+chaupai-412:
+  devanagari: तुम्ह कृपाल जा पर अनुकूला। ताहि न ब्याप त्रिबिध भव सूला॥
+  verse_type: chaupai
+  source_lines:
+  - 629
+  - 629
+chaupai-413:
+  devanagari: मैं निसिचर अति अधम सुभाऊ। सुभ आचरनु कीन्ह नहिं काऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 630
+  - 630
+chaupai-414:
   devanagari: जासु रूप मुनि ध्यान न आवा। तेहिं प्रभु हरषि हृदयँ मोहि लावा॥
-doha-45:
-  devanagari: '–अहोभाग्य मम अमित अति राम कृपा सुख पुंज।
+  verse_type: chaupai
+  source_lines:
+  - 631
+  - 631
+doha-47:
+  devanagari: 'अहोभाग्य मम अमित अति राम कृपा सुख पुंज।
 
     देखेउँ नयन बिरंचि सिब सेब्य जुगल पद कंज'
-chaupai-410:
-  devanagari: सुनहु सखा निज कहउँ सुभाऊ। जान भुसुंडि संभु गिरिजाऊ॥
-chaupai-411:
-  devanagari: जौं नर होइ चराचर द्रोही। आवे सभय सरन तकि मोही॥
-chaupai-412:
-  devanagari: तजि मद मोह कपट छल नाना। करउँ सद्य तेहि साधु समाना॥
-chaupai-413:
-  devanagari: जननी जनक बंधु सुत दारा। तनु धनु भवन सुह्रद परिवारा॥
-chaupai-414:
-  devanagari: सब कै ममता ताग बटोरी। मम पद मनहि बाँध बरि डोरी॥
+  verse_type: doha
+  source_lines:
+  - 632
+  - 633
+  source_number: ४७
 chaupai-415:
-  devanagari: समदरसी इच्छा कछु नाहीं। हरष सोक भय नहिं मन माहीं॥
+  devanagari: सुनहु सखा निज कहउँ सुभाऊ। जान भुसुंडि संभु गिरिजाऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 635
+  - 635
 chaupai-416:
-  devanagari: अस सज्जन मम उर बस कैसें। लोभी हृदयँ बसइ धनु जैसें॥
+  devanagari: जौं नर होइ चराचर द्रोही। आवे सभय सरन तकि मोही॥
+  verse_type: chaupai
+  source_lines:
+  - 636
+  - 636
 chaupai-417:
+  devanagari: तजि मद मोह कपट छल नाना। करउँ सद्य तेहि साधु समाना॥
+  verse_type: chaupai
+  source_lines:
+  - 637
+  - 637
+chaupai-418:
+  devanagari: जननी जनक बंधु सुत दारा। तनु धनु भवन सुह्रद परिवारा॥
+  verse_type: chaupai
+  source_lines:
+  - 638
+  - 638
+chaupai-419:
+  devanagari: सब कै ममता ताग बटोरी। मम पद मनहि बाँध बरि डोरी॥
+  verse_type: chaupai
+  source_lines:
+  - 639
+  - 639
+chaupai-420:
+  devanagari: समदरसी इच्छा कछु नाहीं। हरष सोक भय नहिं मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 640
+  - 640
+chaupai-421:
+  devanagari: अस सज्जन मम उर बस कैसें। लोभी हृदयँ बसइ धनु जैसें॥
+  verse_type: chaupai
+  source_lines:
+  - 641
+  - 641
+chaupai-422:
   devanagari: तुम्ह सारिखे संत प्रिय मोरें। धरउँ देह नहिं आन निहोरें॥
-doha-46:
+  verse_type: chaupai
+  source_lines:
+  - 642
+  - 642
+doha-48:
   devanagari: 'सगुन उपासक परहित निरत नीति दृढ़ नेम।
 
     ते नर प्रान समान मम जिन्ह कें द्विज पद प्रेम'
-chaupai-418:
-  devanagari: सुनु लंकेस सकल गुन तोरें। तातें तुम्ह अतिसय प्रिय मोरें॥
-chaupai-419:
-  devanagari: राम बचन सुनि बानर जूथा। सकल कहहिं जय कृपा बरूथा॥
-chaupai-420:
-  devanagari: सुनत बिभीषनु प्रभु कै बानी। नहिं अघात श्रवनामृत जानी॥
-chaupai-421:
-  devanagari: पद अंबुज गहि बारहिं बारा। हृदयँ समात न प्रेमु अपारा॥
-chaupai-422:
-  devanagari: सुनहु देव सचराचर स्वामी। प्रनतपाल उर अंतरजामी॥
+  verse_type: doha
+  source_lines:
+  - 644
+  - 645
+  source_number: ४८
 chaupai-423:
-  devanagari: उर कछु प्रथम बासना रही। प्रभु पद प्रीति सरित सो बही॥
+  devanagari: सुनु लंकेस सकल गुन तोरें। तातें तुम्ह अतिसय प्रिय मोरें॥
+  verse_type: chaupai
+  source_lines:
+  - 647
+  - 647
 chaupai-424:
-  devanagari: अब कृपाल निज भगति पावनी। देहु सदा सिव मन भावनी॥
+  devanagari: राम बचन सुनि बानर जूथा। सकल कहहिं जय कृपा बरूथा॥
+  verse_type: chaupai
+  source_lines:
+  - 648
+  - 648
 chaupai-425:
-  devanagari: एवमस्तु कहि प्रभु रनधीरा। मागा तुरत सिंधु कर नीरा॥
+  devanagari: सुनत बिभीषनु प्रभु कै बानी। नहिं अघात श्रवनामृत जानी॥
+  verse_type: chaupai
+  source_lines:
+  - 649
+  - 649
 chaupai-426:
-  devanagari: जदपि सखा तव इच्छा नाहीं। मोर दरसु अमोघ जग माहीं॥
+  devanagari: पद अंबुज गहि बारहिं बारा। हृदयँ समात न प्रेमु अपारा॥
+  verse_type: chaupai
+  source_lines:
+  - 650
+  - 650
 chaupai-427:
+  devanagari: सुनहु देव सचराचर स्वामी। प्रनतपाल उर अंतरजामी॥
+  verse_type: chaupai
+  source_lines:
+  - 651
+  - 651
+chaupai-428:
+  devanagari: उर कछु प्रथम बासना रही। प्रभु पद प्रीति सरित सो बही॥
+  verse_type: chaupai
+  source_lines:
+  - 652
+  - 652
+chaupai-429:
+  devanagari: अब कृपाल निज भगति पावनी। देहु सदा सिव मन भावनी॥
+  verse_type: chaupai
+  source_lines:
+  - 653
+  - 653
+chaupai-430:
+  devanagari: एवमस्तु कहि प्रभु रनधीरा। मागा तुरत सिंधु कर नीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 654
+  - 654
+chaupai-431:
+  devanagari: जदपि सखा तव इच्छा नाहीं। मोर दरसु अमोघ जग माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 655
+  - 655
+chaupai-432:
   devanagari: अस कहि राम तिलक तेहि सारा। सुमन बृष्टि नभ भई अपारा॥
-doha-47:
+  verse_type: chaupai
+  source_lines:
+  - 656
+  - 656
+doha-49:
   devanagari: 'रावन क्रोध अनल निज स्वास समीर प्रचंड।
 
-    जरत बिभीषनु राखेउ दीन्हेहु राजु अखंड॥४९(क)॥'
-chaupai-428:
-  devanagari: सोइ संपदा बिभीषनहि सकुचि दीन्ह रघुनाथ॥४९(ख)॥
-chaupai-429:
-  devanagari: अस प्रभु छाड़ि भजहिं जे आना। ते नर पसु बिनु पूँछ बिषाना॥
-chaupai-430:
-  devanagari: निज जन जानि ताहि अपनावा। प्रभु सुभाव कपि कुल मन भावा॥
-chaupai-431:
-  devanagari: पुनि सर्बग्य सर्ब उर बासी। सर्बरूप सब रहित उदासी॥
-chaupai-432:
-  devanagari: बोले बचन नीति प्रतिपालक। कारन मनुज दनुज कुल घालक॥
+    जरत बिभीषनु राखेउ दीन्हेहु राजु अखंड'
+  verse_type: doha
+  source_lines:
+  - 658
+  - 659
+  source_number: ४९(क)
+doha-50:
+  devanagari: 'जो संपति सिव रावनहि दीन्हि दिएँ दस माथ।
+
+    सोइ संपदा बिभीषनहि सकुचि दीन्ह रघुनाथ'
+  verse_type: doha
+  source_lines:
+  - 660
+  - 661
+  source_number: ४९(ख)
 chaupai-433:
-  devanagari: सुनु कपीस लंकापति बीरा। केहि बिधि तरिअ जलधि गंभीरा॥
+  devanagari: अस प्रभु छाड़ि भजहिं जे आना। ते नर पसु बिनु पूँछ बिषाना॥
+  verse_type: chaupai
+  source_lines:
+  - 663
+  - 663
 chaupai-434:
-  devanagari: संकुल मकर उरग झष जाती। अति अगाध दुस्तर सब भाँती॥
+  devanagari: निज जन जानि ताहि अपनावा। प्रभु सुभाव कपि कुल मन भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 664
+  - 664
 chaupai-435:
-  devanagari: कह लंकेस सुनहु रघुनायक। कोटि सिंधु सोषक तव सायक॥
+  devanagari: पुनि सर्बग्य सर्ब उर बासी। सर्बरूप सब रहित उदासी॥
+  verse_type: chaupai
+  source_lines:
+  - 665
+  - 665
 chaupai-436:
+  devanagari: बोले बचन नीति प्रतिपालक। कारन मनुज दनुज कुल घालक॥
+  verse_type: chaupai
+  source_lines:
+  - 666
+  - 666
+chaupai-437:
+  devanagari: सुनु कपीस लंकापति बीरा। केहि बिधि तरिअ जलधि गंभीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 667
+  - 667
+chaupai-438:
+  devanagari: संकुल मकर उरग झष जाती। अति अगाध दुस्तर सब भाँती॥
+  verse_type: chaupai
+  source_lines:
+  - 668
+  - 668
+chaupai-439:
+  devanagari: कह लंकेस सुनहु रघुनायक। कोटि सिंधु सोषक तव सायक॥
+  verse_type: chaupai
+  source_lines:
+  - 669
+  - 669
+chaupai-440:
   devanagari: जद्यपि तदपि नीति असि गाई। बिनय करिअ सागर सन जाई॥
-doha-48:
+  verse_type: chaupai
+  source_lines:
+  - 670
+  - 670
+doha-51:
   devanagari: 'प्रभु तुम्हार कुलगुर जलधि कहिहि उपाय बिचारि।
 
     बिनु प्रयास सागर तरिहि सकल भालु कपि धारि'
-chaupai-437:
-  devanagari: सखा कही तुम्ह नीकि उपाई। करिअ दैव जौं होइ सहाई॥
-chaupai-438:
-  devanagari: मंत्र न यह लछिमन मन भावा। राम बचन सुनि अति दुख पावा॥
-chaupai-439:
-  devanagari: नाथ दैव कर कवन भरोसा। सोषिअ सिंधु करिअ मन रोसा॥
-chaupai-440:
-  devanagari: कादर मन कहुँ एक अधारा। दैव दैव आलसी पुकारा॥
+  verse_type: doha
+  source_lines:
+  - 672
+  - 673
+  source_number: ५०
 chaupai-441:
-  devanagari: सुनत बिहसि बोले रघुबीरा। ऐसेहिं करब धरहु मन धीरा॥
+  devanagari: सखा कही तुम्ह नीकि उपाई। करिअ दैव जौं होइ सहाई॥
+  verse_type: chaupai
+  source_lines:
+  - 675
+  - 675
 chaupai-442:
-  devanagari: अस कहि प्रभु अनुजहि समुझाई। सिंधु समीप गए रघुराई॥
+  devanagari: मंत्र न यह लछिमन मन भावा। राम बचन सुनि अति दुख पावा॥
+  verse_type: chaupai
+  source_lines:
+  - 676
+  - 676
 chaupai-443:
-  devanagari: प्रथम प्रनाम कीन्ह सिरु नाई। बैठे पुनि तट दर्भ डसाई॥
+  devanagari: नाथ दैव कर कवन भरोसा। सोषिअ सिंधु करिअ मन रोसा॥
+  verse_type: chaupai
+  source_lines:
+  - 677
+  - 677
 chaupai-444:
+  devanagari: कादर मन कहुँ एक अधारा। दैव दैव आलसी पुकारा॥
+  verse_type: chaupai
+  source_lines:
+  - 678
+  - 678
+chaupai-445:
+  devanagari: सुनत बिहसि बोले रघुबीरा। ऐसेहिं करब धरहु मन धीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 679
+  - 679
+chaupai-446:
+  devanagari: अस कहि प्रभु अनुजहि समुझाई। सिंधु समीप गए रघुराई॥
+  verse_type: chaupai
+  source_lines:
+  - 680
+  - 680
+chaupai-447:
+  devanagari: प्रथम प्रनाम कीन्ह सिरु नाई। बैठे पुनि तट दर्भ डसाई॥
+  verse_type: chaupai
+  source_lines:
+  - 681
+  - 681
+chaupai-448:
   devanagari: जबहिं बिभीषन प्रभु पहिं आए। पाछें रावन दूत पठाए॥
-doha-49:
+  verse_type: chaupai
+  source_lines:
+  - 682
+  - 682
+doha-52:
   devanagari: 'सकल चरित तिन्ह देखे धरें कपट कपि देह।
 
     प्रभु गुन हृदयँ सराहहिं सरनागत पर नेह'
-chaupai-445:
-  devanagari: प्रगट बखानहिं राम सुभाऊ। अति सप्रेम गा बिसरि दुराऊ॥
-chaupai-446:
-  devanagari: रिपु के दूत कपिन्ह तब जाने। सकल बाँधि कपीस पहिं आने॥
-chaupai-447:
-  devanagari: कह सुग्रीव सुनहु सब बानर। अंग भंग करि पठवहु निसिचर॥
-chaupai-448:
-  devanagari: सुनि सुग्रीव बचन कपि धाए। बाँधि कटक चहु पास फिराए॥
+  verse_type: doha
+  source_lines:
+  - 684
+  - 685
+  source_number: ५१
 chaupai-449:
-  devanagari: बहु प्रकार मारन कपि लागे। दीन पुकारत तदपि न त्यागे॥
+  devanagari: प्रगट बखानहिं राम सुभाऊ। अति सप्रेम गा बिसरि दुराऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 687
+  - 687
 chaupai-450:
-  devanagari: जो हमार हर नासा काना। तेहि कोसलाधीस कै आना॥
+  devanagari: रिपु के दूत कपिन्ह तब जाने। सकल बाँधि कपीस पहिं आने॥
+  verse_type: chaupai
+  source_lines:
+  - 688
+  - 688
 chaupai-451:
-  devanagari: सुनि लछिमन सब निकट बोलाए। दया लागि हँसि तुरत छोडाए॥
+  devanagari: कह सुग्रीव सुनहु सब बानर। अंग भंग करि पठवहु निसिचर॥
+  verse_type: chaupai
+  source_lines:
+  - 689
+  - 689
 chaupai-452:
+  devanagari: सुनि सुग्रीव बचन कपि धाए। बाँधि कटक चहु पास फिराए॥
+  verse_type: chaupai
+  source_lines:
+  - 690
+  - 690
+chaupai-453:
+  devanagari: बहु प्रकार मारन कपि लागे। दीन पुकारत तदपि न त्यागे॥
+  verse_type: chaupai
+  source_lines:
+  - 691
+  - 691
+chaupai-454:
+  devanagari: जो हमार हर नासा काना। तेहि कोसलाधीस कै आना॥
+  verse_type: chaupai
+  source_lines:
+  - 692
+  - 692
+chaupai-455:
+  devanagari: सुनि लछिमन सब निकट बोलाए। दया लागि हँसि तुरत छोडाए॥
+  verse_type: chaupai
+  source_lines:
+  - 693
+  - 693
+chaupai-456:
   devanagari: रावन कर दीजहु यह पाती। लछिमन बचन बाचु कुलघाती॥
-doha-50:
+  verse_type: chaupai
+  source_lines:
+  - 694
+  - 694
+doha-53:
   devanagari: 'कहेहु मुखागर मूढ़ सन मम संदेसु उदार।
 
     सीता देइ मिलेहु न त आवा काल तुम्हार'
-chaupai-453:
-  devanagari: तुरत नाइ लछिमन पद माथा। चले दूत बरनत गुन गाथा॥
-chaupai-454:
-  devanagari: कहत राम जसु लंकाँ आए। रावन चरन सीस तिन्ह नाए॥
-chaupai-455:
-  devanagari: बिहसि दसानन पूँछी बाता। कहसि न सुक आपनि कुसलाता॥
-chaupai-456:
-  devanagari: पुनि कहु खबरि बिभीषन केरी। जाहि मृत्यु आई अति नेरी॥
+  verse_type: doha
+  source_lines:
+  - 696
+  - 697
+  source_number: ५२
 chaupai-457:
-  devanagari: करत राज लंका सठ त्यागी। होइहि जब कर कीट अभागी॥
+  devanagari: तुरत नाइ लछिमन पद माथा। चले दूत बरनत गुन गाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 699
+  - 699
 chaupai-458:
-  devanagari: पुनि कहु भालु कीस कटकाई। कठिन काल प्रेरित चलि आई॥
+  devanagari: कहत राम जसु लंकाँ आए। रावन चरन सीस तिन्ह नाए॥
+  verse_type: chaupai
+  source_lines:
+  - 700
+  - 700
 chaupai-459:
-  devanagari: जिन्ह के जीवन कर रखवारा। भयउ मृदुल चित सिंधु बिचारा॥
+  devanagari: बिहसि दसानन पूँछी बाता। कहसि न सुक आपनि कुसलाता॥
+  verse_type: chaupai
+  source_lines:
+  - 701
+  - 701
 chaupai-460:
+  devanagari: पुनि कहु खबरि बिभीषन केरी। जाहि मृत्यु आई अति नेरी॥
+  verse_type: chaupai
+  source_lines:
+  - 702
+  - 702
+chaupai-461:
+  devanagari: करत राज लंका सठ त्यागी। होइहि जब कर कीट अभागी॥
+  verse_type: chaupai
+  source_lines:
+  - 703
+  - 703
+chaupai-462:
+  devanagari: पुनि कहु भालु कीस कटकाई। कठिन काल प्रेरित चलि आई॥
+  verse_type: chaupai
+  source_lines:
+  - 704
+  - 704
+chaupai-463:
+  devanagari: जिन्ह के जीवन कर रखवारा। भयउ मृदुल चित सिंधु बिचारा॥
+  verse_type: chaupai
+  source_lines:
+  - 705
+  - 705
+chaupai-464:
   devanagari: कहु तपसिन्ह कै बात बहोरी। जिन्ह के हृदयँ त्रास अति मोरी॥
-doha-51:
-  devanagari: '–की भइ भेंट कि फिरि गए श्रवन सुजसु सुनि मोर।
+  verse_type: chaupai
+  source_lines:
+  - 706
+  - 706
+doha-54:
+  devanagari: 'की भइ भेंट कि फिरि गए श्रवन सुजसु सुनि मोर।
 
     कहसि न रिपु दल तेज बल बहुत चकित चित तोर'
-chaupai-461:
-  devanagari: नाथ कृपा करि पूँछेहु जैसें। मानहु कहा क्रोध तजि तैसें॥
-chaupai-462:
-  devanagari: मिला जाइ जब अनुज तुम्हारा। जातहिं राम तिलक तेहि सारा॥
-chaupai-463:
-  devanagari: रावन दूत हमहि सुनि काना। कपिन्ह बाँधि दीन्हे दुख नाना॥
-chaupai-464:
-  devanagari: श्रवन नासिका काटै लागे। राम सपथ दीन्हे हम त्यागे॥
+  verse_type: doha
+  source_lines:
+  - 707
+  - 708
+  source_number: ५३
 chaupai-465:
-  devanagari: पूँछिहु नाथ राम कटकाई। बदन कोटि सत बरनि न जाई॥
+  devanagari: नाथ कृपा करि पूँछेहु जैसें। मानहु कहा क्रोध तजि तैसें॥
+  verse_type: chaupai
+  source_lines:
+  - 710
+  - 710
 chaupai-466:
-  devanagari: नाना बरन भालु कपि धारी। बिकटानन बिसाल भयकारी॥
+  devanagari: मिला जाइ जब अनुज तुम्हारा। जातहिं राम तिलक तेहि सारा॥
+  verse_type: chaupai
+  source_lines:
+  - 711
+  - 711
 chaupai-467:
-  devanagari: जेहिं पुर दहेउ हतेउ सुत तोरा। सकल कपिन्ह महँ तेहि बलु थोरा॥
+  devanagari: रावन दूत हमहि सुनि काना। कपिन्ह बाँधि दीन्हे दुख नाना॥
+  verse_type: chaupai
+  source_lines:
+  - 712
+  - 712
 chaupai-468:
+  devanagari: श्रवन नासिका काटै लागे। राम सपथ दीन्हे हम त्यागे॥
+  verse_type: chaupai
+  source_lines:
+  - 713
+  - 713
+chaupai-469:
+  devanagari: पूँछिहु नाथ राम कटकाई। बदन कोटि सत बरनि न जाई॥
+  verse_type: chaupai
+  source_lines:
+  - 714
+  - 714
+chaupai-470:
+  devanagari: नाना बरन भालु कपि धारी। बिकटानन बिसाल भयकारी॥
+  verse_type: chaupai
+  source_lines:
+  - 715
+  - 715
+chaupai-471:
+  devanagari: जेहिं पुर दहेउ हतेउ सुत तोरा। सकल कपिन्ह महँ तेहि बलु थोरा॥
+  verse_type: chaupai
+  source_lines:
+  - 716
+  - 716
+chaupai-472:
   devanagari: अमित नाम भट कठिन कराला। अमित नाग बल बिपुल बिसाला॥
-doha-52:
+  verse_type: chaupai
+  source_lines:
+  - 717
+  - 717
+doha-55:
   devanagari: 'द्विबिद मयंद नील नल अंगद गद बिकटासि।
 
     दधिमुख केहरि निसठ सठ जामवंत बलरासि'
-chaupai-469:
-  devanagari: ए कपि सब सुग्रीव समाना। इन्ह सम कोटिन्ह गनइ को नाना॥
-chaupai-470:
-  devanagari: राम कृपाँ अतुलित बल तिन्हहीं। तृन समान त्रेलोकहि गनहीं॥
-chaupai-471:
-  devanagari: अस मैं सुना श्रवन दसकंधर। पदुम अठारह जूथप बंदर॥
-chaupai-472:
-  devanagari: नाथ कटक महँ सो कपि नाहीं। जो न तुम्हहि जीतै रन माहीं॥
+  verse_type: doha
+  source_lines:
+  - 719
+  - 720
+  source_number: ५४
 chaupai-473:
-  devanagari: परम क्रोध मीजहिं सब हाथा। आयसु पै न देहिं रघुनाथा॥
+  devanagari: ए कपि सब सुग्रीव समाना। इन्ह सम कोटिन्ह गनइ को नाना॥
+  verse_type: chaupai
+  source_lines:
+  - 722
+  - 722
 chaupai-474:
-  devanagari: सोषहिं सिंधु सहित झष ब्याला। पूरहीं न त भरि कुधर बिसाला॥
+  devanagari: राम कृपाँ अतुलित बल तिन्हहीं। तृन समान त्रेलोकहि गनहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 723
+  - 723
 chaupai-475:
-  devanagari: मर्दि गर्द मिलवहिं दससीसा। ऐसेइ बचन कहहिं सब कीसा॥
+  devanagari: अस मैं सुना श्रवन दसकंधर। पदुम अठारह जूथप बंदर॥
+  verse_type: chaupai
+  source_lines:
+  - 724
+  - 724
 chaupai-476:
+  devanagari: नाथ कटक महँ सो कपि नाहीं। जो न तुम्हहि जीतै रन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 725
+  - 725
+chaupai-477:
+  devanagari: परम क्रोध मीजहिं सब हाथा। आयसु पै न देहिं रघुनाथा॥
+  verse_type: chaupai
+  source_lines:
+  - 726
+  - 726
+chaupai-478:
+  devanagari: सोषहिं सिंधु सहित झष ब्याला। पूरहीं न त भरि कुधर बिसाला॥
+  verse_type: chaupai
+  source_lines:
+  - 727
+  - 727
+chaupai-479:
+  devanagari: मर्दि गर्द मिलवहिं दससीसा। ऐसेइ बचन कहहिं सब कीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 728
+  - 728
+chaupai-480:
   devanagari: गर्जहिं तर्जहिं सहज असंका। मानहु ग्रसन चहत हहिं लंका॥
-doha-53:
-  devanagari: '–सहज सूर कपि भालु सब पुनि सिर पर प्रभु राम।
+  verse_type: chaupai
+  source_lines:
+  - 729
+  - 729
+doha-56:
+  devanagari: 'सहज सूर कपि भालु सब पुनि सिर पर प्रभु राम।
 
     रावन काल कोटि कहु जीति सकहिं संग्राम'
-chaupai-477:
-  devanagari: राम तेज बल बुधि बिपुलाई। सेस सहस सत सकहि न गाई॥
-chaupai-478:
-  devanagari: सक सर एक सोसि सत सागर। तब भ्रातहि पूँछेउ नय नागर॥
-chaupai-479:
-  devanagari: तासु बचन सुनि सागर पाहीं। मागत पंथ कृपा मन माहीं॥
-chaupai-480:
-  devanagari: सुनत बचन बिहसा दससीसा। जौं असि मति सहाय कृत कीसा॥
+  verse_type: doha
+  source_lines:
+  - 730
+  - 731
+  source_number: ५५
 chaupai-481:
-  devanagari: सहज भीरु कर बचन दृढ़ाई। सागर सन ठानी मचलाई॥
+  devanagari: राम तेज बल बुधि बिपुलाई। सेस सहस सत सकहि न गाई॥
+  verse_type: chaupai
+  source_lines:
+  - 733
+  - 733
 chaupai-482:
-  devanagari: मूढ़ मृषा का करसि बड़ाई। रिपु बल बुद्धि थाह मैं पाई॥
+  devanagari: सक सर एक सोसि सत सागर। तब भ्रातहि पूँछेउ नय नागर॥
+  verse_type: chaupai
+  source_lines:
+  - 734
+  - 734
 chaupai-483:
-  devanagari: सचिव सभीत बिभीषन जाकें। बिजय बिभूति कहाँ जग ताकें॥
+  devanagari: तासु बचन सुनि सागर पाहीं। मागत पंथ कृपा मन माहीं॥
+  verse_type: chaupai
+  source_lines:
+  - 735
+  - 735
 chaupai-484:
-  devanagari: सुनि खल बचन दूत रिस बाढ़ी। समय बिचारि पत्रिका काढ़ी॥
+  devanagari: सुनत बचन बिहसा दससीसा। जौं असि मति सहाय कृत कीसा॥
+  verse_type: chaupai
+  source_lines:
+  - 736
+  - 736
 chaupai-485:
-  devanagari: रामानुज दीन्ही यह पाती। नाथ बचाइ जुड़ावहु छाती॥
+  devanagari: सहज भीरु कर बचन दृढ़ाई। सागर सन ठानी मचलाई॥
+  verse_type: chaupai
+  source_lines:
+  - 737
+  - 737
 chaupai-486:
-  devanagari: बिहसि बाम कर लीन्ही रावन। सचिव बोलि सठ लाग बचावन॥
-doha-54:
-  devanagari: '–बातन्ह मनहि रिझाइ सठ जनि घालसि कुल खीस।
-
-    राम बिरोध न उबरसि सरन बिष्नु अज ईस॥५६(क)॥'
+  devanagari: मूढ़ मृषा का करसि बड़ाई। रिपु बल बुद्धि थाह मैं पाई॥
+  verse_type: chaupai
+  source_lines:
+  - 738
+  - 738
 chaupai-487:
-  devanagari: होहि कि राम सरानल खल कुल सहित पतंग॥५६(ख)॥
+  devanagari: सचिव सभीत बिभीषन जाकें। बिजय बिभूति कहाँ जग ताकें॥
+  verse_type: chaupai
+  source_lines:
+  - 739
+  - 739
 chaupai-488:
-  devanagari: सुनत सभय मन मुख मुसुकाई। कहत दसानन सबहि सुनाई॥
+  devanagari: सुनि खल बचन दूत रिस बाढ़ी। समय बिचारि पत्रिका काढ़ी॥
+  verse_type: chaupai
+  source_lines:
+  - 740
+  - 740
 chaupai-489:
-  devanagari: भूमि परा कर गहत अकासा। लघु तापस कर बाग बिलासा॥
+  devanagari: रामानुज दीन्ही यह पाती। नाथ बचाइ जुड़ावहु छाती॥
+  verse_type: chaupai
+  source_lines:
+  - 741
+  - 741
 chaupai-490:
-  devanagari: कह सुक नाथ सत्य सब बानी। समुझहु छाड़ि प्रकृति अभिमानी॥
+  devanagari: बिहसि बाम कर लीन्ही रावन। सचिव बोलि सठ लाग बचावन॥
+  verse_type: chaupai
+  source_lines:
+  - 742
+  - 742
+doha-57:
+  devanagari: 'बातन्ह मनहि रिझाइ सठ जनि घालसि कुल खीस।
+
+    राम बिरोध न उबरसि सरन बिष्नु अज ईस'
+  verse_type: doha
+  source_lines:
+  - 743
+  - 744
+  source_number: ५६(क)
+doha-58:
+  devanagari: 'की तजि मान अनुज इव प्रभु पद पंकज भृंग।
+
+    होहि कि राम सरानल खल कुल सहित पतंग'
+  verse_type: doha
+  source_lines:
+  - 745
+  - 746
+  source_number: ५६(ख)
 chaupai-491:
-  devanagari: सुनहु बचन मम परिहरि क्रोधा। नाथ राम सन तजहु बिरोधा॥
+  devanagari: सुनत सभय मन मुख मुसुकाई। कहत दसानन सबहि सुनाई॥
+  verse_type: chaupai
+  source_lines:
+  - 748
+  - 748
 chaupai-492:
-  devanagari: अति कोमल रघुबीर सुभाऊ। जद्यपि अखिल लोक कर राऊ॥
+  devanagari: भूमि परा कर गहत अकासा। लघु तापस कर बाग बिलासा॥
+  verse_type: chaupai
+  source_lines:
+  - 749
+  - 749
 chaupai-493:
-  devanagari: मिलत कृपा तुम्ह पर प्रभु करिही। उर अपराध न एकउ धरिही॥
+  devanagari: कह सुक नाथ सत्य सब बानी। समुझहु छाड़ि प्रकृति अभिमानी॥
+  verse_type: chaupai
+  source_lines:
+  - 750
+  - 750
 chaupai-494:
-  devanagari: जब तेहिं कहा देन बैदेही। चरन प्रहार कीन्ह सठ तेही॥
+  devanagari: सुनहु बचन मम परिहरि क्रोधा। नाथ राम सन तजहु बिरोधा॥
+  verse_type: chaupai
+  source_lines:
+  - 751
+  - 751
 chaupai-495:
-  devanagari: नाइ चरन सिरु चला सो तहाँ। कृपासिंधु रघुनायक जहाँ॥
+  devanagari: अति कोमल रघुबीर सुभाऊ। जद्यपि अखिल लोक कर राऊ॥
+  verse_type: chaupai
+  source_lines:
+  - 752
+  - 752
 chaupai-496:
-  devanagari: करि प्रनामु निज कथा सुनाई। राम कृपाँ आपनि गति पाई॥
+  devanagari: मिलत कृपा तुम्ह पर प्रभु करिही। उर अपराध न एकउ धरिही॥
+  verse_type: chaupai
+  source_lines:
+  - 753
+  - 753
 chaupai-497:
-  devanagari: रिषि अगस्ति कीं साप भवानी। राछस भयउ रहा मुनि ग्यानी॥
+  devanagari: जनकसुता रघुनाथहि दीजे। एतना कहा मोर प्रभु कीजे।
+  verse_type: chaupai
+  source_lines:
+  - 754
+  - 754
 chaupai-498:
+  devanagari: जब तेहिं कहा देन बैदेही। चरन प्रहार कीन्ह सठ तेही॥
+  verse_type: chaupai
+  source_lines:
+  - 755
+  - 755
+chaupai-499:
+  devanagari: नाइ चरन सिरु चला सो तहाँ। कृपासिंधु रघुनायक जहाँ॥
+  verse_type: chaupai
+  source_lines:
+  - 756
+  - 756
+chaupai-500:
+  devanagari: करि प्रनामु निज कथा सुनाई। राम कृपाँ आपनि गति पाई॥
+  verse_type: chaupai
+  source_lines:
+  - 757
+  - 757
+chaupai-501:
+  devanagari: रिषि अगस्ति कीं साप भवानी। राछस भयउ रहा मुनि ग्यानी॥
+  verse_type: chaupai
+  source_lines:
+  - 758
+  - 758
+chaupai-502:
   devanagari: बंदि राम पद बारहिं बारा। मुनि निज आश्रम कहुँ पगु धारा॥
-doha-55:
+  verse_type: chaupai
+  source_lines:
+  - 759
+  - 759
+doha-59:
   devanagari: 'बिनय न मानत जलधि जड़ गए तीन दिन बीति।
 
     बोले राम सकोप तब भय बिनु होइ न प्रीति'
-chaupai-499:
-  devanagari: लछिमन बान सरासन आनू। सोषौं बारिधि बिसिख कृसानू॥
-chaupai-500:
-  devanagari: सठ सन बिनय कुटिल सन प्रीती। सहज कृपन सन सुंदर नीती॥
-chaupai-501:
-  devanagari: ममता रत सन ग्यान कहानी। अति लोभी सन बिरति बखानी॥
-chaupai-502:
-  devanagari: क्रोधिहि सम कामिहि हरि कथा। ऊसर बीज बएँ फल जथा॥
+  verse_type: doha
+  source_lines:
+  - 761
+  - 762
+  source_number: ५७
 chaupai-503:
-  devanagari: अस कहि रघुपति चाप चढ़ावा। यह मत लछिमन के मन भावा॥
+  devanagari: लछिमन बान सरासन आनू। सोषौं बारिधि बिसिख कृसानू॥
+  verse_type: chaupai
+  source_lines:
+  - 764
+  - 764
 chaupai-504:
-  devanagari: संघानेउ प्रभु बिसिख कराला। उठी उदधि उर अंतर ज्वाला॥
+  devanagari: सठ सन बिनय कुटिल सन प्रीती। सहज कृपन सन सुंदर नीती॥
+  verse_type: chaupai
+  source_lines:
+  - 765
+  - 765
 chaupai-505:
-  devanagari: मकर उरग झष गन अकुलाने। जरत जंतु जलनिधि जब जाने॥
+  devanagari: ममता रत सन ग्यान कहानी। अति लोभी सन बिरति बखानी॥
+  verse_type: chaupai
+  source_lines:
+  - 766
+  - 766
 chaupai-506:
+  devanagari: क्रोधिहि सम कामिहि हरि कथा। ऊसर बीज बएँ फल जथा॥
+  verse_type: chaupai
+  source_lines:
+  - 767
+  - 767
+chaupai-507:
+  devanagari: अस कहि रघुपति चाप चढ़ावा। यह मत लछिमन के मन भावा॥
+  verse_type: chaupai
+  source_lines:
+  - 768
+  - 768
+chaupai-508:
+  devanagari: संघानेउ प्रभु बिसिख कराला। उठी उदधि उर अंतर ज्वाला॥
+  verse_type: chaupai
+  source_lines:
+  - 769
+  - 769
+chaupai-509:
+  devanagari: मकर उरग झष गन अकुलाने। जरत जंतु जलनिधि जब जाने॥
+  verse_type: chaupai
+  source_lines:
+  - 770
+  - 770
+chaupai-510:
   devanagari: कनक थार भरि मनि गन नाना। बिप्र रूप आयउ तजि माना॥
-doha-56:
+  verse_type: chaupai
+  source_lines:
+  - 771
+  - 771
+doha-60:
   devanagari: 'काटेहिं पइ कदरी फरइ कोटि जतन कोउ सींच।
 
     बिनय न मान खगेस सुनु डाटेहिं पइ नव नीच'
-chaupai-507:
-  devanagari: सभय सिंधु गहि पद प्रभु केरे। छमहु नाथ सब अवगुन मेरे॥
-chaupai-508:
-  devanagari: गगन समीर अनल जल धरनी। इन्ह कइ नाथ सहज जड़ करनी॥
-chaupai-509:
-  devanagari: तव प्रेरित मायाँ उपजाए। सृष्टि हेतु सब ग्रंथनि गाए॥
-chaupai-510:
-  devanagari: प्रभु आयसु जेहि कहँ जस अहई। सो तेहि भाँति रहे सुख लहई॥
+  verse_type: doha
+  source_lines:
+  - 773
+  - 774
+  source_number: ५८
 chaupai-511:
-  devanagari: प्रभु भल कीन्ही मोहि सिख दीन्ही। मरजादा पुनि तुम्हरी कीन्ही॥
+  devanagari: सभय सिंधु गहि पद प्रभु केरे। छमहु नाथ सब अवगुन मेरे॥
+  verse_type: chaupai
+  source_lines:
+  - 776
+  - 776
 chaupai-512:
-  devanagari: ढोल गवाँर सूद्र पसु नारी। सकल ताड़ना के अधिकारी॥
+  devanagari: गगन समीर अनल जल धरनी। इन्ह कइ नाथ सहज जड़ करनी॥
+  verse_type: chaupai
+  source_lines:
+  - 777
+  - 777
 chaupai-513:
-  devanagari: प्रभु प्रताप मैं जाब सुखाई। उतरिहि कटकु न मोरि बड़ाई॥
+  devanagari: तव प्रेरित मायाँ उपजाए। सृष्टि हेतु सब ग्रंथनि गाए॥
+  verse_type: chaupai
+  source_lines:
+  - 778
+  - 778
 chaupai-514:
+  devanagari: प्रभु आयसु जेहि कहँ जस अहई। सो तेहि भाँति रहे सुख लहई॥
+  verse_type: chaupai
+  source_lines:
+  - 779
+  - 779
+chaupai-515:
+  devanagari: प्रभु भल कीन्ही मोहि सिख दीन्ही। मरजादा पुनि तुम्हरी कीन्ही॥
+  verse_type: chaupai
+  source_lines:
+  - 780
+  - 780
+chaupai-516:
+  devanagari: ढोल गवाँर सूद्र पसु नारी। सकल ताड़ना के अधिकारी॥
+  verse_type: chaupai
+  source_lines:
+  - 781
+  - 781
+chaupai-517:
+  devanagari: प्रभु प्रताप मैं जाब सुखाई। उतरिहि कटकु न मोरि बड़ाई॥
+  verse_type: chaupai
+  source_lines:
+  - 782
+  - 782
+chaupai-518:
   devanagari: प्रभु अग्या अपेल श्रुति गाई। करौं सो बेगि जौ तुम्हहि सोहाई॥
-doha-57:
+  verse_type: chaupai
+  source_lines:
+  - 783
+  - 783
+doha-61:
   devanagari: 'सुनत बिनीत बचन अति कह कृपाल मुसुकाइ।
 
     जेहि बिधि उतरै कपि कटकु तात सो कहहु उपाइ'
-chaupai-515:
-  devanagari: नाथ नील नल कपि द्वौ भाई। लरिकाई रिषि आसिष पाई॥
-chaupai-516:
-  devanagari: तिन्ह के परस किएँ गिरि भारे। तरिहहिं जलधि प्रताप तुम्हारे॥
-chaupai-517:
-  devanagari: मैं पुनि उर धरि प्रभुताई। करिहउँ बल अनुमान सहाई॥
-chaupai-518:
-  devanagari: एहि बिधि नाथ पयोधि बँधाइअ। जेहिं यह सुजसु लोक तिहुँ गाइअ॥
+  verse_type: doha
+  source_lines:
+  - 785
+  - 786
+  source_number: ५९
 chaupai-519:
-  devanagari: एहि सर मम उत्तर तट बासी। हतहु नाथ खल नर अघ रासी॥
+  devanagari: नाथ नील नल कपि द्वौ भाई। लरिकाई रिषि आसिष पाई॥
+  verse_type: chaupai
+  source_lines:
+  - 788
+  - 788
 chaupai-520:
-  devanagari: सुनि कृपाल सागर मन पीरा। तुरतहिं हरी राम रनधीरा॥
+  devanagari: तिन्ह के परस किएँ गिरि भारे। तरिहहिं जलधि प्रताप तुम्हारे॥
+  verse_type: chaupai
+  source_lines:
+  - 789
+  - 789
 chaupai-521:
-  devanagari: देखि राम बल पौरुष भारी। हरषि पयोनिधि भयउ सुखारी॥
+  devanagari: मैं पुनि उर धरि प्रभुताई। करिहउँ बल अनुमान सहाई॥
+  verse_type: chaupai
+  source_lines:
+  - 790
+  - 790
 chaupai-522:
+  devanagari: एहि बिधि नाथ पयोधि बँधाइअ। जेहिं यह सुजसु लोक तिहुँ गाइअ॥
+  verse_type: chaupai
+  source_lines:
+  - 791
+  - 791
+chaupai-523:
+  devanagari: एहि सर मम उत्तर तट बासी। हतहु नाथ खल नर अघ रासी॥
+  verse_type: chaupai
+  source_lines:
+  - 792
+  - 792
+chaupai-524:
+  devanagari: सुनि कृपाल सागर मन पीरा। तुरतहिं हरी राम रनधीरा॥
+  verse_type: chaupai
+  source_lines:
+  - 793
+  - 793
+chaupai-525:
+  devanagari: देखि राम बल पौरुष भारी। हरषि पयोनिधि भयउ सुखारी॥
+  verse_type: chaupai
+  source_lines:
+  - 794
+  - 794
+chaupai-526:
   devanagari: सकल चरित कहि प्रभुहि सुनावा। चरन बंदि पाथोधि सिधावा॥
-doha-58:
+  verse_type: chaupai
+  source_lines:
+  - 795
+  - 795
+chhanda-06:
+  devanagari: 'निज भवन गवनेउ सिंधु श्रीरघुपतिहि यह मत भायऊ।
+
+    यह चरित कलि मलहर जथामति दास तुलसी गायऊ॥
+
+    सुख भवन संसय समन दवन बिषाद रघुपति गुन गना॥
+
+    तजि सकल आस भरोस गावहि सुनहि संतत सठ मना॥'
+  verse_type: chhanda
+  source_lines:
+  - 797
+  - 800
+  source_section: 3
+doha-62:
   devanagari: 'सकल सुमंगल दायक रघुनायक गुन गान।
 
     सादर सुनहिं ते तरहिं भव सिंधु बिना जलजान'
+  verse_type: doha
+  source_lines:
+  - 802
+  - 803
+  source_number: ६०

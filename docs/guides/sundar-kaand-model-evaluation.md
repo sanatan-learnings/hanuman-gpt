@@ -1,5 +1,11 @@
 # Sundar Kaand text-generation model evaluation
 
+The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+has ten unchanged SDK prompts prepared. It is blocked before generation because
+the configured OpenAI key returned HTTP 401. This is not a quality result.
+The [full NVIDIA catalog review](sundar-kaand-nvidia-model-review.md) found no
+documented Awadhi-specific basis to select a current candidate.
+
 ## Decision: Super VL not selected for Sundar Kaand enrichment
 
 On 2026-12-23, following review with the project owner, record

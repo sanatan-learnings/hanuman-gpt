@@ -1,0 +1,110 @@
+{
+  "status": "blocked before generation: configured OpenAI API key returned HTTP 401 on GET /v1/models",
+  "requested_model": "gpt-6.2-sol",
+  "sdk_source_commit": "748898e7b7bab3b48c16d0b94cdec215ae08cdca",
+  "api": "https://api.openai.com/v1/responses",
+  "source_sha256": "bb62e8275db9f78e76f334e6571a5a9a2a9174e5470570197faf14efc06cb647",
+  "reasoning_effort": "low",
+  "max_output_tokens": 8192,
+  "concurrency": 1,
+  "automatic_retries": 0,
+  "differences_from_super_vl": [
+    "OpenAI Responses API instead of NVIDIA Chat Completions",
+    "reasoning low instead of none; model does not support none",
+    "temperature omitted; no claim of identical sampling settings"
+  ],
+  "entries": [
+    {
+      "position": 36,
+      "verse_id": "chaupai-31",
+      "request_sha256": "c42848bd997649c8079a3248c9d71889e9a2def6cf0ad9c087d7fb67b7a62336",
+      "source_lines": [
+        57,
+        57
+      ]
+    },
+    {
+      "position": 37,
+      "verse_id": "chaupai-32",
+      "request_sha256": "4890ba7707e2aa8e9786b455777b820c80a783a54541b69f5163943defebf9c6",
+      "source_lines": [
+        58,
+        58
+      ]
+    },
+    {
+      "position": 38,
+      "verse_id": "chhanda-01",
+      "request_sha256": "03322e95f61d1935dc10ec4f34ecd18ba0c6340494591474b60a20973ec3c193",
+      "source_lines": [
+        59,
+        62
+      ]
+    },
+    {
+      "position": 39,
+      "verse_id": "chhanda-02",
+      "request_sha256": "ff3b0f70c83ea31f704aa86d9bffa5099f1920db958c0c4fc2d4a8e70546e7df",
+      "source_lines": [
+        63,
+        66
+      ]
+    },
+    {
+      "position": 40,
+      "verse_id": "chhanda-03",
+      "request_sha256": "9441ea717f0b855f619acf42525503d2760323db9df5c101e519e2c1dd93d5de",
+      "source_lines": [
+        67,
+        70
+      ]
+    },
+    {
+      "position": 41,
+      "verse_id": "doha-03",
+      "request_sha256": "8e42429dcd3398109eeef889563625b4c1406d4fb54eac1850cdd556b86bd099",
+      "source_lines": [
+        72,
+        73
+      ]
+    },
+    {
+      "position": 42,
+      "verse_id": "chaupai-33",
+      "request_sha256": "03f2fee51d6a3063345f204a8be135fc8591a2fc6414dc4bfe0e7f504f5e4173",
+      "source_lines": [
+        75,
+        75
+      ]
+    },
+    {
+      "position": 43,
+      "verse_id": "chaupai-34",
+      "request_sha256": "73e714f148b33cd1b232a5237a9837954ec84d073dbeb5fbf6c23c47d712b297",
+      "source_lines": [
+        76,
+        76
+      ]
+    },
+    {
+      "position": 44,
+      "verse_id": "chaupai-35",
+      "request_sha256": "59ee0909b1025482446ba8c5cb4285598c1ccbd29562c015b9435b9b625a0110",
+      "source_lines": [
+        77,
+        77
+      ]
+    },
+    {
+      "position": 45,
+      "verse_id": "chaupai-36",
+      "request_sha256": "5bd7059031475faf6d755893168cbc78c983c2bcfbc665186a1bd740156ef65a",
+      "source_lines": [
+        78,
+        78
+      ]
+    }
+  ],
+  "authentication_checked_on": "2026-12-23",
+  "generation_requests_made": 0
+}

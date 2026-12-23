@@ -31,7 +31,7 @@ test('adaptation preserves the opening question, source attribution, image alt t
     assert.match(output, /source_file: "chapters\/01-yugas-and-chronology.md"/);
 });
 
-test('a pinned clean source imports deterministically; drift and dirty source are rejected', async t => {
+test('pinned imports handle checkout paths with spaces and reject source/output drift', async t => {
     const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'chalisa-learning-test-'));
     t.after(() => fs.rm(dir, { recursive: true, force: true }));
     const source = path.join(dir, 'source'), target = path.join(dir, 'target');
@@ -43,6 +43,18 @@ test('a pinned clean source imports deterministically; drift and dirty source ar
     const git = args => execFileSync('git', ['-C', source, ...args], { encoding: 'utf8', env: { ...process.env, GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' } });
     git(['init', '-q']); git(['add', '.']); git(['commit', '-qm', 'fixture']);
     const settings = { ...config, revision: git(['rev-parse', 'HEAD']).trim(), chapters: [chapter] };
+    const checkout = path.join(dir, 'Hanuman GPT हिन्दी');
+    await fs.mkdir(path.join(checkout, 'scripts'), { recursive: true });
+    await fs.mkdir(path.join(checkout, '_data'), { recursive: true });
+    const cli = path.join(checkout, 'scripts/import-chalisa-learning.mjs');
+    await fs.copyFile(new URL('../scripts/import-chalisa-learning.mjs', import.meta.url), cli);
+    await fs.writeFile(path.join(checkout, '_data/chalisa-learning.json'), JSON.stringify(settings));
+    const cliPath = await fs.realpath(cli);
+    const run = extra => execFileSync(process.execPath, [cliPath, '--source', source, ...extra], { cwd: dir, encoding: 'utf8', stdio: 'pipe' });
+    run([]);
+    const actualChapter = await fs.readFile(path.join(checkout, '_learning', chapter.source), 'utf8');
+    assert.match(actualChapter, /## Opening question/);
+    run(['--check']);
     assert.deepEqual(await importLearning({ source, target, settings }), { chapters: 1, images: 1, revision: settings.revision });
     await importLearning({ source, target, settings, check: true });
     const imported = path.join(target, '_learning', chapter.source);

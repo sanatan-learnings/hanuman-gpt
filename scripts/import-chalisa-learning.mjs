@@ -1,10 +1,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import config from '../_data/chalisa-learning.json' with { type: 'json' };
 
-const root = new URL('../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../', import.meta.url));
 export function learningRoute(chapter) { return '/chalisa/learn/' + chapter.slug + '/'; }
 
 export function rewriteLearningLink(href, chapter, settings = config) {

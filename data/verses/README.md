@@ -40,23 +40,32 @@ verse-id-02:
 - **Description**: Complete Hanuman Chalisa with 40 verses praising Lord Hanuman
 
 ### sundar-kaand.yml
-- **Source**: [Wikipedia](https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1)
-- **Structure**: 3 opening shlokas + alternating chaupais and dohas (~60 sets)
-- **Total verses**: 580+ verses
-  - 3 shlokas (opening invocations: `shloka-01` to `shloka-03`)
-  - 522 chaupais (`chaupai-01` to `chaupai-522`)
-  - 58 dohas (`doha-01` to `doha-58`)
-- **Description**: Sundar Kaand from Ramcharitmanas by Goswami Tulsidas
+- **Definitive input**: [`../sources/sundar-kaand-wikipedia.txt`](../sources/sundar-kaand-wikipedia.txt), the saved Hindi Wikipedia snapshot.
+- **Total entries**: 598, in source reading order:
+  - 3 shlokas (`shloka-01` to `shloka-03`)
+  - 526 chaupais (`chaupai-01` to `chaupai-526`)
+  - 62 doha parts (`doha-01` to `doha-62`)
+  - 6 four-line chhanda stanzas (`chhanda-01` to `chhanda-06`) across 3 source sections
+  - 1 soratha (`soratha-01`)
+- **Numbering convention**: Main printed references run through 60, with the soratha at 12. Dohas 39, 49, and 56 each have two parts, counted separately: 59 doha numbers + 3 extra parts = 62 entries. IDs count entries by meter; they are not printed source numbers.
+- **Provenance fields**: Each entry has `verse_type` and an inclusive, 1-based `source_lines: [start, end]` range. `source_number` retains the original printed number where present, including क/ख. Chhanda entries also have `source_section` because their printed numbering restarts.
+- **Non-verse material**: `_meta.nonverse` records the provenance header, heading, and closing material. Blank lines are formatting. Together these records and the verse ranges account for every nonempty source line exactly once.
+- **Editorial fidelity**: Only meter prefixes and printed number suffixes are removed from `devanagari`; source wording and apparent transcription artifacts are retained. See the [source notes](../sources/README.md).
 
-#### ⚠️ Known Issue
+#### Compatibility and regeneration
 
-**Traditional count discrepancy** - See [GitHub Issue #14](https://github.com/sanatan-learnings/hanuman-gpt/issues/14)
+The 35 published verses (3 shlokas, chaupais 1–30, and dohas 1–2) retain their IDs, text, and global sequence positions. Their URLs and media paths remain valid. Tests verify these against the published frontmatter.
 
-- Traditional Ramcharitmanas: **524 chaupais + 60 dohas**
-- Our Wikipedia source: **522 chaupais + 58 dohas**
-- **Difference**: Missing 2 chaupais and 2 dohas
+Unpublished entries after the repaired omissions are renumbered within their meters. In particular, legacy `soratha_01` becomes `soratha-01`. Do not use old unpublished IDs as source references; use `source_number` and `source_lines`. Existing verse scene IDs refer only to the unaffected published range; theme configuration is unchanged.
 
-Investigation needed to determine if Wikipedia source is incomplete or uses different counting methodology.
+The previous 584-entry output (522 chaupais and 58 dohas, among other types) lost lines, misclassified doha parts, and omitted chhanda. The old claim that the definitive source was missing verses has been removed; see [issue #14](https://github.com/sanatan-learnings/hanuman-gpt/issues/14).
+
+Regenerate and validate without generating pages or calling external APIs:
+
+```bash
+./venv/bin/python scripts/parse-sundar-kaand.py
+./venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v
+```
 
 ### sankat-mochan-hanumanashtak.yml
 - **Source**: Traditional Sankat Mochan Hanumanashtak
@@ -120,7 +129,7 @@ data/verses/
 ├── README.md                           # This file
 ├── TEMPLATE.yml                        # Template for new collections
 ├── hanuman-chalisa.yml                 # Hanuman Chalisa (43 verses)
-├── sundar-kaand.yml                    # Sundar Kaand (580+ verses)
+├── sundar-kaand.yml                    # Sundar Kaand (598 entries)
 └── sankat-mochan-hanumanashtak.yml     # Sankat Mochan (8 verses)
 ```
 

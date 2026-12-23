@@ -1,210 +1,180 @@
 #!/usr/bin/env python3
-"""
-Parse Sundar Kaand text from source and generate canonical YAML.
+"""Parse the checked-in definitive Sundar Kaand text without dropping passages.
 
-Format:
-- Opening: 3 shlokas (4 lines each)
-- Body: Alternating chaupais (single lines with ॥) and dohas (marked with "दोहा")
-- Each chaupai is ONE line with two parts separated by । and ending with ॥
-- Chaupais are NOT explicitly marked, dohas ARE marked
+IDs count entries within each meter; source_number retains the printed reference.
+Each multipart doha part is an entry. Each four-line chhanda stanza is an entry.
+Unknown lines and incomplete structures fail before the output is written.
 """
 
+from collections import Counter
+from pathlib import Path
 import re
+
 import yaml
 
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / 'data/sources/sundar-kaand-wikipedia.txt'
+OUTPUT = ROOT / 'data/verses/sundar-kaand.yml'
+SOURCE_URL = 'https://hi.wikipedia.org/wiki/सुन्दरकाण्ड'
+MARKER = re.compile(r'^(दोहा|दो०|दो|सोरठा|छंद|छं)\s*[-=–—]+\s*')
+NUMBER = re.compile(r'॥(?P<number>[०-९0-9]+(?:\([कख]\))?)॥\s*$')
+CLOSING = {
+    'मासपारायण, चौबीसवाँ विश्राम',
+    'इति श्रीमद्रामचरितमानसे सकलकलिकलुषविध्वंसने',
+    'पञ्चमः सोपानः समाप्तः।',
+    '(सुन्दरकाण्ड समाप्त)',
+}
 
-def clean_verse_line(line: str) -> str:
-    """Remove verse numbering like ॥१॥"""
-    line = re.sub(r'॥\d+[क-ख]?॥\s*$', '', line)
-    return line.strip()
+
+def clean_verse_line(line):
+    """Strip only structural markers/numbers, keeping the source wording intact."""
+    return NUMBER.sub('', MARKER.sub('', line.strip())).strip()
 
 
-def parse_sundar_kaand(input_file: str, output_file: str):
-    with open(input_file, 'r', encoding='utf-8') as f:
-        lines = [l.rstrip() for l in f.readlines()]
-
-    verses = []
+def parse_text(text):
+    # Work with nonempty lines, retaining their original 1-based locations.
+    lines = [(n, line.strip()) for n, line in enumerate(text.splitlines(), 1)
+             if line.strip()]
+    verses = {}
+    counts = Counter()
+    nonverse = []
     i = 0
 
-    # Find "श्लोक" header
-    while i < len(lines) and lines[i].strip() != 'श्लोक':
-        i += 1
-    i += 1  # Skip the "श्लोक" line
+    def fail(message, index=None):
+        index = i if index is None else index
+        location = lines[index][0] if index < len(lines) else 'EOF'
+        raise ValueError(f'Source line {location}: {message}')
 
-    # Parse 3 shlokas (4 lines each)
-    for shloka_num in range(1, 4):
-        verse_lines = []
-        while len(verse_lines) < 4 and i < len(lines):
-            l = lines[i].strip()
-            if l:
-                verse_lines.append(clean_verse_line(l))
-            i += 1
+    def add(kind, rows, section=None):
+        counts[kind] += 1
+        verse_id = f'{kind}-{counts[kind]:02d}'
+        entry = {
+            'devanagari': '\n'.join(clean_verse_line(line) for _, line in rows),
+            'verse_type': kind,
+            'source_lines': [rows[0][0], rows[-1][0]],
+        }
+        number = NUMBER.search(rows[-1][1])
+        if number:
+            entry['source_number'] = number['number']
+        if section is not None:
+            entry['source_section'] = section
+        verses[verse_id] = entry
 
-        verses.append({
-            'verse_id': f'shloka_{shloka_num:02d}',
-            'devanagari': '\n'.join(verse_lines),
-            'notes': f"Opening shloka {shloka_num}"
-        })
+    def record_nonverse(kind):
+        n, line = lines[i]
+        nonverse.append({'kind': kind, 'source_lines': [n, n], 'text': line})
 
-    print(f"✅ Parsed 3 shlokas")
+    # Accept the saved percent-encoded URL as well as a literal Devanagari URL.
+    # Never silently skip arbitrary text before the invocations.
+    if not lines or not re.fullmatch(r'Sunder Kaand Definitive Text from https://hi\.wikipedia\.org/wiki/\S+', lines[0][1]):
+        fail('expected Wikipedia provenance header')
+    record_nonverse('provenance')
+    i += 1
+    if i >= len(lines) or lines[i][1] != 'श्लोक':
+        fail('expected श्लोक heading')
+    record_nonverse('heading')
+    i += 1
+    for expected in range(1, 4):
+        rows = lines[i:i + 4]
+        if len(rows) != 4 or any(MARKER.match(line) for _, line in rows):
+            fail('expected four-line opening shloka')
+        number = NUMBER.search(rows[-1][1])
+        if not number or int(number['number']) != expected:
+            fail(f'expected opening shloka {expected}')
+        add('shloka', rows)
+        i += 4
 
-    # Now parse chaupais and dohas
-    chaupai_count = 0
-    doha_count = 0
-    soratha_count = 0
-
+    section = 0
+    continuation = None
     while i < len(lines):
-        line = lines[i].strip()
-
-        # Skip empty lines and end markers
-        if not line or 'इति श्री' in line or 'मासपारायण' in line or '(सुन्दरकाण्ड' in line:
-            i += 1
+        n, line = lines[i]
+        marker = MARKER.match(line)
+        if line in CLOSING:
+            break
+        if continuation or (marker and marker[1] in {'दोहा', 'दो०', 'दो', 'सोरठा'}):
+            kind = 'soratha' if marker and marker[1] == 'सोरठा' else 'doha'
+            rows = lines[i:i + 2]
+            if len(rows) != 2 or MARKER.match(rows[1][1]):
+                fail('expected two-line doha/soratha')
+            if any(not re.search(r'[।॥]', l) or l in CLOSING for _, l in rows):
+                fail('expected verse text in both doha/soratha lines')
+            number = NUMBER.search(rows[-1][1])
+            if not number:
+                fail('expected numbered doha/soratha ending')
+            reference = number['number']
+            if continuation and (marker or reference != continuation):
+                fail(f'expected unmarked continuation {continuation}')
+            add(kind, rows)
+            continuation = (reference.replace('(क)', '(ख)')
+                            if reference.endswith('(क)') else None)
+            i += 2
             continue
-
-        # Skip छंद sections (supplementary verses)
-        if line.startswith('छं=') or line.startswith('छंद'):
-            i += 1
-            # Skip until next doha/soratha or regular chaupai
+        if marker and marker[1] in {'छंद', 'छं'}:
+            section += 1
+            # Source chhanda stanzas each have four lines. Numbering restarts
+            # per section; the final section is an unnumbered four-line stanza.
+            first = True
             while i < len(lines):
-                l = lines[i].strip()
-                if l.startswith(('दोहा', 'दो०', 'सोरठा')):
+                if not first and (MARKER.match(lines[i][1]) or lines[i][1] in CLOSING):
                     break
-                # Back to regular verses
-                if l and '।।' in l and not '॥' in l:
-                    break
-                i += 1
+                rows = lines[i:i + 4]
+                if len(rows) != 4 or any(MARKER.match(l) or l in CLOSING for _, l in rows[1:]):
+                    fail('expected four-line chhanda stanza')
+                if any(NUMBER.search(l) for _, l in rows[:-1]):
+                    fail('unexpected numbering inside chhanda stanza')
+                if any(not re.search(r'[।॥]', l) for _, l in rows):
+                    fail('expected verse text on every chhanda line')
+                add('chhanda', rows, section=section)
+                i += 4
+                first = False
             continue
-
-        # Check for doha marker (can have text on same line)
-        if line.startswith('दोहा') or line.startswith('दो०'):
-            verse_lines = []
-
-            # Check if doha text is on the same line as marker
-            # Format: "दोहा- <text>।" or "दो०=<text>।"
-            doha_match = re.match(r'^(?:दोहा|दो०)[-=]?\s*(.+)$', line)
-            if doha_match:
-                first_line = clean_verse_line(doha_match.group(1))
-                if first_line:
-                    verse_lines.append(first_line)
-
-            # Collect remaining doha lines
-            i += 1
-            while i < len(lines) and len(verse_lines) < 2:
-                l = lines[i].strip()
-                if l and ('।' in l or '॥' in l):
-                    verse_lines.append(clean_verse_line(l))
-                    i += 1
-                    # Dohas usually end with ॥
-                    if '॥' in l:
-                        break
-                elif not l:
-                    i += 1
-                    break
-                else:
-                    i += 1
-
-            if verse_lines:
-                doha_count += 1
-                verses.append({
-                    'verse_id': f'doha_{doha_count:02d}',
-                    'devanagari': '\n'.join(verse_lines),
-                    'notes': f"Doha {doha_count}"
-                })
-            continue
-
-        # Soratha
-        if line.startswith('सोरठा'):
-            verse_lines = []
-            soratha_match = re.match(r'^सोरठा[-=]?\s*(.+)$', line)
-            if soratha_match:
-                first_line = clean_verse_line(soratha_match.group(1))
-                if first_line:
-                    verse_lines.append(first_line)
-
-            i += 1
-            while i < len(lines) and len(verse_lines) < 3:
-                l = lines[i].strip()
-                if l and ('।' in l or '॥' in l):
-                    verse_lines.append(clean_verse_line(l))
-                    i += 1
-                    if '॥' in l:
-                        break
-                elif not l:
-                    break
-                else:
-                    i += 1
-
-            if verse_lines:
-                soratha_count += 1
-                verses.append({
-                    'verse_id': f'soratha_{soratha_count:02d}',
-                    'devanagari': '\n'.join(verse_lines),
-                    'notes': f"Soratha {soratha_count}"
-                })
-            continue
-
-        # Regular chaupai: single line ending with ॥
-        # Each chaupai is ONE line with two parts separated by ।
-        # (NOT marked with any special header)
-        if '॥' in line and not line.startswith(('दोहा', 'दो०', 'सोरठा', 'छं')):
-            chaupai_text = clean_verse_line(line)
-
-            chaupai_count += 1
-            verses.append({
-                'verse_id': f'chaupai_{chaupai_count:02d}',
-                'devanagari': chaupai_text,
-                'notes': f"Chaupai {chaupai_count}"
-            })
+        # Chaupais are unmarked single source lines with two metrical halves.
+        # Some saved lines use single danda at both boundaries.
+        if not marker and not NUMBER.search(line) and re.fullmatch(r'.+।.+[।॥]', line):
+            add('chaupai', [(n, line)])
             i += 1
             continue
+        fail(f'unrecognized verse or structure: {line}')
 
+    if continuation:
+        fail(f'missing multipart doha continuation {continuation}')
+    for expected in ('मासपारायण, चौबीसवाँ विश्राम',
+                     'इति श्रीमद्रामचरितमानसे सकलकलिकलुषविध्वंसने',
+                     'पञ्चमः सोपानः समाप्तः।', '(सुन्दरकाण्ड समाप्त)'):
+        if i >= len(lines) or lines[i][1] != expected:
+            fail(f'expected closing material: {expected}')
+        record_nonverse('closing')
         i += 1
+    if i != len(lines):
+        fail('unexpected text after closing material')
 
-    # Build sequence array and dictionary structure
-    sequence = [v['verse_id'] for v in verses]
-
-    # Create dictionary with _meta and verse entries
-    output_data = {
+    return {
         '_meta': {
             'collection': 'sundar-kaand',
-            'source': 'https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1',
+            'source': SOURCE_URL,
+            'source_file': 'data/sources/sundar-kaand-wikipedia.txt',
             'description': 'Sundar Kaand from Ramcharitmanas by Goswami Tulsidas',
-            'note': 'DISCREPANCY: Traditional Ramcharitmanas has 524 chaupais + 60 dohas. This Wikipedia source has 522 chaupais + 58 dohas. See Issue #14.',
-            'sequence': sequence
-        }
+            'counting': ('Each source chaupai line, opening shloka, two-line doha part, '
+                         'soratha, and four-line chhanda stanza is one entry. '
+                         'IDs count entries by meter; source_number preserves printed numbering. '
+                         'Source wording, including apparent transcription artifacts, is unchanged.'),
+            'counts': dict(counts),
+            'nonverse': nonverse,
+            'sequence': list(verses),
+        },
+        **verses,
     }
 
-    # Add each verse as a top-level key
-    for verse in verses:
-        verse_id = verse['verse_id']
-        output_data[verse_id] = {
-            'devanagari': verse['devanagari']
-        }
 
-    with open(output_file, 'w', encoding='utf-8') as f:
-        f.write("# Sundar Kaand - Canonical Verse Texts\n")
-        f.write("# Parsed from Wikipedia definitive source\n")
-        f.write("# Structure: 3 opening shlokas, then alternating chaupais and dohas (~60 sets)\n\n")
-        yaml.dump(output_data, f, allow_unicode=True, sort_keys=False, default_flow_style=False, width=1000)
-
-    print(f"\n✅ Success! Parsed {len(verses)} verses:")
-    print(f"   📿 3 shlokas")
-    print(f"   🕉️  {chaupai_count} chaupais")
-    print(f"   📜 {doha_count} dohas")
-    print(f"   ✨ {soratha_count} sorathas")
-    print(f"\n📝 Output: {output_file}")
-
-    # Show samples
-    print("\n📋 First few chaupais:")
-    chaupai_samples = [v for v in verses if v['verse_id'].startswith('chaupai_')][:5]
-    for v in chaupai_samples:
-        preview = v['devanagari'].replace('\n', ' ')[:70]
-        print(f"  {v['verse_id']}: {preview}...")
+def parse_sundar_kaand(input_file=SOURCE, output_file=OUTPUT):
+    data = parse_text(Path(input_file).read_text(encoding='utf-8'))
+    rendered = '# Sundar Kaand - parsed from the checked-in definitive Wikipedia source\n\n'
+    rendered += yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=1000)
+    Path(output_file).write_text(rendered, encoding='utf-8')
+    print(f'Parsed {len(data["_meta"]["sequence"])} entries: {data["_meta"]["counts"]}')
+    print(f'Output: {output_file}')
+    return data
 
 
-if __name__ == "__main__":
-    input_file = "data/sources/sundar-kaand-wikipedia.txt"
-    output_file = "data/verses/sundar-kaand.yml"
-
-    print(f"📖 Parsing Sundar Kaand from {input_file}...\n")
-    parse_sundar_kaand(input_file, output_file)
+if __name__ == '__main__':
+    parse_sundar_kaand()

@@ -1,7 +1,7 @@
 // Shared browser/Worker registry resolution and provider-specific query adapters.
 export function resolveEmbeddingModel(providers, indexes, provider, model) {
     const providerConfig = Object.hasOwn(providers, provider) ? providers[provider] : null;
-    if (!providerConfig) throw new Error('Unsupported embeddings provider');
+    if (!providerConfig || providerConfig.enabled === false) throw new Error('Unsupported embeddings provider');
     if (model !== undefined && model !== null && typeof model !== 'string') throw new Error('Embeddings model must be a string');
     const modelId = model || providerConfig.default_model;
     const profile = Object.hasOwn(providerConfig.models, modelId) ? providerConfig.models[modelId] : null;
@@ -13,16 +13,20 @@ export function resolveEmbeddingModel(providers, indexes, provider, model) {
     return { provider, model: modelId, providerConfig, profile, index, indexPath: index.index_path };
 }
 
-export function buildEmbeddingRequest(selection, input) {
+export function buildEmbeddingRequest(selection, input, purpose = 'query') {
     const { providerConfig: config, profile, model } = selection;
-    if (typeof input !== 'string' || !input.trim()) throw new Error('Embeddings input must be a non-empty string');
+    if (!['query', 'passage'].includes(purpose)) throw new Error('Invalid embeddings purpose');
+    const inputs = purpose === 'passage' && Array.isArray(input) ? input : [input];
+    if (!inputs.length || !inputs.every(text => typeof text === 'string' && text.trim())) throw new Error('Embeddings input must be non-empty text');
+    const options = purpose === 'passage' ? profile.passage_options : profile.query_options;
+    if (purpose === 'passage' && !options) throw new Error('No registered passage settings for this model');
     switch (config.api) {
         case 'openai_embeddings':
-            return { url: `${config.base_url}/embeddings`, body: { ...profile.query_options, model, input } };
+            return { url: `${config.base_url}/embeddings`, body: { ...options, model, input } };
         case 'huggingface_features':
-            return { url: `${config.base_url}/${encodeURIComponent(model)}`, body: { ...profile.query_options, inputs: input } };
+            return { url: `${config.base_url}/${encodeURIComponent(model)}`, body: { ...options, inputs: input } };
         case 'bedrock_cohere':
-            return { body: { ...profile.query_options, texts: [input] } };
+            return { body: { ...options, texts: [input] } };
         default: throw new Error('Unsupported embeddings API');
     }
 }
@@ -53,6 +57,15 @@ export function normalizeEmbeddingResponse(selection, payload) {
 
 export function validateEmbeddingMetadata(selection, payload, required = false) {
     const expected = { provider: selection.provider, model: selection.model, dimensions: selection.profile.dimensions };
+    if (selection.profile.passage_options) {
+        for (const key of ['query_options', 'passage_options']) {
+            const configured = selection.profile[key];
+            const actual = payload[key];
+            if ((required || actual !== undefined) && (!actual || Object.keys(actual).length !== Object.keys(configured).length || Object.entries(configured).some(([name, value]) => actual[name] !== value))) {
+                throw new Error('Embeddings retrieval settings mismatch: ' + key);
+            }
+        }
+    }
     for (const [key, value] of Object.entries(expected)) {
         if ((required || payload[key] !== undefined) && payload[key] !== value) throw new Error(`Embeddings ${key} mismatch: expected ${value}, got ${payload[key]}`);
     }

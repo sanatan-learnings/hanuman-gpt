@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import providers from '../_data/embedding-providers.json' with { type: 'json' };
 import worker from '../workers/cloudflare-worker.js';
 let count = 0;
 const request = body => new Request('https://worker.example', { method: 'POST', headers: { 'Content-Type': 'application/json', 'CF-Connecting-IP': 'emb-test-' + ++count }, body: JSON.stringify(body) });
@@ -51,4 +52,27 @@ test('malformed dimensions and provider errors fail safely without exposing raw 
         assert.ok(!(await response.text()).includes('private-upstream-detail'));
         t.mock.restoreAll();
     }
+});
+
+
+test('NVIDIA query adapter isolates credentials and ignores client passage mode and dimensions', async t => {
+    const config = providers['nvidia-api'];
+    const enabled = config.enabled;
+    config.enabled = true;
+    t.after(() => { config.enabled = enabled; });
+    t.mock.method(globalThis, 'fetch', async (url, init) => {
+        assert.equal(url, 'https://integrate.api.nvidia.com/v1/embeddings');
+        assert.equal(init.headers.Authorization, 'Bearer nvidia-key');
+        const body = JSON.parse(init.body);
+        assert.equal(body.model, 'nvidia/nemotron-3.5-embed-1b');
+        assert.equal(body.input_type, 'query');
+        assert.equal(body.dimensions, 2048);
+        assert.equal(body.truncate, 'NONE');
+        return Response.json({ data: [{ index: 0, embedding: Array(2048).fill(0.1) }] });
+    });
+    const response = await worker.fetch(request({ type: 'nvidia_embeddings', input: 'साहस', dimensions: 2, input_type: 'passage', base_url: 'https://untrusted.example' }), { ...env, NVIDIA_API_KEY: 'nvidia-key' });
+    assert.equal(response.status, 200);
+    assert.equal((await response.json()).data[0].embedding.length, 2048);
+    const missing = await worker.fetch(request({ type: 'nvidia_embeddings', input: 'x' }), env);
+    assert.equal(missing.status, 500);
 });

@@ -131,7 +131,9 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
                             {% for provider_hash in embedding_providers %}
                             {% assign provider_key = provider_hash[0] %}
                             {% assign provider_value = provider_hash[1] %}
+                            {% if provider_value.enabled != false %}
                             <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                            {% endif %}
                             {% endfor %}
                             </select>
                         </div>

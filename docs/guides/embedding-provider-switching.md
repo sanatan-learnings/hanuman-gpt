@@ -29,7 +29,7 @@ The existing Hugging Face files contained 768-value vectors but incorrectly labe
 2. Register its manifest in `embedding-indexes.json`, including the matching provider, model and dimensions.
 3. Add the model profile to its provider's `models`, pointing to that index. Set its query options to the corresponding retrieval/query mode. A new API format also requires an adapter in `embedding-protocol.mjs`; Bedrock uses the existing signed Worker adapter.
 4. Configure the provider credentials in the Worker, deploy the Worker first, then publish the site. Legacy request types and response shapes remain supported, but unregistered model IDs are rejected. The registry now owns the Bedrock model selection; `BEDROCK_EMBEDDING_MODEL` no longer overrides it.
-5. Check retrieval in English, Hindi and Hinglish before changing the default. #48 owns adding/evaluating public NVIDIA Nemotron embeddings; #41 owns collection coverage parity. This change adds the configuration foundation.
+5. Check retrieval in English, Hindi and Hinglish before changing the default. #48 owns adding/evaluating public NVIDIA Nemotron embeddings; #41 owns collection coverage parity. This change adds the configuration foundation. See [Nemotron generation and evaluation](nemotron-embeddings.md) for the hidden NVIDIA candidate and current service status.
 
 The loader checks metadata for the manifest, every manifest entry and every collection file, and checks each stored vector's dimensions. Query response dimensions are checked before retrieval. Old vectors are cleared while a new index loads, and switching is blocked during loading or an answer. Invalid indexes fail visibly rather than mixing vectors from different models.
 

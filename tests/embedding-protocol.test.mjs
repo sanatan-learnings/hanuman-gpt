@@ -10,6 +10,7 @@ const selection = provider => resolveEmbeddingModel(providers, indexes, provider
 
 test('registered models resolve to their own index and reject unknown or incompatible selections', () => {
     for (const [provider, config] of Object.entries(providers)) {
+        if (config.enabled === false) { assert.throws(() => selection(provider)); continue; }
         for (const model of Object.keys(config.models)) {
             const resolved = resolveEmbeddingModel(providers, indexes, provider, model);
             assert.equal(resolved.index.model, model);
@@ -46,6 +47,7 @@ test('query adapters preserve provider-specific formats and normalize flat or po
 test('all checked-in collection vectors match their registered model and dimensions', () => {
     const root = new URL('../', import.meta.url).pathname;
     for (const provider of Object.keys(providers)) {
+        if (providers[provider].enabled === false) continue;
         const selected = selection(provider);
         const file = path.join(root, selected.indexPath);
         const manifest = JSON.parse(fs.readFileSync(file));

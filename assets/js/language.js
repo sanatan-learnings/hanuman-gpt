@@ -27,13 +27,14 @@ function updateNavigationLinks() {
     document.querySelectorAll('a[href^="/"], a[href^="./"], a[href^="../"]').forEach(link => {
         let href = link.getAttribute('href');
         if (href && !href.includes('#')) {
+            const linkLang = link.getAttribute('data-fixed-lang') || lang;
             // Remove existing lang parameter if present
             href = href.replace(/[?&]lang=[^&]*/, '');
             // Remove trailing ? or & if left behind
             href = href.replace(/[?&]$/, '');
             // Add current language parameter
             const separator = href.includes('?') ? '&' : '?';
-            link.setAttribute('href', href + separator + 'lang=' + lang);
+            link.setAttribute('href', href + separator + 'lang=' + linkLang);
         }
     });
 }

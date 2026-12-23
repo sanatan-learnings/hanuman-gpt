@@ -11,6 +11,9 @@
     <meta name="description" content="{{ page.description | default: site.description }}">
     <link rel="stylesheet" href="{{ '/assets/css/hanuman.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
+    {% if page.learning or page.learning_entry %}
+    <link rel="stylesheet" href="{{ '/assets/css/chalisa-learn.css' | relative_url }}">
+    {% endif %}
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
@@ -107,6 +110,9 @@
 
     <script src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/language.js' | relative_url }}"></script>
+    {% if page.learning %}
+    <script src="{{ '/assets/js/chalisa-learn.js' | relative_url }}"></script>
+    {% endif %}
     <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/flashcard.js' | relative_url }}"></script>
 </body>

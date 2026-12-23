@@ -50,6 +50,14 @@ test('fresh default, legacy provider preferences and corrupt saved models resolv
     assert.equal(invalid.run('runtimeEmbeddingsConfig.provider'), 'openai');
 });
 
+test('non-string saved model values recover to the configured model without aborting initialization', () => {
+    for (const invalid of [['text-embedding-3-small'], {}, 1536, true, null]) {
+        const b = browser({ hc_embeddings_provider_override: 'openai', hc_embeddings_model_overrides: JSON.stringify({ openai: invalid }) });
+        assert.equal(b.run('runtimeEmbeddingsConfig.model'), 'text-embedding-3-small');
+        assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    }
+});
+
 test('separate selectors remember a non-default model and its index without changing chat', async () => {
     const b = browser({}, true);
     b.context.populateEmbeddingModels();

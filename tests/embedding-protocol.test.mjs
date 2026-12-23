@@ -19,6 +19,9 @@ test('registered models resolve to their own index and reject unknown or incompa
     }
     for (const provider of ['missing', '__proto__']) assert.throws(() => selection(provider));
     assert.throws(() => resolveEmbeddingModel(providers, indexes, 'openai', providers.huggingface.default_model));
+    for (const invalid of [['text-embedding-3-small'], {}, 1536, true]) {
+        assert.throws(() => resolveEmbeddingModel(providers, indexes, 'openai', invalid), /must be a string/);
+    }
     assert.throws(() => resolveEmbeddingModel(providers, { ...indexes, 'openai-small': { ...indexes['openai-small'], dimensions: 768 } }, 'openai'));
     assert.throws(() => resolveEmbeddingModel(providers, {}, 'openai'));
 });

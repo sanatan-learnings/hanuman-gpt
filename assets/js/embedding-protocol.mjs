@@ -2,6 +2,7 @@
 export function resolveEmbeddingModel(providers, indexes, provider, model) {
     const providerConfig = Object.hasOwn(providers, provider) ? providers[provider] : null;
     if (!providerConfig) throw new Error('Unsupported embeddings provider');
+    if (model !== undefined && model !== null && typeof model !== 'string') throw new Error('Embeddings model must be a string');
     const modelId = model || providerConfig.default_model;
     const profile = Object.hasOwn(providerConfig.models, modelId) ? providerConfig.models[modelId] : null;
     if (!profile) throw new Error('Unsupported embeddings model for this provider');

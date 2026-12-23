@@ -63,7 +63,7 @@ function preferredEmbeddingModel(provider) {
     if (!config) throw new Error('Unsupported embeddings provider');
     const configured = provider === EMBEDDINGS_CONFIG.provider ? EMBEDDINGS_CONFIG.model : null;
     return [savedEmbeddingModels()[provider], configured, config.default_model]
-        .find(id => Object.hasOwn(config.models, id));
+        .find(id => typeof id === 'string' && Object.hasOwn(config.models, id));
 }
 
 function populateEmbeddingModels() {

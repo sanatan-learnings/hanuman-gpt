@@ -1,5 +1,21 @@
 # Sundar Kaand text-generation model evaluation
 
+## Latest result: expanded Super VL pilot needs substantial corrections
+
+The remaining nine entries (canonical positions 37–45) were generated with the
+same controlled Super VL profile. **9/9 requests completed**, all source text was
+preserved, and all requested bilingual sections were populated. Initial review
+found substantive translation or narrative errors in **seven** entries and
+editorial issues in the other two. Successful generation does not make these
+publication-ready.
+
+The one-target preference recorded below was provisional. The expanded sample
+does **not** support scaling this profile to unattended collection-wide
+generation. See the [nine-entry report, preserved outputs, and checks](../evidence/sundar-kaand-model-evaluation/super-vl-batch/README.md).
+These drafts remain outside `_verses`; no content was published. SDK PR #158
+still needs release for a supported consumer workflow, independently of the
+model-content corrections.
+
 ## Decision: Qwen rejected for the current pilot
 
 On 2026-12-23, the project owner requested that we stop using

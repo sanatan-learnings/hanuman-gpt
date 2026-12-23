@@ -12,6 +12,9 @@ not `_verses` entries or publishable verse pages.
 - [Readable before/after comparison](super-vl-editorial-changes.md): every changed
   field and the reason for the edit.
 - [Complete JSON diff](super-vl-editorial.diff).
+- [Remaining nine Super VL pilot entries](super-vl-batch/README.md): generated
+  snapshots, request usage, structural checks, and editorial findings. All nine
+  need corrections; the expanded sample does not support unattended generation.
 - [Evaluation decisions and limitations](../../guides/sundar-kaand-model-evaluation.md).
 
 The original generated snapshots are preserved separately from the corrected

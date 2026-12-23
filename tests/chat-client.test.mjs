@@ -5,6 +5,9 @@ import vm from 'node:vm';
 import providers from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
+import embeddingProviders from '../_data/embedding-providers.json' with { type: 'json' };
+import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
+import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from '../assets/js/embedding-protocol.mjs';
 import { buildSystemPrompt } from '../assets/js/chat-prompt.mjs';
 
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8')
@@ -23,12 +26,13 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
-        window: { CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
+        window: { EMBEDDINGS_CONFIG: { provider: 'openai', model: 'text-embedding-3-small', providers: embeddingProviders, indexes: embeddingIndexes }, CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
         setTimeout() { return 1; }, clearTimeout() {}, console,
         resolveChatModel, buildChatRequest, normalizeChatResponse, buildSystemPrompt,
+        resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector,
         fetch: async () => { throw new Error('Unexpected network call'); }
     });
     vm.runInContext(source, context);

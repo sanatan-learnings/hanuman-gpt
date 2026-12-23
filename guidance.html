@@ -6,10 +6,13 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
 {% assign emb = site.data.embeddings %}
+{% assign embedding_providers = site.data['embedding-providers'] %}
+{% assign embedding_indexes = site.data['embedding-indexes'] %}
 {% assign chat = site.data.chat %}
 {% assign chat_providers = site.data['chat-providers'] %}
-{% assign active_provider_key = emb.active_provider | default: 'openai' %}
-{% assign active_provider = emb.providers[active_provider_key] %}
+{% assign active_provider_key = emb.active_provider %}
+{% assign active_provider = embedding_providers[active_provider_key] %}
+{% assign active_embedding_model = emb.active_model | default: active_provider.default_model %}
 {% assign active_chat_provider_key = chat.active_provider %}
 {% assign active_chat_provider = chat_providers[active_chat_provider_key] %}
 {% assign active_chat_model = chat.active_model | default: active_chat_provider.default_model %}
@@ -125,10 +128,19 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
                     <span data-lang="hi">एम्बेडिंग प्रदाता</span>
                 </label>
                 <select id="runtimeProviderSelect">
-                    {% for provider_hash in emb.providers %}
+                    {% for provider_hash in embedding_providers %}
                     {% assign provider_key = provider_hash[0] %}
                     {% assign provider_value = provider_hash[1] %}
-                    <option value="{{ provider_key }}">{{ provider_key }} ({{ provider_value.model }})</option>
+                    <option value="{{ provider_key }}">{{ provider_value.name }}</option>
+                    {% endfor %}
+                </select>
+                <label for="runtimeEmbeddingModelSelect">
+                    <span data-lang="en">Embeddings model</span>
+                    <span data-lang="hi">एम्बेडिंग मॉडल</span>
+                </label>
+                <select id="runtimeEmbeddingModelSelect">
+                    {% for model_hash in active_provider.models %}
+                    <option value="{{ model_hash[0] }}">{{ model_hash[1].name }}</option>
                     {% endfor %}
                 </select>
                 <label for="runtimeChatProviderSelect">
@@ -618,9 +630,9 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 <script>
 window.EMBEDDINGS_CONFIG = {
     provider: "{{ active_provider_key }}",
-    model: "{{ active_provider.model | default: 'text-embedding-3-small' }}",
-    indexPath: "{{ active_provider.index_path | default: '/data/embeddings/providers/openai/collections/index.json' }}",
-    providers: {{ emb.providers | jsonify }},
+    model: {{ active_embedding_model | jsonify }},
+    providers: {{ embedding_providers | jsonify }},
+    indexes: {{ embedding_indexes | jsonify }},
     puranicBaseUrl: "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.dev",
     puranicSources: {
         "shiv-puran": "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.dev/puranic/shiv-puran-part1.json",

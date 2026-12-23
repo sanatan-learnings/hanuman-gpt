@@ -2,9 +2,9 @@ name: Chat provider tests
 
 on:
   push:
-    paths: ['_data/chat*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', 'scripts/evaluate-chat-models.mjs', '.github/workflows/chat-tests.yml']
+    paths: ['_data/chat*', '_data/embedding*', 'data/embeddings/providers/**', 'assets/js/embedding-*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', 'scripts/evaluate-chat-models.mjs', '.github/workflows/chat-tests.yml']
   pull_request:
-    paths: ['_data/chat*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', 'scripts/evaluate-chat-models.mjs', '.github/workflows/chat-tests.yml']
+    paths: ['_data/chat*', '_data/embedding*', 'data/embeddings/providers/**', 'assets/js/embedding-*', 'assets/js/chat-*', 'assets/js/guidance.js', 'guidance.html', 'workers/**', 'tests/**', 'scripts/evaluate-chat-models.mjs', '.github/workflows/chat-tests.yml']
 
 permissions:
   contents: read

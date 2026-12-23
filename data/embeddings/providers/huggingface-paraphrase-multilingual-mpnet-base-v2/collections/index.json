@@ -1,53 +1,53 @@
 {
   "collections": [
     {
-      "checksum": "79cafef24236def34734d3b610928da2e3937a6fb6099c6321deefe508bd64a1",
+      "checksum": "b923c8794f97be7f71256d9cc3833db7776886274a495eab974710bd8eb786de",
       "collection": "bajrang-baan",
       "counts": {
         "en": 59,
         "hi": 59,
         "total": 59
       },
-      "dimensions": 384,
+      "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "path": "bajrang-baan.json",
       "provider": "huggingface"
     },
     {
-      "checksum": "cff5181b85a73da15c793986fa3e25c4d8f1b4ac68b58665f41081d9affc54e2",
+      "checksum": "5fd8b0986244fa1bf398cbbe79cbe5427f079972cbac64b015e898b6341e25b4",
       "collection": "hanuman-chalisa",
       "counts": {
         "en": 43,
         "hi": 43,
         "total": 43
       },
-      "dimensions": 384,
+      "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "path": "hanuman-chalisa.json",
       "provider": "huggingface"
     },
     {
-      "checksum": "17051212eda72edb467e78a0c68bac593df8c89094ddd2412757ddf3e919a27f",
+      "checksum": "8bc602b1576611d15ffcb4eef7c5abbbefd787cc98b1433df000c7328f8ae565",
       "collection": "sankat-mochan-hanumanashtak",
       "counts": {
         "en": 8,
         "hi": 8,
         "total": 8
       },
-      "dimensions": 384,
+      "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "path": "sankat-mochan-hanumanashtak.json",
       "provider": "huggingface"
     },
     {
-      "checksum": "b6f426548948d793786318309ea4e948424c8f4635456984b68eb53f83da4fda",
+      "checksum": "264dade756dc2ddd4a73256c1a4db5bd2ca4ee7f97e787a20f7e4fa961bbfa40",
       "collection": "sundar-kaand",
       "counts": {
         "en": 35,
         "hi": 35,
         "total": 35
       },
-      "dimensions": 384,
+      "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "path": "sundar-kaand.json",
       "provider": "huggingface"

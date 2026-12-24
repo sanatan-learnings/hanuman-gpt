@@ -11,7 +11,7 @@
     <meta name="description" content="{{ page.description | default: site.description }}">
     <link rel="stylesheet" href="{{ '/assets/css/hanuman.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
-    {% if page.learning or page.learning_entry %}
+    {% if page.learning %}
     <link rel="stylesheet" href="{{ '/assets/css/chalisa-learn.css' | relative_url }}">
     {% endif %}
 
@@ -37,6 +37,9 @@
                     </p>
                 </div>
                 <div class="header-controls">
+                    <nav class="header-learning-nav" aria-label="Learning">
+                        <a href="{{ '/learn/' | relative_url }}?lang={{ lang }}"{% if page.learning %} aria-current="true"{% endif %}><span data-lang="en">Learn</span><span data-lang="hi">सीखें</span></a>
+                    </nav>
                     <div class="language-switcher">
                         <label for="languageSelect" class="sr-only">Language</label>
                         <select id="languageSelect" onchange="switchLanguage(this.value)">
@@ -89,6 +92,11 @@
             <span class="bottom-nav-icon">🏠</span>
             <span class="bottom-nav-label" data-lang="en">Home</span>
             <span class="bottom-nav-label" data-lang="hi">होम</span>
+        </a>
+        <a href="{{ '/learn/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.learning %} active{% endif %}"{% if page.learning %} aria-current="true"{% endif %}>
+            <span class="bottom-nav-icon">📖</span>
+            <span class="bottom-nav-label" data-lang="en">Learn</span>
+            <span class="bottom-nav-label" data-lang="hi">सीखें</span>
         </a>
         <a href="{{ '/chalisa/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url contains '/chalisa' %} active{% endif %}">
             <span class="bottom-nav-icon">📜</span>

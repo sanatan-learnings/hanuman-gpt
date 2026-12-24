@@ -5,7 +5,7 @@ lang: en
 title: "The Ramayana: Its Poets and Tellings"
 description: "How did Shri Ram’s story reach us?"
 part: 2
-permalink: /chalisa/learn/ramayana-poets-and-tellings/
+permalink: /learn/foundations/ramayana-poets-and-tellings/
 source_file: "chapters/02-ramayana-poets-and-tellings.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
@@ -74,7 +74,7 @@ Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They 
 
 Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the devotional accounts of the Hanuman Chalisa’s composition, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/chalisa/learn/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
+For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the devotional accounts of the Hanuman Chalisa’s composition, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/learn/foundations/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
@@ -84,7 +84,7 @@ He also recalls hearing the story from his guru as a child and coming to underst
 
 Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 4 explores those life stories; here, his own statement helps us understand his purpose as a poet.
 
-The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Part 5](/chalisa/learn/understanding-the-hanuman-chalisa/) introduces the prayer’s structure.
+The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Part 5](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) introduces the prayer’s structure.
 
 ## How does the story unfold? The seven Kandas
 
@@ -139,7 +139,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Part 3 — Who is Hanumanji?](/chalisa/learn/who-is-hanumanji/) to follow his origins, childhood and entry into Shri Ram’s service.
+Continue to [Part 3 — Who is Hanumanji?](/learn/foundations/who-is-hanumanji/) to follow his origins, childhood and entry into Shri Ram’s service.
 
 ## Sources and Further Reading
 
@@ -148,7 +148,7 @@ Continue to [Part 3 — Who is Hanumanji?](/chalisa/learn/who-is-hanumanji/) to 
 
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This edition- and counting-dependent breakdown is retained as an unverified reference note, rather than a universal exact total.
 
-Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Part 5](/chalisa/learn/understanding-the-hanuman-chalisa/) introduces the Chalisa’s poetic forms and structure.
+Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Part 5](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) introduces the Chalisa’s poetic forms and structure.
 
 </details>
 

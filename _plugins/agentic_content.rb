@@ -69,6 +69,7 @@ module HanumanContent
           end
         })
       end
+      learning_redirects
       chapters = decoded
       manifest = { 'schema_version' => VERSION, 'type' => 'catalog', 'site_url' => @origin,
                    'documentation_url' => url('/content/'), 'schema_url' => url('/content/v1/entry.schema.json'),
@@ -245,8 +246,8 @@ module HanumanContent
                    'content' => { 'markdown' => body }, 'references' => references,
                    'related_verses' => related,
                    'sections' => html.css('h2[id], h3[id]').to_h { |h| [h['id'], canonical + '#' + h['id']] },
-                   'navigation' => { 'previous' => chapter_link(published, chapter['number'] - 1),
-                                     'next' => chapter_link(published, chapter['number'] + 1) },
+                   'navigation' => { 'previous' => chapter_link(published.select { |c| c['track'] == chapter['track'] }, chapter['number'] - 1),
+                                     'next' => chapter_link(published.select { |c| c['track'] == chapter['track'] }, chapter['number'] + 1) },
                    'provenance' => prov, 'exports' => exports }
         emit(base + '.json', record)
         emit(base + '.md', "# #{record['title']}\n\nCanonical page: #{canonical}\nLanguage: en\n\n#{body}\n\n## Export provenance\n\n#{readable(prov)}\n")
@@ -259,13 +260,37 @@ module HanumanContent
         'planned_chapters' => guide['chapters'].reject { |c| c['status'] == 'published' }.map { |c| { 'id' => "decoded/#{c['slug']}", 'status' => c['status'] } } }
     end
 
+    # Cloudflare gets real HTTP redirects; raw fallback pages also work locally.
+    # Query strings are preserved by Pages; browser fragments remain on navigation.
+    def learning_redirects
+      guide = @site.data.fetch('chalisa-learning')
+      return unless guide['chapters'].any? { |chapter| chapter['route'] }
+      redirects = { '/chalisa/learn/' => '/learn/hanuman-chalisa/' }
+      guide['chapters'].each do |chapter|
+        legacy = '/chalisa/learn/' + chapter['slug'] + '/'
+        target = chapter['route'] || legacy
+        redirects[legacy] = target unless legacy == target
+      end
+      prefix = @site.config.fetch('baseurl', '').sub(%r{/$}, '')
+      rules = []
+      redirects.each do |legacy, target|
+        destination = prefix + target
+        escaped = CGI.escapeHTML(destination)
+        html = "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex\"><link rel=\"canonical\" href=\"#{CGI.escapeHTML(url(target))}\"><title>Page moved</title></head><body><p>This page has moved. <a href=\"#{escaped}\">Continue to Learn</a>.</p><script>window.location.replace(#{JSON.generate(destination)} + window.location.search + window.location.hash);</script></body></html>\n"
+        emit(legacy + 'index.html', html)
+        rules << "#{prefix}#{legacy} #{destination} 301"
+        rules << "#{prefix}#{legacy.delete_suffix('/')} #{destination} 301"
+      end
+      emit('/_redirects', rules.join("\n") + "\n")
+    end
+
     def chapter_link(chapters, number)
       chapter = chapters.find { |c| c['number'] == number }
-      chapter ? url('/chalisa/learn/' + chapter['slug'] + '/') : nil
+      chapter ? url(chapter['route'] || '/chalisa/learn/' + chapter['slug'] + '/') : nil
     end
 
     def discovery(manifest)
-      pages = [url('/'), url('/content/'), url('/chalisa/learn/')] + @catalog.map { |c| c['canonical_url'] } + @records.map { |r| r['canonical_url'] }
+      pages = [url('/'), url('/content/')] + @site.pages.select { |page| page.data['learning_hub'] }.map { |page| url(page.url) } + @catalog.map { |c| c['canonical_url'] } + @records.map { |r| r['canonical_url'] }
       xml = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n" +
             pages.uniq.sort.map { |page| "  <url><loc>#{CGI.escapeHTML(page)}</loc></url>" }.join("\n") + "\n</urlset>\n"
       emit('/sitemap.xml', xml)
@@ -275,7 +300,7 @@ module HanumanContent
       headers = "/content/v1/*.json\n  Content-Type: application/json; charset=utf-8\n  X-Content-Type-Options: nosniff\n/content/v1/*.md\n  Content-Type: text/markdown; charset=utf-8\n  X-Content-Type-Options: nosniff\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n"
       headers += "/*\n  X-Robots-Tag: noindex\n" if @site.config['agentic_preview']
       emit('/_headers', headers)
-      emit('/llms.txt', "# Hanumanji.ai\n\n> Sacred verse study and Hanuman Chalisa Decoded. Original text, translations, interpretation and contemporary reflection are distinct content types.\n\n## Content access\n\n- [Documentation](#{url('/content/')})\n- [Versioned catalog](#{url('/content/v1/index.json')})\n- [Entry schema](#{url('/content/v1/entry.schema.json')})\n- [Sitemap](#{url('/sitemap.xml')})\n\n## Collections\n\n" + @catalog.map { |c| "- [#{c.dig('titles', 'en')}](#{c['inventory_url']}): #{c['published_entries']} published explanations; #{c['canonical_entries'] || 'unknown'} canonical entries." }.join("\n") + "\n\n## Decoded\n\n#{manifest.dig('decoded', 'published_chapters')} published chapters; English only. Planned chapters are not exported as complete content. Read the chapter's learning question and references; follow related verse links.\n\n## Citation and interpretation\n\nCite the canonical page and section URL supplied in each record, with collection and verse/chapter ID. A sequence position is not a printed verse reference. Missing fields mean unknown/not provided. Review status is not scholarly certification. Follow source attribution and license metadata; a repository license does not establish the license of every underlying text. Pronunciation notes are separate from transliteration. This file is discovery documentation, not an access-control or training-policy declaration.\n")
+      emit('/llms.txt', "# Hanumanji.ai\n\n> Sacred verse study and Hanuman Chalisa Decoded. Original text, translations, interpretation and contemporary reflection are distinct content types.\n\n## Content access\n\n- [Learn: foundations and text paths](#{url('/learn/')})\n- [Documentation](#{url('/content/')})\n- [Versioned catalog](#{url('/content/v1/index.json')})\n- [Entry schema](#{url('/content/v1/entry.schema.json')})\n- [Sitemap](#{url('/sitemap.xml')})\n\n## Collections\n\n" + @catalog.map { |c| "- [#{c.dig('titles', 'en')}](#{c['inventory_url']}): #{c['published_entries']} published explanations; #{c['canonical_entries'] || 'unknown'} canonical entries." }.join("\n") + "\n\n## Decoded\n\n#{manifest.dig('decoded', 'published_chapters')} published chapters; English only. Planned chapters are not exported as complete content. Read the chapter's learning question and references; follow related verse links.\n\n## Citation and interpretation\n\nCite the canonical page and section URL supplied in each record, with collection and verse/chapter ID. A sequence position is not a printed verse reference. Missing fields mean unknown/not provided. Review status is not scholarly certification. Follow source attribution and license metadata; a repository license does not establish the license of every underlying text. Pronunciation notes are separate from transliteration. This file is discovery documentation, not an access-control or training-policy declaration.\n")
     end
 
     def emit(path, value)

@@ -10,11 +10,11 @@ import { rewriteLearningLink, adaptChapter, importLearning } from '../scripts/im
 const chapter = config.chapters[0];
 
 test('chapter, image, fragment and existing verse links retain their destinations on the website', () => {
-    assert.equal(rewriteLearningLink('02-ramayana-poets-and-tellings.md#seven-kandas', chapter), '/chalisa/learn/ramayana-poets-and-tellings/#seven-kandas');
+    assert.equal(rewriteLearningLink('02-ramayana-poets-and-tellings.md#seven-kandas', chapter), '/learn/foundations/ramayana-poets-and-tellings/#seven-kandas');
     assert.equal(rewriteLearningLink('../assets/images/yuga-durations.png', chapter), '/assets/chalisa-learn/images/yuga-durations.png');
-    assert.equal(rewriteLearningLink('../README.md', chapter), '/chalisa/learn/');
+    assert.equal(rewriteLearningLink('../README.md', chapter), '/learn/');
     assert.equal(rewriteLearningLink('https://hanumanji.ai/chalisa/doha-01/?lang=en', chapter), '/chalisa/doha-01/?lang=en');
-    assert.equal(rewriteLearningLink('07-living-the-chalisa.md', chapter), '/chalisa/learn/living-the-chalisa/');
+    assert.equal(rewriteLearningLink('07-living-the-chalisa.md', chapter), '/learn/hanuman-chalisa/living-the-chalisa/');
     assert.equal(rewriteLearningLink('https://example.com/reference#p1', chapter), 'https://example.com/reference#p1');
     assert.equal(rewriteLearningLink('#local-section', chapter), '#local-section');
 });
@@ -82,4 +82,34 @@ test('Hindi view hides English chapters and the Read in English link preserves i
     assert.equal(attributes.href, '/chalisa/learn/?lang=en');
     const notice = await fs.readFile(new URL('../_includes/learning-hindi-notice.html', import.meta.url), 'utf8');
     assert.ok(notice.includes('हिन्दी संस्करण जल्द आ रहा है'));
+});
+
+
+test('learning routes separate shared foundations from the Chalisa path and canonicalize old links', () => {
+    for (const entry of config.chapters) {
+        const track = entry.number <= 4 ? 'foundations' : 'hanuman-chalisa';
+        assert.equal(entry.track, track);
+        assert.equal(entry.route, '/learn/' + track + '/' + entry.slug + '/');
+        assert.equal(rewriteLearningLink('https://hanumanji.ai/chalisa/learn/' + entry.slug + '/?lang=en#section', chapter), entry.route + '?lang=en#section');
+    }
+    assert.equal(config.repository, 'sanatan-learnings/hanuman-chalisa-decoded');
+    assert.equal(config.revision, 'ee532271bf93b38ac8962942bbe99dbd31406c0c');
+});
+
+test('English learning section links override a saved Hindi preference and preserve fragments', async () => {
+    const languageSource = await fs.readFile(new URL('../assets/js/language.js', import.meta.url), 'utf8');
+    for (const hash of ['foundations', 'text-paths']) {
+        const attributes = { href: '/learn/?lang=en#' + hash };
+        const link = { getAttribute: key => attributes[key] ?? null, setAttribute: (key, value) => { attributes[key] = value; } };
+        const context = vm.createContext({
+            window: { location: { href: 'https://hanumanji.ai/learn/?lang=en', search: '?lang=en' } }, URL, URLSearchParams,
+            localStorage: { getItem() { return 'hi'; } },
+            document: { addEventListener() {}, getElementById() { return null; }, querySelectorAll: selector => selector === '[data-lang]' ? [] : [link] }
+        });
+        vm.runInContext(languageSource, context); context.initLanguage();
+        const destination = new URL(attributes.href, 'https://hanumanji.ai');
+        assert.equal(destination.searchParams.get('lang'), 'en');
+        assert.equal(destination.hash, '#' + hash);
+        assert.equal(context.getCurrentLanguage(), 'en');
+    }
 });

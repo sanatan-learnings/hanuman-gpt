@@ -2,9 +2,9 @@ name: Chalisa learning tests
 
 on:
   pull_request:
-    paths: ['_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
+    paths: ['learn/**', '_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
   push:
-    paths: ['_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
+    paths: ['learn/**', '_learning/**', '_data/chalisa-learning.json', '_layouts/learning.html', '_layouts/default.html', '_includes/learning-*', 'chalisa/**', 'assets/chalisa-learn/**', 'assets/css/chalisa-learn.css', 'assets/js/chalisa-learn.js', 'assets/js/language.js', 'scripts/*chalisa-learning*', 'tests/chalisa-learning.test.mjs', '_config.yml', '.github/workflows/chalisa-learning-tests.yml']
 
 permissions:
   contents: read

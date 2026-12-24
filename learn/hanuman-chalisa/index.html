@@ -1,0 +1,35 @@
+---
+layout: default
+title: Learn the Hanuman Chalisa
+description: Understand the Hanuman Chalisa and follow a guided journey through its verses, with shared foundations to explore first.
+learning: true
+learning_hub: true
+---
+{% assign guide = site.data.chalisa-learning %}
+{% include learning-hindi-notice.html %}
+<div class="learning-page learning-overview" data-lang="en" lang="en">
+    <a class="learning-back" href="{{ '/learn/' | relative_url }}">← Learn</a>
+    <header class="learning-hero">
+        <p class="learning-eyebrow">Explore the texts</p>
+        <h1>Hanuman Chalisa</h1>
+        <p class="learning-intro">Understand what you recite, then explore the prayer verse by verse.</p>
+        <p>You may know the words by heart or be discovering them for the first time. Follow the reading path, pause with its questions, and connect each explanation with the original verse.</p>
+        <div class="learning-actions">
+            <a class="btn-primary" href="{{ '/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/' | relative_url }}">Start the reading path →</a>
+            <a class="learning-text-link" href="{{ '/chalisa/' | relative_url }}">Read and recite the verses</a>
+        </div>
+    </header>
+    <section aria-labelledby="reading-path">
+        <h2 id="reading-path">Your reading path</h2>
+        <div class="learning-chapter-grid">
+            {% assign chapters = guide.chapters | where: 'track', 'hanuman-chalisa' %}
+            {% for chapter in chapters %}{% include learning-chapter-card.html chapter=chapter %}{% endfor %}
+        </div>
+    </section>
+    <section class="learning-foundations-note" aria-labelledby="background-first">
+        <h2 id="background-first">Want the background first?</h2>
+        <p>The shared foundations introduce Hanumanji, the Ramayana, Tulsidas and chronology. They support this path and your exploration of other texts.</p>
+        <a class="learning-text-link" href="{{ '/learn/' | relative_url }}?lang=en#foundations">Explore the foundations →</a>
+    </section>
+    {% include learning-attribution.html %}
+</div>

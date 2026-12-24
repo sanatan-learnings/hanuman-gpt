@@ -5,7 +5,7 @@ lang: en
 title: "Goswami Tulsidas: life and spiritual journey"
 description: "Meet the poet and explore his devotional journey."
 part: 4
-permalink: /chalisa/learn/goswami-tulsidas/
+permalink: /learn/foundations/goswami-tulsidas/
 source_file: "chapters/04-goswami-tulsidas.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
@@ -25,7 +25,7 @@ For him, the answer was **Ram bhakti — devotion to Shri Ram**. His story conne
 
 Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. He wrote in Awadhi and Braj Bhasha, North Indian literary languages. His precise birth year and birthplace are disputed; much of his familiar life story comes from later devotional biographies.
 
-His best-known work, the **Ramcharitmanas**, retells Shri Ram's story in Awadhi, making it accessible to many listeners and readers who did not know Sanskrit. [Part 2](/chalisa/learn/ramayana-poets-and-tellings/) explains its relationship with Valmiki Ramayana.
+His best-known work, the **Ramcharitmanas**, retells Shri Ram's story in Awadhi, making it accessible to many listeners and readers who did not know Sanskrit. [Part 2](/learn/foundations/ramayana-poets-and-tellings/) explains its relationship with Valmiki Ramayana.
 
 His other major works include:
 
@@ -48,7 +48,7 @@ In devotional accounts associated with **Chitrakoot**, Tulsidas longs for **dars
 
 This gives a setting for the Chalisa's appeal to Hanumanji: a devotee turns to the one whose own life is devoted to serving Shri Ram. Hanumanji helps another seeker draw closer to the Lord he loves.
 
-His [opening shloka in the Ramcharitmanas](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/) expresses the inner joy of composing Shri Ram's story, explored in [Part 2](/chalisa/learn/ramayana-poets-and-tellings/). Here we follow the devotee's relationship with Hanumanji.
+His [opening shloka in the Ramcharitmanas](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/) expresses the inner joy of composing Shri Ram's story, explored in [Part 2](/learn/foundations/ramayana-poets-and-tellings/). Here we follow the devotee's relationship with Hanumanji.
 
 ## 4. What is the story of the Chalisa and Akbar's prison?
 
@@ -99,7 +99,7 @@ Choose one question for private reflection or discussion:
 
 **A small step:** identify one situation in which you need strength, discernment or learning. If prayer is part of your practice, offer the second doha with that situation in mind; consider one practical step you can take alongside the prayer.
 
-With the poet's devotional journey in view, [Part 5 — Understanding the Hanuman Chalisa](/chalisa/learn/understanding-the-hanuman-chalisa/) turns to the prayer's structure and guides you through its verse explanations on Hanumanji.ai.
+With the poet's devotional journey in view, [Part 5 — Understanding the Hanuman Chalisa](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) turns to the prayer's structure and guides you through its verse explanations on Hanumanji.ai.
 
 ## Sources and Further Reading
 

@@ -5,7 +5,7 @@ lang: en
 title: "Setting the context: Yugas and Ramayana chronology"
 description: "How long ago did Shri Ram live?"
 part: 1
-permalink: /chalisa/learn/yugas-and-chronology/
+permalink: /learn/foundations/yugas-and-chronology/
 source_file: "chapters/01-yugas-and-chronology.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
@@ -141,7 +141,7 @@ Choose one question to think about or discuss:
 
 **A small step:** write down one timeline claim you have heard, the source offered for it and one question you still have. Practise leaving that question open while continuing to learn.
 
-[Part 2 — The Ramayana: Its Poets and Tellings](/chalisa/learn/ramayana-poets-and-tellings/) introduces the texts behind these accounts and how their stories came to be told.
+[Part 2 — The Ramayana: Its Poets and Tellings](/learn/foundations/ramayana-poets-and-tellings/) introduces the texts behind these accounts and how their stories came to be told.
 
 ## Sources and Further Reading
 

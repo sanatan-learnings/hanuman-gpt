@@ -1,0 +1,5 @@
+{% assign chapter = include.chapter %}
+<a class="learning-chapter-card{% if chapter.status != 'published' %} learning-chapter-pending{% endif %}" href="{{ chapter.route | relative_url }}">
+    <div><h3>{{ chapter.title }}</h3><p>{{ chapter.question }}</p>{% if chapter.status != 'published' %}<small>In development</small>{% endif %}</div>
+    <span class="learning-card-arrow" aria-hidden="true">→</span>
+</a>

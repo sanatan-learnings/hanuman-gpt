@@ -12,13 +12,7 @@ Jekyll-based website for sacred Hindu texts with multimedia content (images, aud
 
 **Important:** Use verse IDs from YAML `_meta.sequence` directly in commands (e.g., `chaupai-15`) to ensure correct hyphenated filenames.
 
-## Model Choices
-
-Read [Model decisions](docs/reference/model-decisions.md) before selecting,
-evaluating or changing models. It distinguishes chatbot, reviewed content
-generation and embeddings, including rejected candidates and known limitations.
-Check the linked runtime configuration for actual defaults; a decision for one
-workflow does not approve the model for another.
+Before selecting or changing a model, read [model decisions](docs/reference/model-decisions.md).
 
 ## Project Structure
 ```

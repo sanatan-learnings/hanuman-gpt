@@ -251,6 +251,7 @@ Check build status:
 
 ## See Also
 
+- [Observability](observability.md) - Dashboard access and planned provider/model queries
 - [Setup Guide](setup.md) - Local development
 - [Developer Guide](guide.md) - Full developer documentation
 - [Spiritual Guidance Feature](../reference/spiritual-guidance.md)

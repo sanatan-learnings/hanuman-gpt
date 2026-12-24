@@ -114,6 +114,7 @@ See [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk) 
 - **[Sundar Kaand Model Evaluation](guides/sundar-kaand-model-evaluation.md)** - Preserved model trials, GPT-6.2 Sol comparison, and selection limits
 - **[Sundar Kaand Text-Only Pilot](guides/sundar-kaand-text-generation.md)** - Ten reviewed entries, source provenance, editorial changes, and validation
 - **[Cloudflare Worker](guides/cloudflare-worker-setup.md)** - Deploy API proxy
+- **[Observability](guides/observability.md)** - Open Cloudflare logs and configure provider/model views under #55
 - **[Embedding Provider Switching](guides/embedding-provider-switching.md)** - OpenAI/Bedrock/Hugging Face setup and runtime switching
 
 ## Reference

@@ -14,7 +14,7 @@ source_lines:
 - 75
 - 75
 devanagari: मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी॥
-transliteration: masaka samāna rūpa kapi dharī। laṃkahi caleu sumiri naraharī॥
+transliteration: "masaka samāna rūpa kapi dharī। laṅkahi chaleu sumiri naraharī॥"
 phonetic_notes:
 - word: मसक
   phonetic: ma-sa-ka
@@ -35,7 +35,7 @@ phonetic_notes:
   phonetic: laṅ-ka-hi
   emphasis: first syllable
 - word: चलेउ
-  phonetic: ca-le-u
+  phonetic: "cha-le-u"
   emphasis: second syllable
 - word: सुमिरि
   phonetic: su-mi-ri
@@ -70,12 +70,12 @@ word_meanings:
     en: took on; assumed
     hi: धारण किया
 - word: लंकहि
-  roman: laṃkahi
+  roman: "laṅkahi"
   meaning:
     en: to Lanka
     hi: लंका को; लंका की ओर
 - word: चलेउ
-  roman: caleu
+  roman: "chaleu"
   meaning:
     en: set out; went
     hi: चल पड़े; गए

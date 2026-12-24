@@ -10,10 +10,10 @@ previous_verse: /sundar-kaand/chaupai-02
 next_verse: /sundar-kaand/chaupai-04
 image: /images/sundar-kaand/modern-minimalist/chaupai-03.png
 devanagari: जब लगि आवौं सीतहि देखी। होइहि काजु मोहि हरष बिसेषी॥
-transliteration: Jab lagi āvauṁ sītahi dekhī. Hoihi kāju mohi harṣa biseṣī.
+transliteration: "Jab lagi āvaũ sītahi dekhī. Hoihi kāju mohi harṣha biseṣhī."
 phonetic_notes:
 - word: आवौं
-  phonetic: aa-vauṁ
+  phonetic: "aa-vaũ"
   emphasis: first syllable
 - word: सीतहि
   phonetic: see-ta-hi
@@ -33,7 +33,7 @@ word_meanings:
     en: Until
     hi: तक
 - word: आवौं
-  roman: Āvauṁ
+  roman: "Āvaũ"
   meaning:
     en: I come
     hi: मैं आऊं
@@ -63,12 +63,12 @@ word_meanings:
     en: To me
     hi: मुझे
 - word: हरष
-  roman: Harṣa
+  roman: "Harṣha"
   meaning:
     en: Joy
     hi: खुशी
 - word: बिसेषी
-  roman: Biseṣī
+  roman: "Biseṣhī"
   meaning:
     en: Special
     hi: विशेष

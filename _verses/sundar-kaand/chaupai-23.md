@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-22/
 image: /images/sundar-kaand/modern-minimalist/chaupai-23.png
 devanagari: जीव जंतु जे गगन उड़ाहीं। जल बिलोकि तिन्ह कै परिछाहीं॥
-transliteration: jīva jantu je gagan uḍāhīṁ. jala biloki tinh kai pariḥāhīṁ.
+transliteration: "jīva jantu je gagan uḍāhī̃. jala biloki tinh kai parichhāhī̃."
 phonetic_notes:
 - word: जीव
   phonetic: jee-va
@@ -18,10 +18,10 @@ phonetic_notes:
   phonetic: jan-tu
   emphasis: first syllable
 - word: उड़ाहीं
-  phonetic: uḍā-hīṁ
+  phonetic: "uḍā-hī̃"
   emphasis: first syllable
 - word: परिछाहीं
-  phonetic: pari-chā-hīṁ
+  phonetic: "pari-chhā-hī̃"
   emphasis: second syllable
 word_meanings:
 - word: जीव
@@ -40,7 +40,7 @@ word_meanings:
     en: sky
     hi: आकाश
 - word: उड़ाहीं
-  roman: uḍāhīṁ
+  roman: "uḍāhī̃"
   meaning:
     en: flying
     hi: उड़ रहे हैं
@@ -65,7 +65,7 @@ word_meanings:
     en: of
     hi: की
 - word: परिछाहीं
-  roman: pariḥāhīṁ
+  roman: "parichhāhī̃"
   meaning:
     en: covered
     hi: ढक लिए

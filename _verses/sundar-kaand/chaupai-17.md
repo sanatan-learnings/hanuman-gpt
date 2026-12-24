@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-16/
 next_verse: /sundar-kaand/chaupai-18/
 image: /images/sundar-kaand/modern-minimalist/chaupai-17.png
 devanagari: सोरह जोजन मुख तेहिं ठयऊ। तुरत पवनसुत बत्तिस भयऊ॥
-transliteration: soraha jojan mukh tehiṁ ṭhayau। turat pavanasut battis bhayau॥
+transliteration: "soraha jojan mukh tehĩ ṭhayau। turat pavanasut battis bhayau॥"
 phonetic_notes:
 - word: सोरह
   phonetic: so-rah

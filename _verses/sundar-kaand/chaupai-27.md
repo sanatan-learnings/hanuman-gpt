@@ -9,20 +9,20 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-26/
 image: /images/sundar-kaand/modern-minimalist/chaupai-27.png
 devanagari: तहाँ जाइ देखी बन सोभा। गुंजत चंचरीक मधु लोभा॥
-transliteration: tahāṁ jāi dekhī ban sobhā। guñjat cañcarīk madhu lobhā॥
+transliteration: "tahā̃ jāi dekhī ban sobhā। guñjat chañcharīk madhu lobhā॥"
 phonetic_notes:
 - word: तहाँ
-  phonetic: ta-hāṁ
+  phonetic: "ta-hā̃"
   emphasis: first syllable
 - word: गुंजत
   phonetic: gu-ñjat
   emphasis: first syllable
 - word: चंचरीक
-  phonetic: ca-ñca-rīk
+  phonetic: "cha-ñcha-rīk"
   emphasis: second syllable
 word_meanings:
 - word: तहाँ
-  roman: tahāṁ
+  roman: "tahā̃"
   meaning:
     en: there
     hi: वहाँ
@@ -52,7 +52,7 @@ word_meanings:
     en: resounding
     hi: गूंजते
 - word: चंचरीक
-  roman: cañcarīk
+  roman: "chañcharīk"
   meaning:
     en: birds
     hi: पक्षी

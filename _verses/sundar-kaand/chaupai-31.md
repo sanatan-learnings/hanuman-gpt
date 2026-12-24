@@ -14,7 +14,7 @@ source_lines:
 - 57
 - 57
 devanagari: गिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी॥
-transliteration: giri para caḍhi laṃkā tehiṃ dekhī। kahi na jāi ati durga biseṣī॥
+transliteration: "giri para chaḍhi laṅkā tehĩ dekhī। kahi na jāi ati durga biseṣhī॥"
 phonetic_notes:
 - word: गिरि
   phonetic: gi-ri
@@ -23,13 +23,13 @@ phonetic_notes:
   phonetic: pa-ra
   emphasis: first syllable lightly
 - word: चढि
-  phonetic: ca-ḍhi
+  phonetic: "cha-ḍhi"
   emphasis: both syllables light
 - word: लंका
-  phonetic: laṃ-kā
+  phonetic: "laṅ-kā"
   emphasis: second syllable (long ā)
 - word: तेहिं
-  phonetic: te-hiṃ
+  phonetic: "te-hĩ"
   emphasis: first syllable (long e)
 - word: देखी
   phonetic: de-khī
@@ -50,7 +50,7 @@ phonetic_notes:
   phonetic: dur-ga
   emphasis: first syllable
 - word: बिसेषी
-  phonetic: bi-se-ṣī
+  phonetic: "bi-se-ṣhī"
   emphasis: second and third syllables sustained (long e and ī)
 word_meanings:
 - word: गिरि
@@ -64,17 +64,17 @@ word_meanings:
     en: on / onto
     hi: पर / के ऊपर
 - word: चढि
-  roman: caḍhi
+  roman: "chaḍhi"
   meaning:
     en: having climbed
     hi: चढ़कर
 - word: लंका
-  roman: laṃkā
+  roman: "laṅkā"
   meaning:
     en: Lanka
     hi: लंका नगरी
 - word: तेहिं
-  roman: tehiṃ
+  roman: "tehĩ"
   meaning:
     en: he (Hanuman, the one who saw)
     hi: उसने / हनुमान ने
@@ -109,7 +109,7 @@ word_meanings:
     en: fortress / fortified place
     hi: किला / दुर्ग
 - word: बिसेषी
-  roman: biseṣī
+  roman: "biseṣhī"
   meaning:
     en: exceptional / extraordinary
     hi: असाधारण / अनोखा

@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/doha-02/
 image: /images/sundar-kaand/modern-minimalist/chaupai-22.png
 devanagari: निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई॥
-transliteration: Nisichari eka sindhu mahuṁ rahāī. Kari māyā nabhu ke khaga gahāī.
+transliteration: "Nisichari eka sindhu mahũ rahāī. Kari māyā nabhu ke khaga gahāī."
 phonetic_notes:
 - word: निसिचरि
   phonetic: ni-si-cha-ri
@@ -34,7 +34,7 @@ word_meanings:
     en: Ocean
     hi: समुद्र
 - word: महुँ
-  roman: Mahuṁ
+  roman: "Mahũ"
   meaning:
     en: In
     hi: में

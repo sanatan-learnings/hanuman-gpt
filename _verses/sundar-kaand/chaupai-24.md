@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-23/
 image: /images/sundar-kaand/modern-minimalist/chaupai-24.png
 devanagari: गहइ छाहँ सक सो न उड़ाई। एहि बिधि सदा गगनचर खाई॥
-transliteration: gahai chāhaṁ saka so na uḍāī. ehi bidhi sadā gagana chara khāī.
+transliteration: "gahai chhāhã saka so na uḍāī. ehi bidhi sadā gagana chara khāī."
 phonetic_notes:
 - word: गहइ
   phonetic: ga-hai
@@ -27,7 +27,7 @@ word_meanings:
     en: grabs
     hi: पकड़ता है
 - word: छाहँ
-  roman: chāhaṁ
+  roman: "chhāhã"
   meaning:
     en: desire
     hi: चाह

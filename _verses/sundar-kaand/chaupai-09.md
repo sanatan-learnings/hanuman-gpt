@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-08
 next_verse: /sundar-kaand/doha-01
 image: /images/sundar-kaand/modern-minimalist/chaupai-09.png
 devanagari: जलनिधि रघुपति दूत बिचारी। तैं मैनाक होहि श्रमहारी॥
-transliteration: jalanidhi raghupati dūta bicārī। taiṁ maināka hohi śramahārī॥
+transliteration: "jalanidhi raghupati dūta bichārī। taĩ maināka hohi śramahārī॥"
 phonetic_notes:
 - word: जलनिधि
   phonetic: ja-la-ni-dhi

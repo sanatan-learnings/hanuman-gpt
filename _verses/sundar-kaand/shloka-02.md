@@ -8,10 +8,7 @@ devanagari: 'नान्या स्पृहा रघुपते हृद�
   भक्तिं प्रयच्छ रघुपुङ्गव निर्भरां मे
 
   कामादिदोषरहितं कुरु मानसं च'
-transliteration: "nānyā spṛhā raghupate hṛdaye'smadīye\n\
-  satyaṁ vadāmi ca bhavānakhilāntarātmā\n\
-  bhaktiṁ prayaccha raghupuṅgava nirbharāṁ me\n\
-  kāmādidoṣarahitaṁ kuru mānasaṁ ca"
+transliteration: "nānyā spṛhā raghupate hṛdaye'smadīye\nsatyaṃ vadāmi cha bhavānakhilāntarātmā\nbhaktiṃ prayachchha raghupuṅgava nirbharāṃ me\nkāmādidoṣharahitaṃ kuru mānasaṃ cha"
 meaning: The verse is a prayer to Lord Rama (Raghupate and Raghupungava), asking for
   devotion (Bhaktim) and a mind (Manasam) free from faults like desire (Kamadidosharahitam).
   The speaker declares truthfully (Satyam vadami) that there is no other desire (Nanya
@@ -56,7 +53,7 @@ word_meanings:
     en: of mine
     hi: मेरे
 - word: सत्यं
-  roman: satyaṁ
+  roman: "satyaṃ"
   meaning:
     en: truth
     hi: सत्य
@@ -66,7 +63,7 @@ word_meanings:
     en: I speak
     hi: मैं कहता हूँ
 - word: च
-  roman: ca
+  roman: "cha"
   meaning:
     en: and
     hi: और
@@ -81,12 +78,12 @@ word_meanings:
     en: the inner soul of all
     hi: सभी का अंतरात्मा
 - word: भक्तिं
-  roman: bhaktiṁ
+  roman: "bhaktiṃ"
   meaning:
     en: devotion
     hi: भक्ति
 - word: प्रयच्छ
-  roman: prayaccha
+  roman: "prayachchha"
   meaning:
     en: grant
     hi: प्रदान करें
@@ -96,7 +93,7 @@ word_meanings:
     en: best of the Raghu dynasty (Rama)
     hi: रघुवंश के श्रेष्ठ (राम)
 - word: निर्भरां
-  roman: nirbharāṁ
+  roman: "nirbharāṃ"
   meaning:
     en: dependent
     hi: निर्भर
@@ -106,7 +103,7 @@ word_meanings:
     en: to me
     hi: मुझे
 - word: कामादिदोषरहितं
-  roman: kāmādidōṣarahitaṁ
+  roman: "kāmādidōṣharahitaṃ"
   meaning:
     en: free from the faults like desire
     hi: कामादि दोषों से मुक्त
@@ -116,12 +113,12 @@ word_meanings:
     en: make
     hi: बनाओ
 - word: मानसं
-  roman: mānasaṁ
+  roman: "mānasaṃ"
   meaning:
     en: mind
     hi: मन
 - word: च
-  roman: ca
+  roman: "cha"
   meaning:
     en: and
     hi: और

@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-11
 next_verse: /sundar-kaand/chaupai-13
 image: /images/sundar-kaand/modern-minimalist/chaupai-12.png
 devanagari: आजु सुरन्ह मोहि दीन्ह अहारा। सुनत बचन कह पवनकुमारा॥
-transliteration: Āju suranha mohi dīnha ahārā. Sunata bacana kaha pavanakumārā.
+transliteration: "Āju suranha mohi dīnha ahārā. Sunata bachana kaha pavanakumārā."
 phonetic_notes:
 - word: आजु
   phonetic: Ā-ju
@@ -53,7 +53,7 @@ word_meanings:
     en: Hearing
     hi: सुन
 - word: बचन
-  roman: Bacana
+  roman: "Bachana"
   meaning:
     en: Words
     hi: शब्द

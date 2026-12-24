@@ -14,7 +14,7 @@ source_lines:
 - 78
 - 78
 devanagari: मुठिका एक महा कपि हनी। रुधिर बमत धरनीं ढनमनी॥
-transliteration: muṭhikā eka mahā kapi hanī। rudhira bamata dharanīṃ ḍhanamanī॥
+transliteration: "muṭhikā eka mahā kapi hanī। rudhira bamata dharanī̃ ḍhanamanī॥"
 phonetic_notes:
 - word: मुठिका
   phonetic: mu-ṭhi-kā
@@ -80,7 +80,7 @@ word_meanings:
     en: vomiting; spewing
     hi: उगलते हुए
 - word: धरनीं
-  roman: dharanīṃ
+  roman: "dharanī̃"
   meaning:
     en: to the ground
     hi: धरती पर

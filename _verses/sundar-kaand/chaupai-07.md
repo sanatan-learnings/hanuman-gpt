@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-06
 next_verse: /sundar-kaand/chaupai-08
 image: /images/sundar-kaand/modern-minimalist/chaupai-07.png
 devanagari: जेहिं गिरि चरन देइ हनुमंता। चलेउ सो गा पाताल तुरंता॥
-transliteration: jehiṁ giri caran de'i hanumāntā. caleu so gā pātāl turaṁtā.
+transliteration: "jehĩ giri charan de'i hanumāntā. chaleu so gā pātāl turantā."
 phonetic_notes:
 - word: हनुमंता
   phonetic: ha-nu-mān-tā
@@ -20,7 +20,7 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: जेहिं
-  roman: jehiṁ
+  roman: "jehĩ"
   meaning:
     en: to whom
     hi: जिसे
@@ -30,7 +30,7 @@ word_meanings:
     en: mountain
     hi: पर्वत
 - word: चरन
-  roman: caran
+  roman: "charan"
   meaning:
     en: feet
     hi: पैर
@@ -45,7 +45,7 @@ word_meanings:
     en: Hanuman
     hi: हनुमान
 - word: चलेउ
-  roman: caleu
+  roman: "chaleu"
   meaning:
     en: goes
     hi: चलता है
@@ -65,7 +65,7 @@ word_meanings:
     en: underworld
     hi: पाताल
 - word: तुरंता
-  roman: turaṁtā
+  roman: "turantā"
   meaning:
     en: instantly
     hi: तुरंत

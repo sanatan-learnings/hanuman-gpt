@@ -2,6 +2,97 @@
   "note": "Exact text-field changes from the preserved unedited OpenAI snapshots to the ten proposed verse pages. Navigation, source, media and generation metadata are assembled separately. Canonical Devanagari is unchanged.",
   "changes": [
     {
+      "verse_id": "chaupai-31",
+      "field": "transliteration",
+      "before": "giri para caḍhi laṃkā tehiṃ dekhī। kahi na jāi ati durga biseṣī॥",
+      "after": "giri para chaḍhi laṅkā tehĩ dekhī। kahi na jāi ati durga biseṣhī॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "phonetic_notes.2.phonetic",
+      "before": "ca-ḍhi",
+      "after": "cha-ḍhi",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "phonetic_notes.3.phonetic",
+      "before": "laṃ-kā",
+      "after": "laṅ-kā",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "phonetic_notes.4.phonetic",
+      "before": "te-hiṃ",
+      "after": "te-hĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "phonetic_notes.11.phonetic",
+      "before": "bi-se-ṣī",
+      "after": "bi-se-ṣhī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "word_meanings.2.roman",
+      "before": "caḍhi",
+      "after": "chaḍhi",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "word_meanings.3.roman",
+      "before": "laṃkā",
+      "after": "laṅkā",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "word_meanings.4.roman",
+      "before": "tehiṃ",
+      "after": "tehĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "word_meanings.11.roman",
+      "before": "biseṣī",
+      "after": "biseṣhī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "transliteration",
+      "before": "ati utaṃga jalanidhi cahu pāsā। kanaka koṭa kara parama prakāsā॥",
+      "after": "ati utaṅga jalanidhi chahu pāsā। kanaka koṭa kara parama prakāsā॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "phonetic_notes.3.phonetic",
+      "before": "ca-hu",
+      "after": "cha-hu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "word_meanings.1.roman",
+      "before": "utaṃga",
+      "after": "utaṅga",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-32",
+      "field": "word_meanings.3.roman",
+      "before": "cahu",
+      "after": "chahu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
       "verse_id": "chaupai-32",
       "field": "meaning",
       "before": "**अति उतंग** means “exceedingly high” and describes Lanka, the city named in the preceding verse. **जलनिधि चहु पासा** means “the ocean on all four sides.” In **कनक कोट कर परम प्रकासा**, **कनक कोट** is “the golden rampart,” **कर** means “of,” and **परम प्रकासा** is “exceptional brilliance.”",
@@ -23,11 +114,494 @@
       "reason": "Replace the incorrect immediate-previous-verse reference with earlier context."
     },
     {
+      "verse_id": "chhanda-01",
+      "field": "transliteration",
+      "before": "kanaka koṭa bicitra mani kṛta suṃdarāyatanā ghanā। cauhaṭṭa haṭṭa subaṭṭa bīthīṃ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha ko ganai॥ bahurūpa nisicara jūtha atibala sena baranata nahiṃ banai",
+      "after": "kanaka koṭa bichitra mani kṛta sundarāyatanā ghanā। cha-uhaṭṭa haṭṭa subaṭṭa bīthī̃ chāru pura bahu bidhi banā॥ gaja bāji khachchara nikara padachara ratha barūthinha ko ganai॥ bahurūpa nisichara jūtha atibala sena baranata nahĩ banai",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.2.phonetic",
+      "before": "bi-ci-tra",
+      "after": "bi-chi-tra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.7.phonetic",
+      "before": "ca-u-haṭ-ṭa",
+      "after": "cha-u-haṭ-ṭa",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.11.phonetic",
+      "before": "cā-ru",
+      "after": "chā-ru",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.18.phonetic",
+      "before": "khac-car",
+      "after": "khach-char",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.20.phonetic",
+      "before": "pad-car",
+      "after": "pad-char",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.26.phonetic",
+      "before": "ni-si-car",
+      "after": "ni-si-char",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "phonetic_notes.31.phonetic",
+      "before": "na-hĩ",
+      "after": "na-hĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.2.roman",
+      "before": "bicitra",
+      "after": "bichitra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.5.roman",
+      "before": "suṃdarāyatanā",
+      "after": "sundarāyatanā",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.7.roman",
+      "before": "cauhaṭṭa",
+      "after": "cha-uhaṭṭa",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.10.roman",
+      "before": "bīthīṃ",
+      "after": "bīthī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.11.roman",
+      "before": "cāru",
+      "after": "chāru",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.18.roman",
+      "before": "khaccara",
+      "after": "khachchara",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.20.roman",
+      "before": "padacara",
+      "after": "padachara",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.26.roman",
+      "before": "nisicara",
+      "after": "nisichara",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.31.roman",
+      "before": "nahiṃ",
+      "after": "nahĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "transliteration",
+      "before": "bana bāga upabana bāṭikā sara kūpa bāpīṃ sohahīṃ। nara nāga sura gaṃdharba kanyā rūpa muni mana mohahīṃ॥ kahuṃ māla deha bisāla saila samāna atibala garjahīṃ। nānā akhārenha bhirahiṃ bahu bidhi eka ekanha tarjahīṃ",
+      "after": "bana bāga upabana bāṭikā sara kūpa bāpī̃ sohahī̃। nara nāga sura gandharba kanyā rūpa muni mana mohahī̃॥ kahũ māla deha bisāla saila samāna atibala garjahī̃। nānā akhārenha bhirahĩ bahu bidhi eka ekanha tarjahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.6.phonetic",
+      "before": "bā-pī~",
+      "after": "bā-pī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.7.phonetic",
+      "before": "so-ha-hī~",
+      "after": "so-ha-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.16.phonetic",
+      "before": "mo-ha-hī~",
+      "after": "mo-ha-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.17.phonetic",
+      "before": "ka-hu~",
+      "after": "ka-hũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.24.phonetic",
+      "before": "gar-ja-hī~",
+      "after": "gar-ja-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.27.phonetic",
+      "before": "bhi-ra-hi~",
+      "after": "bhi-ra-hĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "phonetic_notes.32.phonetic",
+      "before": "tar-ja-hī~",
+      "after": "tar-ja-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.6.roman",
+      "before": "bāpīṃ",
+      "after": "bāpī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.7.roman",
+      "before": "sohahīṃ",
+      "after": "sohahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.11.roman",
+      "before": "gaṃdharba",
+      "after": "gandharba",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.16.roman",
+      "before": "mohahīṃ",
+      "after": "mohahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.17.roman",
+      "before": "kahuṃ",
+      "after": "kahũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.24.roman",
+      "before": "garjahīṃ",
+      "after": "garjahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.27.roman",
+      "before": "bhirahiṃ",
+      "after": "bhirahĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.32.roman",
+      "before": "tarjahīṃ",
+      "after": "tarjahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "transliteration",
+      "before": "kari jatana bhaṭa koṭinha bikaṭa tana nagara cahuṃ disi racchahīṃ। kahuṃ mahiṣa mānaṣu dhenu khara aja khala nisācara bhacchahīṃ॥ ehi lāgi tulasīdāsa inha kī kathā kachu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṃ sahī",
+      "after": "kari jatana bhaṭa koṭinha bikaṭa tana nagara chahũ disi rachchhahī̃। kahũ mahiṣha mānaṣhu dhenu khara aja khala nisāchara bhachchhahī̃॥ ehi lāgi tulasīdāsa inha kī kathā kachhu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahĩ sahī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.7.phonetic",
+      "before": "ca-huṃ",
+      "after": "cha-hũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.9.phonetic",
+      "before": "rac-cha-hīṃ",
+      "after": "rach-chha-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.10.phonetic",
+      "before": "ka-huṃ",
+      "after": "ka-hũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.11.phonetic",
+      "before": "ma-hi-ṣa",
+      "after": "ma-hi-ṣha",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.12.phonetic",
+      "before": "mā-na-ṣu",
+      "after": "mā-na-ṣhu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.17.phonetic",
+      "before": "ni-sā-ca-ra",
+      "after": "ni-sā-cha-ra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.18.phonetic",
+      "before": "bhac-cha-hīṃ",
+      "after": "bhach-chha-hī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.25.phonetic",
+      "before": "ka-chu",
+      "after": "ka-chhu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "phonetic_notes.35.phonetic",
+      "before": "pai-ha-hiṃ",
+      "after": "pai-ha-hĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.7.roman",
+      "before": "cahuṃ",
+      "after": "chahũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.9.roman",
+      "before": "racchahīṃ",
+      "after": "rachchhahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.10.roman",
+      "before": "kahuṃ",
+      "after": "kahũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.11.roman",
+      "before": "mahiṣa",
+      "after": "mahiṣha",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.12.roman",
+      "before": "mānaṣu",
+      "after": "mānaṣhu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.17.roman",
+      "before": "nisācara",
+      "after": "nisāchara",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.18.roman",
+      "before": "bhacchahīṃ",
+      "after": "bhachchhahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.25.roman",
+      "before": "kachu",
+      "after": "kachhu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.35.roman",
+      "before": "paihahiṃ",
+      "after": "paihahĩ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
       "verse_id": "chhanda-03",
       "field": "interpretive_meaning.en",
       "before": "By calling Rama’s arrows a *tīrtha*, Tulsidas brings judgment and grace together in a single image. The verse does not excuse the demons’ cruelty, but it does suggest that even those depicted as cruel are not beyond divine grace.",
       "after": "By calling Rama’s arrows a tīrtha, Tulsidas brings judgment and grace together in a single image. The verse does not excuse the demons’ cruelty, but it does suggest that even those depicted as cruel are not beyond divine grace.",
       "reason": "Remove Markdown emphasis markers from plain-text fields so readers do not see literal formatting delimiters."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "transliteration",
+      "before": "pura rakhavāre dekhi bahu kapi mana kīnha bicāra। ati laghu rūpa dharauṃ nisi nagara karauṃ paisāra",
+      "after": "pura rakhavāre dekhi bahu kapi mana kīnha bichāra। ati laghu rūpa dharaũ nisi nagara karaũ pa-isāra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "phonetic_notes.7.phonetic",
+      "before": "bi-cā-ra",
+      "after": "bi-chā-ra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "phonetic_notes.11.phonetic",
+      "before": "dha-rauṃ",
+      "after": "dha-raũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "phonetic_notes.14.phonetic",
+      "before": "ka-rauṃ",
+      "after": "ka-raũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "word_meanings.7.roman",
+      "before": "bicāra",
+      "after": "bichāra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "word_meanings.11.roman",
+      "before": "dharauṃ",
+      "after": "dharaũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "word_meanings.14.roman",
+      "before": "karauṃ",
+      "after": "karaũ",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "word_meanings.15.roman",
+      "before": "paisāra",
+      "after": "pa-isāra",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-33",
+      "field": "transliteration",
+      "before": "masaka samāna rūpa kapi dharī। laṃkahi caleu sumiri naraharī॥",
+      "after": "masaka samāna rūpa kapi dharī। laṅkahi chaleu sumiri naraharī॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-33",
+      "field": "phonetic_notes.6.phonetic",
+      "before": "ca-le-u",
+      "after": "cha-le-u",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-33",
+      "field": "word_meanings.5.roman",
+      "before": "laṃkahi",
+      "after": "laṅkahi",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-33",
+      "field": "word_meanings.6.roman",
+      "before": "caleu",
+      "after": "chaleu",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "transliteration",
+      "before": "nāma laṃkinī eka nisicarī। so kaha calesi mohi niṃdarī॥",
+      "after": "nāma laṅkinī eka nisicharī। so kaha chalesi mohi nindarī॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "phonetic_notes.3.phonetic",
+      "before": "ni-si-ca-rī",
+      "after": "ni-si-cha-rī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "phonetic_notes.6.phonetic",
+      "before": "ca-le-si",
+      "after": "cha-le-si",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.1.roman",
+      "before": "laṃkinī",
+      "after": "laṅkinī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.3.roman",
+      "before": "nisicarī",
+      "after": "nisicharī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
     },
     {
       "verse_id": "chaupai-34",
@@ -45,10 +619,73 @@
     },
     {
       "verse_id": "chaupai-34",
+      "field": "word_meanings.6.roman",
+      "before": "calesi",
+      "after": "chalesi",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.8.roman",
+      "before": "niṃdarī",
+      "after": "nindarī",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-34",
       "field": "meaning",
       "before": "“नाम लंकिनी एक निसिचरी” introduces a night-roaming demoness named Lankini. “सो” refers back to her, and her question follows directly: “कह चलेसि” means “Where are you going?” and “मोहि निंदरी” means “disregarding me.” Thus, “कह” means “where” here, not “says”; the act of speaking is implied.",
       "after": "“नाम लंकिनी एक निसिचरी” introduces a night-roaming demoness named Lankini. “सो” refers back to her, and “कह” introduces her spoken challenge. “चलेसि मोहि निंदरी” challenges Hanuman for proceeding while disregarding her: “Where are you going, disregarding me?”",
       "reason": "Remove the unverified exclusive claim that कह means where and cannot mean says. The sentence-level translation is retained."
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "transliteration",
+      "before": "jānehi nahīṃ maramu saṭha morā। mora ahāra jahāṃ lagi corā॥",
+      "after": "jānehi nahī̃ maramu saṭha morā। mora ahāra jahā̃ lagi chorā॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "phonetic_notes.9.phonetic",
+      "before": "co-rā",
+      "after": "cho-rā",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "word_meanings.1.roman",
+      "before": "nahīṃ",
+      "after": "nahī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "word_meanings.7.roman",
+      "before": "jahāṃ",
+      "after": "jahā̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "word_meanings.9.roman",
+      "before": "corā",
+      "after": "chorā",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-36",
+      "field": "transliteration",
+      "before": "muṭhikā eka mahā kapi hanī। rudhira bamata dharanīṃ ḍhanamanī॥",
+      "after": "muṭhikā eka mahā kapi hanī। rudhira bamata dharanī̃ ḍhanamanī॥",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
+    },
+    {
+      "verse_id": "chaupai-36",
+      "field": "word_meanings.7.roman",
+      "before": "dharanīṃ",
+      "after": "dharanī̃",
+      "reason": "Apply the documented reader-friendly transliteration convention; canonical Devanagari is unchanged."
     },
     {
       "verse_id": "chaupai-36",

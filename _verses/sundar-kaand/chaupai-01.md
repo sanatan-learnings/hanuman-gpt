@@ -9,7 +9,7 @@ verse_type: chaupai
 next_verse: /sundar-kaand/chaupai-02
 image: /images/sundar-kaand/modern-minimalist/chaupai-01.png
 devanagari: जामवंत के बचन सुहाए। सुनि हनुमंत हृदय अति भाए॥
-transliteration: Jāmavanta ke bacana suhāye. Suni Hanumanta hṛdaya ati bhāye.
+transliteration: "Jāmavanta ke bachana suhāye. Suni Hanumanta hṛdaya ati bhāye."
 phonetic_notes:
 - word: जामवंत
   phonetic: ja-ma-vant
@@ -32,7 +32,7 @@ word_meanings:
     en: of
     hi: का
 - word: बचन
-  roman: bacana
+  roman: "bachana"
   meaning:
     en: words
     hi: बातें

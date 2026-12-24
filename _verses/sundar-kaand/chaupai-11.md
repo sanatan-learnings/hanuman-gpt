@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-10
 next_verse: /sundar-kaand/chaupai-12
 image: /images/sundar-kaand/modern-minimalist/chaupai-11.png
 devanagari: सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता॥
-transliteration: Surasā nāma ahinhi kai mātā। Paṭhainhi āi kahī tehiṁ bātā॥
+transliteration: "Surasā nāma ahinhi kai mātā। Paṭhainhi āi kahī tehĩ bātā॥"
 phonetic_notes:
 - word: सुरसा
   phonetic: su-ra-sā
@@ -63,7 +63,7 @@ word_meanings:
     en: said
     hi: कही
 - word: तेहिं
-  roman: tehiṁ
+  roman: "tehĩ"
   meaning:
     en: to him
     hi: उसे

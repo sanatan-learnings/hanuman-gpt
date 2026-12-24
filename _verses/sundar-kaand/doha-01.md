@@ -12,7 +12,7 @@ image: /images/sundar-kaand/modern-minimalist/doha-01.png
 devanagari: 'हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम।
 
   राम काजु कीन्हें बिनु मोहि कहाँ बिश्राम'
-transliteration: Rāma kāju kīnheṁ binu mohi kahāṁ biśrāma.
+transliteration: "Rāma kāju kīnhẽ binu mohi kahā̃ biśrāma."
 phonetic_notes:
 - word: परसा
   phonetic: pa-ra-saa

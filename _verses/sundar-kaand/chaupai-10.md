@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/doha-01
 next_verse: /sundar-kaand/chaupai-11
 image: /images/sundar-kaand/modern-minimalist/chaupai-10.png
 devanagari: जात पवनसुत देवन्ह देखा। जानैं कहुँ बल बुद्धि बिसेषा॥
-transliteration: Jāta pavanasuta devanha dekhā. Jānaiṁ kahuṁ bala buddhi biseṣā.
+transliteration: "Jāta pavanasuta devanha dekhā. Jānaĩ kahũ bala buddhi biseṣhā."
 phonetic_notes:
 - word: पवनसुत
   phonetic: pa-va-na-sut
@@ -19,7 +19,7 @@ phonetic_notes:
   phonetic: de-va-nha
   emphasis: second syllable
 - word: बिसेषा
-  phonetic: bi-se-ṣā
+  phonetic: "bi-se-ṣhā"
   emphasis: second syllable
 word_meanings:
 - word: जात
@@ -43,12 +43,12 @@ word_meanings:
     en: Saw
     hi: देखा
 - word: जानैं
-  roman: Jānaiṁ
+  roman: "Jānaĩ"
   meaning:
     en: Know
     hi: जानना
 - word: कहुँ
-  roman: Kahuṁ
+  roman: "Kahũ"
   meaning:
     en: Say
     hi: कहना
@@ -63,7 +63,7 @@ word_meanings:
     en: Wisdom
     hi: बुद्धि
 - word: बिसेषा
-  roman: Biseṣā
+  roman: "Biseṣhā"
   meaning:
     en: Exceptional
     hi: असाधारण

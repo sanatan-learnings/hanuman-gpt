@@ -10,17 +10,17 @@ previous_verse: /sundar-kaand/chaupai-14
 next_verse: /sundar-kaand/chaupai-16
 image: /images/sundar-kaand/modern-minimalist/chaupai-15.png
 devanagari: कबनेहुँ जतन देइ नहिं जाना। ग्रससि न मोहि कहेउ हनुमाना॥
-transliteration: kabanehuṁ jatan de'i nahiṁ jānā। grasasi na mohi kahe'u hanumānā॥
+transliteration: "kabanehũ jatan de'i nahĩ jānā। grasasi na mohi kahe'u hanumānā॥"
 phonetic_notes:
 - word: कबनेहुँ
-  phonetic: ka-ba-ne-huṁ
+  phonetic: "ka-ba-ne-hũ"
   emphasis: first syllable
 - word: हनुमाना
   phonetic: ha-nu-mā-nā
   emphasis: second syllable
 word_meanings:
 - word: कबनेहुँ
-  roman: kabanehuṁ
+  roman: "kabanehũ"
   meaning:
     en: at any time
     hi: किसी भी समय
@@ -35,7 +35,7 @@ word_meanings:
     en: gives
     hi: देता है
 - word: नहिं
-  roman: nahiṁ
+  roman: "nahĩ"
   meaning:
     en: not
     hi: नहीं

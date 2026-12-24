@@ -10,13 +10,13 @@ previous_verse: /sundar-kaand/chaupai-13
 next_verse: /sundar-kaand/chaupai-15
 image: /images/sundar-kaand/modern-minimalist/chaupai-14.png
 devanagari: तब तव बदन पैठिहउँ आई। सत्य कहउँ मोहि जान दे माई॥
-transliteration: taba tava badana paiṭhihauṁ āī। satya kahauṁ mohi jāna de māī॥
+transliteration: "taba tava badana paiṭhihaũ āī। satya kahaũ mohi jāna de māī॥"
 phonetic_notes:
 - word: बदन
   phonetic: ba-dan
   emphasis: first syllable
 - word: पैठिहउँ
-  phonetic: pai-ṭhi-hauṁ
+  phonetic: "pai-ṭhi-haũ"
   emphasis: second syllable
 - word: सत्य
   phonetic: sat-ya
@@ -38,7 +38,7 @@ word_meanings:
     en: Body
     hi: शरीर
 - word: पैठिहउँ
-  roman: Paiṭhihauṁ
+  roman: "Paiṭhihaũ"
   meaning:
     en: I fell at (your feet)
     hi: मैं पड़ गया (तेरे चरणों में)
@@ -53,7 +53,7 @@ word_meanings:
     en: Truth
     hi: सत्य
 - word: कहउँ
-  roman: Kahauṁ
+  roman: "Kahaũ"
   meaning:
     en: I speak
     hi: मैं कहता हूँ

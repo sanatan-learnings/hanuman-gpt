@@ -17,7 +17,7 @@ source_number: ३
 devanagari: 'पुर रखवारे देखि बहु कपि मन कीन्ह बिचार।
 
   अति लघु रूप धरौं निसि नगर करौं पइसार'
-transliteration: pura rakhavāre dekhi bahu kapi mana kīnha bicāra। ati laghu rūpa dharauṃ nisi nagara karauṃ paisāra
+transliteration: "pura rakhavāre dekhi bahu kapi mana kīnha bichāra। ati laghu rūpa dharaũ nisi nagara karaũ pa-isāra"
 phonetic_notes:
 - word: पुर
   phonetic: pu-ra
@@ -41,7 +41,7 @@ phonetic_notes:
   phonetic: kīn-ha
   emphasis: first syllable
 - word: बिचार
-  phonetic: bi-cā-ra
+  phonetic: "bi-chā-ra"
   emphasis: second syllable
 - word: अति
   phonetic: a-ti
@@ -53,7 +53,7 @@ phonetic_notes:
   phonetic: rū-pa
   emphasis: first syllable
 - word: धरौं
-  phonetic: dha-rauṃ
+  phonetic: "dha-raũ"
   emphasis: second syllable
 - word: निसि
   phonetic: ni-si
@@ -62,7 +62,7 @@ phonetic_notes:
   phonetic: na-ga-ra
   emphasis: first syllable
 - word: करौं
-  phonetic: ka-rauṃ
+  phonetic: "ka-raũ"
   emphasis: second syllable
 - word: पइसार
   phonetic: pa-i-sā-ra
@@ -104,7 +104,7 @@ word_meanings:
     en: did; formed here
     hi: किया
 - word: बिचार
-  roman: bicāra
+  roman: "bichāra"
   meaning:
     en: thought, deliberation
     hi: विचार
@@ -124,7 +124,7 @@ word_meanings:
     en: form
     hi: रूप
 - word: धरौं
-  roman: dharauṃ
+  roman: "dharaũ"
   meaning:
     en: let me assume
     hi: मैं धारण करूँ
@@ -139,12 +139,12 @@ word_meanings:
     en: city
     hi: नगर
 - word: करौं
-  roman: karauṃ
+  roman: "karaũ"
   meaning:
     en: let me do or make
     hi: मैं करूँ
 - word: पइसार
-  roman: paisāra
+  roman: "pa-isāra"
   meaning:
     en: entry, entrance
     hi: प्रवेश

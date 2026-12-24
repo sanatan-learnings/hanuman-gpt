@@ -10,13 +10,13 @@ previous_verse: /sundar-kaand/chaupai-03
 next_verse: /sundar-kaand/chaupai-05
 image: /images/sundar-kaand/modern-minimalist/chaupai-04.png
 devanagari: यह कहि नाइ सबन्हि कहुँ माथा। चलेउ हरषि हियँ धरि रघुनाथा॥
-transliteration: yah kahi nāi sabanhi kahuṁ māthā. chaleu harṣi hiyaṁ dhari raghunāthā.
+transliteration: "yah kahi nāi sabanhi kahũ māthā. chaleu harṣhi hiyã dhari raghunāthā."
 phonetic_notes:
 - word: रघुनाथा
   phonetic: ra-ghu-nā-thā
   emphasis: second syllable
 - word: हरषि
-  phonetic: ha-rṣi
+  phonetic: "ha-rṣhi"
   emphasis: first syllable
 word_meanings:
 - word: यह
@@ -40,7 +40,7 @@ word_meanings:
     en: Everyone
     hi: सभी
 - word: कहुँ
-  roman: Kahuṁ
+  roman: "Kahũ"
   meaning:
     en: Say
     hi: कहो
@@ -55,12 +55,12 @@ word_meanings:
     en: Departed
     hi: चले गए
 - word: हरषि
-  roman: Harṣi
+  roman: "Harṣhi"
   meaning:
     en: Joyfully
     hi: खुशी से
 - word: हियँ
-  roman: Hiyaṁ
+  roman: "Hiyã"
   meaning:
     en: Heart
     hi: हृदय

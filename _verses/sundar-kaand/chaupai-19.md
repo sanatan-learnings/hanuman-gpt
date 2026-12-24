@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-18/
 next_verse: /sundar-kaand/chaupai-20/
 image: /images/sundar-kaand/modern-minimalist/chaupai-19.png
 devanagari: सत जोजन तेहिं आनन कीन्हा। अति लघु रूप पवनसुत लीन्हा॥
-transliteration: sata yojana tehiṁ ānana kīnhā। ati laghu rūpa pavana-suta līnhā॥
+transliteration: "sata yojana tehĩ ānana kīnhā। ati laghu rūpa pavana-suta līnhā॥"
 phonetic_notes:
 - word: आनन
   phonetic: aa-nan
@@ -30,7 +30,7 @@ word_meanings:
     en: A measure of distance (about 8 miles)
     hi: दूरी का माप (लगभग 8 मील)
 - word: तेहिं
-  roman: Tehiṁ
+  roman: "Tehĩ"
   meaning:
     en: To that
     hi: उसे

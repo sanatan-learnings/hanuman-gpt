@@ -146,7 +146,7 @@ All multimedia content is generated using the [sanatan-verse-sdk](https://github
 
 Install once: `python3 -m venv venv && source venv/bin/activate && pip install --upgrade sanatan-verse-sdk`
 
-See [scripts/README.md](../scripts/README.md) for complete documentation.
+See [scripts/README.md](../../scripts/README.md) for complete documentation.
 
 ## Generate Custom Image Themes
 
@@ -228,7 +228,7 @@ git commit -m "Add traditional art theme"
 git push
 ```
 
-See [scripts/README.md](../scripts/README.md) for detailed instructions.
+See [scripts/README.md](../../scripts/README.md) for detailed instructions.
 
 ## Generate Audio Files
 
@@ -446,22 +446,33 @@ All images should be:
 
 ## API Integration
 
-### gpt-image-1 Configuration
+### SDK and image-model compatibility
 
-The sanatan-verse-sdk handles all API configuration. Default settings:
+Check the installed SDK version and its supported options inside the project's
+virtual environment before running older examples:
 
-```python
-# sanatan_sdk/images/generator.py
-DALLE_MODEL = "dall-e-3"
-IMAGE_SIZE = "1024x1792"  # Portrait, crop to 1024x1536
-IMAGE_QUALITY = "standard"  # or "hd"
-IMAGE_STYLE = "natural"  # or "vivid"
-```
-
-Override via command-line options:
 ```bash
-verse-images --theme-name my-theme --quality hd --size 1024x1792
+./venv/bin/python -m pip show sanatan-verse-sdk
+./venv/bin/verse-generate --help
+./venv/bin/verse-images --help
+./venv/bin/verse-audio --help
+./venv/bin/verse-embeddings --help
 ```
+
+The repository's [SDK dependency](../../scripts/requirements.txt) is unpinned,
+so there is no single installed SDK version established by this checkout. Check
+[releases](https://github.com/sanatan-learnings/sanatan-verse-sdk/releases) and the
+[model decisions](../reference/model-decisions.md) before adopting a version or
+model. Fixed per-verse cost estimates in older examples are not current account
+pricing.
+
+[SDK issue #156](https://github.com/sanatan-learnings/sanatan-verse-sdk/issues/156)
+records an image-generation failure in SDK 0.102.0: a hardcoded `dall-e-3` request,
+unsupported parameters and URL-only response handling. It also records a local
+`gpt-image-1` workaround used for existing assets. Do not assume that workaround
+is installed, or that a subsequent release fixed the issue, without checking the
+installed code and release notes. Keep reproducible SDK fixes upstream rather
+than treating an undocumented edit inside a local virtual environment as setup.
 
 ## Contributing
 
@@ -471,6 +482,21 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md) for:
 - Code of conduct
 
 ## Troubleshooting
+
+### Incomplete generated files or retrieval manifests
+
+- For missing images or audio, first check collection paths and hyphenated verse
+  IDs. A generation success message does not prove that a nonempty file exists.
+- Audio quota failures have previously left empty or temporary MP3 files. Confirm
+  the failure, restore provider access or quota, and inspect the files before
+  regenerating the affected items. Do not expose unavailable audio as complete.
+- A reported SDK single-collection embedding issue replaced a multi-collection
+  manifest rather than preserving other collections. Inspect the output schema
+  and collection coverage before publishing; see
+  [SDK issue #156](https://github.com/sanatan-learnings/sanatan-verse-sdk/issues/156)
+  and the [embedding guide](embedding-provider-switching.md). Rebuilding one
+  collection does not establish that the full manifest remains correct.
+
 
 ### Build Fails on GitHub but Works Locally
 

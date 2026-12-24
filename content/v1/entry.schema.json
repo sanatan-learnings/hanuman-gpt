@@ -87,6 +87,41 @@
         },
         "script": {
           "const": "Devanagari"
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "definitive_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "printed_reference": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
+        },
+        "source_lines": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer"
+          }
+        },
+        "source_section": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
         }
       }
     },

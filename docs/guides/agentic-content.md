@@ -35,9 +35,15 @@ legacy display numbers are not assumed to be integers or printed references.
 
 The export retains the page's original Devanagari. Source language and
 transliteration scheme are null unless declared, rather than guessed from script.
+Canonical printed references, source lines and section metadata are fallback values
+when absent on the page; canonical source attribution/URL and definitive-file path
+are retained. The published page's original text is never replaced by a canonical
+variant. Transliteration citations select the English view because that shared
+section is currently hidden in Hindi mode.
+
 English/Hindi values are selected separately and absent content is represented
 honestly. Phonetic notes currently have English instructions and are not relabeled
-as Hindi. Original text, translation, interpretation and contemporary application
+as Hindi. Scalar word glosses are English-only even on bilingual pages. Original text, translation, interpretation and contemporary application
 remain distinct. Generation provenance is a small allowlist, not an unrestricted
 export of arbitrary metadata.
 

@@ -25,7 +25,12 @@ class AgenticExportsTests(unittest.TestCase):
         cls.write('_data/collections.yml', yaml.safe_dump({
             'active': {'enabled': True, 'name_en': 'Active', 'name_hi': 'संग्रह', 'permalink_base': '/active/'},
             'disabled': {'enabled': False}}))
-        cls.write('data/verses/active.yml', yaml.safe_dump({'_meta': {'sequence': ['verse-01', 'verse-02']}}))
+        cls.write('data/verses/active.yml', yaml.safe_dump({
+            '_meta': {'sequence': ['verse-01', 'verse-02'], 'source': 'https://example.org/canonical',
+                      'source_file': 'data/sources/original.txt'},
+            'verse-01': {'source_number': '१', 'source_lines': [29, 30], 'source_section': 'दोहा',
+                         'devanagari': 'Canonical variant must not replace the published text'},
+            'verse-02': {'source_number': '२', 'source_lines': [31, 32], 'source_section': 'दोहा'}}))
         cls.write('_data/chalisa-learning.json', json.dumps({
             'repository': 'example/guide', 'revision': 'a' * 40, 'title': 'Guide',
             'credit': 'Guide authors', 'license': 'CC BY-SA 4.0',
@@ -35,7 +40,7 @@ class AgenticExportsTests(unittest.TestCase):
         cls.write('_layouts/verse.html', '''<!doctype html><html><head>
 {% for lang in page.agentic_exports %}<link rel="alternate" href="{{ lang[1].json }}"><link rel="alternate" href="{{ lang[1].markdown }}">{% endfor %}
 </head><body><h1>{{ page.title_en }}</h1>
-<h2 id="original-text">Original</h2><h2 id="transliteration">Roman</h2>
+<h2 id="original-text">Original</h2><div data-lang="en"><h2 id="transliteration">Roman</h2></div>
 <h2 id="word-meanings">Words</h2><h2 id="literal-translation">Literal</h2>
 <h2 id="interpretive-meaning">Interpretation</h2><h2 id="story">Story</h2>
 <h2 id="practical-application">Application</h2>{{ content }}</body></html>''')
@@ -45,7 +50,8 @@ class AgenticExportsTests(unittest.TestCase):
                 'title_en': 'A title', 'title_hi': 'शीर्षक', 'verse_number': 'Verse One',
                 'devanagari': 'जय राम', 'transliteration': 'jaya rāma',
                 'literal_translation': {'en': 'Exact {{ site.title }} <b>literal</b>', 'hi': 'हिंदी अर्थ'},
-                'word_meanings': [{'word': 'जय', 'roman': 'jaya', 'meaning': {'en': 'Hail', 'hi': 'जय'}}],
+                'word_meanings': [{'word': 'जय', 'roman': 'jaya', 'meaning': {'en': 'Hail', 'hi': 'जय'}},
+                                  {'word': 'राम', 'roman': 'rāma', 'meaning': 'Rama'}],
                 'generation': {'provider': 'fixture', 'api_key': 'DO_NOT_EXPORT_SECRET'},
                 'image': '/images/missing.png'}
         cls.published = data
@@ -116,6 +122,25 @@ class AgenticExportsTests(unittest.TestCase):
                          'https://example.test/sample/chalisa/learn/published/#my-question')
         self.assertEqual(chapter['provenance']['source_revision'], 'a' * 40)
 
+    def test_canonical_fallback_preserves_published_text_and_metadata(self):
+        record = self.record('en/verses/active/verse-01.json')
+        self.assertEqual(record['source']['text'], self.published['devanagari'])
+        self.assertEqual(record['source']['printed_reference'], '१')
+        self.assertEqual(record['source']['source_lines'], [29, 30])
+        self.assertEqual(record['source']['source_section'], 'दोहा')
+        self.assertEqual(record['source']['reference'], 'https://example.org/canonical')
+        self.assertEqual(record['source']['definitive_file'], 'data/sources/original.txt')
+
+    def test_scalar_gloss_is_english_only_and_citations_target_visible_section(self):
+        en = self.record('en/verses/active/verse-01.json')
+        hi = self.record('hi/verses/active/verse-01.json')
+        self.assertEqual(en['content']['word_meanings'][1]['meaning'], 'Rama')
+        self.assertEqual(hi['content']['word_meanings'][1],
+                         {'word': 'राम', 'roman': 'rāma', 'meaning': None})
+        self.assertEqual(hi['content']['word_meanings'][0]['meaning'], 'जय')
+        self.assertTrue(hi['sections']['transliteration'].endswith('?lang=en#transliteration'))
+        self.assertTrue(hi['sections']['literal-translation'].endswith('?lang=hi#literal-translation'))
+
     def test_production_discovery_preserves_default_access(self):
         robots = (self.site / 'robots.txt').read_text()
         self.assertEqual(robots, 'Sitemap: https://example.test/sample/sitemap.xml\n')
@@ -127,6 +152,7 @@ class AgenticExportsTests(unittest.TestCase):
     def test_zz_new_pages_and_preview_builds_update_automatically(self):
         self.write_doc('_verses/active/verse-02.md', {**self.published,
                        'permalink': '/active/verse-02/', 'literal_translation': {'en': 'New English only'},
+                       'source_number': 'page override', 'source_lines': [90, 91], 'source_section': 'page section',
                        'word_meanings': []})
         self.write('_preview.yml', 'agentic_preview: true\n')
         self.build('--config', str(self.root / '_config.yml') + ',' + str(self.root / '_preview.yml'))
@@ -134,6 +160,10 @@ class AgenticExportsTests(unittest.TestCase):
         self.assertEqual(inventory['published_entries'], 2)
         self.assertTrue(inventory['coverage_complete'])
         self.assertEqual(set(inventory['entries'][1]['languages']), {'en'})
+        source = self.record('en/verses/active/verse-02.json')['source']
+        self.assertEqual(source['printed_reference'], 'page override')
+        self.assertEqual(source['source_lines'], [90, 91])
+        self.assertEqual(source['source_section'], 'page section')
         self.assertFalse((self.site / 'content/v1/hi/verses/active/verse-02.json').exists())
         self.assertIn('Disallow: /', (self.site / 'robots.txt').read_text())
         self.assertIn('X-Robots-Tag: noindex', (self.site / '_headers').read_text())

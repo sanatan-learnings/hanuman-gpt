@@ -49,7 +49,7 @@ module HanumanContent
         entries = selected.map do |doc|
           index = sequence.index(doc.basename_without_ext)
           position = index ? index + 1 : (doc.data['verse_number'].is_a?(Integer) ? doc.data['verse_number'] : nil)
-          verse(doc, key, config, metadata, position)
+          verse(doc, key, config, metadata, position, canonical[doc.basename_without_ext] || {}, canonical.fetch('_meta', {}))
         end
         @catalog << {
           'id' => key, 'titles' => { 'en' => config['name_en'], 'hi' => config['name_hi'] },
@@ -137,14 +137,17 @@ module HanumanContent
       url(path)
     end
 
-    def verse(doc, key, config, canonical_file, position)
+    def verse(doc, key, config, canonical_file, position, canonical_entry, canonical_metadata)
       d = doc.data
       id = "#{key}/#{doc.basename_without_ext}"
       source = { 'text' => d['devanagari'], 'script' => 'Devanagari',
                  'language' => d['source_language'] || config['source_language'],
                  'canonical_file' => canonical_file,
-                 'printed_reference' => d['source_number'], 'source_lines' => d['source_lines'],
-                 'source_section' => d['source_section'] }
+                 'printed_reference' => d['source_number'] || canonical_entry['source_number'],
+                 'source_lines' => d['source_lines'] || canonical_entry['source_lines'],
+                 'source_section' => d['source_section'] || canonical_entry['source_section'],
+                 'reference' => canonical_metadata['source'],
+                 'definitive_file' => canonical_metadata['source_file'] }
       content_fields = %w[literal_translation interpretive_meaning story practical_application puranic_context]
       languages = %w[en hi].select do |lang|
         (content_fields - ['puranic_context']).any? do |field|
@@ -161,7 +164,10 @@ module HanumanContent
           value = d[field].is_a?(String) ? { 'en' => d[field] } : d[field]
           [field, localized(value, lang)]
         end
-        content['word_meanings'] = localized(d['word_meanings'], lang)
+        content['word_meanings'] = d['word_meanings']&.map do |item|
+          meaning = item['meaning'].is_a?(String) ? { 'en' => item['meaning'] } : item['meaning']
+          item.merge('meaning' => localized(meaning, lang))
+        end
         # Existing phonetic notes have English instructions and are not a Hindi translation.
         content['pronunciation_notes'] = lang == 'en' ? d['phonetic_notes'] : nil
         record = { 'schema_version' => VERSION, 'type' => 'verse', 'id' => id, 'language' => lang,
@@ -172,7 +178,10 @@ module HanumanContent
                    'transliteration' => { 'text' => d['transliteration'], 'scheme' => d['transliteration_scheme'] || config['transliteration_scheme'] },
                    'content' => content, 'provenance' => provenance(doc),
                    'navigation' => { 'previous' => canonical_link(d['previous_verse']), 'next' => canonical_link(d['next_verse']) },
-                   'sections' => (SECTIONS + (present?(d['puranic_context']) ? ['sources'] : [])).to_h { |s| [s, url(doc.url) + "?lang=#{lang}##{s}"] },
+                   'sections' => (SECTIONS + (present?(d['puranic_context']) ? ['sources'] : [])).to_h do |section|
+                     section_language = section == 'transliteration' ? 'en' : lang
+                     [section, url(doc.url) + "?lang=#{section_language}##{section}"]
+                   end,
                    'media' => { 'image' => media(d['image']),
                                 'audio_full' => d['audio_available'] == false ? nil : media("/audio/#{id}-full.mp3"),
                                 'audio_slow' => d['audio_available'] == false ? nil : media("/audio/#{id}-slow.mp3") },

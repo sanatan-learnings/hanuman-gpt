@@ -60,6 +60,13 @@ Chapter exports retain attribution, license and the pinned source revision from
   scripture or treat an interpretation as the literal wording.
 - Missing values are null or absent; they are not evidence that a source says nothing
   about a subject. `review_status: not_recorded` is not scholarly certification.
+- Printed references, source lines and source sections fall back to the canonical
+  verse data when absent on the published page. `source.reference` and
+  `source.definitive_file` retain recorded canonical attribution/URL and source path;
+  the original text always remains the published page's text.
+- Scalar word meanings are treated as English-only; missing Hindi glosses remain
+  null while the word and Roman spelling are preserved. Transliteration citations
+  use the English reading view, where the shared section is visible.
 - `provenance.content_sha256` identifies the exact published source file. A content
   revision is not a translation-quality score. Source references and generation
   metadata are provided only where recorded.

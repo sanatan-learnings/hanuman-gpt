@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import UTC, date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
 import jsonschema
 import yaml
@@ -19,14 +19,28 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = []
         self.alternates = []
+        self.anchor_languages = {}
+        self._stack = []
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if attrs.get('id'):
             self.ids.append(attrs['id'])
+            restrictions = {lang for _, lang in self._stack if lang}
+            if attrs.get('data-lang'):
+                restrictions.add(attrs['data-lang'])
+            self.anchor_languages[attrs['id']] = restrictions
+        if tag not in {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}:
+            self._stack.append((tag, attrs.get('data-lang')))
         if tag == 'link' and attrs.get('rel') == 'alternate':
             self.alternates.append(attrs.get('href'))
+
+    def handle_endtag(self, tag):
+        for index in range(len(self._stack) - 1, -1, -1):
+            if self._stack[index][0] == tag:
+                del self._stack[index:]
+                break
 
 
 def frontmatter(path):
@@ -52,6 +66,14 @@ def check(root, destination):
             target /= 'index.html'
         assert target.is_file(), f'Missing target: {url}'
         return target
+
+    page_cache = {}
+
+    def rendered_page(url):
+        path = local(url)
+        if path not in page_cache:
+            page_cache[path] = Page(path.read_text())
+        return page_cache[path]
 
     def validate(record, kind):
         schema = json.loads((destination / f'content/v1/{kind}.schema.json').read_text())
@@ -88,7 +110,9 @@ def check(root, destination):
         config = registry[inventory['id']]
         canonical_file = next((root / 'data/verses' / (inventory['id'] + ext)
                                for ext in ('.yml', '.yaml') if (root / 'data/verses' / (inventory['id'] + ext)).is_file()), None)
-        sequence = yaml.safe_load(canonical_file.read_text()).get('_meta', {}).get('sequence', []) if canonical_file else []
+        canonical_data = yaml.safe_load(canonical_file.read_text()) if canonical_file else {}
+        canonical_metadata = canonical_data.get('_meta', {})
+        sequence = canonical_metadata.get('sequence', [])
         assert inventory['canonical_entries'] == (len(sequence) if sequence else None)
         assert [item['id'].split('/')[-1] for item in inventory['canonical_inventory']] == sequence
         canon = inventory['canonical_inventory']
@@ -106,6 +130,11 @@ def check(root, destination):
                 assert record['id'] == entry['id'] and record['language'] == lang
                 source = expected[entry['id']]
                 assert record['source']['text'] == source['devanagari']
+                canonical_entry = canonical_data.get(entry['id'].split('/')[-1], {})
+                for exported, original in [('printed_reference', 'source_number'), ('source_lines', 'source_lines'), ('source_section', 'source_section')]:
+                    assert record['source'][exported] == (source.get(original) or canonical_entry.get(original))
+                assert record['source']['reference'] == canonical_metadata.get('source')
+                assert record['source']['definitive_file'] == canonical_metadata.get('source_file')
                 assert record['transliteration']['text'] == source.get('transliteration')
                 for field in ('literal_translation', 'interpretive_meaning', 'story'):
                     raw = source.get(field)
@@ -119,8 +148,8 @@ def check(root, destination):
                     assert source_word['word'] == exported_word['word']
                     assert source_word.get('roman') == exported_word.get('roman')
                     meaning = source_word.get('meaning')
-                    if isinstance(meaning, dict):
-                        assert exported_word['meaning'] == (meaning.get(lang) or None)
+                    expected_meaning = meaning.get(lang) if isinstance(meaning, dict) else (meaning if lang == 'en' else None)
+                    assert exported_word['meaning'] == (expected_meaning or None)
                 for media in record['media'].values():
                     if media:
                         assert local(media).stat().st_size > 0
@@ -153,13 +182,17 @@ def check(root, destination):
         pairs.add(pair)
         origin = root / record['provenance']['file']
         assert hashlib.sha256(origin.read_bytes()).hexdigest() == record['provenance']['content_sha256']
-        page = Page(local(record['canonical_url']).read_text())
+        page = rendered_page(record['canonical_url'])
         assert record['exports']['json'] in page.alternates
         assert record['exports']['markdown'] in page.alternates
         canonical_urls.add(record['canonical_url'])
         assert len(page.ids) == len(set(page.ids)), f'Duplicate anchors: {record["id"]}'
         for section in record['sections'].values():
-            assert unquote(urlsplit(section).fragment) in Page(local(section).read_text()).ids, section
+            target = rendered_page(section)
+            anchor = unquote(urlsplit(section).fragment)
+            assert anchor in target.ids, section
+            selected_language = parse_qs(urlsplit(section).query).get('lang', [record['language']])[0]
+            assert all(lang == selected_language for lang in target.anchor_languages[anchor]), f'Hidden citation target: {section}'
         for link in record['navigation'].values():
             if link:
                 local(link)

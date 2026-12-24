@@ -19,6 +19,12 @@ Cloudflare build commands load it without disabling safe mode. A hosted builder
 that ignores the repository Gemfile cannot generate these exports; use the
 repository's bundled build pipeline.
 
+Production GitHub Pages uses `.github/workflows/pages.yml` to build with this
+Gemfile, validate the generated output and deploy the artifact. Its repository
+publishing source must be **GitHub Actions**. See the [activation and live
+verification steps](github-pages-publishing.md); the default branch builder can
+publish chapter HTML while omitting this generator's exports and redirect pages.
+
 Edit verses in `_verses/`. For Decoded, edit the source repository and run the
 existing pinned import workflow; do not edit the imported chapters directly.
 New published pages enter exports automatically. Draft, unpublished, future-dated

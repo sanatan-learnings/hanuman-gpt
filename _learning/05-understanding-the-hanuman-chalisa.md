@@ -5,7 +5,7 @@ lang: en
 title: "Understanding the Hanuman Chalisa"
 description: "What am I actually saying when I recite it?"
 part: 5
-permalink: /chalisa/learn/understanding-the-hanuman-chalisa/
+permalink: /learn/hanuman-chalisa/understanding-the-hanuman-chalisa/
 source_file: "chapters/05-understanding-the-hanuman-chalisa.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
@@ -25,7 +25,7 @@ Give yourself time to understand the words before deciding what they mean for yo
 
 The Hanuman Chalisa is a devotional prayer to Hanumanji, traditionally attributed to Goswami Tulsidas and composed in Awadhi, a North Indian language. Its name refers to its forty chaupais.
 
-Praise, references to Hanumanji's deeds and requests for grace come together in the prayer. [Part 4 — Goswami Tulsidas](/chalisa/learn/goswami-tulsidas/) provides the poet's background and the devotional traditions about its composition.
+Praise, references to Hanumanji's deeds and requests for grace come together in the prayer. [Part 4 — Goswami Tulsidas](/learn/foundations/goswami-tulsidas/) provides the poet's background and the devotional traditions about its composition.
 
 ## 2. How is the prayer structured?
 
@@ -59,7 +59,7 @@ Open a verse from the [index](/chalisa/?lang=en). This graphic shows how to use 
 
 </details>
 
-A literal translation explains the wording; interpretation and application explore its significance. [Part 6](/chalisa/learn/interactive-exploration/#3-check-the-source) provides a practical way to check the sources behind an explanation.
+A literal translation explains the wording; interpretation and application explore its significance. [Part 6](/learn/hanuman-chalisa/interactive-exploration/#3-check-the-source) provides a practical way to check the sources behind an explanation.
 
 Not every verse refers to a particular event. Some express praise, prayer or a devotional assurance.
 
@@ -81,7 +81,7 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 
 </details>
 
-Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](/chalisa/learn/who-is-hanumanji/) supplies the background to Hanumanji's origins and childhood.
+Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](/learn/foundations/who-is-hanumanji/) supplies the background to Hanumanji's origins and childhood.
 
 ## Reflection and Connection
 
@@ -93,7 +93,7 @@ Return to the complete prayer after exploring individual verses. Choose one ques
 
 **A small step:** revisit one verse during the week. If it fits your practice, include it in a complete recitation and notice how it connects with the rest of the prayer.
 
-Continue to [Part 6 — A guided journey through the Hanuman Chalisa](/chalisa/learn/interactive-exploration/) for a facilitated walkthrough of the whole prayer, or [Part 7 — Living the Chalisa](/chalisa/learn/living-the-chalisa/) for personal practice.
+Continue to [Part 6 — A guided journey through the Hanuman Chalisa](/learn/hanuman-chalisa/interactive-exploration/) for a facilitated walkthrough of the whole prayer, or [Part 7 — Living the Chalisa](/learn/hanuman-chalisa/living-the-chalisa/) for personal practice.
 
 ## Sources and Further Reading
 

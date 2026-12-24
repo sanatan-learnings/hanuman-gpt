@@ -1,0 +1,38 @@
+---
+layout: default
+title: Learn
+description: Meet Hanumanji, explore the Ramayana, and understand the stories and traditions behind the sacred texts.
+learning: true
+learning_hub: true
+---
+{% assign guide = site.data.chalisa-learning %}
+{% include learning-hindi-notice.html %}
+<div class="learning-page learning-overview" data-lang="en" lang="en">
+    <a class="learning-back" href="{{ '/' | relative_url }}">← Home</a>
+    <header class="learning-hero">
+        <h1>Learn</h1>
+        <p class="learning-intro">Meet Hanumanji, explore the Ramayana, and understand the stories and traditions behind the texts.</p>
+        <p>Start with the shared foundations, or follow a guided path through a text. Make room for your own questions as you read.</p>
+        <div class="learning-actions">
+            <a class="btn-primary" href="{{ '/learn/foundations/yugas-and-chronology/' | relative_url }}">Start with the foundations →</a>
+            <a class="learning-text-link" href="#text-paths">Explore a text</a>
+        </div>
+    </header>
+    <section aria-labelledby="foundations">
+        <h2 id="foundations">Foundations</h2>
+        <p class="learning-muted">People, stories and context that support your reading across the collections.</p>
+        <div class="learning-chapter-grid">
+            {% assign foundations = guide.chapters | where: 'track', 'foundations' %}
+            {% for chapter in foundations %}{% include learning-chapter-card.html chapter=chapter %}{% endfor %}
+        </div>
+    </section>
+    <section class="learning-paths-section" aria-labelledby="text-paths">
+        <h2 id="text-paths">Explore the texts</h2>
+        <p class="learning-muted">Bring the background together with the words of a prayer.</p>
+        <a class="learning-chapter-card" href="{{ '/learn/hanuman-chalisa/' | relative_url }}">
+            <div><h3>Hanuman Chalisa</h3><p>Understand what you recite, then follow a guided journey through both opening dohas, all forty chaupais and the closing doha.</p></div>
+            <span class="learning-card-arrow" aria-hidden="true">→</span>
+        </a>
+    </section>
+    {% include learning-attribution.html %}
+</div>

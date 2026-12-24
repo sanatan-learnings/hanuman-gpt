@@ -53,7 +53,7 @@
     border-radius: 10px;
 }
 .learning-chapter-card:hover { border-color: #d8763b; background: #fffbf5; box-shadow: 0 3px 12px #5134160a; }
-.learning-chapter-card h4 { margin: 0 0 7px; font-size: 1rem; line-height: 1.4; color: #35302a; }
+.learning-chapter-card h3, .learning-chapter-card h4 { margin: 0 0 7px; font-size: 1rem; line-height: 1.4; color: #35302a; }
 .learning-chapter-card p { margin: 0; font-size: .9rem; line-height: 1.6; color: #696055; }
 .learning-card-number { color: #a76833; font-size: .8rem; padding-top: 3px; }
 .learning-card-arrow { margin-left: auto; color: #a76833; }
@@ -121,3 +121,9 @@
     .learning-reader { display: block; }
     .learning-content details > * { display: block; }
 }
+
+.learning-paths-section, .learning-foundations-note { margin-top: 40px; }
+.learning-foundations-note { padding: 24px; background: #fffaf3; border: 1px solid #e8e0d6; border-radius: 10px; }
+.learning-foundations-note h2 { margin-top: 0; }
+.learning-toc h2 { font-size: .85rem; color: #514639; margin: 18px 8px 6px; }
+.learning-toc h2 a { padding: 0; font-weight: 600; }

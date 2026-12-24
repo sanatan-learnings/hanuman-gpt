@@ -5,18 +5,24 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import config from '../_data/chalisa-learning.json' with { type: 'json' };
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-export function learningRoute(chapter) { return '/chalisa/learn/' + chapter.slug + '/'; }
+export function learningRoute(chapter) { return chapter.route || '/chalisa/learn/' + chapter.slug + '/'; }
 
 export function rewriteLearningLink(href, chapter, settings = config) {
     if (/^https:\/\/(?:www\.)?hanumanji\.ai\//.test(href)) {
         const url = new URL(href);
-        return url.pathname + url.search + url.hash;
+        href = url.pathname + url.search + url.hash;
+    }
+    if (href.startsWith('/chalisa/learn/')) {
+        const url = new URL(href, 'https://guide.invalid');
+        const legacy = settings.chapters.find(item => url.pathname === '/chalisa/learn/' + item.slug + '/');
+        if (legacy) return learningRoute(legacy) + url.search + url.hash;
+        if (url.pathname === '/chalisa/learn/') return '/learn/hanuman-chalisa/' + url.search + url.hash;
     }
     if (/^(?:[a-z]+:|\/|#)/i.test(href)) return href;
     const url = new URL(href, 'https://guide.invalid/chapters/' + chapter.source);
     const destination = settings.chapters.find(item => url.pathname === '/chapters/' + item.source);
     if (destination) return learningRoute(destination) + url.search + url.hash;
-    if (url.pathname === '/README.md') return '/chalisa/learn/' + url.hash;
+    if (url.pathname === '/README.md') return '/learn/' + url.hash;
     if (url.pathname.startsWith('/assets/images/')) return '/assets/chalisa-learn/images/' + url.pathname.slice('/assets/images/'.length) + url.hash;
     return 'https://github.com/' + settings.repository + '/blob/' + settings.revision + url.pathname + url.hash;
 }

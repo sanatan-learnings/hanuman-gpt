@@ -6,12 +6,82 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "chapters": [
-    { "number": 1, "slug": "yugas-and-chronology", "source": "01-yugas-and-chronology.md", "title": "Yugas and chronology", "question": "How long ago did Shri Ram live?", "group": "Background and context", "status": "published" },
-    { "number": 2, "slug": "ramayana-poets-and-tellings", "source": "02-ramayana-poets-and-tellings.md", "title": "The Ramayana: its poets and tellings", "question": "How did Shri Ram’s story reach us?", "group": "Background and context", "status": "published" },
-    { "number": 3, "slug": "who-is-hanumanji", "source": "03-who-is-hanumanji.md", "title": "Who is Hanumanji?", "question": "Discover his origins, learning and devotion to Shri Ram.", "group": "Hanumanji and Tulsidas", "status": "published" },
-    { "number": 4, "slug": "goswami-tulsidas", "source": "04-goswami-tulsidas.md", "title": "Goswami Tulsidas", "question": "Meet the poet and explore his devotional journey.", "group": "Hanumanji and Tulsidas", "status": "published" },
-    { "number": 5, "slug": "understanding-the-hanuman-chalisa", "source": "05-understanding-the-hanuman-chalisa.md", "title": "Understanding the Hanuman Chalisa", "question": "What am I actually saying when I recite it?", "group": "Understanding and exploring the prayer", "status": "published" },
-    { "number": 6, "slug": "interactive-exploration", "source": "06-interactive-exploration.md", "title": "A guided journey through the Chalisa", "question": "Walk through both opening dohas, all forty chaupais and the closing doha.", "group": "Understanding and exploring the prayer", "status": "published" },
-    { "number": 7, "slug": "living-the-chalisa", "source": "07-living-the-chalisa.md", "title": "Living the Chalisa", "question": "Bringing reflection into everyday life.", "group": "What comes next", "status": "in-development" }
+    {
+      "number": 1,
+      "slug": "yugas-and-chronology",
+      "source": "01-yugas-and-chronology.md",
+      "title": "Yugas and chronology",
+      "question": "How long ago did Shri Ram live?",
+      "group": "Background and context",
+      "status": "published",
+      "track": "foundations",
+      "route": "/learn/foundations/yugas-and-chronology/"
+    },
+    {
+      "number": 2,
+      "slug": "ramayana-poets-and-tellings",
+      "source": "02-ramayana-poets-and-tellings.md",
+      "title": "The Ramayana: its poets and tellings",
+      "question": "How did Shri Ram’s story reach us?",
+      "group": "Background and context",
+      "status": "published",
+      "track": "foundations",
+      "route": "/learn/foundations/ramayana-poets-and-tellings/"
+    },
+    {
+      "number": 3,
+      "slug": "who-is-hanumanji",
+      "source": "03-who-is-hanumanji.md",
+      "title": "Who is Hanumanji?",
+      "question": "Discover his origins, learning and devotion to Shri Ram.",
+      "group": "Hanumanji and Tulsidas",
+      "status": "published",
+      "track": "foundations",
+      "route": "/learn/foundations/who-is-hanumanji/"
+    },
+    {
+      "number": 4,
+      "slug": "goswami-tulsidas",
+      "source": "04-goswami-tulsidas.md",
+      "title": "Goswami Tulsidas",
+      "question": "Meet the poet and explore his devotional journey.",
+      "group": "Hanumanji and Tulsidas",
+      "status": "published",
+      "track": "foundations",
+      "route": "/learn/foundations/goswami-tulsidas/"
+    },
+    {
+      "number": 5,
+      "slug": "understanding-the-hanuman-chalisa",
+      "source": "05-understanding-the-hanuman-chalisa.md",
+      "title": "Understanding the Hanuman Chalisa",
+      "question": "What am I actually saying when I recite it?",
+      "group": "Understanding and exploring the prayer",
+      "status": "published",
+      "track": "hanuman-chalisa",
+      "route": "/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/"
+    },
+    {
+      "number": 6,
+      "slug": "interactive-exploration",
+      "source": "06-interactive-exploration.md",
+      "title": "A guided journey through the Chalisa",
+      "question": "Walk through both opening dohas, all forty chaupais and the closing doha.",
+      "group": "Understanding and exploring the prayer",
+      "status": "published",
+      "track": "hanuman-chalisa",
+      "route": "/learn/hanuman-chalisa/interactive-exploration/"
+    },
+    {
+      "number": 7,
+      "slug": "living-the-chalisa",
+      "source": "07-living-the-chalisa.md",
+      "title": "Living the Chalisa",
+      "question": "Bringing reflection into everyday life.",
+      "group": "What comes next",
+      "status": "in-development",
+      "track": "hanuman-chalisa",
+      "route": "/learn/hanuman-chalisa/living-the-chalisa/"
+    }
   ]
 }

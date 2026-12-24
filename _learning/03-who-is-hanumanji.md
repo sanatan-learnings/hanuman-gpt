@@ -5,7 +5,7 @@ lang: en
 title: "Who is Hanumanji?"
 description: "Discover his origins, learning and devotion to Shri Ram."
 part: 3
-permalink: /chalisa/learn/who-is-hanumanji/
+permalink: /learn/foundations/who-is-hanumanji/
 source_file: "chapters/03-who-is-hanumanji.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
@@ -21,7 +21,7 @@ Our names and family stories can shape how we understand ourselves. Hanumanji's 
 
 Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
-Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [Part 1](/chalisa/learn/yugas-and-chronology/) explores the chronology.
+Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [Part 1](/learn/foundations/yugas-and-chronology/) explores the chronology.
 
 **Hanuman Jayanti is the festival celebrating Hanumanji's birth.** Devotees mark the day with prayers, recitation of the Hanuman Chalisa and visits to Hanuman temples; some also fast. It is commonly observed on **Chaitra Purnima**, the full moon of the Hindu month of Chaitra, roughly **March or April**, although regional traditions celebrate on other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
@@ -182,7 +182,7 @@ Reflect privately or discuss:
 
 **A small step:** remind someone of an ability they may be overlooking, using a concrete example of something they have done. Consider how that encouragement could help them act.
 
-[Part 4 — Goswami Tulsidas](/chalisa/learn/goswami-tulsidas/) introduces the poet whose devotion gave expression to the Hanuman Chalisa.
+[Part 4 — Goswami Tulsidas](/learn/foundations/goswami-tulsidas/) introduces the poet whose devotion gave expression to the Hanuman Chalisa.
 
 ## Sources and Further Reading
 
@@ -197,7 +197,7 @@ Reflect privately or discuss:
 - [Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html): divine boons, the sages' curse and education under Surya Dev.
 - [Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html): Shri Ram's instruction that Hanumanji remain while his story is told.
 
-The Uttara Kanda references follow Hari Prasad Shastri's translation unless otherwise noted; wording and verse numbering vary across editions. The reminder condition in the curse is explicit in the [Sanskrit text published by JIR Foundation](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/), sarga 36, verse 38 in that edition. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](/chalisa/learn/ramayana-poets-and-tellings/).
+The Uttara Kanda references follow Hari Prasad Shastri's translation unless otherwise noted; wording and verse numbering vary across editions. The reminder condition in the curse is explicit in the [Sanskrit text published by JIR Foundation](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/), sarga 36, verse 38 in that edition. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](/learn/foundations/ramayana-poets-and-tellings/).
 
 **Ramcharitmanas**
 

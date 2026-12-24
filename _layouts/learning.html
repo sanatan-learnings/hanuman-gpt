@@ -2,21 +2,30 @@
 layout: default
 ---
 {% assign guide = site.data.chalisa-learning %}
+{% assign current_chapter = guide.chapters | where: 'number', page.part | first %}
+{% assign track_chapters = guide.chapters | where: 'track', current_chapter.track %}
+{% assign published_chapters = track_chapters | where: 'status', 'published' %}
+{% if current_chapter.track == 'foundations' %}{% assign track_title = 'Foundations' %}{% assign track_url = '/learn/#foundations' %}{% else %}{% assign track_title = 'Hanuman Chalisa' %}{% assign track_url = '/learn/hanuman-chalisa/' %}{% endif %}
 {% include learning-hindi-notice.html %}
 <div class="learning-page" data-lang="en" lang="en">
-    <div class="learning-breadcrumb"><a href="{{ '/chalisa/' | relative_url }}">Chalisa</a><span aria-hidden="true">/</span><a href="{{ '/chalisa/learn/' | relative_url }}">Understand the Chalisa</a></div>
+    <div class="learning-breadcrumb"><a href="{{ '/learn/' | relative_url }}">Learn</a><span aria-hidden="true">/</span><a href="{{ track_url | relative_url }}">{{ track_title }}</a></div>
     <div class="learning-reader">
         <aside class="learning-sidebar">
             <details class="learning-toc" open>
-                <summary>In this guide</summary>
-                <nav aria-label="Guide chapters">
+                <summary>Explore Learn</summary>
+                <nav aria-label="Learning chapters">
+                    <h2>Foundations</h2>
                     <ol>
-                        {% for chapter in guide.chapters %}
-                        <li>
-                            <a href="{{ '/chalisa/learn/' | append: chapter.slug | append: '/' | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}>
-                                <span class="learning-nav-number">{{ chapter.number }}</span><span>{{ chapter.title }}{% if chapter.status != 'published' %}<small>In development</small>{% endif %}</span>
-                            </a>
-                        </li>
+                        {% assign foundations = guide.chapters | where: 'track', 'foundations' %}
+                        {% for chapter in foundations %}
+                        <li><a href="{{ chapter.route | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}>{{ chapter.title }}</a></li>
+                        {% endfor %}
+                    </ol>
+                    <h2><a href="{{ '/learn/hanuman-chalisa/' | relative_url }}">Hanuman Chalisa</a></h2>
+                    <ol>
+                        {% assign chalisa_chapters = guide.chapters | where: 'track', 'hanuman-chalisa' %}
+                        {% for chapter in chalisa_chapters %}
+                        <li><a href="{{ chapter.route | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}><span>{{ chapter.title }}{% if chapter.status != 'published' %}<small>In development</small>{% endif %}</span></a></li>
                         {% endfor %}
                     </ol>
                 </nav>
@@ -24,18 +33,22 @@ layout: default
         </aside>
         <article class="learning-article">
             <header class="learning-chapter-header">
-                <p class="learning-eyebrow">Part {{ page.part }} · Hanuman Chalisa Decoded</p>
+                <p class="learning-eyebrow">{{ track_title }}</p>
                 <h1>{{ page.title }}</h1>
             </header>
             <div class="learning-content">{{ content | replace: '<img ', '<img loading="lazy" ' }}</div>
-            {% assign previous_index = page.part | minus: 2 %}
-            {% assign next_index = page.part %}
-            {% assign previous = guide.chapters[previous_index] %}
-            {% assign next = guide.chapters[next_index] %}
-            <nav class="learning-pagination" aria-label="Chapter navigation">
-                {% if page.part > 1 %}<a href="{{ '/chalisa/learn/' | append: previous.slug | append: '/' | relative_url }}"><small>← Previous · Part {{ previous.number }}</small>{{ previous.title }}</a>{% else %}<a href="{{ '/chalisa/learn/' | relative_url }}"><small>← Back</small>Guide overview</a>{% endif %}
-                {% if next.status == 'published' %}<a href="{{ '/chalisa/learn/' | append: next.slug | append: '/' | relative_url }}"><small>Next · Part {{ next.number }} →</small>{{ next.title }}</a>{% else %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% endif %}
-            </nav>
+            {% for chapter in published_chapters %}
+                {% if chapter.number == page.part %}
+                    {% assign previous_index = forloop.index0 | minus: 1 %}
+                    {% assign next_index = forloop.index0 | plus: 1 %}
+                    <nav class="learning-pagination" aria-label="Chapter navigation">
+                        {% if forloop.first %}<a href="{{ track_url | relative_url }}"><small>← Back</small>{{ track_title }}</a>{% else %}{% assign previous = published_chapters[previous_index] %}<a href="{{ previous.route | relative_url }}"><small>← Previous</small>{{ previous.title }}</a>{% endif %}
+                        {% if forloop.last %}
+                            {% if current_chapter.track == 'foundations' %}<a href="{{ '/learn/' | relative_url }}#text-paths"><small>Continue exploring →</small>Explore the texts</a>{% else %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% endif %}
+                        {% else %}{% assign next = published_chapters[next_index] %}<a href="{{ next.route | relative_url }}"><small>Next →</small>{{ next.title }}</a>{% endif %}
+                    </nav>
+                {% endif %}
+            {% endfor %}
             {% include learning-attribution.html %}
         </article>
     </div>

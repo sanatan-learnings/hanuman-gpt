@@ -2,10 +2,10 @@ name: Agentic content exports
 
 on:
   pull_request:
-    paths: ['_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml', '.github/workflows/preview.yml']
+    paths: ['learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml', '.github/workflows/preview.yml']
   push:
     branches: [main]
-    paths: ['_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml']
+    paths: ['learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml']
 
 permissions:
   contents: read

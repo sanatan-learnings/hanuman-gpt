@@ -96,7 +96,7 @@ book:
 
 guidance:
   title: "Ask Hanuman"
-  cta_support: "Guidance inspired by verses across our published collections"
+  cta_support: "Guidance inspired by sacred texts devoted to Hanumanji"
   subtitle: "Ask questions and receive wisdom from sacred texts devoted to Lord Hanuman"
   api_key_prompt: "Enter your OpenAI API key to begin"
   api_key_placeholder: "sk-..."

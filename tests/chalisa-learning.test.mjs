@@ -92,8 +92,11 @@ test('learning routes separate shared foundations from the Chalisa path and cano
         assert.equal(entry.route, '/learn/' + track + '/' + entry.slug + '/');
         assert.equal(rewriteLearningLink('https://hanumanji.ai/chalisa/learn/' + entry.slug + '/?lang=en#section', chapter), entry.route + '?lang=en#section');
     }
-    assert.equal(config.repository, 'sanatan-learnings/hanuman-chalisa-decoded');
-    assert.equal(config.revision, 'ee532271bf93b38ac8962942bbe99dbd31406c0c');
+    assert.equal(config.repository, 'sanatan-learnings/hanuman-guide');
+    assert.match(config.revision, /^[a-f0-9]{40}$/);
+    assert.equal(config.title, 'Hanuman Guide');
+    assert.match(config.credit, /Sanatan Learnings and contributors/);
+    assert.match(config.credit, /originally Hanuman Chalisa Decoded/);
 });
 
 test('English learning section links override a saved Hindi preference and preserve fragments', async () => {

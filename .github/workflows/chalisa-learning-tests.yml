@@ -18,12 +18,17 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/chalisa-learning.test.mjs
-      - name: Read pinned guide revision
+      - name: Read pinned guide source
         id: guide
-        run: echo "revision=$(node -p "require('./_data/chalisa-learning.json').revision")" >> "$GITHUB_OUTPUT"
+        run: |
+          node --input-type=module <<'NODE' >> "$GITHUB_OUTPUT"
+          import guide from './_data/chalisa-learning.json' with { type: 'json' };
+          console.log('repository=' + guide.repository);
+          console.log('revision=' + guide.revision);
+          NODE
       - uses: actions/checkout@v4
         with:
-          repository: sanatan-learnings/hanuman-chalisa-decoded
+          repository: ${{ steps.guide.outputs.repository }}
           ref: ${{ steps.guide.outputs.revision }}
           path: .learning-source
       - run: node scripts/import-chalisa-learning.mjs --source .learning-source --check

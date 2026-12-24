@@ -74,7 +74,7 @@ Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They 
 
 Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the devotional accounts of the Hanuman Chalisa’s composition, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/learn/foundations/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
+For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the background of the devotional works associated with him, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/learn/foundations/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 

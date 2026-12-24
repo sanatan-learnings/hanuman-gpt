@@ -1,7 +1,7 @@
 # Agentic content access
 
 Issue #66 adds static discovery, bounded JSON/Markdown retrieval and precise
-citations for published verses and Hanuman Chalisa Decoded. It does not add a
+citations for published verses and Hanuman Guide. It does not add a
 chat/search service or MCP server. Existing browser search and embeddings remain
 unchanged; no inference or media generation is involved.
 

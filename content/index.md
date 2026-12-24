@@ -6,7 +6,7 @@ permalink: /content/
 # Read and cite Hanumanji.ai content
 
 The [v1 catalog](/content/v1/index.json) links to collection inventories and
-published **Hanuman Chalisa Decoded** chapters. Select an entry's language, then
+published **Hanuman Guide** chapters. Select an entry's language, then
 retrieve its JSON or Markdown export. No JavaScript, account or API key is needed.
 
 ## Find a verse
@@ -42,7 +42,7 @@ section links, related verse pages and external reference links. References are
 extracted from chapter links, not independently verified endorsements.
 
 Chapter exports retain attribution, license and the pinned source revision from
-[Hanuman Chalisa Decoded](https://github.com/sanatan-learnings/hanuman-chalisa-decoded).
+[Hanuman Guide](https://github.com/sanatan-learnings/hanuman-guide).
 
 ## Interpret the fields
 

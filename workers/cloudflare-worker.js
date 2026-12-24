@@ -37,7 +37,6 @@ async function handleChatRequest(body, env, metrics) {
   try {
     const provider = body.type === 'chat_nvidia-api' ? 'nvidia-api' : 'openai';
     selection = resolveChatModel(chatProviders, provider, body.model);
-    Object.assign(metrics, { provider: selection.provider, model: selection.model });
   } catch (error) {
     return chatError(error.message, 400, 'invalid_request_error');
   }
@@ -48,6 +47,7 @@ async function handleChatRequest(body, env, metrics) {
       messages.reduce((total, message) => total + message.content.length, 0) > 120000) {
     return chatError('Provide 1–40 text messages, up to 120,000 characters in total.', 400, 'invalid_request_error');
   }
+  Object.assign(metrics, { provider: selection.provider, model: selection.model });
   const key = env[selection.providerConfig.secret];
   if (!key) return chatError('The selected chat provider is not configured.', 503, 'configuration_error');
 
@@ -167,8 +167,8 @@ async function handleEmbeddingRequest(body, env, metrics) {
   try {
     const provider = Object.keys(embeddingProviders).find(id => embeddingProviders[id].worker_type === body.type);
     selection = resolveEmbeddingModel(embeddingProviders, embeddingIndexes, provider, body.model);
-    Object.assign(metrics, { provider: selection.provider, model: selection.model });
     request = buildEmbeddingRequest(selection, body.input);
+    Object.assign(metrics, { provider: selection.provider, model: selection.model });
   } catch (error) {
     return chatError(error.message, 400, 'invalid_request_error');
   }

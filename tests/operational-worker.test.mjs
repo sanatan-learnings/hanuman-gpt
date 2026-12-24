@@ -73,7 +73,7 @@ test('network failures, timeouts, invalid input and configuration errors have di
         checkSafe(events.at(-1));
     }
     const upstream = t.mock.method(globalThis, 'fetch', () => { throw Error('No upstream expected'); });
-    for (const req of [request({ ...chat, model: 'private-model-sentinel' }), request(null), request({}, { raw: '{broken-json' })]) {
+    for (const req of [request({ ...chat, model: 'private-model-sentinel' }), request({ messages: [] }), request({ type: 'embeddings', input: '   ' }), request(null), request({}, { raw: '{broken-json' })]) {
         assert.equal((await worker.fetch(req, env)).status, 400);
         assert.equal(events.at(-1).outcome, 'invalid_request');
         assert.equal(events.at(-1).model, 'unknown');

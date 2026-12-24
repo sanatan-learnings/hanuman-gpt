@@ -11,6 +11,7 @@ workers_dev = true
 
 # Store only application events; no automatic request invocation logs.
 [observability]
+redact_query_string = true
 enabled = true
 head_sampling_rate = 1
 

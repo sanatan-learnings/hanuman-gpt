@@ -3,8 +3,9 @@
 Issue [#55](https://github.com/sanatan-learnings/hanuman-gpt/issues/55) uses the
 existing Cloudflare dashboard, structured Worker events and best-effort browser
 reports. The repository supplies instrumentation and log configuration. Deployment,
-saved account queries, alert delivery and production verification remain separate
-completion steps; merging the code alone does not complete #55.
+saved account queries, alert delivery and production verification are tracked
+separately. The account views have now been created; merging the code alone does
+not complete #55. See the account setup record below.
 
 ## Open Cloudflare
 
@@ -128,6 +129,7 @@ error count returns below the threshold and the monitor recovers.
 
 `wrangler.toml` enables stored Workers Logs with sampling `1` (all invocations)
 and disables automatic invocation logs, leaving structured application events.
+Query strings are redacted from Cloudflare platform telemetry.
 Cloudflare still supplies platform metadata such as deployment/request identifiers;
 this is distinct from application fields. Do not add request bodies to logs.
 Cloudflare currently documents a maximum seven-day retention period; verify the
@@ -170,6 +172,67 @@ Before closing #55, fill in this deployment record:
 - [ ] Alert monitor URL, threshold/window, repeat interval and authorized destination recorded.
 - [ ] Alert delivery and recovery verified; response steps checked.
 
-No deployment, saved queries or alert destination have been configured by this
-repository change. Reranking instrumentation remains conditional on adding that
-feature under #49.
+## Account setup record — 2026-12-24
+
+The supplied observability token was verified as active, with access to saved
+queries and notification configuration. Credentials and the alert email remain
+in the ignored local environment file; neither is recorded here.
+
+Six production-scoped views now exist. Open **Observability → Queries** in the
+Hanumanji.ai Cloudflare account and select their names:
+
+| Saved query | ID |
+| --- | --- |
+| Hanumanji — API volume | `a1d9o7bjh6phigpi4dqmgq9z` |
+| Hanumanji — API latency | `wjmn1lzd058yx3oay3ehm60g` |
+| Hanumanji — API outcomes | `c4p31zuhr6jqftmq015yvb1g` |
+| Hanumanji — Throttling | `ol0e2u8pq5hf4cf9ayl4kek9` |
+| Hanumanji — Index health | `89lgn6ex03x1l7oxzl630ru2` |
+| Hanumanji — Retrieval health | `ck9sf6dch9f3hklxv0ohhmph` |
+
+All filter to `$metadata.service = hanumanji-api` and `schema_version = 1`.
+API outcomes includes successes and failures for consistent denominators. These
+views can remain empty until the production Worker and browser are updated.
+
+Definitions were run successfully against stored events from an isolated PR82
+Worker with no provider credentials or production bindings. Browser-originated
+index and keyword-fallback reports and API invalid/configuration errors reached
+Workers Logs; the synthetic question was absent from stored records. Latency
+query syntax was validated, but no successful live-provider latency was measured.
+Effective staging settings confirmed sampling `1`, persistence enabled and
+automatic invocation logs disabled. The temporary test Worker is removed after
+validation. This does not establish production deployment or alert delivery.
+
+The account exposes `logs.workersLogs` through SQL introspection. The following
+monitor query was validated against the staging service (one expected
+configuration failure), then scoped below to production. Direct comparisons are
+intentional: this account rejected `IN` applied to a JSON attribute.
+
+```sql
+SELECT COUNT(*) AS value
+FROM logs.workersLogs
+WHERE accountTag = 'af86ad0762a15106eea3a63829d709eb'
+  AND scriptName = 'hanumanji-api'
+  AND timestamp >= NOW() - INTERVAL '15' MINUTE
+  AND attributes['schema_version'] = 1
+  AND attributes['source'] = 'worker'
+  AND attributes['event'] = 'api_request'
+  AND (attributes['outcome'] = 'provider_error'
+    OR attributes['outcome'] = 'timeout'
+    OR attributes['outcome'] = 'configuration_error'
+    OR attributes['outcome'] = 'internal_error'
+    OR attributes['outcome'] = 'rate_limited')
+```
+
+Create **Hanumanji API failures** under **Alerts → Monitors**, using this SQL in
+Manual time-range mode, threshold `> 2`, a 15-minute window and a one-hour repeat
+interval. Select a supported execution interval no longer than 15 minutes and
+the authorized destination from the local configuration. Preview, verify an alert
+and recovery, and record its URL. The public API/CLI catalog inspected during
+setup exposed notification policies but no monitor-creation operation; creating
+a notification subscription alone would not configure the threshold evaluator.
+No monitor or test notification has been created or sent yet.
+
+Production deployment, live view population, actual account retention/limits,
+monitor creation and verified alert delivery/recovery remain open under #55.
+Reranking instrumentation remains conditional on adding that feature under #49.

@@ -4,6 +4,8 @@
 
 **🌐 [View the live interactive website →](https://hanumanji.ai/)**
 
+[![Observability](https://img.shields.io/badge/Observability-Dashboard-F38020)](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability)
+
 _May Lord Hanuman's blessings be with all who study and recite these sacred verses._
 
 ---

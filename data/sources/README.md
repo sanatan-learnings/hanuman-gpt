@@ -62,6 +62,14 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Scope**: This is the shorter Hanuman Kavacham, distinct from Panchamukha Hanumat Kavacham. English translations, transliteration and page commentary are not included.
 - **Status**: Definitive source added; collection-specific parsing, canonical YAML, published pages, media and retrieval indexes remain follow-up work. A source file does not establish published verse coverage.
 
+### Hanuman Stuti reference
+
+- **File**: [hanuman-stuti.txt](hanuman-stuti.txt)
+- **Source**: [Sanskrit Documents: श्रीहनूमत्स्तुती](https://sanskritdocuments.org/doc_hanumaana/hanumatstuti.html), accessed 2026-12-24; selected as the project's definitive input. The page attributes it to `Ananda Ramayana, Manohara Kanda.13-8-11` and credits N. Balasubramanian for encoding/proofreading.
+- **Structure**: Four numbered two-line verses centered on Hanuman's twelve names; an unnumbered `॥ ॐ तत्सत् ॥` closing formula is retained separately. This is the selected Ananda Ramayana-attributed Stuti, not a Lanka Kanda text.
+- **Extraction**: Sanskrit only, preserving the source title, wording and numbering, including `तस्य सर्व भयं`. Metadata is inside the marked block; English translations and commentary are excluded.
+- **Status**: Definitive source only. Collection-specific parsing, canonical YAML, published explanations, media and retrieval indexes remain follow-up work.
+
 ## Marking metadata in definitive texts
 
 Use one explicit metadata block at the beginning of any new source text:

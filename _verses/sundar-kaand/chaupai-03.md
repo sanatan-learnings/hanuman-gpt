@@ -10,10 +10,10 @@ previous_verse: /sundar-kaand/chaupai-02
 next_verse: /sundar-kaand/chaupai-04
 image: /images/sundar-kaand/modern-minimalist/chaupai-03.png
 devanagari: जब लगि आवौं सीतहि देखी। होइहि काजु मोहि हरष बिसेषी॥
-transliteration: Jab lagi āvauṁ sītahi dekhī. Hoihi kāju mohi harṣa biseṣī.
+transliteration: "jaba lagi āvauṁ sītahi dēkhī। hōihi kāju mōhi haraṣa bisēṣī॥"
 phonetic_notes:
 - word: आवौं
-  phonetic: aa-vauṁ
+  phonetic: "aa-vaũ"
   emphasis: first syllable
 - word: सीतहि
   phonetic: see-ta-hi
@@ -23,52 +23,52 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: जब
-  roman: Jab
+  roman: "jaba"
   meaning:
     en: Until
     hi: जब
 - word: लगि
-  roman: Lagi
+  roman: "lagi"
   meaning:
     en: Until
     hi: तक
 - word: आवौं
-  roman: Āvauṁ
+  roman: "āvauṁ"
   meaning:
     en: I come
     hi: मैं आऊं
 - word: सीतहि
-  roman: Sītahi
+  roman: "sītahi"
   meaning:
     en: To Sita
     hi: सीता को
 - word: देखी
-  roman: Dekhī
+  roman: "dēkhī"
   meaning:
     en: See
     hi: देखूं
 - word: होइहि
-  roman: Hoihi
+  roman: "hōihi"
   meaning:
     en: Will be
     hi: होगा
 - word: काजु
-  roman: Kāju
+  roman: "kāju"
   meaning:
     en: Task
     hi: कार्य
 - word: मोहि
-  roman: Mohi
+  roman: "mōhi"
   meaning:
     en: To me
     hi: मुझे
 - word: हरष
-  roman: Harṣa
+  roman: "haraṣa"
   meaning:
     en: Joy
     hi: खुशी
 - word: बिसेषी
-  roman: Biseṣī
+  roman: "bisēṣī"
   meaning:
     en: Special
     hi: विशेष

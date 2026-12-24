@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-29/
 next_verse: /sundar-kaand/chaupai-31/
 image: /images/sundar-kaand/modern-minimalist/chaupai-30.png
 devanagari: उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई॥
-transliteration: umā na kachu kapi kai adhikāī. prabhu pratāp jo kālahi khāī.
+transliteration: "umā na kachu kapi kai adhikāī। prabhu pratāpa jō kālahi khāī॥"
 phonetic_notes:
 - word: उमा
   phonetic: u-mā
@@ -33,7 +33,7 @@ word_meanings:
     en: not
     hi: नहीं
 - word: कछु
-  roman: kachu
+  roman: "kachu"
   meaning:
     en: anything
     hi: कुछ
@@ -58,12 +58,12 @@ word_meanings:
     en: Lord
     hi: प्रभु
 - word: प्रताप
-  roman: pratāp
+  roman: "pratāpa"
   meaning:
     en: glory, power
     hi: शक्ति, प्रताप
 - word: जो
-  roman: jo
+  roman: "jō"
   meaning:
     en: which
     hi: जो

@@ -22,7 +22,7 @@ devanagari: 'बन बाग उपबन बाटिका सर कूप �
   कहुँ माल देह बिसाल सैल समान अतिबल गर्जहीं।
 
   नाना अखारेन्ह भिरहिं बहु बिधि एक एकन्ह तर्जहीं'
-transliteration: bana bāga upabana bāṭikā sara kūpa bāpīṃ sohahīṃ। nara nāga sura gaṃdharba kanyā rūpa muni mana mohahīṃ॥ kahuṃ māla deha bisāla saila samāna atibala garjahīṃ। nānā akhārenha bhirahiṃ bahu bidhi eka ekanha tarjahīṃ
+transliteration: "bana bāga upabana bāṭikā sara kūpa bāpīṁ sōhahīṁ। nara nāga sura gaṁdharba kanyā rūpa muni mana mōhahīṁ॥ kahum̐ māla dēha bisāla saila samāna atibala garjahīṁ। nānā akhārēnha bhirahiṁ bahu bidhi ēka ēkanha tarjahīṁ"
 phonetic_notes:
 - word: बन
   phonetic: ban
@@ -43,10 +43,10 @@ phonetic_notes:
   phonetic: kūp
   emphasis: only syllable
 - word: बापीं
-  phonetic: bā-pī~
+  phonetic: "bā-pī̃"
   emphasis: first syllable
 - word: सोहहीं
-  phonetic: so-ha-hī~
+  phonetic: "so-ha-hī̃"
   emphasis: first syllable
 - word: नर
   phonetic: nar
@@ -73,10 +73,10 @@ phonetic_notes:
   phonetic: man
   emphasis: only syllable
 - word: मोहहीं
-  phonetic: mo-ha-hī~
+  phonetic: "mo-ha-hī̃"
   emphasis: first syllable
 - word: कहुँ
-  phonetic: ka-hu~
+  phonetic: "ka-hũ"
   emphasis: second syllable
 - word: माल
   phonetic: māl
@@ -97,7 +97,7 @@ phonetic_notes:
   phonetic: a-ti-bal
   emphasis: third syllable
 - word: गर्जहीं
-  phonetic: gar-ja-hī~
+  phonetic: "gar-ja-hī̃"
   emphasis: first syllable
 - word: नाना
   phonetic: nā-nā
@@ -106,7 +106,7 @@ phonetic_notes:
   phonetic: a-khā-renh
   emphasis: second syllable
 - word: भिरहिं
-  phonetic: bhi-ra-hi~
+  phonetic: "bhi-ra-hĩ"
   emphasis: first syllable
 - word: बहु
   phonetic: ba-hu
@@ -121,7 +121,7 @@ phonetic_notes:
   phonetic: e-kanh
   emphasis: first syllable
 - word: तर्जहीं
-  phonetic: tar-ja-hī~
+  phonetic: "tar-ja-hī̃"
   emphasis: first syllable
 word_meanings:
 - word: बन
@@ -155,12 +155,12 @@ word_meanings:
     en: wells
     hi: कुएँ
 - word: बापीं
-  roman: bāpīṃ
+  roman: "bāpīṁ"
   meaning:
     en: stepwells
     hi: बावड़ियाँ
 - word: सोहहीं
-  roman: sohahīṃ
+  roman: "sōhahīṁ"
   meaning:
     en: look lovely; adorn the scene
     hi: शोभा देती हैं
@@ -180,7 +180,7 @@ word_meanings:
     en: gods
     hi: देवता
 - word: गंधर्ब
-  roman: gaṃdharba
+  roman: "gaṁdharba"
   meaning:
     en: gandharvas, celestial beings
     hi: गंधर्व
@@ -205,12 +205,12 @@ word_meanings:
     en: mind
     hi: मन
 - word: मोहहीं
-  roman: mohahīṃ
+  roman: "mōhahīṁ"
   meaning:
     en: captivate; enchant
     hi: मोहित करती हैं
 - word: कहुँ
-  roman: kahuṃ
+  roman: "kahum̐"
   meaning:
     en: in some places
     hi: कहीं-कहीं
@@ -220,7 +220,7 @@ word_meanings:
     en: wrestlers
     hi: मल्ल, पहलवान
 - word: देह
-  roman: deha
+  roman: "dēha"
   meaning:
     en: body
     hi: शरीर
@@ -245,7 +245,7 @@ word_meanings:
     en: exceedingly strong
     hi: अत्यंत बलवान
 - word: गर्जहीं
-  roman: garjahīṃ
+  roman: "garjahīṁ"
   meaning:
     en: roar
     hi: गरजते हैं
@@ -255,12 +255,12 @@ word_meanings:
     en: various
     hi: तरह-तरह के
 - word: अखारेन्ह
-  roman: akhārenha
+  roman: "akhārēnha"
   meaning:
     en: in wrestling arenas
     hi: अखाड़ों में
 - word: भिरहिं
-  roman: bhirahiṃ
+  roman: "bhirahiṁ"
   meaning:
     en: grapple; wrestle
     hi: भिड़ते हैं, कुश्ती लड़ते हैं
@@ -275,17 +275,17 @@ word_meanings:
     en: way; manner
     hi: ढंग, प्रकार
 - word: एक
-  roman: eka
+  roman: "ēka"
   meaning:
     en: one
     hi: एक
 - word: एकन्ह
-  roman: ekanha
+  roman: "ēkanha"
   meaning:
     en: others, in the reciprocal phrase “each other”
     hi: दूसरे को; ‘एक एकन्ह’ में ‘एक-दूसरे को’
 - word: तर्जहीं
-  roman: tarjahīṃ
+  roman: "tarjahīṁ"
   meaning:
     en: threaten; menace
     hi: धमकाते हैं

@@ -2,9 +2,9 @@ name: Canonical source tests
 
 on:
   push:
-    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
+    paths: ['scripts/requirements.txt', 'scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
   pull_request:
-    paths: ['scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
+    paths: ['scripts/requirements.txt', 'scripts/parse-sundar-kaand.py', 'data/sources/sundar-kaand-wikipedia.txt', 'data/verses/sundar-kaand.yml', '_data/collections.yml', '_verses/sundar-kaand/**', 'tests/test_sundar_kaand*.py', 'tests/test_embedding_coverage.py', 'scripts/check-embedding-coverage.py', '_data/embedding-indexes.json', 'data/embeddings/providers/**', '.github/workflows/source-tests.yml']
 
 permissions:
   contents: read
@@ -18,5 +18,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m venv venv
-      - run: ./venv/bin/python -m pip install PyYAML
+      - run: ./venv/bin/python -m pip install PyYAML indic-transliteration==2.3.117
       - run: ./venv/bin/python -m unittest discover -s tests -p 'test_*.py' -v

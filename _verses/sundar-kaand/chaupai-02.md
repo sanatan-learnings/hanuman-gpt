@@ -10,8 +10,7 @@ previous_verse: /sundar-kaand/chaupai-01
 next_verse: /sundar-kaand/chaupai-03
 image: /images/sundar-kaand/modern-minimalist/chaupai-02.png
 devanagari: तब लगि मोहि परिखेहु तुम्ह भाई। सहि दुख कंद मूल फल खाई॥
-transliteration: taba lagi mohi parikhehu tumha bhāī. sahi dukha kanda mūla phala
-  khāī.
+transliteration: "taba lagi mōhi parikhēhu tumha bhāī। sahi dukha kaṁda mūla phala khāī॥"
 phonetic_notes:
 - word: परिखेहु
   phonetic: pa-ri-khe-hu
@@ -24,62 +23,62 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: तब
-  roman: Taba
+  roman: "taba"
   meaning:
     en: Then
     hi: तब
 - word: लगि
-  roman: Lagi
+  roman: "lagi"
   meaning:
     en: Until
     hi: तक
 - word: मोहि
-  roman: Mohi
+  roman: "mōhi"
   meaning:
     en: Me
     hi: मुझे
 - word: परिखेहु
-  roman: Parikhehu
+  roman: "parikhēhu"
   meaning:
     en: Test
     hi: परीक्षा करो
 - word: तुम्ह
-  roman: Tumha
+  roman: "tumha"
   meaning:
     en: You
     hi: तुम
 - word: भाई
-  roman: Bhāī
+  roman: "bhāī"
   meaning:
     en: Brother
     hi: भाई
 - word: सहि
-  roman: Sahi
+  roman: "sahi"
   meaning:
     en: Endure
     hi: सहना
 - word: दुख
-  roman: Dukha
+  roman: "dukha"
   meaning:
     en: Sorrow
     hi: दुःख
 - word: कंद
-  roman: Kanda
+  roman: "kaṁda"
   meaning:
     en: Root
     hi: जड़
 - word: मूल
-  roman: Mūla
+  roman: "mūla"
   meaning:
     en: Origin
     hi: मूल
 - word: फल
-  roman: Phala
+  roman: "phala"
   meaning:
     en: Fruit
     hi: फल
 - word: खाई
-  roman: Khāī
+  roman: "khāī"
   meaning:
     en: Eat
     hi: खाना

@@ -10,67 +10,67 @@ previous_verse: /sundar-kaand/chaupai-03
 next_verse: /sundar-kaand/chaupai-05
 image: /images/sundar-kaand/modern-minimalist/chaupai-04.png
 devanagari: यह कहि नाइ सबन्हि कहुँ माथा। चलेउ हरषि हियँ धरि रघुनाथा॥
-transliteration: yah kahi nāi sabanhi kahuṁ māthā. chaleu harṣi hiyaṁ dhari raghunāthā.
+transliteration: "yaha kahi nāi sabanhi kahum̐ māthā। calēu haraṣi hiyam̐ dhari raghunāthā॥"
 phonetic_notes:
 - word: रघुनाथा
   phonetic: ra-ghu-nā-thā
   emphasis: second syllable
 - word: हरषि
-  phonetic: ha-rṣi
+  phonetic: "ha-rṣhi"
   emphasis: first syllable
 word_meanings:
 - word: यह
-  roman: Yah
+  roman: "yaha"
   meaning:
     en: This
     hi: यह
 - word: कहि
-  roman: Kahi
+  roman: "kahi"
   meaning:
     en: Saying
     hi: कहते हुए
 - word: नाइ
-  roman: Nāi
+  roman: "nāi"
   meaning:
     en: Name
     hi: नाम
 - word: सबन्हि
-  roman: Sabanhi
+  roman: "sabanhi"
   meaning:
     en: Everyone
     hi: सभी
 - word: कहुँ
-  roman: Kahuṁ
+  roman: "kahum̐"
   meaning:
     en: Say
     hi: कहो
 - word: माथा
-  roman: Māthā
+  roman: "māthā"
   meaning:
     en: Forehead
     hi: माथा
 - word: चलेउ
-  roman: Chaleu
+  roman: "calēu"
   meaning:
     en: Departed
     hi: चले गए
 - word: हरषि
-  roman: Harṣi
+  roman: "haraṣi"
   meaning:
     en: Joyfully
     hi: खुशी से
 - word: हियँ
-  roman: Hiyaṁ
+  roman: "hiyam̐"
   meaning:
     en: Heart
     hi: हृदय
 - word: धरि
-  roman: Dhari
+  roman: "dhari"
   meaning:
     en: Holding
     hi: धारण करते हुए
 - word: रघुनाथा
-  roman: Raghunāthā
+  roman: "raghunāthā"
   meaning:
     en: Lord Rama
     hi: भगवान राम

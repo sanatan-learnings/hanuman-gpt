@@ -14,7 +14,7 @@ source_lines:
 - 58
 - 58
 devanagari: अति उतंग जलनिधि चहु पासा। कनक कोट कर परम प्रकासा॥
-transliteration: ati utaṃga jalanidhi cahu pāsā। kanaka koṭa kara parama prakāsā॥
+transliteration: "ati utaṁga jalanidhi cahu pāsā। kanaka kōṭa kara parama prakāsā॥"
 phonetic_notes:
 - word: अति
   phonetic: a-ti
@@ -26,7 +26,7 @@ phonetic_notes:
   phonetic: ja-la-ni-dhi
   emphasis: no fixed emphasis
 - word: चहु
-  phonetic: ca-hu
+  phonetic: "cha-hu"
   emphasis: no fixed emphasis
 - word: पासा
   phonetic: pā-sā
@@ -53,7 +53,7 @@ word_meanings:
     en: very, exceedingly
     hi: बहुत, अत्यंत
 - word: उतंग
-  roman: utaṃga
+  roman: "utaṁga"
   meaning:
     en: high, lofty
     hi: ऊँचा
@@ -63,7 +63,7 @@ word_meanings:
     en: ocean
     hi: समुद्र
 - word: चहु
-  roman: cahu
+  roman: "cahu"
   meaning:
     en: all four
     hi: चारों
@@ -78,7 +78,7 @@ word_meanings:
     en: gold
     hi: सोना
 - word: कोट
-  roman: koṭa
+  roman: "kōṭa"
   meaning:
     en: rampart, fortification
     hi: परकोटा, दुर्ग की दीवार

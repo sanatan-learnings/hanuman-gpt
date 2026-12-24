@@ -22,7 +22,7 @@ devanagari: 'करि जतन भट कोटिन्ह बिकट त�
   एहि लागि तुलसीदास इन्ह की कथा कछु एक है कही।
 
   रघुबीर सर तीरथ सरीरन्हि त्यागि गति पैहहिं सही'
-transliteration: kari jatana bhaṭa koṭinha bikaṭa tana nagara cahuṃ disi racchahīṃ। kahuṃ mahiṣa mānaṣu dhenu khara aja khala nisācara bhacchahīṃ॥ ehi lāgi tulasīdāsa inha kī kathā kachu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṃ sahī
+transliteration: "kari jatana bhaṭa kōṭinha bikaṭa tana nagara cahum̐ disi racchahīṁ। kahum̐ mahiṣa mānaṣu dhēnu khara aja khala nisācara bhacchahīṁ॥ ēhi lāgi tulasīdāsa inha kī kathā kachu ēka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṁ sahī"
 phonetic_notes:
 - word: करि
   phonetic: ka-ri
@@ -46,22 +46,22 @@ phonetic_notes:
   phonetic: na-ga-ra
   emphasis: even
 - word: चहुँ
-  phonetic: ca-huṃ
+  phonetic: "cha-hũ"
   emphasis: even
 - word: दिसि
   phonetic: di-si
   emphasis: even
 - word: रच्छहीं
-  phonetic: rac-cha-hīṃ
+  phonetic: "rach-chha-hī̃"
   emphasis: even
 - word: कहुँ
-  phonetic: ka-huṃ
+  phonetic: "ka-hũ"
   emphasis: even
 - word: महिष
-  phonetic: ma-hi-ṣa
+  phonetic: "ma-hi-ṣha"
   emphasis: even
 - word: मानषु
-  phonetic: mā-na-ṣu
+  phonetic: "mā-na-ṣhu"
   emphasis: even
 - word: धेनु
   phonetic: dhe-nu
@@ -76,10 +76,10 @@ phonetic_notes:
   phonetic: kha-la
   emphasis: even
 - word: निसाचर
-  phonetic: ni-sā-ca-ra
+  phonetic: "ni-sā-cha-ra"
   emphasis: even
 - word: भच्छहीं
-  phonetic: bhac-cha-hīṃ
+  phonetic: "bhach-chha-hī̃"
   emphasis: even
 - word: एहि
   phonetic: e-hi
@@ -100,7 +100,7 @@ phonetic_notes:
   phonetic: ka-thā
   emphasis: even
 - word: कछु
-  phonetic: ka-chu
+  phonetic: "ka-chhu"
   emphasis: even
 - word: एक
   phonetic: e-ka
@@ -130,7 +130,7 @@ phonetic_notes:
   phonetic: ga-ti
   emphasis: even
 - word: पैहहिं
-  phonetic: pai-ha-hiṃ
+  phonetic: "pai-ha-hĩ"
   emphasis: even
 - word: सही
   phonetic: sa-hī
@@ -152,7 +152,7 @@ word_meanings:
     en: warriors
     hi: योद्धा
 - word: कोटिन्ह
-  roman: koṭinha
+  roman: "kōṭinha"
   meaning:
     en: in crores; by the tens of millions
     hi: करोड़ों की संख्या में
@@ -172,7 +172,7 @@ word_meanings:
     en: city
     hi: नगर
 - word: चहुँ
-  roman: cahuṃ
+  roman: "cahum̐"
   meaning:
     en: all four
     hi: चारों
@@ -182,27 +182,27 @@ word_meanings:
     en: directions; sides
     hi: दिशाएँ; ओर
 - word: रच्छहीं
-  roman: racchahīṃ
+  roman: "racchahīṁ"
   meaning:
     en: guard; protect
     hi: रक्षा करते हैं
 - word: कहुँ
-  roman: kahuṃ
+  roman: "kahum̐"
   meaning:
     en: somewhere; here and there
     hi: कहीं; कहीं-कहीं
 - word: महिष
-  roman: mahiṣa
+  roman: "mahiṣa"
   meaning:
     en: buffalo
     hi: भैंसा
 - word: मानषु
-  roman: mānaṣu
+  roman: "mānaṣu"
   meaning:
     en: human being
     hi: मनुष्य
 - word: धेनु
-  roman: dhenu
+  roman: "dhēnu"
   meaning:
     en: cow
     hi: गाय
@@ -222,17 +222,17 @@ word_meanings:
     en: wicked; cruel
     hi: दुष्ट; क्रूर
 - word: निसाचर
-  roman: nisācara
+  roman: "nisācara"
   meaning:
     en: night-roaming demons
     hi: रात में विचरने वाले राक्षस
 - word: भच्छहीं
-  roman: bhacchahīṃ
+  roman: "bhacchahīṁ"
   meaning:
     en: devour
     hi: भक्षण करते हैं
 - word: एहि
-  roman: ehi
+  roman: "ēhi"
   meaning:
     en: this; in “for this reason”
     hi: इस; इसी
@@ -262,12 +262,12 @@ word_meanings:
     en: story; account
     hi: कथा; वर्णन
 - word: कछु
-  roman: kachu
+  roman: "kachu"
   meaning:
     en: some; a little
     hi: कुछ; थोड़ा
 - word: एक
-  roman: eka
+  roman: "ēka"
   meaning:
     en: one; with कछु, a little
     hi: एक; ‘कछु एक’ में थोड़ा-सा
@@ -312,7 +312,7 @@ word_meanings:
     en: spiritual destination; release
     hi: परलोक की गति; मुक्ति
 - word: पैहहिं
-  roman: paihahiṃ
+  roman: "paihahiṁ"
   meaning:
     en: will attain
     hi: पाएँगे; प्राप्त करेंगे

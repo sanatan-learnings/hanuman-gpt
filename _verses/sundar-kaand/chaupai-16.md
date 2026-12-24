@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-15
 next_verse: /sundar-kaand/chaupai-17/
 image: /images/sundar-kaand/modern-minimalist/chaupai-16.png
 devanagari: जोजन भरि तेहिं बदनु पसारा। कपि तनु कीन्ह दुगुन बिस्तारा॥
-transliteration: jojana bhari tehiṁ badanu pasārā। kapi tanu kīnha duguna bistārā॥
+transliteration: "jōjana bhari tēhiṁ badanu pasārā। kapi tanu kīnha duguna bistārā॥"
 phonetic_notes:
 - word: जोजन
   phonetic: jo-jan
@@ -23,7 +23,7 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: जोजन
-  roman: jojana
+  roman: "jōjana"
   meaning:
     en: A measure of distance (about 12 km)
     hi: दूरी का माप (लगभग 12 किमी)
@@ -33,7 +33,7 @@ word_meanings:
     en: Full of
     hi: पूर्ण
 - word: तेहिं
-  roman: tehiṁ
+  roman: "tēhiṁ"
   meaning:
     en: Him
     hi: उसे

@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-07
 next_verse: /sundar-kaand/chaupai-09
 image: /images/sundar-kaand/modern-minimalist/chaupai-08.png
 devanagari: जिमि अमोघ रघुपति कर बाना। एही भाँति चलेउ हनुमाना॥
-transliteration: jimi amogha raghupati kara bānā. ehi bhānti chaleu hanumānā.
+transliteration: "jimi amōgha raghupati kara bānā। ēhī bhām̐ti calēu hanumānā॥"
 phonetic_notes:
 - word: अमोघ
   phonetic: a-mo-gha
@@ -23,47 +23,47 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: जिमि
-  roman: Jimi
+  roman: "jimi"
   meaning:
     en: Just as
     hi: जैसे
 - word: अमोघ
-  roman: Amogha
+  roman: "amōgha"
   meaning:
     en: Unfailing
     hi: अविच्युत
 - word: रघुपति
-  roman: Raghupati
+  roman: "raghupati"
   meaning:
     en: Lord Rama
     hi: भगवान राम
 - word: कर
-  roman: Kara
+  roman: "kara"
   meaning:
     en: Hand
     hi: हाथ
 - word: बाना
-  roman: Bānā
+  roman: "bānā"
   meaning:
     en: Arrow
     hi: तीर
 - word: एही
-  roman: Ehi
+  roman: "ēhī"
   meaning:
     en: This
     hi: इस
 - word: भाँति
-  roman: Bhānti
+  roman: "bhām̐ti"
   meaning:
     en: Way
     hi: तरीके
 - word: चलेउ
-  roman: Chaleu
+  roman: "calēu"
   meaning:
     en: Proceeded
     hi: चले
 - word: हनुमाना
-  roman: Hanumānā
+  roman: "hanumānā"
   meaning:
     en: Hanuman
     hi: हनुमान

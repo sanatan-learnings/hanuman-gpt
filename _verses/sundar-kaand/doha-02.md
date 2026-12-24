@@ -11,7 +11,7 @@ image: /images/sundar-kaand/modern-minimalist/doha-02.png
 devanagari: 'राम काजु सबु करिहहु तुम्ह बल बुद्धि निधान।
 
   आसिष देह गई सो हरषि चलेउ हनुमान'
-transliteration: "Rāma kāju sabu karihahu tumha bala buddhi nidhāna.\nĀsiṣa deha gaī so harṣi caleu hanumāna."
+transliteration: "rāma kāju sabu karihahu tumha bala buddhi nidhāna। āsiṣa dēha gaī sō haraṣi calēu hanumāna"
 phonetic_notes:
 - word: राम
   phonetic: Ra-ama
@@ -21,7 +21,7 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: राम
-  roman: Rāma
+  roman: "rāma"
   meaning:
     en: Rama
     hi: राम
@@ -51,7 +51,7 @@ word_meanings:
     en: treasure
     hi: खजाना
 - word: आसिष
-  roman: āsiṣa
+  roman: "āsiṣa"
   meaning:
     en: blessings
     hi: आशीर्वाद

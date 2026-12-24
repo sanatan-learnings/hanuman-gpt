@@ -12,7 +12,7 @@ image: /images/sundar-kaand/modern-minimalist/doha-01.png
 devanagari: 'हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम।
 
   राम काजु कीन्हें बिनु मोहि कहाँ बिश्राम'
-transliteration: Rāma kāju kīnheṁ binu mohi kahāṁ biśrāma.
+transliteration: "hanūmāna tēhi parasā kara puni kīnha pranāma। rāma kāju kīnhēṁ binu mōhi kahām̐ biśrāma"
 phonetic_notes:
 - word: परसा
   phonetic: pa-ra-saa
@@ -22,37 +22,37 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: हनुमान
-  roman: Hanuman
+  roman: "hanumāna"
   meaning:
     en: Hanuman
     hi: हनुमान
 - word: परसा
-  roman: Parasā
+  roman: "parasā"
   meaning:
     en: Touched
     hi: छूना
 - word: प्रनाम
-  roman: Pranāma
+  roman: "pranāma"
   meaning:
     en: Salutation
     hi: नमस्कार
 - word: राम
-  roman: Rama
+  roman: "rāma"
   meaning:
     en: Rama
     hi: राम
 - word: काजु
-  roman: Kāju
+  roman: "kāju"
   meaning:
     en: Task
     hi: कार्य
 - word: बिनु
-  roman: Binu
+  roman: "binu"
   meaning:
     en: Without
     hi: बिना
 - word: बिश्राम
-  roman: Biśrāma
+  roman: "biśrāma"
   meaning:
     en: Rest
     hi: विश्राम

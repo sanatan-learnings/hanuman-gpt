@@ -8,10 +8,7 @@ devanagari: 'अतुलितबलधामं हेमशैलाभदे
   सकलगुणनिधानं वानराणामधीशं
 
   रघुपतिप्रियभक्तं वातजातं नमामि'
-transliteration: "atulitabaladdhāmaṁ hemaśailābhadehaṁ\n\
-  danujavanaprakṛśānuṁ jñānināmagraṇyam\n\
-  sakalaguṇaniddhānaṁ vānarāṇāmadhīśaṁ\n\
-  raghupatipriyabhaktaṁ vātajātaṁ namāmi"
+transliteration: "atulitabaladhāmaṁ hēmaśailābhadēhaṁ danujavanakr̥śānuṁ jñānināmagragaṇyam। sakalaguṇanidhānaṁ vānarāṇāmadhīśaṁ raghupatipriyabhaktaṁ vātajātaṁ namāmi"
 meaning: This verse is a salutation to Lord Hanuman, who is described as having incomparable
   strength, a body that shines like a golden mountain, and as the destroyer of evil
   forces. He is the foremost among the wise, the abode of all virtues, the lord of
@@ -32,17 +29,17 @@ next_verse: /sundar-kaand/chaupai-01/
 image: /images/sundar-kaand/modern-minimalist/shloka-03.png
 word_meanings:
 - word: अतुलितबलधामं
-  roman: Atulitabaladhāmaṁ
+  roman: "atulitabaladhāmaṁ"
   meaning:
     en: One with incomparable strength
     hi: अतुल्य बलवाले
 - word: हेमशैलाभदेहं
-  roman: hemaśailābha-dehaṁ
+  roman: "hēmaśailābhadēhaṁ"
   meaning:
     en: One whose body shines like a golden mountain
     hi: स्वर्ण पर्वत के समान चमकदार शरीर वाले
 - word: दनुजवनकृशानुं
-  roman: danujavanakṛśānuṁ
+  roman: "danujavanakr̥śānuṁ"
   meaning:
     en: Destroyer of evil forces
     hi: दुष्टों का नाश करने वाले
@@ -52,22 +49,22 @@ word_meanings:
     en: Foremost among the wise
     hi: ज्ञानियों में अग्रणी
 - word: सकलगुणनिधानं
-  roman: sakalaguṇanidhānaṁ
+  roman: "sakalaguṇanidhānaṁ"
   meaning:
     en: Abode of all virtues
     hi: सभी गुणों का निधान
 - word: वानराणामधीशं
-  roman: vānarāṇāmadhīśaṁ
+  roman: "vānarāṇāmadhīśaṁ"
   meaning:
     en: Lord of the monkeys
     hi: वानरों के राजा
 - word: रघुपतिप्रियभक्तं
-  roman: raghupatipriyabhaktaṁ
+  roman: "raghupatipriyabhaktaṁ"
   meaning:
     en: Dear devotee of Lord Rama
     hi: भगवान राम के प्रिय भक्त
 - word: वातजातं
-  roman: vātajātaṁ
+  roman: "vātajātaṁ"
   meaning:
     en: Son of the wind
     hi: पवन पुत्र
@@ -115,12 +112,12 @@ practical_application:
       के रूप में पढ़ा जा सकता है।
 phonetic_notes:
 - word: अतुलितबलधामं
-  phonetic: a-tu-li-ta-ba-la-dhā-maṁ
+  phonetic: "a-tu-li-ta-ba-la-dhā-maṃ"
   emphasis: third syllable
 - word: दनुजवनकृशानुं
-  phonetic: da-nu-ja-va-na-kṛ-śā-nuṁ
+  phonetic: "da-nu-ja-va-na-kṛ-śā-nuṃ"
   emphasis: fifth syllable
 - word: वानराणामधीशं
-  phonetic: vā-na-rā-ṇā-ma-dhī-śaṁ
+  phonetic: "vā-na-rā-ṇā-ma-dhī-śaṃ"
   emphasis: fourth syllable
 ---

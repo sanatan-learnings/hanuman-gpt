@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-16/
 next_verse: /sundar-kaand/chaupai-18/
 image: /images/sundar-kaand/modern-minimalist/chaupai-17.png
 devanagari: सोरह जोजन मुख तेहिं ठयऊ। तुरत पवनसुत बत्तिस भयऊ॥
-transliteration: soraha jojan mukh tehiṁ ṭhayau। turat pavanasut battis bhayau॥
+transliteration: "sōraha jōjana mukha tēhiṁ ṭhayaū। turata pavanasuta battisa bhayaū॥"
 phonetic_notes:
 - word: सोरह
   phonetic: so-rah
@@ -23,32 +23,32 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: सोरह
-  roman: Soraha
+  roman: "sōraha"
   meaning:
     en: Sixteen
     hi: सोलह
 - word: जोजन
-  roman: Jojan
+  roman: "jōjana"
   meaning:
     en: Yojana (a unit of distance)
     hi: योजन
 - word: मुख
-  roman: Mukh
+  roman: "mukha"
   meaning:
     en: Face
     hi: मुख
 - word: तुरत
-  roman: Turat
+  roman: "turata"
   meaning:
     en: Swiftly
     hi: त्वरित
 - word: पवनसुत
-  roman: PavanSut
+  roman: "pavanasuta"
   meaning:
     en: Son of Wind (Hanuman)
     hi: पवनपुत्र (हनुमान)
 - word: बत्तिस
-  roman: Battis
+  roman: "battisa"
   meaning:
     en: Thirty-two
     hi: बत्तीस

@@ -22,7 +22,7 @@ devanagari: 'कनक कोट बिचित्र मनि कृत स�
   गज बाजि खच्चर निकर पदचर रथ बरूथिन्ह को गनै॥
 
   बहुरूप निसिचर जूथ अतिबल सेन बरनत नहिं बनै'
-transliteration: kanaka koṭa bicitra mani kṛta suṃdarāyatanā ghanā। cauhaṭṭa haṭṭa subaṭṭa bīthīṃ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha ko ganai॥ bahurūpa nisicara jūtha atibala sena baranata nahiṃ banai
+transliteration: "kanaka kōṭa bicitra mani kr̥ta suṁdarāyatanā ghanā। ca:uhaṭṭa haṭṭa subaṭṭa bīthīṁ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha kō ganai॥ bahurūpa nisicara jūtha atibala sēna baranata nahiṁ banai"
 phonetic_notes:
 - word: कनक
   phonetic: ka-nak
@@ -31,7 +31,7 @@ phonetic_notes:
   phonetic: koṭ
   emphasis: only syllable
 - word: बिचित्र
-  phonetic: bi-ci-tra
+  phonetic: "bi-chi-tra"
   emphasis: second syllable
 - word: मनि
   phonetic: ma-ni
@@ -46,7 +46,7 @@ phonetic_notes:
   phonetic: gha-nā
   emphasis: second syllable
 - word: चउहट्ट
-  phonetic: ca-u-haṭ-ṭa
+  phonetic: "cha-u-haṭ-ṭa"
   emphasis: third syllable
 - word: हट्ट
   phonetic: haṭ-ṭa
@@ -58,7 +58,7 @@ phonetic_notes:
   phonetic: bī-thī̃
   emphasis: second syllable
 - word: चारु
-  phonetic: cā-ru
+  phonetic: "chā-ru"
   emphasis: first syllable
 - word: पुर
   phonetic: pur
@@ -79,13 +79,13 @@ phonetic_notes:
   phonetic: bā-ji
   emphasis: first syllable
 - word: खच्चर
-  phonetic: khac-car
+  phonetic: "khach-char"
   emphasis: first syllable
 - word: निकर
   phonetic: ni-kar
   emphasis: second syllable
 - word: पदचर
-  phonetic: pad-car
+  phonetic: "pad-char"
   emphasis: second syllable
 - word: रथ
   phonetic: rath
@@ -103,7 +103,7 @@ phonetic_notes:
   phonetic: ba-hu-rūp
   emphasis: third syllable
 - word: निसिचर
-  phonetic: ni-si-car
+  phonetic: "ni-si-char"
   emphasis: third syllable
 - word: जूथ
   phonetic: jūth
@@ -118,7 +118,7 @@ phonetic_notes:
   phonetic: ba-ra-nat
   emphasis: third syllable
 - word: नहिं
-  phonetic: na-hĩ
+  phonetic: "na-hĩ"
   emphasis: first syllable
 - word: बनै
   phonetic: ba-nai
@@ -130,12 +130,12 @@ word_meanings:
     en: gold
     hi: सोना
 - word: कोट
-  roman: koṭa
+  roman: "kōṭa"
   meaning:
     en: rampart, fortification
     hi: परकोटा
 - word: बिचित्र
-  roman: bicitra
+  roman: "bicitra"
   meaning:
     en: varied, wondrous
     hi: विविध, अद्भुत
@@ -145,12 +145,12 @@ word_meanings:
     en: gems
     hi: मणियाँ, रत्न
 - word: कृत
-  roman: kṛta
+  roman: "kr̥ta"
   meaning:
     en: made, fashioned
     hi: निर्मित, बनाया हुआ
 - word: सुंदरायतना
-  roman: suṃdarāyatanā
+  roman: "suṁdarāyatanā"
   meaning:
     en: beautiful buildings
     hi: सुंदर भवन
@@ -160,7 +160,7 @@ word_meanings:
     en: numerous
     hi: बहुत से
 - word: चउहट्ट
-  roman: cauhaṭṭa
+  roman: "ca:uhaṭṭa"
   meaning:
     en: crossroads, public squares
     hi: चौराहे
@@ -175,12 +175,12 @@ word_meanings:
     en: fine roads
     hi: सुंदर मार्ग
 - word: बीथीं
-  roman: bīthīṃ
+  roman: "bīthīṁ"
   meaning:
     en: lanes
     hi: गलियाँ
 - word: चारु
-  roman: cāru
+  roman: "cāru"
   meaning:
     en: lovely
     hi: मनोहर
@@ -215,7 +215,7 @@ word_meanings:
     en: horses
     hi: घोड़े
 - word: खच्चर
-  roman: khaccara
+  roman: "khaccara"
   meaning:
     en: mules
     hi: खच्चर
@@ -225,7 +225,7 @@ word_meanings:
     en: multitudes, masses
     hi: झुंड, समूह
 - word: पदचर
-  roman: padacara
+  roman: "padacara"
   meaning:
     en: foot soldiers
     hi: पैदल सैनिक
@@ -240,7 +240,7 @@ word_meanings:
     en: troops, military divisions
     hi: सैन्य दल, टुकड़ियाँ
 - word: को
-  roman: ko
+  roman: "kō"
   meaning:
     en: who?
     hi: कौन?
@@ -255,7 +255,7 @@ word_meanings:
     en: of many forms
     hi: अनेक रूपों वाले
 - word: निसिचर
-  roman: nisicara
+  roman: "nisicara"
   meaning:
     en: night-roaming demons
     hi: निशाचर राक्षस
@@ -270,7 +270,7 @@ word_meanings:
     en: exceedingly strong
     hi: अत्यंत बलवान
 - word: सेन
-  roman: sena
+  roman: "sēna"
   meaning:
     en: army
     hi: सेना
@@ -280,7 +280,7 @@ word_meanings:
     en: describing
     hi: वर्णन करना
 - word: नहिं
-  roman: nahiṃ
+  roman: "nahiṁ"
   meaning:
     en: not
     hi: नहीं

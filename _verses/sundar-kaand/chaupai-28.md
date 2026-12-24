@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-27/
 image: /images/sundar-kaand/modern-minimalist/chaupai-28.png
 devanagari: नाना तरु फल फूल सुहाए। खग मृग बृंद देखि मन भाए॥
-transliteration: nānā taru phala phūla suhāye। khaga mṛga brnda dekhi mana bhāye॥
+transliteration: "nānā taru phala phūla suhāē। khaga mr̥ga br̥ṁda dēkhi mana bhāē॥"
 phonetic_notes:
 - word: नाना
   phonetic: naa-naa
@@ -22,57 +22,57 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: नाना
-  roman: Nānā
+  roman: "nānā"
   meaning:
     en: Various
     hi: विभिन्न
 - word: तरु
-  roman: Taru
+  roman: "taru"
   meaning:
     en: Trees
     hi: पेड़
 - word: फल
-  roman: Phala
+  roman: "phala"
   meaning:
     en: Fruits
     hi: फल
 - word: फूल
-  roman: Phūla
+  roman: "phūla"
   meaning:
     en: Flowers
     hi: फूल
 - word: सुहाए
-  roman: Suhāye
+  roman: "suhāē"
   meaning:
     en: Beautiful
     hi: सुंदर
 - word: खग
-  roman: Khaga
+  roman: "khaga"
   meaning:
     en: Birds
     hi: पक्षी
 - word: मृग
-  roman: Mṛga
+  roman: "mr̥ga"
   meaning:
     en: Animals
     hi: जानवर
 - word: बृंद
-  roman: Brnda
+  roman: "br̥ṁda"
   meaning:
     en: Group
     hi: समूह
 - word: देखि
-  roman: Dekhi
+  roman: "dēkhi"
   meaning:
     en: Seeing
     hi: देख
 - word: मन
-  roman: Mana
+  roman: "mana"
   meaning:
     en: Mind
     hi: मन
 - word: भाए
-  roman: Bhāye
+  roman: "bhāē"
   meaning:
     en: Pleases
     hi: भाता है

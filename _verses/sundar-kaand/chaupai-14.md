@@ -10,70 +10,70 @@ previous_verse: /sundar-kaand/chaupai-13
 next_verse: /sundar-kaand/chaupai-15
 image: /images/sundar-kaand/modern-minimalist/chaupai-14.png
 devanagari: तब तव बदन पैठिहउँ आई। सत्य कहउँ मोहि जान दे माई॥
-transliteration: taba tava badana paiṭhihauṁ āī। satya kahauṁ mohi jāna de māī॥
+transliteration: "taba tava badana paiṭhiha:um̐ āī। satya kaha:um̐ mōhi jāna dē māī॥"
 phonetic_notes:
 - word: बदन
   phonetic: ba-dan
   emphasis: first syllable
 - word: पैठिहउँ
-  phonetic: pai-ṭhi-hauṁ
+  phonetic: "pai-ṭhi-haũ"
   emphasis: second syllable
 - word: सत्य
   phonetic: sat-ya
   emphasis: first syllable
 word_meanings:
 - word: तब
-  roman: Taba
+  roman: "taba"
   meaning:
     en: Then
     hi: तब
 - word: तव
-  roman: Tava
+  roman: "tava"
   meaning:
     en: Your
     hi: तेरा
 - word: बदन
-  roman: Badana
+  roman: "badana"
   meaning:
     en: Body
     hi: शरीर
 - word: पैठिहउँ
-  roman: Paiṭhihauṁ
+  roman: "paiṭhiha:um̐"
   meaning:
     en: I fell at (your feet)
     hi: मैं पड़ गया (तेरे चरणों में)
 - word: आई
-  roman: Āī
+  roman: "āī"
   meaning:
     en: Mother
     hi: माँ
 - word: सत्य
-  roman: Satya
+  roman: "satya"
   meaning:
     en: Truth
     hi: सत्य
 - word: कहउँ
-  roman: Kahauṁ
+  roman: "kaha:um̐"
   meaning:
     en: I speak
     hi: मैं कहता हूँ
 - word: मोहि
-  roman: Mohi
+  roman: "mōhi"
   meaning:
     en: Me
     hi: मुझे
 - word: जान
-  roman: Jāna
+  roman: "jāna"
   meaning:
     en: Know
     hi: जानना
 - word: दे
-  roman: De
+  roman: "dē"
   meaning:
     en: Give
     hi: दे
 - word: माई
-  roman: Māī
+  roman: "māī"
   meaning:
     en: Mother
     hi: माँ

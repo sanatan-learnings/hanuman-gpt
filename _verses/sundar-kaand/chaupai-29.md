@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-28/
 image: /images/sundar-kaand/modern-minimalist/chaupai-29.png
 devanagari: सैल बिसाल देखि एक आगें। ता पर धाइ चढेउ भय त्यागें॥
-transliteration: saila bisāla dekhi eka āgeṁ. tā para dhāi chaḍheu bhaya tyāgeṁ.
+transliteration: "saila bisāla dēkhi ēka āgēṁ। tā para dhāi caḍhēu bhaya tyāgēṁ॥"
 phonetic_notes:
 - word: सैल
   phonetic: sai-la
@@ -32,17 +32,17 @@ word_meanings:
     en: huge
     hi: विशाल
 - word: देखि
-  roman: dekhi
+  roman: "dēkhi"
   meaning:
     en: seeing
     hi: देख
 - word: एक
-  roman: eka
+  roman: "ēka"
   meaning:
     en: one
     hi: एक
 - word: आगें
-  roman: āgeṁ
+  roman: "āgēṁ"
   meaning:
     en: ahead
     hi: आगे
@@ -62,7 +62,7 @@ word_meanings:
     en: run
     hi: दौड़
 - word: चढेउ
-  roman: chaḍheu
+  roman: "caḍhēu"
   meaning:
     en: climbed
     hi: चढ़ा
@@ -72,7 +72,7 @@ word_meanings:
     en: fear
     hi: डर
 - word: त्यागें
-  roman: tyāgeṁ
+  roman: "tyāgēṁ"
   meaning:
     en: abandoned
     hi: त्याग दिया

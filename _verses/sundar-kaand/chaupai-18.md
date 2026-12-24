@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-17/
 next_verse: /sundar-kaand/chaupai-19/
 image: /images/sundar-kaand/modern-minimalist/chaupai-18.png
 devanagari: जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा॥
-transliteration: Jasa jasa surasā badanu baḍhāvā. Tāsu dūna kapi rūpa dekhāvā.
+transliteration: "jasa jasa surasā badanu baṛhāvā। tāsu dūna kapi rūpa dēkhāvā॥"
 phonetic_notes:
 - word: सुरसा
   phonetic: su-ra-sā
@@ -23,47 +23,47 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: जस
-  roman: Jasa
+  roman: "jasa"
   meaning:
     en: As much as
     hi: जितना
 - word: सुरसा
-  roman: Surasā
+  roman: "surasā"
   meaning:
     en: Surasa (a celestial being)
     hi: सुरसा (एक स्वर्गीय योद्धा)
 - word: बदनु
-  roman: Badanu
+  roman: "badanu"
   meaning:
     en: Body
     hi: शरीर
 - word: बढ़ावा
-  roman: Baḍhāvā
+  roman: "baṛhāvā"
   meaning:
     en: Increases
     hi: बढ़ाता है
 - word: तासु
-  roman: Tāsu
+  roman: "tāsu"
   meaning:
     en: Her
     hi: उसका
 - word: दून
-  roman: Dūna
+  roman: "dūna"
   meaning:
     en: Twice
     hi: दोगुना
 - word: कपि
-  roman: Kapi
+  roman: "kapi"
   meaning:
     en: Monkey (referring to Hanuman)
     hi: बंदर (हनुमान का संकेत)
 - word: रूप
-  roman: Rūpa
+  roman: "rūpa"
   meaning:
     en: Form
     hi: रूप
 - word: देखावा
-  roman: Dekhāvā
+  roman: "dēkhāvā"
   meaning:
     en: Shows
     hi: दिखाता है

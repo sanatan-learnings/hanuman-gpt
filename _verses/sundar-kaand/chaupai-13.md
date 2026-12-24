@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-12
 next_verse: /sundar-kaand/chaupai-14
 image: /images/sundar-kaand/modern-minimalist/chaupai-13.png
 devanagari: राम काजु करि फिरि मैं आवौं। सीता कइ सुधि प्रभुहि सुनावौं॥
-transliteration: Rāma kāju kari phiri maiṁ āvauṁ. Sītā kai sudhi prabhūhi sunāvauṁ.
+transliteration: "rāma kāju kari phiri maiṁ āvauṁ। sītā ka:i sudhi prabhuhi sunāvauṁ॥"
 phonetic_notes:
 - word: राम
   phonetic: ra-ām
@@ -23,52 +23,52 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: राम
-  roman: Rāma
+  roman: "rāma"
   meaning:
     en: Ram (name of the deity)
     hi: राम (देवता का नाम)
 - word: काजु
-  roman: Kāju
+  roman: "kāju"
   meaning:
     en: task, work
     hi: कार्य, काम
 - word: करि
-  roman: Kari
+  roman: "kari"
   meaning:
     en: having done
     hi: करके
 - word: फिरि
-  roman: Phiri
+  roman: "phiri"
   meaning:
     en: again, return
     hi: फिर, वापस
 - word: मैं
-  roman: Maiṁ
+  roman: "maiṁ"
   meaning:
     en: I
     hi: मैं
 - word: आवौं
-  roman: Āvauṁ
+  roman: "āvauṁ"
   meaning:
     en: will come
     hi: आऊंगा
 - word: सीता
-  roman: Sītā
+  roman: "sītā"
   meaning:
     en: Sita (name of the deity)
     hi: सीता (देवता का नाम)
 - word: सुधि
-  roman: Sudhi
+  roman: "sudhi"
   meaning:
     en: news, information
     hi: समाचार, सूचना
 - word: प्रभुहि
-  roman: Prabhūhi
+  roman: "prabhuhi"
   meaning:
     en: to the lord
     hi: प्रभु को
 - word: सुनावौं
-  roman: Sunāvauṁ
+  roman: "sunāvauṁ"
   meaning:
     en: will tell
     hi: सुनाऊंगा

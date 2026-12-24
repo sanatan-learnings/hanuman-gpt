@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-24/
 image: /images/sundar-kaand/modern-minimalist/chaupai-25.png
 devanagari: सोइ छल हनूमान कहँ कीन्हा। तासु कपटु कपि तुरतहिं चीन्हा॥
-transliteration: soi chala hanūmāna kahaṁ kīnhā। tāsu kapaṭu kapi turatahiṁ cīnhā॥
+transliteration: "sōi chala hanūmāna kaham̐ kīnhā। tāsu kapaṭu kapi turatahiṁ cīnhā॥"
 phonetic_notes:
 - word: कपटु
   phonetic: ka-pa-tu
@@ -19,22 +19,22 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: सोइ
-  roman: soi
+  roman: "sōi"
   meaning:
     en: that
     hi: वह
 - word: छल
-  roman: chala
+  roman: "chala"
   meaning:
     en: trick
     hi: छल
 - word: हनुमान
-  roman: hanūmāna
+  roman: "hanumāna"
   meaning:
     en: Hanuman
     hi: हनुमान
 - word: कहँ
-  roman: kahaṁ
+  roman: "kaham̐"
   meaning:
     en: where
     hi: कहाँ
@@ -59,12 +59,12 @@ word_meanings:
     en: monkey (Hanuman)
     hi: वानर (हनुमान)
 - word: तुरतहिँ
-  roman: turatahiṁ
+  roman: "turatahim̐"
   meaning:
     en: instantly
     hi: तुरंत
 - word: चीन्हा
-  roman: cīnhā
+  roman: "cīnhā"
   meaning:
     en: recognized
     hi: पहचाना

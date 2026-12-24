@@ -153,7 +153,7 @@ layout: default
         </div>
         {% endif %}
 
-        <h2 id="story"><span data-lang="en">{{ t_en.sections.story }}</span><span data-lang="hi">{{ t_hi.sections.story }}</span></h2>
+        <h2 id="story"><span data-lang="en">{{ page.context_label_en | default: t_en.sections.story }}</span><span data-lang="hi">{{ page.context_label_hi | default: t_hi.sections.story }}</span></h2>
         {% if page.story.en %}
         <div data-lang="en">
             <p>{{ page.story.en }}</p>

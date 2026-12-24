@@ -1,0 +1,243 @@
+{
+  "note": "Text-field edits from unmodified SDK-parsed drafts to reviewed pages. Page/navigation/source/media/generation metadata are assembled separately.",
+  "changes": [
+    {
+      "verse_id": "shloka-01",
+      "field": "transliteration",
+      "before": "hanumānañjanāsūnurvāyuputro mahābalaḥ । rāmeṣṭaḥ phālgunasakhaḥ piṅgākṣo’mitavikramaḥ ॥ १॥",
+      "after": "hanumānañjanāsūnurvāyuputrō mahābalaḥ । rāmēṣṭaḥ phālgunasakhaḥ piṅgākṣō'mitavikramaḥ ॥ 1॥",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.0.roman",
+      "before": "hanumānañjanāsūnurvāyuputro",
+      "after": "hanumānañjanāsūnurvāyuputrō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.2.roman",
+      "before": "rāmeṣṭaḥ",
+      "after": "rāmēṣṭaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.4.roman",
+      "before": "piṅgākṣo’mitavikramaḥ",
+      "after": "piṅgākṣō'mitavikramaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.en",
+      "before": "The reference attributes this four-verse hymn to the *Ānanda Rāmāyaṇa*, Manohara Kāṇḍa 13.8–11. This opening verse lists eight names and epithets rather than narrating an episode. The next verse adds four names tied to Hanuman’s deeds, and the third identifies the resulting list as twelve names and mentions reciting them at bedtime, on waking, and when setting out on a journey.",
+      "after": "This opening shloka gives eight names and epithets of Hanumanji. Some recall his parentage, some his strength, and others his relationships: Rameshta means dear to Shri Ram, while Phalguna is a name of Arjuna. The next shloka adds four names, completing the twelve named by the hymn.",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.hi",
+      "before": "संदर्भ के अनुसार यह चार श्लोकों की स्तुति *आनन्द रामायण* के मनोहर काण्ड (१३.८–११) से है। आरंभिक श्लोक किसी घटना का वर्णन नहीं करता, बल्कि हनुमान के आठ नाम और विशेषण गिनाता है। अगले श्लोक में उनके कार्यों से जुड़े चार और नाम आते हैं। तीसरा श्लोक इन बारह नामों का उल्लेख करता है और सोते समय, जागने पर तथा यात्रा के लिए निकलते समय उनके पाठ की बात कहता है।",
+      "after": "इस पहले श्लोक में हनुमानजी के आठ नाम और विशेषण हैं। कुछ उनके माता-पिता और बल का स्मरण कराते हैं, तो कुछ उनके संबंधों का: रामेष्ट का अर्थ श्रीराम के प्रिय है और फाल्गुन अर्जुन का एक नाम है। अगले श्लोक में चार और नाम आते हैं, जिससे स्तुति के बारह नाम पूरे होते हैं।",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "practical_application.when_to_use.en",
+      "before": "Recite this verse as part of the twelve-name hymn at bedtime, on waking, or before a journey, as a devotional practice rather than a guarantee of safety.",
+      "after": "Recite this verse as part of the twelve-name hymn at bedtime, on waking, or before a journey.",
+      "reason": "Keep the recitation occasions stated in the source; explain devotional assurance with the final shloka."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "practical_application.when_to_use.hi",
+      "before": "बारह नामों की स्तुति के अंश के रूप में इस श्लोक का पाठ सोते समय, जागने पर या यात्रा पर निकलने से पहले करें। इसे भक्ति का अभ्यास समझें, सुरक्षा की गारंटी नहीं।",
+      "after": "बारह नामों की स्तुति के अंश के रूप में इस श्लोक का पाठ सोते समय, जागने पर या यात्रा पर निकलने से पहले करें।",
+      "reason": "Keep the recitation occasions stated in the source; explain devotional assurance with the final shloka."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "transliteration",
+      "before": "udadhikramaṇaścaiva sītāśokavināśanaḥ । lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā ॥ २॥",
+      "after": "udadhikramaṇaścaiva sītāśōkavināśanaḥ । lakṣmaṇaprāṇadātā ca daśagrīvasya darpahā ॥ 2॥",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.1.roman",
+      "before": "sītāśokavināśanaḥ",
+      "after": "sītāśōkavināśanaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.en",
+      "before": "The supplied reference attributes this four-verse hymn to the *Ananda Ramayana*, Manohara Kanda 13.8–11. The opening verse names Hanuman, and the second adds four names that recall his deeds: crossing the ocean, relieving Sita’s sorrow, giving life to Lakshmana, and destroying Dashagriva’s pride. The next verse identifies the names given so far as a set of twelve and mentions reciting them at bedtime, on waking, and when traveling. The closing verse gives devotional assurances of fearlessness and victory in battle; these are assurances expressed by the hymn, not guarantees of real-world safety or success.",
+      "after": "These four descriptions complete the twelve names begun in the first shloka. They recall crossing the ocean, removing Sita’s sorrow, giving life to Lakshman and breaking Dashagriva’s pride. Dashagriva is a name of Ravan. This hymn recalls those deeds through names; it does not narrate the individual episodes.",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.hi",
+      "before": "दिए गए संदर्भ में इस चार-श्लोकी स्तुति का स्रोत *आनन्द रामायण*, मनोहर काण्ड १३.८–११ बताया गया है। पहले श्लोक में हनुमान का नाम आता है। दूसरा श्लोक उनके कर्मों का स्मरण कराने वाले चार नाम जोड़ता है: समुद्र पार करना, सीता का शोक दूर करना, लक्ष्मण को प्राण देना और दशग्रीव का घमंड मिटाना। अगला श्लोक अब तक आए नामों की संख्या बारह बताता है और सोते समय, जागने पर तथा यात्रा के समय उनके पाठ का उल्लेख करता है। अंतिम श्लोक निर्भयता और रण में विजय का भक्तिपरक आश्वासन देता है। इसे वास्तविक जीवन में सुरक्षा या सफलता की गारंटी नहीं समझना चाहिए।",
+      "after": "ये चार विशेषण पहले श्लोक में शुरू हुए बारह नामों को पूरा करते हैं। इनमें समुद्र पार करने, सीता का शोक दूर करने, लक्ष्मण को प्राण देने और दशग्रीव का गर्व हरने का स्मरण है। दशग्रीव रावण का एक नाम है। यह स्तुति उन कार्यों को नामों के माध्यम से याद करती है; घटनाओं का विस्तृत वर्णन यहाँ नहीं है।",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "literal_translation.en",
+      "before": "And indeed, [Hanuman is] the ocean-crosser, the remover of Sita’s sorrow, the giver of life to Lakshmana, and the destroyer of Dashagriva’s pride.",
+      "after": "And indeed, Hanuman is the ocean-crosser, the remover of Sita’s sorrow, the giver of life to Lakshmana, and the destroyer of Dashagriva’s pride.",
+      "reason": "Remove editorial brackets from the explanatory subject supplied by the preceding shloka."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "literal_translation.hi",
+      "before": "और निश्चय ही [हनुमान] समुद्र को पार करने वाले, सीता का शोक दूर करने वाले, लक्ष्मण को प्राण देने वाले और दशग्रीव के घमंड का नाश करने वाले हैं।",
+      "after": "और निश्चय ही हनुमान समुद्र को पार करने वाले, सीता का शोक दूर करने वाले, लक्ष्मण को प्राण देने वाले और दशग्रीव के घमंड का नाश करने वाले हैं।",
+      "reason": "Remove editorial brackets from the explanatory subject supplied by the preceding shloka."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "practical_application.teaching.en",
+      "before": "Use your strength to ease someone’s distress, not to prove your superiority.",
+      "after": "Use your strength to ease someone’s distress. Offer practical help to someone who needs support.",
+      "reason": "Make the modern application concrete and concise."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "practical_application.teaching.hi",
+      "before": "अपने बल का उपयोग किसी का दुःख कम करने के लिए करें, अपनी श्रेष्ठता दिखाने के लिए नहीं।",
+      "after": "अपने बल का उपयोग किसी का दुःख कम करने के लिए करें। जिसे सहारे की आवश्यकता हो, उसकी मदद के लिए कोई छोटा कदम उठाएँ।",
+      "reason": "Make the modern application concrete and concise."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "translation.en",
+      "before": "And indeed, [Hanuman is] the ocean-crosser, the remover of Sita’s sorrow, the giver of life to Lakshmana, and the destroyer of Dashagriva’s pride.",
+      "after": "And indeed, Hanuman is the ocean-crosser, the remover of Sita’s sorrow, the giver of life to Lakshmana, and the destroyer of Dashagriva’s pride.",
+      "reason": "Keep the compatibility translation field aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "transliteration",
+      "before": "evaṃ dvādaśa nāmāni kapīndrasya mahātmanaḥ । svāpakāle prabodhe ca yātrākāle ca yaḥ paṭhet ॥ ३॥",
+      "after": "ēvaṁ dvādaśa nāmāni kapīndrasya mahātmanaḥ । svāpakālē prabōdhē ca yātrākālē ca yaḥ paṭhēt ॥ 3॥",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.0.roman",
+      "before": "evaṃ",
+      "after": "ēvaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.5.roman",
+      "before": "svāpakāle",
+      "after": "svāpakālē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.6.roman",
+      "before": "prabodhe",
+      "after": "prabōdhē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.8.roman",
+      "before": "yātrākāle",
+      "after": "yātrākālē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.11.roman",
+      "before": "paṭhet",
+      "after": "paṭhēt",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.en",
+      "before": "The reference attributes this four-verse hymn to the *Ananda Ramayana*, *Manohara Kanda* 13.8–11. The first two verses list twelve names and epithets of Hanuman, recalling qualities such as his strength and deeds such as dispelling Sita’s sorrow. The third verse turns from listing the names to specifying when to recite them. The fourth completes the thought with devotional assurances of freedom from fear and victory in battle; these are assurances expressed by the hymn, not guarantees of real-world safety or outcomes.",
+      "after": "The first two shlokas list the names; this shloka calls them twelve and identifies occasions for remembering them: bedtime, waking and travel. Its sentence continues into the fourth shloka. “Whoever recites” here is answered by “that person” in the next verse.",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.hi",
+      "before": "संदर्भ में चार श्लोकों वाले इस स्तोत्र को *आनन्द रामायण* के *मनोहर काण्ड* १३.८–११ से उद्धृत बताया गया है। पहले दो श्लोक हनुमान जी के बारह नाम और उपाधियाँ गिनाते हैं, जिनसे उनके महाबल और सीता का शोक दूर करने जैसे कार्यों का स्मरण होता है। तीसरा श्लोक बताता है कि इन नामों का पाठ कब किया जाए। चौथा श्लोक भय से मुक्ति और युद्ध में विजय का भक्तिपरक आश्वासन देकर इस कथन को पूरा करता है; इसे वास्तविक जीवन में सुरक्षा या सफलता की गारंटी नहीं समझना चाहिए।",
+      "after": "पहले दो श्लोकों में नाम गिनाए गए हैं। यह श्लोक उन्हें बारह नाम कहकर उनके स्मरण के अवसर बताता है: सोने के समय, जागने पर और यात्रा के समय। इसका वाक्य चौथे श्लोक में पूरा होता है। यहाँ आए “जो व्यक्ति पाठ करे” का संबंध अगले श्लोक के “उस व्यक्ति” से है।",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "transliteration",
+      "before": "tasya sarva bhayaṃ nāsti raṇe ca vijayī bhavet । rājadvāre gahvare ca bhayaṃ nāsti kadācana ॥ ४॥",
+      "after": "tasya sarva bhayaṁ nāsti raṇē ca vijayī bhavēt । rājadvārē gahvarē ca bhayaṁ nāsti kadācana ॥ 4॥",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.2.roman",
+      "before": "bhayaṃ",
+      "after": "bhayaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.4.roman",
+      "before": "raṇe",
+      "after": "raṇē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.7.roman",
+      "before": "bhavet",
+      "after": "bhavēt",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.8.roman",
+      "before": "rājadvāre",
+      "after": "rājadvārē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.9.roman",
+      "before": "gahvare",
+      "after": "gahvarē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.11.roman",
+      "before": "bhayaṃ",
+      "after": "bhayaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.en",
+      "before": "The supplied reference attributes this four-verse hymn to the *Ananda Ramayana*, Manohara Kanda (13.8–11). The preceding verses praise Hanuman through names that recall his crossing of the ocean, his removal of Sita’s sorrow, his saving of Lakshmana’s life, and his humbling of the ten-headed one. The verse immediately before this one speaks of reciting the twelve names at bedtime, on waking, and when traveling. The final verse turns from the names to the benefits the hymn promises the person who recites them.",
+      "after": "“That person” refers to the reciter described in the third shloka. The hymn now voices its assurance of freedom from fear and victory, naming battle, the royal gate and a cavern. Read the two shlokas together to follow the complete sentence and its devotional setting.",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.hi",
+      "before": "दिए गए संदर्भ में चार श्लोकों की इस स्तुति को *आनन्द रामायण* के मनोहर काण्ड (१३.८–११) से उद्धृत बताया गया है। पहले के श्लोकों में हनुमानजी के ऐसे नाम आते हैं जो उनके समुद्र लाँघने, सीता का शोक दूर करने, लक्ष्मण के प्राण बचाने और दशग्रीव का गर्व हरने वाले कार्यों का स्मरण कराते हैं। ठीक पिछले श्लोक में सोते समय, जागने पर और यात्रा के समय बारह नामों के पाठ की बात कही गई है। यह अंतिम श्लोक उस पाठ का फल बताता है।",
+      "after": "“उस व्यक्ति” से आशय तीसरे श्लोक में बताए गए पाठ करने वाले से है। अब स्तुति भय से मुक्ति और विजय का आश्वासन देती है और रण, राजद्वार तथा गुफा का उल्लेख करती है। पूरा वाक्य और उसका भक्तिपरक संदर्भ समझने के लिए दोनों श्लोकों को साथ पढ़ें।",
+      "reason": "Keep concise, source-grounded textual context; remove repeated provenance already provided on the collection page and repeated devotional caveats."
+    }
+  ]
+}

@@ -20,7 +20,7 @@ See [monitoring access and current instrumentation](docs/guides/observability.md
 
 - **Learn:** Shared foundations on Hanumanji, the Ramayana and Tulsidas, plus a
   [Hanuman Chalisa reading path](https://hanumanji.ai/learn/hanuman-chalisa/).
-  This material, imported from *Hanuman Chalisa Decoded*, is currently English-only.
+  This material, imported from [*Hanuman Guide*](https://github.com/sanatan-learnings/hanuman-guide), is currently English-only.
 - **Read and understand:** Original Devanagari, transliteration, English/Hindi
   translations, explanations and stories on published verse pages. Depth and
   available sections vary by entry; artwork and recitations are available on some pages.

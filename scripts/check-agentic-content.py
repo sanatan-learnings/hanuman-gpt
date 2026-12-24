@@ -166,6 +166,7 @@ def check(root, destination):
         assert record['content']['markdown'] == re.sub(r'<!-- Generated from.*?-->\s*', '', raw_chapter, count=1, flags=re.DOTALL).lstrip('\n')
         chapter_info = next(c for c in published if 'decoded/' + c['slug'] == record['id'])
         assert record['learning_question'] == chapter_info['question']
+        assert record['provenance']['source_repository'] == guide['repository']
         assert record['provenance']['source_revision'] == guide['revision']
         assert record['provenance']['content_license'] == guide['license']
         assert record['provenance']['attribution'] == guide['credit']

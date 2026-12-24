@@ -3,13 +3,14 @@
 `/learn/` is the top-level learning hub, reachable from the desktop header,
 mobile navigation and home page. It separates shared **Foundations** (chronology,
 Ramayana tellings, Hanumanji and Tulsidas) from the **Hanuman Chalisa** reading path.
-The shared learning material is surfaced through Learn; collection pages do not repeat a Decoded promotional card. The Chalisa reading path is available at `/learn/hanuman-chalisa/`.
+The shared learning material is surfaced through Learn; collection pages link to the shared material through global Learn navigation. The Chalisa reading path is available at `/learn/hanuman-chalisa/`.
 
 The first four chapters have canonical routes under `/learn/foundations/`.
 Published Chalisa-specific chapters and the explicit in-development placeholder
 for Living the Chalisa use `/learn/hanuman-chalisa/`. Chapter prose still comes
-from the pinned Hanuman Chalisa Decoded source; this organization does not rename
-the repository, change its revision or broaden the claims of its original prose.
+from the pinned **Hanuman Guide** source, originally published as Hanuman Chalisa
+Decoded. Its shared background supports multiple texts; the existing chapters
+retain their Chalisa examples and do not claim complete coverage of other texts.
 
 All eight old `/chalisa/learn/` URLs remain supported. Cloudflare `_redirects`
 provides permanent redirects to the new routes; generated fallback pages support
@@ -34,8 +35,8 @@ The guide repository remains the authoritative place to edit chapter prose and g
 3. Import from that clean, pinned checkout:
 
 ```bash
-node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-chalisa-decoded
-node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-chalisa-decoded --check
+node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-guide
+node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-guide --check
 ```
 
 4. Review the generated diff, graphics and navigation. Commit imported content together with its pin update. If a chapter or graphic is removed, explicitly review and remove its obsolete generated counterpart.
@@ -61,4 +62,19 @@ node scripts/check-chalisa-learning-links.mjs
 
 The dedicated CI workflow checks unit behavior, imports the pinned source in verification mode, builds Jekyll and validates guide links. Existing PR previews use the committed snapshots. Publishing these pages follows the site's normal merge/deployment flow; this integration does not deploy or modify the Worker.
 
-Repository renaming, homepage introduction copy (#73), reading-progress tracking, new chapter prose, Hindi chapter translation and per-verse reflections (#37) remain separate work.
+Reading-progress tracking, new chapter prose, Hindi chapter translation and per-verse reflections (#37) remain separate work.
+
+## Source identity migration
+
+The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
+
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins its merged source commit, `2d6a5a77e31b484388966e05617e1739d41540bd`. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
+
+For an existing source checkout, update its remote after the rename:
+
+```bash
+git remote set-url origin https://github.com/sanatan-learnings/hanuman-guide.git
+git remote -v
+```
+
+CI reads both repository and revision from the registry. The import script, registry filename, snapshot paths, chapter filenames, `decoded/` export IDs and `/content/v1/` URLs keep their existing names for compatibility. The website's `/learn/` hierarchy and eight legacy redirects stay in place. See [source issue #1](https://github.com/sanatan-learnings/hanuman-guide/issues/1) for the migration and [source issue #2](https://github.com/sanatan-learnings/hanuman-guide/issues/2) for the broader README refactor.

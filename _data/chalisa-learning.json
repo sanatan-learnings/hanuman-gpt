@@ -1,8 +1,8 @@
 {
-  "repository": "sanatan-learnings/hanuman-chalisa-decoded",
-  "revision": "ee532271bf93b38ac8962942bbe99dbd31406c0c",
-  "title": "Hanuman Chalisa Decoded",
-  "credit": "Hanuman Chalisa Decoded — Sanatan Learnings and contributors",
+  "repository": "sanatan-learnings/hanuman-guide",
+  "revision": "2d6a5a77e31b484388966e05617e1739d41540bd",
+  "title": "Hanuman Guide",
+  "credit": "Hanuman Guide — Sanatan Learnings and contributors (originally Hanuman Chalisa Decoded)",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "chapters": [

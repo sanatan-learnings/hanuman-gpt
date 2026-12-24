@@ -120,7 +120,10 @@ class AgenticExportsTests(unittest.TestCase):
         self.assertEqual(chapter['references'], ['https://example.org/source'])
         self.assertEqual(chapter['sections']['my-question'],
                          'https://example.test/sample/chalisa/learn/published/#my-question')
+        self.assertEqual(chapter['provenance']['source_repository'], 'example/guide')
         self.assertEqual(chapter['provenance']['source_revision'], 'a' * 40)
+        self.assertEqual(chapter['provenance']['attribution'], 'Guide authors')
+        self.assertEqual(chapter['provenance']['content_license'], 'CC BY-SA 4.0')
 
     def test_canonical_fallback_preserves_published_text_and_metadata(self):
         record = self.record('en/verses/active/verse-01.json')

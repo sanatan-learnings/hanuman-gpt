@@ -21,7 +21,7 @@ jobs:
           bundler-cache: true
 
       - name: Build Jekyll site
-        run: bundle exec jekyll build
+        run: bundle exec jekyll build --config _config.yml,_config.preview.yml
         env:
           JEKYLL_ENV: production
 

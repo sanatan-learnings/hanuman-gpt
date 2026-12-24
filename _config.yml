@@ -41,6 +41,7 @@ exclude:
   - workers/
   - tests/
   - _config.dev.yml
+  - _config.preview.yml
   - wrangler.toml
   - .dev.vars
   - .dev.vars.*

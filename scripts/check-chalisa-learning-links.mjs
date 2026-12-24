@@ -16,6 +16,7 @@ for (const route of routes) {
         const href = match[1].replaceAll('&amp;', '&');
         if (!href.startsWith('/') && !href.startsWith('#')) continue;
         const url = new URL(href, 'https://local.invalid' + route);
+        if (href.startsWith('/learn/') && url.pathname === '/learn/' && url.hash && url.searchParams.get('lang') !== 'en') failures.push(route + ': section link loses English selection ' + href);
         let target = path.join(destination, decodeURIComponent(url.pathname));
         if (url.pathname.endsWith('/')) target = path.join(target, 'index.html');
         try {

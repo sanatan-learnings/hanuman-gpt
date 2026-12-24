@@ -95,3 +95,21 @@ test('learning routes separate shared foundations from the Chalisa path and cano
     assert.equal(config.repository, 'sanatan-learnings/hanuman-chalisa-decoded');
     assert.equal(config.revision, 'ee532271bf93b38ac8962942bbe99dbd31406c0c');
 });
+
+test('English learning section links override a saved Hindi preference and preserve fragments', async () => {
+    const languageSource = await fs.readFile(new URL('../assets/js/language.js', import.meta.url), 'utf8');
+    for (const hash of ['foundations', 'text-paths']) {
+        const attributes = { href: '/learn/?lang=en#' + hash };
+        const link = { getAttribute: key => attributes[key] ?? null, setAttribute: (key, value) => { attributes[key] = value; } };
+        const context = vm.createContext({
+            window: { location: { href: 'https://hanumanji.ai/learn/?lang=en', search: '?lang=en' } }, URL, URLSearchParams,
+            localStorage: { getItem() { return 'hi'; } },
+            document: { addEventListener() {}, getElementById() { return null; }, querySelectorAll: selector => selector === '[data-lang]' ? [] : [link] }
+        });
+        vm.runInContext(languageSource, context); context.initLanguage();
+        const destination = new URL(attributes.href, 'https://hanumanji.ai');
+        assert.equal(destination.searchParams.get('lang'), 'en');
+        assert.equal(destination.hash, '#' + hash);
+        assert.equal(context.getCurrentLanguage(), 'en');
+    }
+});

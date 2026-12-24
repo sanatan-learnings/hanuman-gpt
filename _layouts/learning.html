@@ -5,7 +5,7 @@ layout: default
 {% assign current_chapter = guide.chapters | where: 'number', page.part | first %}
 {% assign track_chapters = guide.chapters | where: 'track', current_chapter.track %}
 {% assign published_chapters = track_chapters | where: 'status', 'published' %}
-{% if current_chapter.track == 'foundations' %}{% assign track_title = 'Foundations' %}{% assign track_url = '/learn/#foundations' %}{% else %}{% assign track_title = 'Hanuman Chalisa' %}{% assign track_url = '/learn/hanuman-chalisa/' %}{% endif %}
+{% if current_chapter.track == 'foundations' %}{% assign track_title = 'Foundations' %}{% assign track_url = '/learn/?lang=en#foundations' %}{% else %}{% assign track_title = 'Hanuman Chalisa' %}{% assign track_url = '/learn/hanuman-chalisa/' %}{% endif %}
 {% include learning-hindi-notice.html %}
 <div class="learning-page" data-lang="en" lang="en">
     <div class="learning-breadcrumb"><a href="{{ '/learn/' | relative_url }}">Learn</a><span aria-hidden="true">/</span><a href="{{ track_url | relative_url }}">{{ track_title }}</a></div>
@@ -44,7 +44,7 @@ layout: default
                     <nav class="learning-pagination" aria-label="Chapter navigation">
                         {% if forloop.first %}<a href="{{ track_url | relative_url }}"><small>← Back</small>{{ track_title }}</a>{% else %}{% assign previous = published_chapters[previous_index] %}<a href="{{ previous.route | relative_url }}"><small>← Previous</small>{{ previous.title }}</a>{% endif %}
                         {% if forloop.last %}
-                            {% if current_chapter.track == 'foundations' %}<a href="{{ '/learn/' | relative_url }}#text-paths"><small>Continue exploring →</small>Explore the texts</a>{% else %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% endif %}
+                            {% if current_chapter.track == 'foundations' %}<a href="{{ '/learn/' | relative_url }}?lang=en#text-paths"><small>Continue exploring →</small>Explore the texts</a>{% else %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% endif %}
                         {% else %}{% assign next = published_chapters[next_index] %}<a href="{{ next.route | relative_url }}"><small>Next →</small>{{ next.title }}</a>{% endif %}
                     </nav>
                 {% endif %}

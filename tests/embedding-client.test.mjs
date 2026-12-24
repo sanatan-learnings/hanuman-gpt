@@ -9,21 +9,24 @@ import * as embeddingProtocol from '../assets/js/embedding-protocol.mjs';
 import * as chatProtocol from '../assets/js/chat-protocol.mjs';
 import { buildSystemPrompt } from '../assets/js/chat-prompt.mjs';
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8').replace(/^import .*?;\n/gm, '');
-function browser(saved = {}, extraModel = false, direct = false) {
+function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     const providers = structuredClone(embeddingProviders), indexes = structuredClone(embeddingIndexes);
+    if (options.enableBedrock) providers['bedrock-cohere'].availability.selectable = true;
     if (extraModel) {
         providers.openai.models['test-alternate'] = { name: 'Alternate test model', dimensions: 2, index: 'test-alternate' };
         indexes['test-alternate'] = { provider: 'openai', model: 'test-alternate', dimensions: 2, index_path: '/test-index.json' };
     }
     const storage = new Map(Object.entries(saved)), elements = new Map();
-    for (const id of ['runtimeProviderSelect', 'runtimeEmbeddingModelSelect', 'runtimeProviderLabel', 'runtimeModelLabel', 'runtimeConfigStatus']) {
-        elements.set(id, { value: '', style: {}, options: [], replaceChildren() { this.options = []; }, appendChild(option) { this.options.push(option); } });
+    for (const id of ['runtimeProviderSelect', 'runtimeEmbeddingModelSelect', 'runtimeProviderLabel', 'runtimeModelLabel', 'runtimeConfigStatus',
+        'embeddingProviderRecovery', 'embeddingProviderRecoveryEn', 'embeddingProviderRecoveryHi']) {
+        elements.set(id, { value: '', style: {}, hidden: true, textContent: '', options: [], replaceChildren() { this.options = []; }, appendChild(option) { this.options.push(option); } });
     }
+    const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
-        window: { EMBEDDINGS_CONFIG: { provider: 'openai', model: 'text-embedding-3-small', providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
+        window: { location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
-        localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
-        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, setTimeout() {}, clearTimeout() {}, console,
+        localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
+        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
         fetch: async () => { throw Error('Unexpected network request'); }
     });
     vm.runInContext(source, context);
@@ -129,4 +132,89 @@ test('query requests use selected model and validate dimensions in Worker and di
         b.context.fetch = async () => Response.json({ data: [{ embedding: [1] }] });
         await assert.rejects(b.context.getQueryEmbedding('courage'), /Invalid embedding vector/);
     }
+});
+
+test('Bedrock remains visible and disabled with a localized availability label', () => {
+    for (const lang of ['en', 'hi']) {
+        const b = browser({}, false, false, { lang });
+        b.context.initRuntimeConfigPanel();
+        const choices = b.elements.get('runtimeProviderSelect').options;
+        assert.equal(choices.length, Object.keys(embeddingProviders).length);
+        const bedrock = choices.find(option => option.value === 'bedrock-cohere');
+        assert.equal(bedrock.disabled, true);
+        assert.ok(bedrock.textContent.includes(embeddingProviders['bedrock-cohere'].availability.label[lang]));
+        assert.equal(choices.find(option => option.value === 'openai').disabled, false);
+        assert.equal(choices.find(option => option.value === 'huggingface').disabled, false);
+        assert.equal(b.elements.get('embeddingProviderRecovery').hidden, true);
+    }
+});
+
+test('saved disabled preferences recover to the enabled default and explain recovery in both languages', () => {
+    const rememberedModels = JSON.stringify({ openai: 'test-alternate', huggingface: embeddingProviders.huggingface.default_model });
+    const b = browser({ hc_embeddings_provider_override: 'bedrock-cohere', hc_embeddings_model_overrides: rememberedModels }, true);
+    b.context.initRuntimeConfigPanel();
+    assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'openai');
+    assert.equal(b.run('runtimeEmbeddingsConfig.model'), 'test-alternate');
+    assert.equal(b.storage.get('hc_embeddings_provider_override'), 'openai');
+    assert.equal(b.storage.get('hc_embeddings_model_overrides'), rememberedModels);
+    assert.equal(b.elements.get('runtimeProviderSelect').value, 'openai');
+    assert.equal(b.elements.get('embeddingProviderRecovery').hidden, false);
+    assert.match(b.elements.get('embeddingProviderRecoveryEn').textContent, /Amazon Bedrock.*unavailable.*Using OpenAI/);
+    assert.ok(b.elements.get('embeddingProviderRecoveryEn').textContent.includes(embeddingProviders['bedrock-cohere'].availability.reason.en));
+    assert.match(b.elements.get('embeddingProviderRecoveryHi').textContent, /उपलब्ध नहीं.*OpenAI/);
+    assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+});
+
+test('recovery respects a different enabled configured default and survives read-only storage', () => {
+    for (const readOnlyStorage of [false, true]) {
+        const b = browser({ hc_embeddings_provider_override: 'bedrock-cohere' }, false, false,
+            { defaultProvider: 'huggingface', readOnlyStorage });
+        assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'huggingface');
+        assert.equal(b.run('runtimeEmbeddingsConfig.model'), embeddingProviders.huggingface.default_model);
+        b.context.initRuntimeConfigPanel();
+        assert.equal(b.elements.get('embeddingProviderRecovery').hidden, false);
+        assert.match(b.elements.get('embeddingProviderRecoveryEn').textContent, /Using Hugging Face/);
+    }
+});
+
+test('disabled selection cannot be applied, loaded, or queried through client state', async () => {
+    const b = browser();
+    let requests = 0;
+    b.context.fetch = async () => { requests++; throw Error('Unexpected disabled-provider request'); };
+    b.run('embeddingsData = { originalIndex: true }');
+    b.elements.get('runtimeProviderSelect').value = 'bedrock-cohere';
+    await b.context.applyRuntimeProviderSelection();
+    assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'openai');
+    assert.equal(b.run('embeddingsData.originalIndex'), true);
+    assert.equal(b.storage.has('hc_embeddings_provider_override'), false);
+    assert.equal(b.elements.get('runtimeProviderSelect').value, 'openai');
+    assert.match(b.elements.get('runtimeConfigStatus').textContent, /validation pending/);
+    b.run("runtimeEmbeddingsConfig = resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, 'bedrock-cohere')");
+    await b.context.applyRuntimeEmbeddingModelSelection();
+    await assert.rejects(b.context.getQueryEmbedding('courage'), /validation pending/);
+    await b.context.loadEmbeddings();
+    assert.equal(b.run('embeddingsData'), null);
+    assert.equal(requests, 0);
+});
+
+test('enabled saved choices are preserved and selecting HF clears the old recovery notice', async () => {
+    const saved = browser({ hc_embeddings_provider_override: 'huggingface' });
+    saved.context.initRuntimeConfigPanel();
+    assert.equal(saved.run('runtimeEmbeddingsConfig.provider'), 'huggingface');
+    assert.equal(saved.elements.get('embeddingProviderRecovery').hidden, true);
+    const b = browser({ hc_embeddings_provider_override: 'bedrock-cohere' });
+    b.context.initRuntimeConfigPanel();
+    b.elements.get('runtimeProviderSelect').value = 'huggingface';
+    await b.context.applyRuntimeProviderSelection();
+    assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'huggingface');
+    assert.equal(b.run('embeddingsData.dimensions'), 768);
+    assert.equal(b.elements.get('embeddingProviderRecovery').hidden, true);
+});
+
+test('a deliberate configuration flag can re-enable the existing Bedrock adapter and saved selection', () => {
+    const b = browser({ hc_embeddings_provider_override: 'bedrock-cohere' }, false, false, { enableBedrock: true });
+    b.context.initRuntimeConfigPanel();
+    assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'bedrock-cohere');
+    assert.equal(b.elements.get('runtimeProviderSelect').options.find(option => option.value === 'bedrock-cohere').disabled, false);
+    assert.equal(b.elements.get('embeddingProviderRecovery').hidden, true);
 });

@@ -15,13 +15,52 @@ active_model: text-embedding-3-small
 
 `_data/embedding-indexes.json` maps each index ID to its provider, model, dimensions and manifest path. A model without a matching index cannot be selected. The current choices remain:
 
-| Provider | Model | Dimensions |
-|---|---|---:|
-| OpenAI | `text-embedding-3-small` | 1,536 |
-| Amazon Bedrock | `cohere.embed-multilingual-v3` | 1,024 |
-| Hugging Face | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | 768 |
+| Provider | Model | Dimensions | Selection |
+|---|---|---:|---|
+| OpenAI | `text-embedding-3-small` | 1,536 | Default |
+| Amazon Bedrock | `cohere.embed-multilingual-v3` | 1,024 | Unavailable — validation pending |
+| Hugging Face | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | 768 | Available |
 
 The existing Hugging Face files contained 768-value vectors but incorrectly labelled them as 384 dimensions. Their dimension metadata and manifest checksums have been corrected; vectors are unchanged.
+
+## Provider availability
+
+Bedrock remains visible as a disabled, greyed-out option until its published-page
+coverage and live retrieval checks under #41 are complete. Its selection
+readiness is configured in `embedding-providers.json`:
+
+```json
+"availability": {
+  "selectable": false,
+  "label": {
+    "en": "Unavailable — validation pending",
+    "hi": "अनुपलब्ध — जाँच बाकी है"
+  },
+  "reason": {
+    "en": "Search coverage and retrieval checks are not yet complete.",
+    "hi": "खोज की सामग्री और खोज परिणामों की जाँच अभी पूरी नहीं हुई है।"
+  }
+}
+```
+
+Providers without `availability.selectable: false` remain selectable. The native
+option is disabled in the rendered page and in the client-generated options.
+An English/Hindi explanation below the selector is linked with
+`aria-describedby`; the unavailable state does not depend only on color or hover.
+
+A saved disabled selection recovers to the configured enabled default, currently
+OpenAI. The page shows a persistent English/Hindi recovery notice above the
+collapsed Config panel and updates the saved provider when storage permits.
+Other providers' remembered models and chat preferences are preserved. An
+explicit enabled-provider selection dismisses the old recovery notice. Apply,
+index-loading and query paths also reject a disabled provider before fetching.
+
+Bedrock's registration, existing index, Worker adapter and backend tests remain
+available for validation. No Worker deployment, index regeneration, credential
+change or default-provider change is part of this UI readiness change. Adding
+credentials does not enable the option. Change the flag deliberately only after
+complete English/Hindi coverage, a working live query path and reviewed retrieval
+results are verified under #41.
 
 ## Adding a model
 

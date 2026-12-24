@@ -12,6 +12,14 @@
   },
   "bedrock-cohere": {
     "name": "Amazon Bedrock",
+    "availability": {
+      "selectable": false,
+      "label": { "en": "Unavailable — validation pending", "hi": "अनुपलब्ध — जाँच बाकी है" },
+      "reason": {
+        "en": "Search coverage and retrieval checks are not yet complete.",
+        "hi": "खोज की सामग्री और खोज परिणामों की जाँच अभी पूरी नहीं हुई है।"
+      }
+    },
     "api": "bedrock_cohere",
     "worker_type": "bedrock_embeddings",
     "default_model": "cohere.embed-multilingual-v3",

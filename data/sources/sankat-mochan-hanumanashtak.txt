@@ -1,0 +1,73 @@
+Sankat Mochan Hanumanashtak (संकटमोचन हनुमानाष्टक)
+Traditional hymn attributed to Goswami Tulsidas
+Source: https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.pdf
+Source section: printed pages 1-2 (PDF pages 2-3)
+Accessed: 2026-12-23
+Text last updated: March 13, 2015
+PDF typeset: April 25, 2022
+Transliteration/encoding: Girish Beeharry
+Additional proofreading: Anil Gur and Sunder Hattangadi
+Structure: 8 numbered padas in मत्तगयन्द छन्द, followed by 1 unnumbered closing doha.
+Project authority: User-selected definitive input for this collection.
+Project status: The existing YAML and published pages have NOT yet been reconciled with this text.
+Editorial notes:
+- Transcribed from the Sanskrit Documents PDF text, retaining this edition's wording, spelling, stanza order and Devanagari numbering.
+- Page headers, footers, page numbers and production credits are excluded from the verse body; source metadata and credits are recorded above.
+- Whitespace is normalized. Preserve printed readings such as रबि, सोक, प्रान, द्रोन and जुद्ध; do not silently modernize spelling or combine editions.
+- Closing prayers and the colophon are retained separately as non-verse material, outside the eight padas and closing doha.
+- This reference designation applies to this project's pipeline, not to all recitation traditions.
+- Only the traditional hymn and closing devotional text are transcribed; the PDF's layout and publisher's introductory material are not reproduced.
+
+॥ संकटमोचन हनुमानाष्टक ॥
+मत्तगयन्द छन्द
+
+बाल समय रबि भक्षि लियो तब तीनहुँ लोक भयो अँधियारो ।
+ताहि सों त्रास भयो जग को यह संकट काहु सों जात न टारो ।
+देवन आनि करी बिनती तब छाँड़ि दियो रबि कष्ट निवारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ १ ॥
+
+बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।
+चौंकि महा मुनि साप दियो तब चाहिय कौन बिचार बिचारो ।
+कै द्विज रूप लिवाय महाप्रभु सो तुम दास के सोक निवारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ २ ॥
+
+अंगद के सँग लेन गये सिय खोज कपीस यह बैन उचारो ।
+जीवत ना बचिहौ हम सो जु बिना सुधि लाए इहाँपगु धारो ।
+हेरि थके तट सिंधु सबै तब लाय सिया सुधि प्रान उबारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ३ ॥
+
+रावन त्रास दई सिय को सब राक्षसि सों कहि सोक निवारो ।
+ताहि समय हनुमान महाप्रभु जाय महा रजनीचर मारो ।
+चाहत सीय असोक सों आगि सु दै प्रभु मुद्रिका सोक निवारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ४ ॥
+
+बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।
+लै गृह बैद्य सुषेन समेत तबै गिरि द्रोन सु बीर उपारो ।
+आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ५ ॥
+
+रावन जुद्ध अजान कियो तब नाग कि फाँस सबै सिर डारो ।
+श्रीरघुनाथ समेत सबै दल मोह भयो यह संकट भारो ।
+आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ६ ॥
+
+बंधु समेत जबै अहिरावन लै रघुनाथ पताल सिधारो ।
+देबिहिं पूजि भली बिधि सों बलि देउ सबै मिलि मंत्र बिचारो ।
+जाय सहाय भयो तब ही अहिरावन सैन्य समेत सँहारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ७ ॥
+
+काज किये बड़ देवन के तुम बीर महाप्रभु देखि बिचारो ।
+कौन सो संकट मोर गरीब को जो तुमसों नहिं जात है टारो ।
+बेगि हरो हनुमान महाप्रभु जो कछु संकट होय हमारो ।
+को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ८ ॥
+
+दोहा
+लाल देह लाली लसे अरू धरि लाल लँगूर ।
+बज्र देह दानव दलन जय जय जय कपि सूर ॥
+
+Non-verse closing prayers and colophon (not part of the eight padas or closing doha):
+सियावर रामचन्द्र पद गहि रहुँ ।
+उमावर शम्भुनाथ पद गहि रहुँ ।
+महावीर बजरँगी पद गहि रहुँ ।
+शरणा गतो हरि ॥
+॥ इति गोस्वामि तुलसीदास कृत संकटमोचन हनुमानाष्टक सम्पूर्ण ॥

@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-11
 next_verse: /sundar-kaand/chaupai-13
 image: /images/sundar-kaand/modern-minimalist/chaupai-12.png
 devanagari: आजु सुरन्ह मोहि दीन्ह अहारा। सुनत बचन कह पवनकुमारा॥
-transliteration: "Āju suranha mohi dīnha ahārā. Sunata bachana kaha pavanakumārā."
+transliteration: "āju suranha mōhi dīnha ahārā। sunata bacana kaha pavanakumārā॥"
 phonetic_notes:
 - word: आजु
   phonetic: Ā-ju
@@ -23,47 +23,47 @@ phonetic_notes:
   emphasis: third syllable
 word_meanings:
 - word: आजु
-  roman: Āju
+  roman: "āju"
   meaning:
     en: Today
     hi: आज
 - word: सुरन्ह
-  roman: Suranha
+  roman: "suranha"
   meaning:
     en: Gods
     hi: देवता
 - word: मोहि
-  roman: Mohi
+  roman: "mōhi"
   meaning:
     en: Me
     hi: मुझे
 - word: दीन्ह
-  roman: Dīnha
+  roman: "dīnha"
   meaning:
     en: Given
     hi: दिया
 - word: अहारा
-  roman: Ahārā
+  roman: "ahārā"
   meaning:
     en: Food
     hi: भोजन
 - word: सुनत
-  roman: Sunata
+  roman: "sunata"
   meaning:
     en: Hearing
     hi: सुन
 - word: बचन
-  roman: "Bachana"
+  roman: "bacana"
   meaning:
     en: Words
     hi: शब्द
 - word: कह
-  roman: Kaha
+  roman: "kaha"
   meaning:
     en: Said
     hi: कहा
 - word: पवनकुमारा
-  roman: Pavanakumārā
+  roman: "pavanakumārā"
   meaning:
     en: Son of the Wind (Hanuman)
     hi: पवन का पुत्र (हनुमान)

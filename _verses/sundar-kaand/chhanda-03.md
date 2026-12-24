@@ -22,7 +22,7 @@ devanagari: 'करि जतन भट कोटिन्ह बिकट त�
   एहि लागि तुलसीदास इन्ह की कथा कछु एक है कही।
 
   रघुबीर सर तीरथ सरीरन्हि त्यागि गति पैहहिं सही'
-transliteration: "kari jatana bhaṭa koṭinha bikaṭa tana nagara chahũ disi rachchhahī̃। kahũ mahiṣha mānaṣhu dhenu khara aja khala nisāchara bhachchhahī̃॥ ehi lāgi tulasīdāsa inha kī kathā kachhu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahĩ sahī"
+transliteration: "kari jatana bhaṭa kōṭinha bikaṭa tana nagara cahum̐ disi racchahīṁ। kahum̐ mahiṣa mānaṣu dhēnu khara aja khala nisācara bhacchahīṁ॥ ēhi lāgi tulasīdāsa inha kī kathā kachu ēka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṁ sahī"
 phonetic_notes:
 - word: करि
   phonetic: ka-ri
@@ -152,7 +152,7 @@ word_meanings:
     en: warriors
     hi: योद्धा
 - word: कोटिन्ह
-  roman: koṭinha
+  roman: "kōṭinha"
   meaning:
     en: in crores; by the tens of millions
     hi: करोड़ों की संख्या में
@@ -172,7 +172,7 @@ word_meanings:
     en: city
     hi: नगर
 - word: चहुँ
-  roman: "chahũ"
+  roman: "cahum̐"
   meaning:
     en: all four
     hi: चारों
@@ -182,27 +182,27 @@ word_meanings:
     en: directions; sides
     hi: दिशाएँ; ओर
 - word: रच्छहीं
-  roman: "rachchhahī̃"
+  roman: "racchahīṁ"
   meaning:
     en: guard; protect
     hi: रक्षा करते हैं
 - word: कहुँ
-  roman: "kahũ"
+  roman: "kahum̐"
   meaning:
     en: somewhere; here and there
     hi: कहीं; कहीं-कहीं
 - word: महिष
-  roman: "mahiṣha"
+  roman: "mahiṣa"
   meaning:
     en: buffalo
     hi: भैंसा
 - word: मानषु
-  roman: "mānaṣhu"
+  roman: "mānaṣu"
   meaning:
     en: human being
     hi: मनुष्य
 - word: धेनु
-  roman: dhenu
+  roman: "dhēnu"
   meaning:
     en: cow
     hi: गाय
@@ -222,17 +222,17 @@ word_meanings:
     en: wicked; cruel
     hi: दुष्ट; क्रूर
 - word: निसाचर
-  roman: "nisāchara"
+  roman: "nisācara"
   meaning:
     en: night-roaming demons
     hi: रात में विचरने वाले राक्षस
 - word: भच्छहीं
-  roman: "bhachchhahī̃"
+  roman: "bhacchahīṁ"
   meaning:
     en: devour
     hi: भक्षण करते हैं
 - word: एहि
-  roman: ehi
+  roman: "ēhi"
   meaning:
     en: this; in “for this reason”
     hi: इस; इसी
@@ -262,12 +262,12 @@ word_meanings:
     en: story; account
     hi: कथा; वर्णन
 - word: कछु
-  roman: "kachhu"
+  roman: "kachu"
   meaning:
     en: some; a little
     hi: कुछ; थोड़ा
 - word: एक
-  roman: eka
+  roman: "ēka"
   meaning:
     en: one; with कछु, a little
     hi: एक; ‘कछु एक’ में थोड़ा-सा
@@ -312,7 +312,7 @@ word_meanings:
     en: spiritual destination; release
     hi: परलोक की गति; मुक्ति
 - word: पैहहिं
-  roman: "paihahĩ"
+  roman: "paihahiṁ"
   meaning:
     en: will attain
     hi: पाएँगे; प्राप्त करेंगे

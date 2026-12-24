@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-04
 next_verse: /sundar-kaand/chaupai-06
 image: /images/sundar-kaand/modern-minimalist/chaupai-05.png
 devanagari: सिंधु तीर एक भूधर सुंदर। कौतुक कूदि चढ़ेउ ता ऊपर॥
-transliteration: Sindhu tīra eka bhūdhara sundara. Kautuka kūdi chaḍheu tā ūpara.
+transliteration: "siṁdhu tīra ēka bhūdhara suṁdara। kautuka kūdi caṛhēu tā ūpara॥"
 phonetic_notes:
 - word: सिंधु
   phonetic: sin-dhu
@@ -23,52 +23,52 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: सिंधु
-  roman: Sindhu
+  roman: "siṁdhu"
   meaning:
     en: Ocean
     hi: समुद्र
 - word: तीर
-  roman: Tīra
+  roman: "tīra"
   meaning:
     en: Shore
     hi: किनारा
 - word: एक
-  roman: Eka
+  roman: "ēka"
   meaning:
     en: One
     hi: एक
 - word: भूधर
-  roman: Bhūdhara
+  roman: "bhūdhara"
   meaning:
     en: Mountain
     hi: पर्वत
 - word: सुंदर
-  roman: Sundara
+  roman: "suṁdara"
   meaning:
     en: Beautiful
     hi: सुंदर
 - word: कौतुक
-  roman: Kautuka
+  roman: "kautuka"
   meaning:
     en: With joy
     hi: खुशी के साथ
 - word: कूदि
-  roman: Kūdi
+  roman: "kūdi"
   meaning:
     en: Leaping
     hi: कूदना
 - word: चढ़ेउ
-  roman: Chaḍheu
+  roman: "caṛhēu"
   meaning:
     en: Ascended
     hi: चढ़ा
 - word: ता
-  roman: Tā
+  roman: "tā"
   meaning:
     en: That
     hi: वह
 - word: ऊपर
-  roman: Ūpara
+  roman: "ūpara"
   meaning:
     en: Above
     hi: ऊपर

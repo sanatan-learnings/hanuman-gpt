@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-10
 next_verse: /sundar-kaand/chaupai-12
 image: /images/sundar-kaand/modern-minimalist/chaupai-11.png
 devanagari: सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता॥
-transliteration: "Surasā nāma ahinhi kai mātā। Paṭhainhi āi kahī tehĩ bātā॥"
+transliteration: "surasā nāma ahinha kai mātā। paṭha:inhi āi kahī tēhiṁ bātā॥"
 phonetic_notes:
 - word: सुरसा
   phonetic: su-ra-sā
@@ -23,7 +23,7 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: सुरसा
-  roman: Surasā
+  roman: "surasā"
   meaning:
     en: Surasa (Name of a divine serpent)
     hi: सुरसा (एक दैवीय सर्प का नाम)
@@ -33,7 +33,7 @@ word_meanings:
     en: name
     hi: नाम
 - word: अहिन्ह
-  roman: ahinhi
+  roman: "ahinha"
   meaning:
     en: of serpents
     hi: सर्पों का
@@ -48,7 +48,7 @@ word_meanings:
     en: mother
     hi: माता
 - word: पठइन्हि
-  roman: paṭhainhi
+  roman: "paṭha:inhi"
   meaning:
     en: read/coming
     hi: पढ़ना/आना
@@ -63,7 +63,7 @@ word_meanings:
     en: said
     hi: कही
 - word: तेहिं
-  roman: "tehĩ"
+  roman: "tēhiṁ"
   meaning:
     en: to him
     hi: उसे

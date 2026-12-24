@@ -22,7 +22,7 @@ devanagari: 'कनक कोट बिचित्र मनि कृत स�
   गज बाजि खच्चर निकर पदचर रथ बरूथिन्ह को गनै॥
 
   बहुरूप निसिचर जूथ अतिबल सेन बरनत नहिं बनै'
-transliteration: "kanaka koṭa bichitra mani kṛta sundarāyatanā ghanā। cha-uhaṭṭa haṭṭa subaṭṭa bīthī̃ chāru pura bahu bidhi banā॥ gaja bāji khachchara nikara padachara ratha barūthinha ko ganai॥ bahurūpa nisichara jūtha atibala sena baranata nahĩ banai"
+transliteration: "kanaka kōṭa bicitra mani kr̥ta suṁdarāyatanā ghanā। ca:uhaṭṭa haṭṭa subaṭṭa bīthīṁ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha kō ganai॥ bahurūpa nisicara jūtha atibala sēna baranata nahiṁ banai"
 phonetic_notes:
 - word: कनक
   phonetic: ka-nak
@@ -130,12 +130,12 @@ word_meanings:
     en: gold
     hi: सोना
 - word: कोट
-  roman: koṭa
+  roman: "kōṭa"
   meaning:
     en: rampart, fortification
     hi: परकोटा
 - word: बिचित्र
-  roman: "bichitra"
+  roman: "bicitra"
   meaning:
     en: varied, wondrous
     hi: विविध, अद्भुत
@@ -145,12 +145,12 @@ word_meanings:
     en: gems
     hi: मणियाँ, रत्न
 - word: कृत
-  roman: kṛta
+  roman: "kr̥ta"
   meaning:
     en: made, fashioned
     hi: निर्मित, बनाया हुआ
 - word: सुंदरायतना
-  roman: "sundarāyatanā"
+  roman: "suṁdarāyatanā"
   meaning:
     en: beautiful buildings
     hi: सुंदर भवन
@@ -160,7 +160,7 @@ word_meanings:
     en: numerous
     hi: बहुत से
 - word: चउहट्ट
-  roman: "cha-uhaṭṭa"
+  roman: "ca:uhaṭṭa"
   meaning:
     en: crossroads, public squares
     hi: चौराहे
@@ -175,12 +175,12 @@ word_meanings:
     en: fine roads
     hi: सुंदर मार्ग
 - word: बीथीं
-  roman: "bīthī̃"
+  roman: "bīthīṁ"
   meaning:
     en: lanes
     hi: गलियाँ
 - word: चारु
-  roman: "chāru"
+  roman: "cāru"
   meaning:
     en: lovely
     hi: मनोहर
@@ -215,7 +215,7 @@ word_meanings:
     en: horses
     hi: घोड़े
 - word: खच्चर
-  roman: "khachchara"
+  roman: "khaccara"
   meaning:
     en: mules
     hi: खच्चर
@@ -225,7 +225,7 @@ word_meanings:
     en: multitudes, masses
     hi: झुंड, समूह
 - word: पदचर
-  roman: "padachara"
+  roman: "padacara"
   meaning:
     en: foot soldiers
     hi: पैदल सैनिक
@@ -240,7 +240,7 @@ word_meanings:
     en: troops, military divisions
     hi: सैन्य दल, टुकड़ियाँ
 - word: को
-  roman: ko
+  roman: "kō"
   meaning:
     en: who?
     hi: कौन?
@@ -255,7 +255,7 @@ word_meanings:
     en: of many forms
     hi: अनेक रूपों वाले
 - word: निसिचर
-  roman: "nisichara"
+  roman: "nisicara"
   meaning:
     en: night-roaming demons
     hi: निशाचर राक्षस
@@ -270,7 +270,7 @@ word_meanings:
     en: exceedingly strong
     hi: अत्यंत बलवान
 - word: सेन
-  roman: sena
+  roman: "sēna"
   meaning:
     en: army
     hi: सेना
@@ -280,7 +280,7 @@ word_meanings:
     en: describing
     hi: वर्णन करना
 - word: नहिं
-  roman: "nahĩ"
+  roman: "nahiṁ"
   meaning:
     en: not
     hi: नहीं

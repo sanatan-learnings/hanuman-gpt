@@ -14,7 +14,7 @@ source_lines:
 - 57
 - 57
 devanagari: गिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी॥
-transliteration: "giri para chaḍhi laṅkā tehĩ dekhī। kahi na jāi ati durga biseṣhī॥"
+transliteration: "giri para caḍhi laṁkā tēhiṁ dēkhī। kahi na jāi ati durga bisēṣī॥"
 phonetic_notes:
 - word: गिरि
   phonetic: gi-ri
@@ -64,22 +64,22 @@ word_meanings:
     en: on / onto
     hi: पर / के ऊपर
 - word: चढि
-  roman: "chaḍhi"
+  roman: "caḍhi"
   meaning:
     en: having climbed
     hi: चढ़कर
 - word: लंका
-  roman: "laṅkā"
+  roman: "laṁkā"
   meaning:
     en: Lanka
     hi: लंका नगरी
 - word: तेहिं
-  roman: "tehĩ"
+  roman: "tēhiṁ"
   meaning:
     en: he (Hanuman, the one who saw)
     hi: उसने / हनुमान ने
 - word: देखी
-  roman: dekhī
+  roman: "dēkhī"
   meaning:
     en: saw / beheld
     hi: देखी
@@ -109,7 +109,7 @@ word_meanings:
     en: fortress / fortified place
     hi: किला / दुर्ग
 - word: बिसेषी
-  roman: "biseṣhī"
+  roman: "bisēṣī"
   meaning:
     en: exceptional / extraordinary
     hi: असाधारण / अनोखा

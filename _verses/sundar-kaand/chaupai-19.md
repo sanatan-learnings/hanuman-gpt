@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-18/
 next_verse: /sundar-kaand/chaupai-20/
 image: /images/sundar-kaand/modern-minimalist/chaupai-19.png
 devanagari: सत जोजन तेहिं आनन कीन्हा। अति लघु रूप पवनसुत लीन्हा॥
-transliteration: "sata yojana tehĩ ānana kīnhā। ati laghu rūpa pavana-suta līnhā॥"
+transliteration: "sata jōjana tēhiṁ ānana kīnhā। ati laghu rūpa pavanasuta līnhā॥"
 phonetic_notes:
 - word: आनन
   phonetic: aa-nan
@@ -20,47 +20,47 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: सत
-  roman: Sata
+  roman: "sata"
   meaning:
     en: Hundred
     hi: सौ
 - word: योजन
-  roman: Yojana
+  roman: "yōjana"
   meaning:
     en: A measure of distance (about 8 miles)
     hi: दूरी का माप (लगभग 8 मील)
 - word: तेहिं
-  roman: "Tehĩ"
+  roman: "tēhiṁ"
   meaning:
     en: To that
     hi: उसे
 - word: आनन
-  roman: Ānana
+  roman: "ānana"
   meaning:
     en: Face
     hi: चेहरा
 - word: कीन्हा
-  roman: Kīnhā
+  roman: "kīnhā"
   meaning:
     en: Made
     hi: बनाया
 - word: अति
-  roman: Ati
+  roman: "ati"
   meaning:
     en: Very
     hi: बहुत
 - word: लघु
-  roman: Laghu
+  roman: "laghu"
   meaning:
     en: Small
     hi: छोटा
 - word: रूप
-  roman: Rūpa
+  roman: "rūpa"
   meaning:
     en: Form
     hi: रूप
 - word: पवनसुत
-  roman: Pavana-suta
+  roman: "pavanasuta"
   meaning:
     en: Son of the wind (Hanuman)
     hi: पवन का पुत्र (हनुमान)

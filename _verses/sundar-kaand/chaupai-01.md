@@ -9,7 +9,7 @@ verse_type: chaupai
 next_verse: /sundar-kaand/chaupai-02
 image: /images/sundar-kaand/modern-minimalist/chaupai-01.png
 devanagari: जामवंत के बचन सुहाए। सुनि हनुमंत हृदय अति भाए॥
-transliteration: "Jāmavanta ke bachana suhāye. Suni Hanumanta hṛdaya ati bhāye."
+transliteration: "jāmavaṁta kē bacana suhāē। suni hanumaṁta hr̥daya ati bhāē॥"
 phonetic_notes:
 - word: जामवंत
   phonetic: ja-ma-vant
@@ -22,22 +22,22 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: जामवंत
-  roman: Jāmavanta
+  roman: "jāmavaṁta"
   meaning:
     en: Jambavan (the bear king)
     hi: जामवंत (राजा भालू)
 - word: के
-  roman: ke
+  roman: "kē"
   meaning:
     en: of
     hi: का
 - word: बचन
-  roman: "bachana"
+  roman: "bacana"
   meaning:
     en: words
     hi: बातें
 - word: सुहाए
-  roman: suhāye
+  roman: "suhāē"
   meaning:
     en: pleasant
     hi: सुहाने
@@ -47,12 +47,12 @@ word_meanings:
     en: hearing
     hi: सुनकर
 - word: हनुमंत
-  roman: Hanumanta
+  roman: "hanumaṁta"
   meaning:
     en: Hanuman
     hi: हनुमान
 - word: हृदय
-  roman: hṛdaya
+  roman: "hr̥daya"
   meaning:
     en: heart
     hi: हृदय
@@ -62,7 +62,7 @@ word_meanings:
     en: very
     hi: अत्यधिक
 - word: भाए
-  roman: bhāye
+  roman: "bhāē"
   meaning:
     en: liked
     hi: पसंद आये

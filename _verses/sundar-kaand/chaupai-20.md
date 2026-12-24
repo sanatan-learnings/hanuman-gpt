@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-19/
 next_verse: /sundar-kaand/chaupai-21/
 image: /images/sundar-kaand/modern-minimalist/chaupai-20.png
 devanagari: बदन पइठि पुनि बाहेर आवा। मागा बिदा ताहि सिरु नावा॥
-transliteration: badana paiṭhi puni bāhere āvā. māgā bidā tāhi siru nāvā.
+transliteration: "badana pa:iṭhi puni bāhēra āvā। māgā bidā tāhi siru nāvā॥"
 phonetic_notes:
 - word: बदन
   phonetic: ba-dan
@@ -28,7 +28,7 @@ word_meanings:
     en: body
     hi: शरीर
 - word: पइठि
-  roman: paiṭhi
+  roman: "pa:iṭhi"
   meaning:
     en: behind
     hi: पीछे
@@ -38,7 +38,7 @@ word_meanings:
     en: again
     hi: फिर
 - word: बाहेर
-  roman: bāhere
+  roman: "bāhēra"
   meaning:
     en: outside
     hi: बाहर

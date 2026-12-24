@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-25/
 image: /images/sundar-kaand/modern-minimalist/chaupai-26.png
 devanagari: ताहि मारि मारुतसुत बीरा। बारिधि पार गयउ मतिधीरा॥
-transliteration: Tāhi māri mārutasuta bīrā। Bāridhi pāra gayau matidhīrā॥
+transliteration: "tāhi māri mārutasuta bīrā। bāridhi pāra gaya:u matidhīrā॥"
 phonetic_notes:
 - word: मारुतसुत
   phonetic: ma-ru-ta-sut
@@ -22,42 +22,42 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: ताहि
-  roman: Tāhi
+  roman: "tāhi"
   meaning:
     en: him
     hi: उसे
 - word: मारि
-  roman: Māri
+  roman: "māri"
   meaning:
     en: killed
     hi: मारा
 - word: मारुतसुत
-  roman: Mārutasuta
+  roman: "mārutasuta"
   meaning:
     en: son of the wind god (Hanuman)
     hi: पवनपुत्र (हनुमान)
 - word: बीरा
-  roman: Bīrā
+  roman: "bīrā"
   meaning:
     en: brave
     hi: साहसी
 - word: बारिधि
-  roman: Bāridhi
+  roman: "bāridhi"
   meaning:
     en: ocean
     hi: समुद्र
 - word: पार
-  roman: Pāra
+  roman: "pāra"
   meaning:
     en: across
     hi: पार
 - word: गयउ
-  roman: Gayau
+  roman: "gaya:u"
   meaning:
     en: went
     hi: गया
 - word: मतिधीरा
-  roman: Matidhīrā
+  roman: "matidhīrā"
   meaning:
     en: wise
     hi: बुद्धिमान

@@ -8,7 +8,7 @@ devanagari: 'नान्या स्पृहा रघुपते हृद�
   भक्तिं प्रयच्छ रघुपुङ्गव निर्भरां मे
 
   कामादिदोषरहितं कुरु मानसं च'
-transliteration: "nānyā spṛhā raghupate hṛdaye'smadīye\nsatyaṃ vadāmi cha bhavānakhilāntarātmā\nbhaktiṃ prayachchha raghupuṅgava nirbharāṃ me\nkāmādidoṣharahitaṃ kuru mānasaṃ cha"
+transliteration: "nānyā spr̥hā raghupatē hr̥dayē'smadīyē satyaṁ vadāmi ca bhavānakhilāntarātmā। bhaktiṁ prayaccha raghupuṅgava nirbharāṁ mē kāmādidōṣarahitaṁ kuru mānasaṁ ca"
 meaning: The verse is a prayer to Lord Rama (Raghupate and Raghupungava), asking for
   devotion (Bhaktim) and a mind (Manasam) free from faults like desire (Kamadidosharahitam).
   The speaker declares truthfully (Satyam vadami) that there is no other desire (Nanya
@@ -33,27 +33,27 @@ word_meanings:
     en: no other
     hi: कोई और नहीं
 - word: स्पृहा
-  roman: spṛhā
+  roman: "spr̥hā"
   meaning:
     en: desire
     hi: इच्छा
 - word: रघुपते
-  roman: raghupate
+  roman: "raghupatē"
   meaning:
     en: Lord of the Raghu dynasty (Rama)
     hi: रघुवंश के स्वामी (राम)
 - word: हृदये
-  roman: hṛdaye
+  roman: "hr̥dayē"
   meaning:
     en: in the heart
     hi: हृदय में
 - word: अस्मदीये
-  roman: asmadīye
+  roman: "asmadīyē"
   meaning:
     en: of mine
     hi: मेरे
 - word: सत्यं
-  roman: "satyaṃ"
+  roman: "satyaṁ"
   meaning:
     en: truth
     hi: सत्य
@@ -63,7 +63,7 @@ word_meanings:
     en: I speak
     hi: मैं कहता हूँ
 - word: च
-  roman: "cha"
+  roman: "ca"
   meaning:
     en: and
     hi: और
@@ -78,12 +78,12 @@ word_meanings:
     en: the inner soul of all
     hi: सभी का अंतरात्मा
 - word: भक्तिं
-  roman: "bhaktiṃ"
+  roman: "bhaktiṁ"
   meaning:
     en: devotion
     hi: भक्ति
 - word: प्रयच्छ
-  roman: "prayachchha"
+  roman: "prayaccha"
   meaning:
     en: grant
     hi: प्रदान करें
@@ -93,17 +93,17 @@ word_meanings:
     en: best of the Raghu dynasty (Rama)
     hi: रघुवंश के श्रेष्ठ (राम)
 - word: निर्भरां
-  roman: "nirbharāṃ"
+  roman: "nirbharāṁ"
   meaning:
     en: dependent
     hi: निर्भर
 - word: मे
-  roman: me
+  roman: "mē"
   meaning:
     en: to me
     hi: मुझे
 - word: कामादिदोषरहितं
-  roman: "kāmādidōṣharahitaṃ"
+  roman: "kāmādidōṣarahitaṁ"
   meaning:
     en: free from the faults like desire
     hi: कामादि दोषों से मुक्त
@@ -113,12 +113,12 @@ word_meanings:
     en: make
     hi: बनाओ
 - word: मानसं
-  roman: "mānasaṃ"
+  roman: "mānasaṁ"
   meaning:
     en: mind
     hi: मन
 - word: च
-  roman: "cha"
+  roman: "ca"
   meaning:
     en: and
     hi: और

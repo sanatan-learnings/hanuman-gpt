@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/doha-02/
 image: /images/sundar-kaand/modern-minimalist/chaupai-22.png
 devanagari: निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई॥
-transliteration: "Nisichari eka sindhu mahũ rahāī. Kari māyā nabhu ke khaga gahāī."
+transliteration: "nisicari ēka siṁdhu mahum̐ rahaī। kari māyā nabhu kē khaga gahaī॥"
 phonetic_notes:
 - word: निसिचरि
   phonetic: ni-si-cha-ri
@@ -19,57 +19,57 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: निसिचरि
-  roman: Nisichari
+  roman: "nisicari"
   meaning:
     en: Demoness
     hi: राक्षसी
 - word: एक
-  roman: Eka
+  roman: "ēka"
   meaning:
     en: One
     hi: एक
 - word: सिंधु
-  roman: Sindhu
+  roman: "siṁdhu"
   meaning:
     en: Ocean
     hi: समुद्र
 - word: महुँ
-  roman: "Mahũ"
+  roman: "mahum̐"
   meaning:
     en: In
     hi: में
 - word: रहई
-  roman: Rahāī
+  roman: "rahaī"
   meaning:
     en: Remained
     hi: रही
 - word: करि
-  roman: Kari
+  roman: "kari"
   meaning:
     en: Doing
     hi: करते हुए
 - word: माया
-  roman: Māyā
+  roman: "māyā"
   meaning:
     en: Illusion
     hi: माया
 - word: नभु
-  roman: Nabhu
+  roman: "nabhu"
   meaning:
     en: Sky
     hi: आकाश
 - word: के
-  roman: Ke
+  roman: "kē"
   meaning:
     en: Of
     hi: के
 - word: खग
-  roman: Khaga
+  roman: "khaga"
   meaning:
     en: Bird
     hi: पक्षी
 - word: गहई
-  roman: Gahāī
+  roman: "gahaī"
   meaning:
     en: Took/Captured
     hi: ले ली

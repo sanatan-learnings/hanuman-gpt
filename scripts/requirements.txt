@@ -19,3 +19,6 @@ sanatan-verse-sdk
 # - sentence-transformers (for local embeddings)
 # - torch (for local models)
 # - beautifulsoup4 (for fetching verse text from web sources)
+
+# Deterministic ISO 15919 conversion and collection-wide CI checks
+indic-transliteration==2.3.117

@@ -14,7 +14,7 @@ source_lines:
 - 77
 - 77
 devanagari: जानेहि नहीं मरमु सठ मोरा। मोर अहार जहाँ लगि चोरा॥
-transliteration: "jānehi nahī̃ maramu saṭha morā। mora ahāra jahā̃ lagi chorā॥"
+transliteration: "jānēhi nahīṁ maramu saṭha mōrā। mōra ahāra jahām̐ lagi cōrā॥"
 phonetic_notes:
 - word: जानेहि
   phonetic: jā-ne-hi
@@ -48,12 +48,12 @@ phonetic_notes:
   emphasis: second syllable
 word_meanings:
 - word: जानेहि
-  roman: jānehi
+  roman: "jānēhi"
   meaning:
     en: you know
     hi: तुम जानते हो
 - word: नहीं
-  roman: "nahī̃"
+  roman: "nahīṁ"
   meaning:
     en: not
     hi: नहीं
@@ -68,12 +68,12 @@ word_meanings:
     en: you fool!
     hi: हे मूर्ख!
 - word: मोरा
-  roman: morā
+  roman: "mōrā"
   meaning:
     en: my
     hi: मेरा
 - word: मोर
-  roman: mora
+  roman: "mōra"
   meaning:
     en: my
     hi: मेरा
@@ -83,7 +83,7 @@ word_meanings:
     en: food
     hi: भोजन
 - word: जहाँ
-  roman: "jahā̃"
+  roman: "jahām̐"
   meaning:
     en: where; wherever
     hi: जहाँ; जहाँ कहीं
@@ -93,7 +93,7 @@ word_meanings:
     en: up to; as far as
     hi: तक
 - word: चोरा
-  roman: "chorā"
+  roman: "cōrā"
   meaning:
     en: thieves
     hi: चोर

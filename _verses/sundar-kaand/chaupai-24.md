@@ -9,7 +9,7 @@ verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-23/
 image: /images/sundar-kaand/modern-minimalist/chaupai-24.png
 devanagari: गहइ छाहँ सक सो न उड़ाई। एहि बिधि सदा गगनचर खाई॥
-transliteration: "gahai chhāhã saka so na uḍāī. ehi bidhi sadā gagana chara khāī."
+transliteration: "gaha:i chāham̐ saka sō na uṛāī। ēhi bidhi sadā gaganacara khāī॥"
 phonetic_notes:
 - word: गहइ
   phonetic: ga-hai
@@ -22,12 +22,12 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: गहइ
-  roman: gahai
+  roman: "gaha:i"
   meaning:
     en: grabs
     hi: पकड़ता है
 - word: छाहँ
-  roman: "chhāhã"
+  roman: "chāham̐"
   meaning:
     en: desire
     hi: चाह
@@ -37,17 +37,17 @@ word_meanings:
     en: able
     hi: सक्षम
 - word: सो
-  roman: so
+  roman: "sō"
   meaning:
     en: that
     hi: वह
 - word: उड़ाई
-  roman: uḍāī
+  roman: "uṛāī"
   meaning:
     en: flies
     hi: उड़ता है
 - word: एहि
-  roman: ehi
+  roman: "ēhi"
   meaning:
     en: this
     hi: इस
@@ -62,7 +62,7 @@ word_meanings:
     en: always
     hi: हमेशा
 - word: गगनचर
-  roman: gaganachara
+  roman: "gaganacara"
   meaning:
     en: sky dweller
     hi: आकाश में रहने वाला

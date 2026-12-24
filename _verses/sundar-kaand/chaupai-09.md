@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-08
 next_verse: /sundar-kaand/doha-01
 image: /images/sundar-kaand/modern-minimalist/chaupai-09.png
 devanagari: जलनिधि रघुपति दूत बिचारी। तैं मैनाक होहि श्रमहारी॥
-transliteration: "jalanidhi raghupati dūta bichārī। taĩ maināka hohi śramahārī॥"
+transliteration: "jalanidhi raghupati dūta bicārī। taiṁ maināka hōhi śramahārī॥"
 phonetic_notes:
 - word: जलनिधि
   phonetic: ja-la-ni-dhi
@@ -23,42 +23,42 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: जलनिधि
-  roman: Jalanidhi
+  roman: "jalanidhi"
   meaning:
     en: Ocean
     hi: समुद्र
 - word: रघुपति
-  roman: Raghupati
+  roman: "raghupati"
   meaning:
     en: Lord Rama
     hi: भगवान राम
 - word: दूत
-  roman: Doot
+  roman: "dūta"
   meaning:
     en: Emissary
     hi: दूत
 - word: बिचारी
-  roman: Bichari
+  roman: "bicārī"
   meaning:
     en: Considers
     hi: विचार करता है
 - word: तैं
-  roman: Tain
+  roman: "taiṁ"
   meaning:
     en: Then
     hi: तब
 - word: मैनाक
-  roman: Mainak
+  roman: "maināka"
   meaning:
     en: Mainak (a mountain)
     hi: मैनाक (एक पर्वत)
 - word: होहि
-  roman: Hohi
+  roman: "hōhi"
   meaning:
     en: Become
     hi: बन जाता है
 - word: श्रमहारी
-  roman: Shramhari
+  roman: "śramahārī"
   meaning:
     en: Reliever of fatigue
     hi: थकान हटाने वाला

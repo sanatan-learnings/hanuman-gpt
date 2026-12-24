@@ -17,7 +17,7 @@ source_number: ३
 devanagari: 'पुर रखवारे देखि बहु कपि मन कीन्ह बिचार।
 
   अति लघु रूप धरौं निसि नगर करौं पइसार'
-transliteration: "pura rakhavāre dekhi bahu kapi mana kīnha bichāra। ati laghu rūpa dharaũ nisi nagara karaũ pa-isāra"
+transliteration: "pura rakhavārē dēkhi bahu kapi mana kīnha bicāra। ati laghu rūpa dharauṁ nisi nagara karauṁ pa:isāra"
 phonetic_notes:
 - word: पुर
   phonetic: pu-ra
@@ -74,12 +74,12 @@ word_meanings:
     en: city
     hi: नगर
 - word: रखवारे
-  roman: rakhavāre
+  roman: "rakhavārē"
   meaning:
     en: guards
     hi: पहरेदार
 - word: देखि
-  roman: dekhi
+  roman: "dēkhi"
   meaning:
     en: having seen
     hi: देखकर
@@ -104,7 +104,7 @@ word_meanings:
     en: did; formed here
     hi: किया
 - word: बिचार
-  roman: "bichāra"
+  roman: "bicāra"
   meaning:
     en: thought, deliberation
     hi: विचार
@@ -124,7 +124,7 @@ word_meanings:
     en: form
     hi: रूप
 - word: धरौं
-  roman: "dharaũ"
+  roman: "dharauṁ"
   meaning:
     en: let me assume
     hi: मैं धारण करूँ
@@ -139,12 +139,12 @@ word_meanings:
     en: city
     hi: नगर
 - word: करौं
-  roman: "karaũ"
+  roman: "karauṁ"
   meaning:
     en: let me do or make
     hi: मैं करूँ
 - word: पइसार
-  roman: "pa-isāra"
+  roman: "pa:isāra"
   meaning:
     en: entry, entrance
     hi: प्रवेश

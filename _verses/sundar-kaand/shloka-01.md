@@ -15,7 +15,7 @@ devanagari: 'शान्तं शाश्वतमप्रमेयमनघ
   रामाख्यं जगदीश्वरं सुरगुरुं मायामनुष्यं हरिं
 
   वन्देऽहं करुणाकरं रघुवरं भूपालचूड़ामणिम्'
-transliteration: "śāntaṃ śāśvatamaprameya-managhaṃ nirvāṇaśāntipradaṃ\nbrahmāśambhu-phaṇīndra-sevyamaniśaṃ vedāntavedyaṃ vibhum\nrāmākhyaṃ jagadīśvaraṃ suraguruṃ māyāmanuṣhyaṃ harim\nvande'haṃ karuṇākaraṃ raghuvaraṃ bhūpālachūḍāmaṇim"
+transliteration: "śāntaṁ śāśvatamapramēyamanaghaṁ nirvāṇaśāntipradaṁ brahmāśambhuphaṇīndrasēvyamaniśaṁ vēdāntavēdyaṁ vibhum । rāmākhyaṁ jagadīśvaraṁ suraguruṁ māyāmanuṣyaṁ hariṁ vandē'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūṛāmaṇim"
 phonetic_notes:
 - word: शान्तं
   phonetic: sha-an-tam
@@ -28,27 +28,27 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: शान्तं
-  roman: Shantam
+  roman: "śāntaṁ"
   meaning:
     en: Peaceful
     hi: शांत
 - word: शाश्वतम
-  roman: Shashvatam
+  roman: "śāśvatama"
   meaning:
     en: Eternal
     hi: शाश्वत
 - word: अप्रमेयम
-  roman: Aprameyam
+  roman: "apramēyama"
   meaning:
     en: Incomprehensible
     hi: अप्रमेय
 - word: अनघं
-  roman: Anagham
+  roman: "anaghaṁ"
   meaning:
     en: Sinless
     hi: पापरहित
 - word: निर्वाणशान्तिप्रदं
-  roman: Nirvanashantipradam
+  roman: "nirvāṇaśāntipradaṁ"
   meaning:
     en: Giver of peace leading to liberation
     hi: मोक्ष की शांति देने वाला

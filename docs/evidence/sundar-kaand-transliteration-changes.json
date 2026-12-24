@@ -1,23 +1,131 @@
 {
-  "note": "Reader-friendly convention: च ch; छ chh; ष ṣh; contextual nasal consonants and tilde for Awadhi nasal vowels. Only transliteration, roman glosses and pronunciation spellings change. Original generated evidence remains unchanged.",
+  "note": "ISO 15919 transliteration and Roman glosses derived directly from Devanagari with indic-transliteration 2.3.117 sanscript.ISO defaults (NFC). Pronunciation notes remain separate reader guidance. Changes measured against main before this PR; canonical text and meanings unchanged.",
   "changes": [
     {
       "verse_id": "chaupai-01",
       "field": "transliteration",
       "before": "Jāmavanta ke bacana suhāye. Suni Hanumanta hṛdaya ati bhāye.",
-      "after": "Jāmavanta ke bachana suhāye. Suni Hanumanta hṛdaya ati bhāye."
+      "after": "jāmavaṁta kē bacana suhāē। suni hanumaṁta hr̥daya ati bhāē॥"
     },
     {
       "verse_id": "chaupai-01",
+      "field": "word_meanings.0.roman",
+      "before": "Jāmavanta",
+      "after": "jāmavaṁta"
+    },
+    {
+      "verse_id": "chaupai-01",
+      "field": "word_meanings.1.roman",
+      "before": "ke",
+      "after": "kē"
+    },
+    {
+      "verse_id": "chaupai-01",
+      "field": "word_meanings.3.roman",
+      "before": "suhāye",
+      "after": "suhāē"
+    },
+    {
+      "verse_id": "chaupai-01",
+      "field": "word_meanings.5.roman",
+      "before": "Hanumanta",
+      "after": "hanumaṁta"
+    },
+    {
+      "verse_id": "chaupai-01",
+      "field": "word_meanings.6.roman",
+      "before": "hṛdaya",
+      "after": "hr̥daya"
+    },
+    {
+      "verse_id": "chaupai-01",
+      "field": "word_meanings.8.roman",
+      "before": "bhāye",
+      "after": "bhāē"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "transliteration",
+      "before": "taba lagi mohi parikhehu tumha bhāī. sahi dukha kanda mūla phala khāī.",
+      "after": "taba lagi mōhi parikhēhu tumha bhāī। sahi dukha kaṁda mūla phala khāī॥"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.0.roman",
+      "before": "Taba",
+      "after": "taba"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.1.roman",
+      "before": "Lagi",
+      "after": "lagi"
+    },
+    {
+      "verse_id": "chaupai-02",
       "field": "word_meanings.2.roman",
-      "before": "bacana",
-      "after": "bachana"
+      "before": "Mohi",
+      "after": "mōhi"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.3.roman",
+      "before": "Parikhehu",
+      "after": "parikhēhu"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.4.roman",
+      "before": "Tumha",
+      "after": "tumha"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.5.roman",
+      "before": "Bhāī",
+      "after": "bhāī"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.6.roman",
+      "before": "Sahi",
+      "after": "sahi"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.7.roman",
+      "before": "Dukha",
+      "after": "dukha"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.8.roman",
+      "before": "Kanda",
+      "after": "kaṁda"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.9.roman",
+      "before": "Mūla",
+      "after": "mūla"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.10.roman",
+      "before": "Phala",
+      "after": "phala"
+    },
+    {
+      "verse_id": "chaupai-02",
+      "field": "word_meanings.11.roman",
+      "before": "Khāī",
+      "after": "khāī"
     },
     {
       "verse_id": "chaupai-03",
       "field": "transliteration",
       "before": "Jab lagi āvauṁ sītahi dekhī. Hoihi kāju mohi harṣa biseṣī.",
-      "after": "Jab lagi āvaũ sītahi dekhī. Hoihi kāju mohi harṣha biseṣhī."
+      "after": "jaba lagi āvauṁ sītahi dēkhī। hōihi kāju mōhi haraṣa bisēṣī॥"
     },
     {
       "verse_id": "chaupai-03",
@@ -27,27 +135,69 @@
     },
     {
       "verse_id": "chaupai-03",
+      "field": "word_meanings.0.roman",
+      "before": "Jab",
+      "after": "jaba"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.1.roman",
+      "before": "Lagi",
+      "after": "lagi"
+    },
+    {
+      "verse_id": "chaupai-03",
       "field": "word_meanings.2.roman",
       "before": "Āvauṁ",
-      "after": "Āvaũ"
+      "after": "āvauṁ"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.3.roman",
+      "before": "Sītahi",
+      "after": "sītahi"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.4.roman",
+      "before": "Dekhī",
+      "after": "dēkhī"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.5.roman",
+      "before": "Hoihi",
+      "after": "hōihi"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.6.roman",
+      "before": "Kāju",
+      "after": "kāju"
+    },
+    {
+      "verse_id": "chaupai-03",
+      "field": "word_meanings.7.roman",
+      "before": "Mohi",
+      "after": "mōhi"
     },
     {
       "verse_id": "chaupai-03",
       "field": "word_meanings.8.roman",
       "before": "Harṣa",
-      "after": "Harṣha"
+      "after": "haraṣa"
     },
     {
       "verse_id": "chaupai-03",
       "field": "word_meanings.9.roman",
       "before": "Biseṣī",
-      "after": "Biseṣhī"
+      "after": "bisēṣī"
     },
     {
       "verse_id": "chaupai-04",
       "field": "transliteration",
       "before": "yah kahi nāi sabanhi kahuṁ māthā. chaleu harṣi hiyaṁ dhari raghunāthā.",
-      "after": "yah kahi nāi sabanhi kahũ māthā. chaleu harṣhi hiyã dhari raghunāthā."
+      "after": "yaha kahi nāi sabanhi kahum̐ māthā। calēu haraṣi hiyam̐ dhari raghunāthā॥"
     },
     {
       "verse_id": "chaupai-04",
@@ -57,27 +207,141 @@
     },
     {
       "verse_id": "chaupai-04",
+      "field": "word_meanings.0.roman",
+      "before": "Yah",
+      "after": "yaha"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.1.roman",
+      "before": "Kahi",
+      "after": "kahi"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.2.roman",
+      "before": "Nāi",
+      "after": "nāi"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.3.roman",
+      "before": "Sabanhi",
+      "after": "sabanhi"
+    },
+    {
+      "verse_id": "chaupai-04",
       "field": "word_meanings.4.roman",
       "before": "Kahuṁ",
-      "after": "Kahũ"
+      "after": "kahum̐"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.5.roman",
+      "before": "Māthā",
+      "after": "māthā"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.6.roman",
+      "before": "Chaleu",
+      "after": "calēu"
     },
     {
       "verse_id": "chaupai-04",
       "field": "word_meanings.7.roman",
       "before": "Harṣi",
-      "after": "Harṣhi"
+      "after": "haraṣi"
     },
     {
       "verse_id": "chaupai-04",
       "field": "word_meanings.8.roman",
       "before": "Hiyaṁ",
-      "after": "Hiyã"
+      "after": "hiyam̐"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.9.roman",
+      "before": "Dhari",
+      "after": "dhari"
+    },
+    {
+      "verse_id": "chaupai-04",
+      "field": "word_meanings.10.roman",
+      "before": "Raghunāthā",
+      "after": "raghunāthā"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "transliteration",
+      "before": "Sindhu tīra eka bhūdhara sundara. Kautuka kūdi chaḍheu tā ūpara.",
+      "after": "siṁdhu tīra ēka bhūdhara suṁdara। kautuka kūdi caṛhēu tā ūpara॥"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.0.roman",
+      "before": "Sindhu",
+      "after": "siṁdhu"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.1.roman",
+      "before": "Tīra",
+      "after": "tīra"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.2.roman",
+      "before": "Eka",
+      "after": "ēka"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.3.roman",
+      "before": "Bhūdhara",
+      "after": "bhūdhara"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.4.roman",
+      "before": "Sundara",
+      "after": "suṁdara"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.5.roman",
+      "before": "Kautuka",
+      "after": "kautuka"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.6.roman",
+      "before": "Kūdi",
+      "after": "kūdi"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.7.roman",
+      "before": "Chaḍheu",
+      "after": "caṛhēu"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.8.roman",
+      "before": "Tā",
+      "after": "tā"
+    },
+    {
+      "verse_id": "chaupai-05",
+      "field": "word_meanings.9.roman",
+      "before": "Ūpara",
+      "after": "ūpara"
     },
     {
       "verse_id": "chaupai-06",
       "field": "transliteration",
       "before": "bāra bāra raghubīra saṁbhārī। tarakeu pavantanaya bala bhārī॥",
-      "after": "bāra bāra raghubīra sambhārī। tarakeu pavantanaya bala bhārī॥"
+      "after": "bāra bāra raghubīra sam̐bhārī। tarakēu pavanatanaya bala bhārī॥"
     },
     {
       "verse_id": "chaupai-06",
@@ -89,49 +353,187 @@
       "verse_id": "chaupai-06",
       "field": "word_meanings.2.roman",
       "before": "saṁbhārī",
-      "after": "sambhārī"
+      "after": "sam̐bhārī"
+    },
+    {
+      "verse_id": "chaupai-06",
+      "field": "word_meanings.3.roman",
+      "before": "tarakeu",
+      "after": "tarakēu"
+    },
+    {
+      "verse_id": "chaupai-06",
+      "field": "word_meanings.4.roman",
+      "before": "pavantanaya",
+      "after": "pavanatanaya"
     },
     {
       "verse_id": "chaupai-07",
       "field": "transliteration",
       "before": "jehiṁ giri caran de'i hanumāntā. caleu so gā pātāl turaṁtā.",
-      "after": "jehĩ giri charan de'i hanumāntā. chaleu so gā pātāl turantā."
+      "after": "jēhiṁ giri carana dēi hanumaṁtā। calēu sō gā pātāla turaṁtā॥"
     },
     {
       "verse_id": "chaupai-07",
       "field": "word_meanings.0.roman",
       "before": "jehiṁ",
-      "after": "jehĩ"
+      "after": "jēhiṁ"
     },
     {
       "verse_id": "chaupai-07",
       "field": "word_meanings.2.roman",
       "before": "caran",
-      "after": "charan"
+      "after": "carana"
+    },
+    {
+      "verse_id": "chaupai-07",
+      "field": "word_meanings.3.roman",
+      "before": "de'i",
+      "after": "dēi"
+    },
+    {
+      "verse_id": "chaupai-07",
+      "field": "word_meanings.4.roman",
+      "before": "hanumāntā",
+      "after": "hanumaṁtā"
     },
     {
       "verse_id": "chaupai-07",
       "field": "word_meanings.5.roman",
       "before": "caleu",
-      "after": "chaleu"
+      "after": "calēu"
     },
     {
       "verse_id": "chaupai-07",
-      "field": "word_meanings.9.roman",
-      "before": "turaṁtā",
-      "after": "turantā"
+      "field": "word_meanings.6.roman",
+      "before": "so",
+      "after": "sō"
+    },
+    {
+      "verse_id": "chaupai-07",
+      "field": "word_meanings.8.roman",
+      "before": "pātāl",
+      "after": "pātāla"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "transliteration",
+      "before": "jimi amogha raghupati kara bānā. ehi bhānti chaleu hanumānā.",
+      "after": "jimi amōgha raghupati kara bānā। ēhī bhām̐ti calēu hanumānā॥"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.0.roman",
+      "before": "Jimi",
+      "after": "jimi"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.1.roman",
+      "before": "Amogha",
+      "after": "amōgha"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.2.roman",
+      "before": "Raghupati",
+      "after": "raghupati"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.3.roman",
+      "before": "Kara",
+      "after": "kara"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.4.roman",
+      "before": "Bānā",
+      "after": "bānā"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.5.roman",
+      "before": "Ehi",
+      "after": "ēhī"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.6.roman",
+      "before": "Bhānti",
+      "after": "bhām̐ti"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.7.roman",
+      "before": "Chaleu",
+      "after": "calēu"
+    },
+    {
+      "verse_id": "chaupai-08",
+      "field": "word_meanings.8.roman",
+      "before": "Hanumānā",
+      "after": "hanumānā"
     },
     {
       "verse_id": "chaupai-09",
       "field": "transliteration",
       "before": "jalanidhi raghupati dūta bicārī। taiṁ maināka hohi śramahārī॥",
-      "after": "jalanidhi raghupati dūta bichārī। taĩ maināka hohi śramahārī॥"
+      "after": "jalanidhi raghupati dūta bicārī। taiṁ maināka hōhi śramahārī॥"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.0.roman",
+      "before": "Jalanidhi",
+      "after": "jalanidhi"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.1.roman",
+      "before": "Raghupati",
+      "after": "raghupati"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.2.roman",
+      "before": "Doot",
+      "after": "dūta"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.3.roman",
+      "before": "Bichari",
+      "after": "bicārī"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.4.roman",
+      "before": "Tain",
+      "after": "taiṁ"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.5.roman",
+      "before": "Mainak",
+      "after": "maināka"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.6.roman",
+      "before": "Hohi",
+      "after": "hōhi"
+    },
+    {
+      "verse_id": "chaupai-09",
+      "field": "word_meanings.7.roman",
+      "before": "Shramhari",
+      "after": "śramahārī"
     },
     {
       "verse_id": "chaupai-10",
       "field": "transliteration",
       "before": "Jāta pavanasuta devanha dekhā. Jānaiṁ kahuṁ bala buddhi biseṣā.",
-      "after": "Jāta pavanasuta devanha dekhā. Jānaĩ kahũ bala buddhi biseṣhā."
+      "after": "jāta pavanasuta dēvanha dēkhā। jānaiṁ kahum̐ bala buddhi bisēṣā॥"
     },
     {
       "verse_id": "chaupai-10",
@@ -141,75 +543,219 @@
     },
     {
       "verse_id": "chaupai-10",
+      "field": "word_meanings.0.roman",
+      "before": "Jāta",
+      "after": "jāta"
+    },
+    {
+      "verse_id": "chaupai-10",
+      "field": "word_meanings.1.roman",
+      "before": "Pavanasuta",
+      "after": "pavanasuta"
+    },
+    {
+      "verse_id": "chaupai-10",
+      "field": "word_meanings.2.roman",
+      "before": "Devanha",
+      "after": "dēvanha"
+    },
+    {
+      "verse_id": "chaupai-10",
+      "field": "word_meanings.3.roman",
+      "before": "Dekhā",
+      "after": "dēkhā"
+    },
+    {
+      "verse_id": "chaupai-10",
       "field": "word_meanings.4.roman",
       "before": "Jānaiṁ",
-      "after": "Jānaĩ"
+      "after": "jānaiṁ"
     },
     {
       "verse_id": "chaupai-10",
       "field": "word_meanings.5.roman",
       "before": "Kahuṁ",
-      "after": "Kahũ"
+      "after": "kahum̐"
+    },
+    {
+      "verse_id": "chaupai-10",
+      "field": "word_meanings.6.roman",
+      "before": "Bala",
+      "after": "bala"
+    },
+    {
+      "verse_id": "chaupai-10",
+      "field": "word_meanings.7.roman",
+      "before": "Buddhi",
+      "after": "buddhi"
     },
     {
       "verse_id": "chaupai-10",
       "field": "word_meanings.8.roman",
       "before": "Biseṣā",
-      "after": "Biseṣhā"
+      "after": "bisēṣā"
     },
     {
       "verse_id": "chaupai-11",
       "field": "transliteration",
       "before": "Surasā nāma ahinhi kai mātā। Paṭhainhi āi kahī tehiṁ bātā॥",
-      "after": "Surasā nāma ahinhi kai mātā। Paṭhainhi āi kahī tehĩ bātā॥"
+      "after": "surasā nāma ahinha kai mātā। paṭha:inhi āi kahī tēhiṁ bātā॥"
+    },
+    {
+      "verse_id": "chaupai-11",
+      "field": "word_meanings.0.roman",
+      "before": "Surasā",
+      "after": "surasā"
+    },
+    {
+      "verse_id": "chaupai-11",
+      "field": "word_meanings.2.roman",
+      "before": "ahinhi",
+      "after": "ahinha"
+    },
+    {
+      "verse_id": "chaupai-11",
+      "field": "word_meanings.5.roman",
+      "before": "paṭhainhi",
+      "after": "paṭha:inhi"
     },
     {
       "verse_id": "chaupai-11",
       "field": "word_meanings.8.roman",
       "before": "tehiṁ",
-      "after": "tehĩ"
+      "after": "tēhiṁ"
     },
     {
       "verse_id": "chaupai-12",
       "field": "transliteration",
       "before": "Āju suranha mohi dīnha ahārā. Sunata bacana kaha pavanakumārā.",
-      "after": "Āju suranha mohi dīnha ahārā. Sunata bachana kaha pavanakumārā."
+      "after": "āju suranha mōhi dīnha ahārā। sunata bacana kaha pavanakumārā॥"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.0.roman",
+      "before": "Āju",
+      "after": "āju"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.1.roman",
+      "before": "Suranha",
+      "after": "suranha"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.2.roman",
+      "before": "Mohi",
+      "after": "mōhi"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.3.roman",
+      "before": "Dīnha",
+      "after": "dīnha"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.4.roman",
+      "before": "Ahārā",
+      "after": "ahārā"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.5.roman",
+      "before": "Sunata",
+      "after": "sunata"
     },
     {
       "verse_id": "chaupai-12",
       "field": "word_meanings.6.roman",
       "before": "Bacana",
-      "after": "Bachana"
+      "after": "bacana"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.7.roman",
+      "before": "Kaha",
+      "after": "kaha"
+    },
+    {
+      "verse_id": "chaupai-12",
+      "field": "word_meanings.8.roman",
+      "before": "Pavanakumārā",
+      "after": "pavanakumārā"
     },
     {
       "verse_id": "chaupai-13",
       "field": "transliteration",
       "before": "Rāma kāju kari phiri maiṁ āvauṁ. Sītā kai sudhi prabhūhi sunāvauṁ.",
-      "after": "Rāma kāju kari phiri maĩ āvaũ. Sītā kai sudhi prabhūhi sunāvaũ."
+      "after": "rāma kāju kari phiri maiṁ āvauṁ। sītā ka:i sudhi prabhuhi sunāvauṁ॥"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.0.roman",
+      "before": "Rāma",
+      "after": "rāma"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.1.roman",
+      "before": "Kāju",
+      "after": "kāju"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.2.roman",
+      "before": "Kari",
+      "after": "kari"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.3.roman",
+      "before": "Phiri",
+      "after": "phiri"
     },
     {
       "verse_id": "chaupai-13",
       "field": "word_meanings.4.roman",
       "before": "Maiṁ",
-      "after": "Maĩ"
+      "after": "maiṁ"
     },
     {
       "verse_id": "chaupai-13",
       "field": "word_meanings.5.roman",
       "before": "Āvauṁ",
-      "after": "Āvaũ"
+      "after": "āvauṁ"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.6.roman",
+      "before": "Sītā",
+      "after": "sītā"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.7.roman",
+      "before": "Sudhi",
+      "after": "sudhi"
+    },
+    {
+      "verse_id": "chaupai-13",
+      "field": "word_meanings.8.roman",
+      "before": "Prabhūhi",
+      "after": "prabhuhi"
     },
     {
       "verse_id": "chaupai-13",
       "field": "word_meanings.9.roman",
       "before": "Sunāvauṁ",
-      "after": "Sunāvaũ"
+      "after": "sunāvauṁ"
     },
     {
       "verse_id": "chaupai-14",
       "field": "transliteration",
       "before": "taba tava badana paiṭhihauṁ āī। satya kahauṁ mohi jāna de māī॥",
-      "after": "taba tava badana paiṭhihaũ āī। satya kahaũ mohi jāna de māī॥"
+      "after": "taba tava badana paiṭhiha:um̐ āī। satya kaha:um̐ mōhi jāna dē māī॥"
     },
     {
       "verse_id": "chaupai-14",
@@ -219,21 +765,75 @@
     },
     {
       "verse_id": "chaupai-14",
+      "field": "word_meanings.0.roman",
+      "before": "Taba",
+      "after": "taba"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.1.roman",
+      "before": "Tava",
+      "after": "tava"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.2.roman",
+      "before": "Badana",
+      "after": "badana"
+    },
+    {
+      "verse_id": "chaupai-14",
       "field": "word_meanings.3.roman",
       "before": "Paiṭhihauṁ",
-      "after": "Paiṭhihaũ"
+      "after": "paiṭhiha:um̐"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.4.roman",
+      "before": "Āī",
+      "after": "āī"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.5.roman",
+      "before": "Satya",
+      "after": "satya"
     },
     {
       "verse_id": "chaupai-14",
       "field": "word_meanings.6.roman",
       "before": "Kahauṁ",
-      "after": "Kahaũ"
+      "after": "kaha:um̐"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.7.roman",
+      "before": "Mohi",
+      "after": "mōhi"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.8.roman",
+      "before": "Jāna",
+      "after": "jāna"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.9.roman",
+      "before": "De",
+      "after": "dē"
+    },
+    {
+      "verse_id": "chaupai-14",
+      "field": "word_meanings.10.roman",
+      "before": "Māī",
+      "after": "māī"
     },
     {
       "verse_id": "chaupai-15",
       "field": "transliteration",
       "before": "kabanehuṁ jatan de'i nahiṁ jānā। grasasi na mohi kahe'u hanumānā॥",
-      "after": "kabanehũ jatan de'i nahĩ jānā। grasasi na mohi kahe'u hanumānā॥"
+      "after": "kabanēhum̐ jatana dēi nahiṁ jānā। grasasi na mōhi kahēu hanumānā॥"
     },
     {
       "verse_id": "chaupai-15",
@@ -245,61 +845,379 @@
       "verse_id": "chaupai-15",
       "field": "word_meanings.0.roman",
       "before": "kabanehuṁ",
-      "after": "kabanehũ"
+      "after": "kabanēhum̐"
     },
     {
       "verse_id": "chaupai-15",
-      "field": "word_meanings.3.roman",
-      "before": "nahiṁ",
-      "after": "nahĩ"
+      "field": "word_meanings.1.roman",
+      "before": "jatan",
+      "after": "jatana"
+    },
+    {
+      "verse_id": "chaupai-15",
+      "field": "word_meanings.2.roman",
+      "before": "de'i",
+      "after": "dēi"
+    },
+    {
+      "verse_id": "chaupai-15",
+      "field": "word_meanings.7.roman",
+      "before": "mohi",
+      "after": "mōhi"
+    },
+    {
+      "verse_id": "chaupai-15",
+      "field": "word_meanings.8.roman",
+      "before": "kahe'u",
+      "after": "kahēu"
     },
     {
       "verse_id": "chaupai-16",
       "field": "transliteration",
       "before": "jojana bhari tehiṁ badanu pasārā। kapi tanu kīnha duguna bistārā॥",
-      "after": "jojana bhari tehĩ badanu pasārā। kapi tanu kīnha duguna bistārā॥"
+      "after": "jōjana bhari tēhiṁ badanu pasārā। kapi tanu kīnha duguna bistārā॥"
+    },
+    {
+      "verse_id": "chaupai-16",
+      "field": "word_meanings.0.roman",
+      "before": "jojana",
+      "after": "jōjana"
     },
     {
       "verse_id": "chaupai-16",
       "field": "word_meanings.2.roman",
       "before": "tehiṁ",
-      "after": "tehĩ"
+      "after": "tēhiṁ"
     },
     {
       "verse_id": "chaupai-17",
       "field": "transliteration",
       "before": "soraha jojan mukh tehiṁ ṭhayau। turat pavanasut battis bhayau॥",
-      "after": "soraha jojan mukh tehĩ ṭhayau। turat pavanasut battis bhayau॥"
+      "after": "sōraha jōjana mukha tēhiṁ ṭhayaū। turata pavanasuta battisa bhayaū॥"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.0.roman",
+      "before": "Soraha",
+      "after": "sōraha"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.1.roman",
+      "before": "Jojan",
+      "after": "jōjana"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.2.roman",
+      "before": "Mukh",
+      "after": "mukha"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.3.roman",
+      "before": "Turat",
+      "after": "turata"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.4.roman",
+      "before": "PavanSut",
+      "after": "pavanasuta"
+    },
+    {
+      "verse_id": "chaupai-17",
+      "field": "word_meanings.5.roman",
+      "before": "Battis",
+      "after": "battisa"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "transliteration",
+      "before": "Jasa jasa surasā badanu baḍhāvā. Tāsu dūna kapi rūpa dekhāvā.",
+      "after": "jasa jasa surasā badanu baṛhāvā। tāsu dūna kapi rūpa dēkhāvā॥"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.0.roman",
+      "before": "Jasa",
+      "after": "jasa"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.1.roman",
+      "before": "Surasā",
+      "after": "surasā"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.2.roman",
+      "before": "Badanu",
+      "after": "badanu"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.3.roman",
+      "before": "Baḍhāvā",
+      "after": "baṛhāvā"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.4.roman",
+      "before": "Tāsu",
+      "after": "tāsu"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.5.roman",
+      "before": "Dūna",
+      "after": "dūna"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.6.roman",
+      "before": "Kapi",
+      "after": "kapi"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.7.roman",
+      "before": "Rūpa",
+      "after": "rūpa"
+    },
+    {
+      "verse_id": "chaupai-18",
+      "field": "word_meanings.8.roman",
+      "before": "Dekhāvā",
+      "after": "dēkhāvā"
     },
     {
       "verse_id": "chaupai-19",
       "field": "transliteration",
       "before": "sata yojana tehiṁ ānana kīnhā। ati laghu rūpa pavana-suta līnhā॥",
-      "after": "sata yojana tehĩ ānana kīnhā। ati laghu rūpa pavana-suta līnhā॥"
+      "after": "sata jōjana tēhiṁ ānana kīnhā। ati laghu rūpa pavanasuta līnhā॥"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.0.roman",
+      "before": "Sata",
+      "after": "sata"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.1.roman",
+      "before": "Yojana",
+      "after": "yōjana"
     },
     {
       "verse_id": "chaupai-19",
       "field": "word_meanings.2.roman",
       "before": "Tehiṁ",
-      "after": "Tehĩ"
+      "after": "tēhiṁ"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.3.roman",
+      "before": "Ānana",
+      "after": "ānana"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.4.roman",
+      "before": "Kīnhā",
+      "after": "kīnhā"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.5.roman",
+      "before": "Ati",
+      "after": "ati"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.6.roman",
+      "before": "Laghu",
+      "after": "laghu"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.7.roman",
+      "before": "Rūpa",
+      "after": "rūpa"
+    },
+    {
+      "verse_id": "chaupai-19",
+      "field": "word_meanings.8.roman",
+      "before": "Pavana-suta",
+      "after": "pavanasuta"
+    },
+    {
+      "verse_id": "chaupai-20",
+      "field": "transliteration",
+      "before": "badana paiṭhi puni bāhere āvā. māgā bidā tāhi siru nāvā.",
+      "after": "badana pa:iṭhi puni bāhēra āvā। māgā bidā tāhi siru nāvā॥"
+    },
+    {
+      "verse_id": "chaupai-20",
+      "field": "word_meanings.1.roman",
+      "before": "paiṭhi",
+      "after": "pa:iṭhi"
+    },
+    {
+      "verse_id": "chaupai-20",
+      "field": "word_meanings.3.roman",
+      "before": "bāhere",
+      "after": "bāhēra"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "transliteration",
+      "before": "mohi suranha jehi laagi paṭhāvā. budhi bal maramu tora mai pāvā.",
+      "after": "mōhi suranha jēhi lāgi paṭhāvā। budhi bala maramu tōra mai pāvā॥"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.0.roman",
+      "before": "Mohi",
+      "after": "mōhi"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.1.roman",
+      "before": "Suranha",
+      "after": "suranha"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.2.roman",
+      "before": "Jehi",
+      "after": "jēhi"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.3.roman",
+      "before": "Laagi",
+      "after": "lāgi"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.4.roman",
+      "before": "Paṭhāvā",
+      "after": "paṭhāvā"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.5.roman",
+      "before": "Budhi",
+      "after": "budhi"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.6.roman",
+      "before": "Bal",
+      "after": "bala"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.7.roman",
+      "before": "Maramu",
+      "after": "maramu"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.8.roman",
+      "before": "Tora",
+      "after": "tōra"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.9.roman",
+      "before": "Mai",
+      "after": "mai"
+    },
+    {
+      "verse_id": "chaupai-21",
+      "field": "word_meanings.10.roman",
+      "before": "Pāvā",
+      "after": "pāvā"
     },
     {
       "verse_id": "chaupai-22",
       "field": "transliteration",
       "before": "Nisichari eka sindhu mahuṁ rahāī. Kari māyā nabhu ke khaga gahāī.",
-      "after": "Nisichari eka sindhu mahũ rahāī. Kari māyā nabhu ke khaga gahāī."
+      "after": "nisicari ēka siṁdhu mahum̐ rahaī। kari māyā nabhu kē khaga gahaī॥"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.0.roman",
+      "before": "Nisichari",
+      "after": "nisicari"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.1.roman",
+      "before": "Eka",
+      "after": "ēka"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.2.roman",
+      "before": "Sindhu",
+      "after": "siṁdhu"
     },
     {
       "verse_id": "chaupai-22",
       "field": "word_meanings.3.roman",
       "before": "Mahuṁ",
-      "after": "Mahũ"
+      "after": "mahum̐"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.4.roman",
+      "before": "Rahāī",
+      "after": "rahaī"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.5.roman",
+      "before": "Kari",
+      "after": "kari"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.6.roman",
+      "before": "Māyā",
+      "after": "māyā"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.7.roman",
+      "before": "Nabhu",
+      "after": "nabhu"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.8.roman",
+      "before": "Ke",
+      "after": "kē"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.9.roman",
+      "before": "Khaga",
+      "after": "khaga"
+    },
+    {
+      "verse_id": "chaupai-22",
+      "field": "word_meanings.10.roman",
+      "before": "Gahāī",
+      "after": "gahaī"
     },
     {
       "verse_id": "chaupai-23",
       "field": "transliteration",
       "before": "jīva jantu je gagan uḍāhīṁ. jala biloki tinh kai pariḥāhīṁ.",
-      "after": "jīva jantu je gagan uḍāhī̃. jala biloki tinh kai parichhāhī̃."
+      "after": "jīva jaṁtu jē gagana uṛāhīṁ। jala bilōki tinha kai parichāhīṁ॥"
     },
     {
       "verse_id": "chaupai-23",
@@ -315,63 +1233,171 @@
     },
     {
       "verse_id": "chaupai-23",
+      "field": "word_meanings.1.roman",
+      "before": "jantu",
+      "after": "jaṁtu"
+    },
+    {
+      "verse_id": "chaupai-23",
+      "field": "word_meanings.2.roman",
+      "before": "gagan",
+      "after": "gagana"
+    },
+    {
+      "verse_id": "chaupai-23",
       "field": "word_meanings.3.roman",
       "before": "uḍāhīṁ",
-      "after": "uḍāhī̃"
+      "after": "uṛāhīṁ"
+    },
+    {
+      "verse_id": "chaupai-23",
+      "field": "word_meanings.5.roman",
+      "before": "biloki",
+      "after": "bilōki"
+    },
+    {
+      "verse_id": "chaupai-23",
+      "field": "word_meanings.6.roman",
+      "before": "tinh",
+      "after": "tinha"
     },
     {
       "verse_id": "chaupai-23",
       "field": "word_meanings.8.roman",
       "before": "pariḥāhīṁ",
-      "after": "parichhāhī̃"
+      "after": "parichāhīṁ"
     },
     {
       "verse_id": "chaupai-24",
       "field": "transliteration",
       "before": "gahai chāhaṁ saka so na uḍāī. ehi bidhi sadā gagana chara khāī.",
-      "after": "gahai chhāhã saka so na uḍāī. ehi bidhi sadā gagana chara khāī."
+      "after": "gaha:i chāham̐ saka sō na uṛāī। ēhi bidhi sadā gaganacara khāī॥"
+    },
+    {
+      "verse_id": "chaupai-24",
+      "field": "word_meanings.0.roman",
+      "before": "gahai",
+      "after": "gaha:i"
     },
     {
       "verse_id": "chaupai-24",
       "field": "word_meanings.1.roman",
       "before": "chāhaṁ",
-      "after": "chhāhã"
+      "after": "chāham̐"
+    },
+    {
+      "verse_id": "chaupai-24",
+      "field": "word_meanings.3.roman",
+      "before": "so",
+      "after": "sō"
+    },
+    {
+      "verse_id": "chaupai-24",
+      "field": "word_meanings.4.roman",
+      "before": "uḍāī",
+      "after": "uṛāī"
+    },
+    {
+      "verse_id": "chaupai-24",
+      "field": "word_meanings.5.roman",
+      "before": "ehi",
+      "after": "ēhi"
+    },
+    {
+      "verse_id": "chaupai-24",
+      "field": "word_meanings.8.roman",
+      "before": "gaganachara",
+      "after": "gaganacara"
     },
     {
       "verse_id": "chaupai-25",
       "field": "transliteration",
       "before": "soi chala hanūmāna kahaṁ kīnhā। tāsu kapaṭu kapi turatahiṁ cīnhā॥",
-      "after": "soi chhala hanūmāna kahã kīnhā। tāsu kapaṭu kapi turatahĩ chīnhā॥"
+      "after": "sōi chala hanūmāna kaham̐ kīnhā। tāsu kapaṭu kapi turatahiṁ cīnhā॥"
     },
     {
       "verse_id": "chaupai-25",
-      "field": "word_meanings.1.roman",
-      "before": "chala",
-      "after": "chhala"
+      "field": "word_meanings.0.roman",
+      "before": "soi",
+      "after": "sōi"
+    },
+    {
+      "verse_id": "chaupai-25",
+      "field": "word_meanings.2.roman",
+      "before": "hanūmāna",
+      "after": "hanumāna"
     },
     {
       "verse_id": "chaupai-25",
       "field": "word_meanings.3.roman",
       "before": "kahaṁ",
-      "after": "kahã"
+      "after": "kaham̐"
     },
     {
       "verse_id": "chaupai-25",
       "field": "word_meanings.8.roman",
       "before": "turatahiṁ",
-      "after": "turatahĩ"
+      "after": "turatahim̐"
     },
     {
-      "verse_id": "chaupai-25",
-      "field": "word_meanings.9.roman",
-      "before": "cīnhā",
-      "after": "chīnhā"
+      "verse_id": "chaupai-26",
+      "field": "transliteration",
+      "before": "Tāhi māri mārutasuta bīrā। Bāridhi pāra gayau matidhīrā॥",
+      "after": "tāhi māri mārutasuta bīrā। bāridhi pāra gaya:u matidhīrā॥"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.0.roman",
+      "before": "Tāhi",
+      "after": "tāhi"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.1.roman",
+      "before": "Māri",
+      "after": "māri"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.2.roman",
+      "before": "Mārutasuta",
+      "after": "mārutasuta"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.3.roman",
+      "before": "Bīrā",
+      "after": "bīrā"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.4.roman",
+      "before": "Bāridhi",
+      "after": "bāridhi"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.5.roman",
+      "before": "Pāra",
+      "after": "pāra"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.6.roman",
+      "before": "Gayau",
+      "after": "gaya:u"
+    },
+    {
+      "verse_id": "chaupai-26",
+      "field": "word_meanings.7.roman",
+      "before": "Matidhīrā",
+      "after": "matidhīrā"
     },
     {
       "verse_id": "chaupai-27",
       "field": "transliteration",
       "before": "tahāṁ jāi dekhī ban sobhā। guñjat cañcarīk madhu lobhā॥",
-      "after": "tahā̃ jāi dekhī ban sobhā। guñjat chañcharīk madhu lobhā॥"
+      "after": "tahām̐ jāi dēkhī bana sōbhā। guṁjata caṁcarīka madhu lōbhā॥"
     },
     {
       "verse_id": "chaupai-27",
@@ -389,49 +1415,175 @@
       "verse_id": "chaupai-27",
       "field": "word_meanings.0.roman",
       "before": "tahāṁ",
-      "after": "tahā̃"
+      "after": "tahām̐"
+    },
+    {
+      "verse_id": "chaupai-27",
+      "field": "word_meanings.2.roman",
+      "before": "dekhī",
+      "after": "dēkhī"
+    },
+    {
+      "verse_id": "chaupai-27",
+      "field": "word_meanings.3.roman",
+      "before": "ban",
+      "after": "bana"
+    },
+    {
+      "verse_id": "chaupai-27",
+      "field": "word_meanings.4.roman",
+      "before": "sobhā",
+      "after": "sōbhā"
+    },
+    {
+      "verse_id": "chaupai-27",
+      "field": "word_meanings.5.roman",
+      "before": "guñjat",
+      "after": "guṁjata"
     },
     {
       "verse_id": "chaupai-27",
       "field": "word_meanings.6.roman",
       "before": "cañcarīk",
-      "after": "chañcharīk"
+      "after": "caṁcarīka"
+    },
+    {
+      "verse_id": "chaupai-27",
+      "field": "word_meanings.8.roman",
+      "before": "lobhā",
+      "after": "lōbhā"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "transliteration",
+      "before": "nānā taru phala phūla suhāye। khaga mṛga brnda dekhi mana bhāye॥",
+      "after": "nānā taru phala phūla suhāē। khaga mr̥ga br̥ṁda dēkhi mana bhāē॥"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.0.roman",
+      "before": "Nānā",
+      "after": "nānā"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.1.roman",
+      "before": "Taru",
+      "after": "taru"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.2.roman",
+      "before": "Phala",
+      "after": "phala"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.3.roman",
+      "before": "Phūla",
+      "after": "phūla"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.4.roman",
+      "before": "Suhāye",
+      "after": "suhāē"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.5.roman",
+      "before": "Khaga",
+      "after": "khaga"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.6.roman",
+      "before": "Mṛga",
+      "after": "mr̥ga"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.7.roman",
+      "before": "Brnda",
+      "after": "br̥ṁda"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.8.roman",
+      "before": "Dekhi",
+      "after": "dēkhi"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.9.roman",
+      "before": "Mana",
+      "after": "mana"
+    },
+    {
+      "verse_id": "chaupai-28",
+      "field": "word_meanings.10.roman",
+      "before": "Bhāye",
+      "after": "bhāē"
     },
     {
       "verse_id": "chaupai-29",
       "field": "transliteration",
       "before": "saila bisāla dekhi eka āgeṁ. tā para dhāi chaḍheu bhaya tyāgeṁ.",
-      "after": "saila bisāla dekhi eka āgẽ. tā para dhāi chaḍheu bhaya tyāgẽ."
+      "after": "saila bisāla dēkhi ēka āgēṁ। tā para dhāi caḍhēu bhaya tyāgēṁ॥"
+    },
+    {
+      "verse_id": "chaupai-29",
+      "field": "word_meanings.2.roman",
+      "before": "dekhi",
+      "after": "dēkhi"
+    },
+    {
+      "verse_id": "chaupai-29",
+      "field": "word_meanings.3.roman",
+      "before": "eka",
+      "after": "ēka"
     },
     {
       "verse_id": "chaupai-29",
       "field": "word_meanings.4.roman",
       "before": "āgeṁ",
-      "after": "āgẽ"
+      "after": "āgēṁ"
+    },
+    {
+      "verse_id": "chaupai-29",
+      "field": "word_meanings.8.roman",
+      "before": "chaḍheu",
+      "after": "caḍhēu"
     },
     {
       "verse_id": "chaupai-29",
       "field": "word_meanings.10.roman",
       "before": "tyāgeṁ",
-      "after": "tyāgẽ"
+      "after": "tyāgēṁ"
     },
     {
       "verse_id": "chaupai-30",
       "field": "transliteration",
       "before": "umā na kachu kapi kai adhikāī. prabhu pratāp jo kālahi khāī.",
-      "after": "umā na kachhu kapi kai adhikāī. prabhu pratāp jo kālahi khāī."
+      "after": "umā na kachu kapi kai adhikāī। prabhu pratāpa jō kālahi khāī॥"
     },
     {
       "verse_id": "chaupai-30",
-      "field": "word_meanings.2.roman",
-      "before": "kachu",
-      "after": "kachhu"
+      "field": "word_meanings.7.roman",
+      "before": "pratāp",
+      "after": "pratāpa"
+    },
+    {
+      "verse_id": "chaupai-30",
+      "field": "word_meanings.8.roman",
+      "before": "jo",
+      "after": "jō"
     },
     {
       "verse_id": "chaupai-31",
       "field": "transliteration",
       "before": "giri para caḍhi laṃkā tehiṃ dekhī। kahi na jāi ati durga biseṣī॥",
-      "after": "giri para chaḍhi laṅkā tehĩ dekhī। kahi na jāi ati durga biseṣhī॥"
+      "after": "giri para caḍhi laṁkā tēhiṁ dēkhī। kahi na jāi ati durga bisēṣī॥"
     },
     {
       "verse_id": "chaupai-31",
@@ -459,33 +1611,33 @@
     },
     {
       "verse_id": "chaupai-31",
-      "field": "word_meanings.2.roman",
-      "before": "caḍhi",
-      "after": "chaḍhi"
-    },
-    {
-      "verse_id": "chaupai-31",
       "field": "word_meanings.3.roman",
       "before": "laṃkā",
-      "after": "laṅkā"
+      "after": "laṁkā"
     },
     {
       "verse_id": "chaupai-31",
       "field": "word_meanings.4.roman",
       "before": "tehiṃ",
-      "after": "tehĩ"
+      "after": "tēhiṁ"
+    },
+    {
+      "verse_id": "chaupai-31",
+      "field": "word_meanings.5.roman",
+      "before": "dekhī",
+      "after": "dēkhī"
     },
     {
       "verse_id": "chaupai-31",
       "field": "word_meanings.11.roman",
       "before": "biseṣī",
-      "after": "biseṣhī"
+      "after": "bisēṣī"
     },
     {
       "verse_id": "chaupai-32",
       "field": "transliteration",
       "before": "ati utaṃga jalanidhi cahu pāsā। kanaka koṭa kara parama prakāsā॥",
-      "after": "ati utaṅga jalanidhi chahu pāsā। kanaka koṭa kara parama prakāsā॥"
+      "after": "ati utaṁga jalanidhi cahu pāsā। kanaka kōṭa kara parama prakāsā॥"
     },
     {
       "verse_id": "chaupai-32",
@@ -497,19 +1649,19 @@
       "verse_id": "chaupai-32",
       "field": "word_meanings.1.roman",
       "before": "utaṃga",
-      "after": "utaṅga"
+      "after": "utaṁga"
     },
     {
       "verse_id": "chaupai-32",
-      "field": "word_meanings.3.roman",
-      "before": "cahu",
-      "after": "chahu"
+      "field": "word_meanings.6.roman",
+      "before": "koṭa",
+      "after": "kōṭa"
     },
     {
       "verse_id": "chaupai-33",
       "field": "transliteration",
       "before": "masaka samāna rūpa kapi dharī। laṃkahi caleu sumiri naraharī॥",
-      "after": "masaka samāna rūpa kapi dharī। laṅkahi chaleu sumiri naraharī॥"
+      "after": "masaka samāna rūpa kapi dharī। laṁkahi calēu sumiri naraharī॥"
     },
     {
       "verse_id": "chaupai-33",
@@ -521,19 +1673,19 @@
       "verse_id": "chaupai-33",
       "field": "word_meanings.5.roman",
       "before": "laṃkahi",
-      "after": "laṅkahi"
+      "after": "laṁkahi"
     },
     {
       "verse_id": "chaupai-33",
       "field": "word_meanings.6.roman",
       "before": "caleu",
-      "after": "chaleu"
+      "after": "calēu"
     },
     {
       "verse_id": "chaupai-34",
       "field": "transliteration",
       "before": "nāma laṃkinī eka nisicarī। so kaha calesi mohi niṃdarī॥",
-      "after": "nāma laṅkinī eka nisicharī। so kaha chalesi mohi nindarī॥"
+      "after": "nāma laṁkinī ēka nisicarī। sō kaha calēsi mōhi niṁdarī॥"
     },
     {
       "verse_id": "chaupai-34",
@@ -551,31 +1703,43 @@
       "verse_id": "chaupai-34",
       "field": "word_meanings.1.roman",
       "before": "laṃkinī",
-      "after": "laṅkinī"
+      "after": "laṁkinī"
     },
     {
       "verse_id": "chaupai-34",
-      "field": "word_meanings.3.roman",
-      "before": "nisicarī",
-      "after": "nisicharī"
+      "field": "word_meanings.2.roman",
+      "before": "eka",
+      "after": "ēka"
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.4.roman",
+      "before": "so",
+      "after": "sō"
     },
     {
       "verse_id": "chaupai-34",
       "field": "word_meanings.6.roman",
       "before": "calesi",
-      "after": "chalesi"
+      "after": "calēsi"
+    },
+    {
+      "verse_id": "chaupai-34",
+      "field": "word_meanings.7.roman",
+      "before": "mohi",
+      "after": "mōhi"
     },
     {
       "verse_id": "chaupai-34",
       "field": "word_meanings.8.roman",
       "before": "niṃdarī",
-      "after": "nindarī"
+      "after": "niṁdarī"
     },
     {
       "verse_id": "chaupai-35",
       "field": "transliteration",
       "before": "jānehi nahīṃ maramu saṭha morā। mora ahāra jahāṃ lagi corā॥",
-      "after": "jānehi nahī̃ maramu saṭha morā। mora ahāra jahā̃ lagi chorā॥"
+      "after": "jānēhi nahīṁ maramu saṭha mōrā। mōra ahāra jahām̐ lagi cōrā॥"
     },
     {
       "verse_id": "chaupai-35",
@@ -585,39 +1749,63 @@
     },
     {
       "verse_id": "chaupai-35",
+      "field": "word_meanings.0.roman",
+      "before": "jānehi",
+      "after": "jānēhi"
+    },
+    {
+      "verse_id": "chaupai-35",
       "field": "word_meanings.1.roman",
       "before": "nahīṃ",
-      "after": "nahī̃"
+      "after": "nahīṁ"
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "word_meanings.4.roman",
+      "before": "morā",
+      "after": "mōrā"
+    },
+    {
+      "verse_id": "chaupai-35",
+      "field": "word_meanings.5.roman",
+      "before": "mora",
+      "after": "mōra"
     },
     {
       "verse_id": "chaupai-35",
       "field": "word_meanings.7.roman",
       "before": "jahāṃ",
-      "after": "jahā̃"
+      "after": "jahām̐"
     },
     {
       "verse_id": "chaupai-35",
       "field": "word_meanings.9.roman",
       "before": "corā",
-      "after": "chorā"
+      "after": "cōrā"
     },
     {
       "verse_id": "chaupai-36",
       "field": "transliteration",
       "before": "muṭhikā eka mahā kapi hanī। rudhira bamata dharanīṃ ḍhanamanī॥",
-      "after": "muṭhikā eka mahā kapi hanī। rudhira bamata dharanī̃ ḍhanamanī॥"
+      "after": "muṭhikā ēka mahā kapi hanī। rudhira bamata dharanīṁ ḍhanamanī॥"
+    },
+    {
+      "verse_id": "chaupai-36",
+      "field": "word_meanings.1.roman",
+      "before": "eka",
+      "after": "ēka"
     },
     {
       "verse_id": "chaupai-36",
       "field": "word_meanings.7.roman",
       "before": "dharanīṃ",
-      "after": "dharanī̃"
+      "after": "dharanīṁ"
     },
     {
       "verse_id": "chhanda-01",
       "field": "transliteration",
       "before": "kanaka koṭa bicitra mani kṛta suṃdarāyatanā ghanā। cauhaṭṭa haṭṭa subaṭṭa bīthīṃ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha ko ganai॥ bahurūpa nisicara jūtha atibala sena baranata nahiṃ banai",
-      "after": "kanaka koṭa bichitra mani kṛta sundarāyatanā ghanā। cha-uhaṭṭa haṭṭa subaṭṭa bīthī̃ chāru pura bahu bidhi banā॥ gaja bāji khachchara nikara padachara ratha barūthinha ko ganai॥ bahurūpa nisichara jūtha atibala sena baranata nahĩ banai"
+      "after": "kanaka kōṭa bicitra mani kr̥ta suṁdarāyatanā ghanā। ca:uhaṭṭa haṭṭa subaṭṭa bīthīṁ cāru pura bahu bidhi banā॥ gaja bāji khaccara nikara padacara ratha barūthinha kō ganai॥ bahurūpa nisicara jūtha atibala sēna baranata nahiṁ banai"
     },
     {
       "verse_id": "chhanda-01",
@@ -663,63 +1851,57 @@
     },
     {
       "verse_id": "chhanda-01",
-      "field": "word_meanings.2.roman",
-      "before": "bicitra",
-      "after": "bichitra"
+      "field": "word_meanings.1.roman",
+      "before": "koṭa",
+      "after": "kōṭa"
+    },
+    {
+      "verse_id": "chhanda-01",
+      "field": "word_meanings.4.roman",
+      "before": "kṛta",
+      "after": "kr̥ta"
     },
     {
       "verse_id": "chhanda-01",
       "field": "word_meanings.5.roman",
       "before": "suṃdarāyatanā",
-      "after": "sundarāyatanā"
+      "after": "suṁdarāyatanā"
     },
     {
       "verse_id": "chhanda-01",
       "field": "word_meanings.7.roman",
       "before": "cauhaṭṭa",
-      "after": "cha-uhaṭṭa"
+      "after": "ca:uhaṭṭa"
     },
     {
       "verse_id": "chhanda-01",
       "field": "word_meanings.10.roman",
       "before": "bīthīṃ",
-      "after": "bīthī̃"
+      "after": "bīthīṁ"
     },
     {
       "verse_id": "chhanda-01",
-      "field": "word_meanings.11.roman",
-      "before": "cāru",
-      "after": "chāru"
+      "field": "word_meanings.23.roman",
+      "before": "ko",
+      "after": "kō"
     },
     {
       "verse_id": "chhanda-01",
-      "field": "word_meanings.18.roman",
-      "before": "khaccara",
-      "after": "khachchara"
-    },
-    {
-      "verse_id": "chhanda-01",
-      "field": "word_meanings.20.roman",
-      "before": "padacara",
-      "after": "padachara"
-    },
-    {
-      "verse_id": "chhanda-01",
-      "field": "word_meanings.26.roman",
-      "before": "nisicara",
-      "after": "nisichara"
+      "field": "word_meanings.29.roman",
+      "before": "sena",
+      "after": "sēna"
     },
     {
       "verse_id": "chhanda-01",
       "field": "word_meanings.31.roman",
       "before": "nahiṃ",
-      "after": "nahĩ"
+      "after": "nahiṁ"
     },
     {
       "verse_id": "chhanda-02",
       "field": "transliteration",
       "before": "bana bāga upabana bāṭikā sara kūpa bāpīṃ sohahīṃ। nara nāga sura gaṃdharba kanyā rūpa muni mana mohahīṃ॥ kahuṃ māla deha bisāla saila samāna atibala garjahīṃ। nānā akhārenha bhirahiṃ bahu bidhi eka ekanha tarjahīṃ",
-      "after": "bana bāga upabana bāṭikā sara kūpa bāpī̃ sohahī̃। nara nāga sura gandharba kanyā rūpa muni mana mohahī̃॥ kahũ māla deha bisāla saila samāna atibala garjahī̃। nānā akhārenha bhirahĩ bahu bidhi eka ekanha tarjahī̃"
+      "after": "bana bāga upabana bāṭikā sara kūpa bāpīṁ sōhahīṁ। nara nāga sura gaṁdharba kanyā rūpa muni mana mōhahīṁ॥ kahum̐ māla dēha bisāla saila samāna atibala garjahīṁ। nānā akhārēnha bhirahiṁ bahu bidhi ēka ēkanha tarjahīṁ"
     },
     {
       "verse_id": "chhanda-02",
@@ -767,55 +1949,79 @@
       "verse_id": "chhanda-02",
       "field": "word_meanings.6.roman",
       "before": "bāpīṃ",
-      "after": "bāpī̃"
+      "after": "bāpīṁ"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.7.roman",
       "before": "sohahīṃ",
-      "after": "sohahī̃"
+      "after": "sōhahīṁ"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.11.roman",
       "before": "gaṃdharba",
-      "after": "gandharba"
+      "after": "gaṁdharba"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.16.roman",
       "before": "mohahīṃ",
-      "after": "mohahī̃"
+      "after": "mōhahīṁ"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.17.roman",
       "before": "kahuṃ",
-      "after": "kahũ"
+      "after": "kahum̐"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.19.roman",
+      "before": "deha",
+      "after": "dēha"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.24.roman",
       "before": "garjahīṃ",
-      "after": "garjahī̃"
+      "after": "garjahīṁ"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.26.roman",
+      "before": "akhārenha",
+      "after": "akhārēnha"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.27.roman",
       "before": "bhirahiṃ",
-      "after": "bhirahĩ"
+      "after": "bhirahiṁ"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.30.roman",
+      "before": "eka",
+      "after": "ēka"
+    },
+    {
+      "verse_id": "chhanda-02",
+      "field": "word_meanings.31.roman",
+      "before": "ekanha",
+      "after": "ēkanha"
     },
     {
       "verse_id": "chhanda-02",
       "field": "word_meanings.32.roman",
       "before": "tarjahīṃ",
-      "after": "tarjahī̃"
+      "after": "tarjahīṁ"
     },
     {
       "verse_id": "chhanda-03",
       "field": "transliteration",
       "before": "kari jatana bhaṭa koṭinha bikaṭa tana nagara cahuṃ disi racchahīṃ। kahuṃ mahiṣa mānaṣu dhenu khara aja khala nisācara bhacchahīṃ॥ ehi lāgi tulasīdāsa inha kī kathā kachu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṃ sahī",
-      "after": "kari jatana bhaṭa koṭinha bikaṭa tana nagara chahũ disi rachchhahī̃। kahũ mahiṣha mānaṣhu dhenu khara aja khala nisāchara bhachchhahī̃॥ ehi lāgi tulasīdāsa inha kī kathā kachhu eka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahĩ sahī"
+      "after": "kari jatana bhaṭa kōṭinha bikaṭa tana nagara cahum̐ disi racchahīṁ। kahum̐ mahiṣa mānaṣu dhēnu khara aja khala nisācara bhacchahīṁ॥ ēhi lāgi tulasīdāsa inha kī kathā kachu ēka hai kahī। raghubīra sara tīratha sarīranhi tyāgi gati paihahiṁ sahī"
     },
     {
       "verse_id": "chhanda-03",
@@ -873,81 +2079,123 @@
     },
     {
       "verse_id": "chhanda-03",
+      "field": "word_meanings.3.roman",
+      "before": "koṭinha",
+      "after": "kōṭinha"
+    },
+    {
+      "verse_id": "chhanda-03",
       "field": "word_meanings.7.roman",
       "before": "cahuṃ",
-      "after": "chahũ"
+      "after": "cahum̐"
     },
     {
       "verse_id": "chhanda-03",
       "field": "word_meanings.9.roman",
       "before": "racchahīṃ",
-      "after": "rachchhahī̃"
+      "after": "racchahīṁ"
     },
     {
       "verse_id": "chhanda-03",
       "field": "word_meanings.10.roman",
       "before": "kahuṃ",
-      "after": "kahũ"
+      "after": "kahum̐"
     },
     {
       "verse_id": "chhanda-03",
-      "field": "word_meanings.11.roman",
-      "before": "mahiṣa",
-      "after": "mahiṣha"
-    },
-    {
-      "verse_id": "chhanda-03",
-      "field": "word_meanings.12.roman",
-      "before": "mānaṣu",
-      "after": "mānaṣhu"
-    },
-    {
-      "verse_id": "chhanda-03",
-      "field": "word_meanings.17.roman",
-      "before": "nisācara",
-      "after": "nisāchara"
+      "field": "word_meanings.13.roman",
+      "before": "dhenu",
+      "after": "dhēnu"
     },
     {
       "verse_id": "chhanda-03",
       "field": "word_meanings.18.roman",
       "before": "bhacchahīṃ",
-      "after": "bhachchhahī̃"
+      "after": "bhacchahīṁ"
     },
     {
       "verse_id": "chhanda-03",
-      "field": "word_meanings.25.roman",
-      "before": "kachu",
-      "after": "kachhu"
+      "field": "word_meanings.19.roman",
+      "before": "ehi",
+      "after": "ēhi"
+    },
+    {
+      "verse_id": "chhanda-03",
+      "field": "word_meanings.26.roman",
+      "before": "eka",
+      "after": "ēka"
     },
     {
       "verse_id": "chhanda-03",
       "field": "word_meanings.35.roman",
       "before": "paihahiṃ",
-      "after": "paihahĩ"
+      "after": "paihahiṁ"
     },
     {
       "verse_id": "doha-01",
       "field": "transliteration",
       "before": "Rāma kāju kīnheṁ binu mohi kahāṁ biśrāma.",
-      "after": "Rāma kāju kīnhẽ binu mohi kahā̃ biśrāma."
+      "after": "hanūmāna tēhi parasā kara puni kīnha pranāma। rāma kāju kīnhēṁ binu mōhi kahām̐ biśrāma"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.0.roman",
+      "before": "Hanuman",
+      "after": "hanumāna"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.1.roman",
+      "before": "Parasā",
+      "after": "parasā"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.2.roman",
+      "before": "Pranāma",
+      "after": "pranāma"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.3.roman",
+      "before": "Rama",
+      "after": "rāma"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.4.roman",
+      "before": "Kāju",
+      "after": "kāju"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.5.roman",
+      "before": "Binu",
+      "after": "binu"
+    },
+    {
+      "verse_id": "doha-01",
+      "field": "word_meanings.6.roman",
+      "before": "Biśrāma",
+      "after": "biśrāma"
     },
     {
       "verse_id": "doha-02",
       "field": "transliteration",
       "before": "Rāma kāju sabu karihahu tumha bala buddhi nidhāna.\nĀsiṣa deha gaī so harṣi caleu hanumāna.",
-      "after": "Rāma kāju sabu karihahu tumha bala buddhi nidhāna.\nĀsiṣha deha gaī so harṣhi chaleu hanumāna."
+      "after": "rāma kāju sabu karihahu tumha bala buddhi nidhāna। āsiṣa dēha gaī sō haraṣi calēu hanumāna"
     },
     {
       "verse_id": "doha-02",
-      "field": "word_meanings.6.roman",
-      "before": "āsiṣa",
-      "after": "āsiṣha"
+      "field": "word_meanings.0.roman",
+      "before": "Rāma",
+      "after": "rāma"
     },
     {
       "verse_id": "doha-03",
       "field": "transliteration",
       "before": "pura rakhavāre dekhi bahu kapi mana kīnha bicāra। ati laghu rūpa dharauṃ nisi nagara karauṃ paisāra",
-      "after": "pura rakhavāre dekhi bahu kapi mana kīnha bichāra। ati laghu rūpa dharaũ nisi nagara karaũ pa-isāra"
+      "after": "pura rakhavārē dēkhi bahu kapi mana kīnha bicāra। ati laghu rūpa dharauṁ nisi nagara karauṁ pa:isāra"
     },
     {
       "verse_id": "doha-03",
@@ -969,93 +2217,129 @@
     },
     {
       "verse_id": "doha-03",
-      "field": "word_meanings.7.roman",
-      "before": "bicāra",
-      "after": "bichāra"
+      "field": "word_meanings.1.roman",
+      "before": "rakhavāre",
+      "after": "rakhavārē"
+    },
+    {
+      "verse_id": "doha-03",
+      "field": "word_meanings.2.roman",
+      "before": "dekhi",
+      "after": "dēkhi"
     },
     {
       "verse_id": "doha-03",
       "field": "word_meanings.11.roman",
       "before": "dharauṃ",
-      "after": "dharaũ"
+      "after": "dharauṁ"
     },
     {
       "verse_id": "doha-03",
       "field": "word_meanings.14.roman",
       "before": "karauṃ",
-      "after": "karaũ"
+      "after": "karauṁ"
     },
     {
       "verse_id": "doha-03",
       "field": "word_meanings.15.roman",
       "before": "paisāra",
-      "after": "pa-isāra"
+      "after": "pa:isāra"
     },
     {
       "verse_id": "shloka-01",
       "field": "transliteration",
       "before": "śāntaṁ śāśvatamaprameya-managhaṁ nirvāṇaśāntipradaṁ\nbrahmāśambhu-phaṇīndra-sevyamaniśaṁ vedāntavedyaṁ vibhum\nrāmākhyaṁ jagadīśvaraṁ suraguruṁ māyāmanuṣyaṁ harim\nvande'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūḍāmaṇim",
-      "after": "śāntaṃ śāśvatamaprameya-managhaṃ nirvāṇaśāntipradaṃ\nbrahmāśambhu-phaṇīndra-sevyamaniśaṃ vedāntavedyaṃ vibhum\nrāmākhyaṃ jagadīśvaraṃ suraguruṃ māyāmanuṣhyaṃ harim\nvande'haṃ karuṇākaraṃ raghuvaraṃ bhūpālachūḍāmaṇim"
+      "after": "śāntaṁ śāśvatamapramēyamanaghaṁ nirvāṇaśāntipradaṁ brahmāśambhuphaṇīndrasēvyamaniśaṁ vēdāntavēdyaṁ vibhum । rāmākhyaṁ jagadīśvaraṁ suraguruṁ māyāmanuṣyaṁ hariṁ vandē'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūṛāmaṇim"
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.0.roman",
+      "before": "Shantam",
+      "after": "śāntaṁ"
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.1.roman",
+      "before": "Shashvatam",
+      "after": "śāśvatama"
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.2.roman",
+      "before": "Aprameyam",
+      "after": "apramēyama"
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.3.roman",
+      "before": "Anagham",
+      "after": "anaghaṁ"
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.4.roman",
+      "before": "Nirvanashantipradam",
+      "after": "nirvāṇaśāntipradaṁ"
     },
     {
       "verse_id": "shloka-02",
       "field": "transliteration",
       "before": "nānyā spṛhā raghupate hṛdaye'smadīye\nsatyaṁ vadāmi ca bhavānakhilāntarātmā\nbhaktiṁ prayaccha raghupuṅgava nirbharāṁ me\nkāmādidoṣarahitaṁ kuru mānasaṁ ca",
-      "after": "nānyā spṛhā raghupate hṛdaye'smadīye\nsatyaṃ vadāmi cha bhavānakhilāntarātmā\nbhaktiṃ prayachchha raghupuṅgava nirbharāṃ me\nkāmādidoṣharahitaṃ kuru mānasaṃ cha"
+      "after": "nānyā spr̥hā raghupatē hr̥dayē'smadīyē satyaṁ vadāmi ca bhavānakhilāntarātmā। bhaktiṁ prayaccha raghupuṅgava nirbharāṁ mē kāmādidōṣarahitaṁ kuru mānasaṁ ca"
     },
     {
       "verse_id": "shloka-02",
-      "field": "word_meanings.5.roman",
-      "before": "satyaṁ",
-      "after": "satyaṃ"
+      "field": "word_meanings.1.roman",
+      "before": "spṛhā",
+      "after": "spr̥hā"
     },
     {
       "verse_id": "shloka-02",
-      "field": "word_meanings.7.roman",
-      "before": "ca",
-      "after": "cha"
+      "field": "word_meanings.2.roman",
+      "before": "raghupate",
+      "after": "raghupatē"
     },
     {
       "verse_id": "shloka-02",
-      "field": "word_meanings.10.roman",
-      "before": "bhaktiṁ",
-      "after": "bhaktiṃ"
+      "field": "word_meanings.3.roman",
+      "before": "hṛdaye",
+      "after": "hr̥dayē"
     },
     {
       "verse_id": "shloka-02",
-      "field": "word_meanings.11.roman",
-      "before": "prayaccha",
-      "after": "prayachchha"
+      "field": "word_meanings.4.roman",
+      "before": "asmadīye",
+      "after": "asmadīyē"
     },
     {
       "verse_id": "shloka-02",
-      "field": "word_meanings.13.roman",
-      "before": "nirbharāṁ",
-      "after": "nirbharāṃ"
-    },
-    {
-      "verse_id": "shloka-02",
-      "field": "word_meanings.15.roman",
-      "before": "kāmādidōṣarahitaṁ",
-      "after": "kāmādidōṣharahitaṃ"
-    },
-    {
-      "verse_id": "shloka-02",
-      "field": "word_meanings.17.roman",
-      "before": "mānasaṁ",
-      "after": "mānasaṃ"
-    },
-    {
-      "verse_id": "shloka-02",
-      "field": "word_meanings.18.roman",
-      "before": "ca",
-      "after": "cha"
+      "field": "word_meanings.14.roman",
+      "before": "me",
+      "after": "mē"
     },
     {
       "verse_id": "shloka-03",
       "field": "transliteration",
       "before": "atulitabaladdhāmaṁ hemaśailābhadehaṁ\ndanujavanaprakṛśānuṁ jñānināmagraṇyam\nsakalaguṇaniddhānaṁ vānarāṇāmadhīśaṁ\nraghupatipriyabhaktaṁ vātajātaṁ namāmi",
-      "after": "atulitabaladdhāmaṃ hemaśailābhadehaṃ\ndanujavanaprakṛśānuṃ jñānināmagraṇyam\nsakalaguṇaniddhānaṃ vānarāṇāmadhīśaṃ\nraghupatipriyabhaktaṃ vātajātaṃ namāmi"
+      "after": "atulitabaladhāmaṁ hēmaśailābhadēhaṁ danujavanakr̥śānuṁ jñānināmagragaṇyam। sakalaguṇanidhānaṁ vānarāṇāmadhīśaṁ raghupatipriyabhaktaṁ vātajātaṁ namāmi"
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.0.roman",
+      "before": "Atulitabaladhāmaṁ",
+      "after": "atulitabaladhāmaṁ"
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.1.roman",
+      "before": "hemaśailābha-dehaṁ",
+      "after": "hēmaśailābhadēhaṁ"
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.2.roman",
+      "before": "danujavanakṛśānuṁ",
+      "after": "danujavanakr̥śānuṁ"
     },
     {
       "verse_id": "shloka-03",
@@ -1074,48 +2358,6 @@
       "field": "phonetic_notes.2.phonetic",
       "before": "vā-na-rā-ṇā-ma-dhī-śaṁ",
       "after": "vā-na-rā-ṇā-ma-dhī-śaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.0.roman",
-      "before": "Atulitabaladhāmaṁ",
-      "after": "Atulitabaladhāmaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.1.roman",
-      "before": "hemaśailābha-dehaṁ",
-      "after": "hemaśailābha-dehaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.2.roman",
-      "before": "danujavanakṛśānuṁ",
-      "after": "danujavanakṛśānuṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.4.roman",
-      "before": "sakalaguṇanidhānaṁ",
-      "after": "sakalaguṇanidhānaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.5.roman",
-      "before": "vānarāṇāmadhīśaṁ",
-      "after": "vānarāṇāmadhīśaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.6.roman",
-      "before": "raghupatipriyabhaktaṁ",
-      "after": "raghupatipriyabhaktaṃ"
-    },
-    {
-      "verse_id": "shloka-03",
-      "field": "word_meanings.7.roman",
-      "before": "vātajātaṁ",
-      "after": "vātajātaṃ"
     }
   ]
 }

@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-05
 next_verse: /sundar-kaand/chaupai-07
 image: /images/sundar-kaand/modern-minimalist/chaupai-06.png
 devanagari: बार बार रघुबीर सँभारी। तरकेउ पवनतनय बल भारी॥
-transliteration: "bāra bāra raghubīra sambhārī। tarakeu pavantanaya bala bhārī॥"
+transliteration: "bāra bāra raghubīra sam̐bhārī। tarakēu pavanatanaya bala bhārī॥"
 phonetic_notes:
 - word: रघुबीर
   phonetic: ra-ghu-bīr
@@ -33,17 +33,17 @@ word_meanings:
     en: Raghuvir (Lord Rama)
     hi: रघुवीर (भगवान राम)
 - word: सँभारी
-  roman: "sambhārī"
+  roman: "sam̐bhārī"
   meaning:
     en: remembered
     hi: स्मरण किया
 - word: तरकेउ
-  roman: tarakeu
+  roman: "tarakēu"
   meaning:
     en: crossed over
     hi: पार किया
 - word: पवनतनय
-  roman: pavantanaya
+  roman: "pavanatanaya"
   meaning:
     en: son of wind (Hanuman)
     hi: पवनपुत्र (हनुमान)

@@ -14,7 +14,7 @@ source_lines:
 - 76
 - 76
 devanagari: नाम लंकिनी एक निसिचरी। सो कह चलेसि मोहि निंदरी॥
-transliteration: "nāma laṅkinī eka nisicharī। so kaha chalesi mohi nindarī॥"
+transliteration: "nāma laṁkinī ēka nisicarī। sō kaha calēsi mōhi niṁdarī॥"
 phonetic_notes:
 - word: नाम
   phonetic: nā-ma
@@ -50,22 +50,22 @@ word_meanings:
     en: name; named
     hi: नाम; नाम की
 - word: लंकिनी
-  roman: "laṅkinī"
+  roman: "laṁkinī"
   meaning:
     en: Lankini, the demoness’s name
     hi: लंकिनी, राक्षसी का नाम
 - word: एक
-  roman: eka
+  roman: "ēka"
   meaning:
     en: one; a
     hi: एक
 - word: निसिचरी
-  roman: "nisicharī"
+  roman: "nisicarī"
   meaning:
     en: night-roaming demoness
     hi: रात में विचरने वाली राक्षसी
 - word: सो
-  roman: so
+  roman: "sō"
   meaning:
     en: she; that one
     hi: वह; वही राक्षसी
@@ -75,17 +75,17 @@ word_meanings:
     en: says; asks
     hi: कहती है; पूछती है
 - word: चलेसि
-  roman: "chalesi"
+  roman: "calēsi"
   meaning:
     en: are you going?
     hi: तू जा रहा है?
 - word: मोहि
-  roman: mohi
+  roman: "mōhi"
   meaning:
     en: me
     hi: मुझे
 - word: निंदरी
-  roman: "nindarī"
+  roman: "niṁdarī"
   meaning:
     en: disregarding; treating with contempt
     hi: अनादर करके; तुच्छ समझकर

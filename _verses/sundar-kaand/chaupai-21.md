@@ -10,7 +10,7 @@ previous_verse: /sundar-kaand/chaupai-20/
 next_verse: /sundar-kaand/doha-02/
 image: /images/sundar-kaand/modern-minimalist/chaupai-21.png
 devanagari: मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा॥
-transliteration: mohi suranha jehi laagi paṭhāvā. budhi bal maramu tora mai pāvā.
+transliteration: "mōhi suranha jēhi lāgi paṭhāvā। budhi bala maramu tōra mai pāvā॥"
 phonetic_notes:
 - word: मोहि
   phonetic: mo-hi
@@ -23,57 +23,57 @@ phonetic_notes:
   emphasis: first syllable
 word_meanings:
 - word: मोहि
-  roman: Mohi
+  roman: "mōhi"
   meaning:
     en: Me
     hi: मुझे
 - word: सुरन्ह
-  roman: Suranha
+  roman: "suranha"
   meaning:
     en: To the gods
     hi: देवताओं के पास
 - word: जेहि
-  roman: Jehi
+  roman: "jēhi"
   meaning:
     en: Whom
     hi: जिसे
 - word: लागि
-  roman: Laagi
+  roman: "lāgi"
   meaning:
     en: For
     hi: के लिए
 - word: पठावा
-  roman: Paṭhāvā
+  roman: "paṭhāvā"
   meaning:
     en: Send
     hi: भेजना
 - word: बुधि
-  roman: Budhi
+  roman: "budhi"
   meaning:
     en: Wisdom
     hi: बुद्धि
 - word: बल
-  roman: Bal
+  roman: "bala"
   meaning:
     en: Strength
     hi: शक्ति
 - word: मरमु
-  roman: Maramu
+  roman: "maramu"
   meaning:
     en: Secret
     hi: रहस्य
 - word: तोर
-  roman: Tora
+  roman: "tōra"
   meaning:
     en: Your
     hi: तेरा
 - word: मै
-  roman: Mai
+  roman: "mai"
   meaning:
     en: I
     hi: मैं
 - word: पावा
-  roman: Pāvā
+  roman: "pāvā"
   meaning:
     en: Obtain
     hi: प्राप्त

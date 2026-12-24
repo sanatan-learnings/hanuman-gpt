@@ -1,7 +1,6 @@
-"""Collection-wide reader spelling and correction audit checks."""
+"""Collection-wide ISO 15919 conformance and correction audit checks."""
 import json
 from pathlib import Path
-import re
 import unittest
 import yaml
 
@@ -14,27 +13,34 @@ def page(verse_id):
 
 
 class SundarKaandTransliterationTests(unittest.TestCase):
-    def test_reading_fields_distinguish_ch_and_chh_across_collection(self):
+    def test_all_reading_fields_match_standard_library(self):
+        from indic_transliteration import sanscript
+        import unicodedata
+
+        def expected(source):
+            return unicodedata.normalize('NFC', sanscript.transliterate(
+                source, sanscript.DEVANAGARI, sanscript.ISO))
+
         for path in (ROOT / '_verses/sundar-kaand').glob('*.md'):
             data = page(path.stem)
-            fields = [('verse', data['devanagari'], data['transliteration'])]
-            for name, key in [('word_meanings', 'roman'), ('phonetic_notes', 'phonetic')]:
-                fields += [(name, item['word'], item[key]) for item in data[name] if key in item]
-            for name, source, roman in fields:
-                with self.subTest(verse=path.stem, field=name, source=source):
-                    self.assertNotRegex(roman, r'c(?!h)|ṣ(?!h)|~')
-                    expected = ['chh' if c == 'छ' else 'ch' for c in re.findall('[चछ]', source)]
-                    self.assertEqual(re.findall('chh|ch', roman.lower()), expected)
+            with self.subTest(verse=path.stem):
+                self.assertEqual(data['transliteration'],
+                                 ' '.join(expected(data['devanagari']).split()))
+                for item in data['word_meanings']:
+                    self.assertEqual(item['roman'], expected(item['word']))
 
-    def test_requested_examples_and_adjacent_vowels(self):
-        examples = {'chaupai-31': ['chaḍhi', 'biseṣhī', 'laṅkā'],
-                    'chaupai-32': ['utaṅga', 'chahu'],
-                    'chhanda-01': ['cha-uhaṭṭa'],
-                    'chhanda-03': ['kachhu', 'rachchhahī̃'],
-                    'doha-03': ['pa-isāra'], 'chaupai-23': ['parichhāhī̃']}
+    def test_standard_reference_examples_and_collection_setting(self):
+        registry = yaml.safe_load((ROOT / '_data/collections.yml').read_text())
+        self.assertEqual(registry['sundar-kaand']['transliteration_scheme'], 'iso15919')
+        examples = {'chaupai-31': ['caḍhi', 'bisēṣī', 'laṁkā'],
+                    'chaupai-32': ['utaṁga', 'cahu'],
+                    'chhanda-01': ['ca:uhaṭṭa'], 'doha-03': ['pa:isāra']}
         for verse_id, forms in examples.items():
             for form in forms:
                 self.assertIn(form, page(verse_id)['transliteration'])
+        # Pronunciation stays separate from scholarly spelling.
+        notes = {n['word']: n['phonetic'] for n in page('chaupai-31')['phonetic_notes']}
+        self.assertEqual(notes['चढि'], 'cha-ḍhi')
 
     def test_correction_audit_matches_published_fields(self):
         changes = json.loads((ROOT / 'docs/evidence/sundar-kaand-transliteration-changes.json').read_text())['changes']

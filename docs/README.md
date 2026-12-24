@@ -117,6 +117,7 @@ See [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk) 
 
 ## Reference
 
+- **[Model Decisions](reference/model-decisions.md)** - Current choices by workflow, rejected candidates, evidence and evaluation limits
 - **[Tech Stack](reference/tech-stack.md)** - Architecture and YAML structure
 - **[Image Prompts](reference/image-prompts.md)** - Scene descriptions
 - **[Background](reference/background.md)** - About Hanuman Chalisa

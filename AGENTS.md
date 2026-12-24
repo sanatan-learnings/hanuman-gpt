@@ -29,11 +29,7 @@ multimedia verse pages, the Decoded guide and retrieval-based chat.
 - Review generated explanations against the source. Structural validation alone
   does not establish translation or narrative accuracy.
 
-## Model Choices
-
-Read [model decisions](docs/reference/model-decisions.md) before selecting,
-evaluating or changing models. Chatbot, content-generation and embedding decisions
-apply to their own workflows; consult the linked configuration and evaluations.
+Before selecting or changing a model, read [model decisions](docs/reference/model-decisions.md).
 
 ## Read for Your Task
 

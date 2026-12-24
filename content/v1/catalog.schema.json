@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Published content catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "type",
+    "site_url",
+    "documentation_url",
+    "schema_url",
+    "collections",
+    "decoded"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "type": {
+      "const": "catalog"
+    },
+    "site_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "documentation_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schema_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "titles",
+          "canonical_url",
+          "published_entries",
+          "canonical_entries",
+          "coverage_complete",
+          "inventory_url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "titles": {
+            "type": "object"
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "published_entries": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_entries": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "coverage_complete": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "inventory_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "decoded": {
+      "type": "object",
+      "required": [
+        "title",
+        "published_chapters",
+        "languages",
+        "unavailable_languages",
+        "entries",
+        "planned_chapters"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "published_chapters": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "languages": {
+          "const": [
+            "en"
+          ]
+        },
+        "unavailable_languages": {
+          "const": [
+            "hi"
+          ]
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "canonical_url",
+              "languages"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "canonical_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "languages": {
+                "type": "object",
+                "minProperties": 1,
+                "additionalProperties": false,
+                "properties": {
+                  "en": {
+                    "type": "object",
+                    "required": [
+                      "json",
+                      "markdown"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "json": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "markdown": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    }
+                  },
+                  "hi": {
+                    "type": "object",
+                    "required": [
+                      "json",
+                      "markdown"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "json": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "markdown": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "planned_chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "status"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

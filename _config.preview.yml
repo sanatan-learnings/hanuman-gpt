@@ -1,0 +1,2 @@
+# Preview deployments must not be indexed as production content.
+agentic_preview: true

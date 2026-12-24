@@ -1,0 +1,39 @@
+name: Agentic content exports
+
+on:
+  pull_request:
+    paths: ['_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml', '.github/workflows/preview.yml']
+  push:
+    branches: [main]
+    paths: ['_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m venv venv
+      - run: ./venv/bin/python -m pip install PyYAML 'jsonschema>=4.18,<5'
+      - name: Exercise publication filtering and raw export builds
+        run: ./venv/bin/python -m unittest discover -s tests -p 'agentic_exports_test.py' -v
+      - name: Build production content
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Verify schemas, source parity, language separation and citations
+        run: ./venv/bin/python scripts/check-agentic-content.py
+      - name: Verify existing Decoded links
+        run: node scripts/check-chalisa-learning-links.mjs

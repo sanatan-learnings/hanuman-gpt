@@ -69,11 +69,11 @@ layout: default
         </div>
         {% endif %}
 
-        <h2><span data-lang="en">{{ t_en.sections.devanagari }}</span><span data-lang="hi">{{ t_hi.sections.devanagari }}</span></h2>
+        <h2 id="original-text"><span data-lang="en">{{ t_en.sections.devanagari }}</span><span data-lang="hi">{{ t_hi.sections.devanagari }}</span></h2>
         <pre>{{ page.devanagari }}</pre>
 
         <div data-lang="en">
-            <h2>{{ t_en.sections.transliteration }}</h2>
+            <h2 id="transliteration">{{ t_en.sections.transliteration }}</h2>
             <pre>{{ page.transliteration }}</pre>
         </div>
 
@@ -122,14 +122,14 @@ layout: default
             {% endif %}
         </div>
 
-        <h2><span data-lang="en">{{ t_en.sections.word_meanings }}</span><span data-lang="hi">{{ t_hi.sections.word_meanings }}</span></h2>
+        <h2 id="word-meanings"><span data-lang="en">{{ t_en.sections.word_meanings }}</span><span data-lang="hi">{{ t_hi.sections.word_meanings }}</span></h2>
         <ul>
         {% for item in page.word_meanings %}
             <li><strong>{{ item.word }}</strong> ({{ item.roman }}) - {% if item.meaning.en %}<span data-lang="en">{{ item.meaning.en }}</span><span data-lang="hi">{{ item.meaning.hi }}</span>{% else %}{{ item.meaning }}{% endif %}</li>
         {% endfor %}
         </ul>
 
-        <h2><span data-lang="en">{{ t_en.sections.literal_translation }}</span><span data-lang="hi">{{ t_hi.sections.literal_translation }}</span></h2>
+        <h2 id="literal-translation"><span data-lang="en">{{ t_en.sections.literal_translation }}</span><span data-lang="hi">{{ t_hi.sections.literal_translation }}</span></h2>
         {% if page.literal_translation.en %}
         <div data-lang="en">
             <p>{{ page.literal_translation.en }}</p>
@@ -141,7 +141,7 @@ layout: default
         </div>
         {% endif %}
 
-        <h2><span data-lang="en">{{ t_en.sections.interpretive_meaning }}</span><span data-lang="hi">{{ t_hi.sections.interpretive_meaning }}</span></h2>
+        <h2 id="interpretive-meaning"><span data-lang="en">{{ t_en.sections.interpretive_meaning }}</span><span data-lang="hi">{{ t_hi.sections.interpretive_meaning }}</span></h2>
         {% if page.interpretive_meaning.en %}
         <div data-lang="en">
             <p>{{ page.interpretive_meaning.en }}</p>
@@ -153,7 +153,7 @@ layout: default
         </div>
         {% endif %}
 
-        <h2><span data-lang="en">{{ t_en.sections.story }}</span><span data-lang="hi">{{ t_hi.sections.story }}</span></h2>
+        <h2 id="story"><span data-lang="en">{{ t_en.sections.story }}</span><span data-lang="hi">{{ t_hi.sections.story }}</span></h2>
         {% if page.story.en %}
         <div data-lang="en">
             <p>{{ page.story.en }}</p>
@@ -165,7 +165,7 @@ layout: default
         </div>
         {% endif %}
 
-        <h2><span data-lang="en">{{ t_en.sections.practical_application }}</span><span data-lang="hi">{{ t_hi.sections.practical_application }}</span></h2>
+        <h2 id="practical-application"><span data-lang="en">{{ t_en.sections.practical_application }}</span><span data-lang="hi">{{ t_hi.sections.practical_application }}</span></h2>
         <p><strong><span data-lang="en">{{ t_en.labels.key_teaching }}</span><span data-lang="hi">{{ t_hi.labels.key_teaching }}</span>:</strong><br>
         {% if page.practical_application.teaching.en %}<span data-lang="en">{{ page.practical_application.teaching.en }}</span>{% endif %}{% if page.practical_application.teaching.hi %}<span data-lang="hi">{{ page.practical_application.teaching.hi }}</span>{% endif %}
         </p>
@@ -176,7 +176,7 @@ layout: default
 
         {% comment %} Puranic Context Boxes {% endcomment %}
         {% if page.puranic_context %}
-        <section class="puranic-context-section">
+        <section id="sources" class="puranic-context-section">
             <h2 class="puranic-context-heading">
                 <span data-lang="en">📖 Puranic Context & Stories</span>
                 <span data-lang="hi">📖 पौराणिक संदर्भ और कहानियां</span>

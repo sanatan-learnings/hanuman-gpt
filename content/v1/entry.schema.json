@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Published verse or Decoded chapter",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "type",
+    "id",
+    "language",
+    "title",
+    "canonical_url",
+    "reading_url",
+    "collection",
+    "position",
+    "content",
+    "provenance",
+    "navigation",
+    "sections",
+    "exports"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "type": {
+      "enum": [
+        "verse",
+        "chapter"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "enum": [
+        "en",
+        "hi"
+      ]
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "reading_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "collection": {
+      "type": "string"
+    },
+    "position": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "verse_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "text",
+        "language",
+        "script"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "script": {
+          "const": "Devanagari"
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "definitive_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "printed_reference": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
+        },
+        "source_lines": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer"
+          }
+        },
+        "source_section": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "transliteration": {
+      "type": "object",
+      "required": [
+        "text",
+        "scheme"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scheme": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "content": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "file",
+        "content_sha256",
+        "review_status"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "content_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "review_status": {
+          "type": "string"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object",
+      "required": [
+        "previous",
+        "next"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "previous": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "image",
+        "audio_full",
+        "audio_slow"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audio_full": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audio_slow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "exports": {
+      "type": "object",
+      "required": [
+        "json",
+        "markdown"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "json": {
+          "type": "string",
+          "format": "uri"
+        },
+        "markdown": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "learning_question": {
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "related_verses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "verse"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "source",
+          "transliteration",
+          "verse_type",
+          "media"
+        ],
+        "properties": {
+          "content": {
+            "type": "object",
+            "required": [
+              "literal_translation",
+              "interpretive_meaning",
+              "story",
+              "practical_application",
+              "puranic_context",
+              "word_meanings",
+              "pronunciation_notes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "literal_translation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "interpretive_meaning": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "story": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "practical_application": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "properties": {
+                  "teaching": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "when_to_use": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "puranic_context": {
+                "type": [
+                  "array",
+                  "null"
+                ]
+              },
+              "word_meanings": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "word",
+                    "roman",
+                    "meaning"
+                  ],
+                  "properties": {
+                    "word": {
+                      "type": "string"
+                    },
+                    "roman": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "meaning": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              },
+              "pronunciation_notes": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "word",
+                    "phonetic"
+                  ],
+                  "properties": {
+                    "word": {
+                      "type": "string"
+                    },
+                    "phonetic": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "chapter"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "learning_question",
+          "references",
+          "related_verses"
+        ],
+        "properties": {
+          "language": {
+            "const": "en"
+          },
+          "content": {
+            "type": "object",
+            "required": [
+              "markdown"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "markdown": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Collection inventory and coverage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "type",
+    "id",
+    "titles",
+    "canonical_url",
+    "published_entries",
+    "canonical_entries",
+    "coverage_complete",
+    "inventory_url",
+    "entries",
+    "canonical_inventory"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "type": {
+      "const": "collection"
+    },
+    "id": {
+      "type": "string"
+    },
+    "titles": {
+      "type": "object"
+    },
+    "canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "published_entries": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "canonical_entries": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "coverage_complete": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "inventory_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "canonical_url",
+          "languages"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "languages": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "object",
+                "required": [
+                  "json",
+                  "markdown"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "json": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "markdown": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              "hi": {
+                "type": "object",
+                "required": [
+                  "json",
+                  "markdown"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "json": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "markdown": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "canonical_inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "position",
+          "published",
+          "canonical_url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "published": {
+            "type": "boolean"
+          },
+          "canonical_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

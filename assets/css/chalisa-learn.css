@@ -1,22 +1,4 @@
-/* Scoped styles for the Chalisa guide and its collection entry. */
-.chalisa-learning-entry {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    max-width: 760px;
-    margin: 18px auto;
-    padding: 14px 18px;
-    border: 1px solid #efd9c5;
-    border-radius: 10px;
-    background: #fffaf3;
-    color: #663d23;
-    text-align: left;
-    text-decoration: none;
-}
-.chalisa-learning-entry:hover { border-color: #d8763b; background: #fff4e5; }
-.chalisa-learning-entry strong { display: block; font-size: 1.05rem; }
-.chalisa-learning-entry-description { display: block; margin-top: 3px; font-size: .9rem; color: #655b50; }
+/* Scoped styles for shared Learn pages. */
 .learning-page { max-width: 1120px; margin: 0 auto; }
 .learning-overview { max-width: 900px; }
 .learning-back, .learning-breadcrumb { font-size: .9rem; }

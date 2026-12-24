@@ -3,7 +3,7 @@
 `/learn/` is the top-level learning hub, reachable from the desktop header,
 mobile navigation and home page. It separates shared **Foundations** (chronology,
 Ramayana tellings, Hanumanji and Tulsidas) from the **Hanuman Chalisa** reading path.
-The Chalisa collection card opens `/learn/hanuman-chalisa/` directly.
+The shared learning material is surfaced through Learn; collection pages do not repeat a Decoded promotional card. The Chalisa reading path is available at `/learn/hanuman-chalisa/`.
 
 The first four chapters have canonical routes under `/learn/foundations/`.
 Published Chalisa-specific chapters and the explicit in-development placeholder

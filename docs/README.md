@@ -1,135 +1,40 @@
 # Documentation
 
-Documentation for the Hanuman GPT website (multi-collection sacred texts).
+Guides and references for Hanumanji.ai. Start with the [project README](../README.md)
+for the reader experience and [contributing guide](../CONTRIBUTING.md) for the PR workflow.
 
-## ⚡ Generate Complete Verse Content
+## Develop and operate
 
-**One command** to create image + audio + embeddings for any verse:
+| Task | Documentation |
+| --- | --- |
+| Run the site and troubleshoot setup | [Local development](guides/local-development.md) |
+| Test local chat or configure providers | [Chat setup](guides/chat-provider-switching.md) |
+| Build and validate changes | [Validation](guides/validation.md) |
+| Deploy the API Worker and manage hosting | [Deployment](guides/cloudflare-worker-setup.md) |
+| Access authenticated Cloudflare views | [Observability](guides/observability.md) |
+| Configure embedding providers and matching indexes | [Embeddings](guides/embedding-provider-switching.md) |
+| Understand the site architecture | [Tech stack](reference/tech-stack.md) |
 
-```bash
-# Install sanatan-verse-sdk 0.27.0+
-pip install --upgrade sanatan-verse-sdk
+## Maintain content
 
-# Auto-detect and generate next verse
-verse-generate \
-  --collection sundar-kaand \
-  --next \
-  --regenerate-content \
-  --auto-generate-scene
+| Task | Documentation |
+| --- | --- |
+| Check publication and media coverage | [Coverage audit](reference/content-coverage.md) |
+| Add a scripture collection | [Collection workflow](guides/adding-a-collection.md) |
+| Preserve source wording and canonical IDs | [Source conventions](../data/sources/README.md), [canonical data](../data/verses/README.md) |
+| Generate and review Sundar Kaand text | [Text-only workflow](guides/sundar-kaand-text-generation.md), [ISO 15919 transliteration](guides/sundar-kaand-transliteration.md) |
+| Generate images and audio | [Content generation](guides/content-generation.md) |
+| Update shared Learn content and the Chalisa reading path | [Pinned source imports](guides/chalisa-learning.md) |
+| Retrieve content as JSON or Markdown | [Agentic content access](guides/agentic-content.md) |
+| Work on language support | [Multilingual reference](reference/multilingual.md) |
 
-# Output:
-#   ✓ Verse: _verses/sundar-kaand/chaupai-20.md
-#   ✓ Image: images/sundar-kaand/modern-minimalist/chaupai-20.png
-#   ✓ Audio: audio/sundar-kaand/chaupai-20-full.mp3 + chaupai-20-slow.mp3
-#   ✓ Scene: data/scenes/sundar-kaand.yml (auto-generated)
-#   ✓ Embeddings: Updated automatically
-```
+## Understand features and decisions
 
-See [Content Generation Guide](guides/content-generation.md) for complete documentation.
+- [Model decisions](reference/model-decisions.md) — current choices, rejected candidates and evaluation limits.
+- [Sundar Kaand model evaluation](guides/sundar-kaand-model-evaluation.md) — trials and preserved evidence.
+- [Spiritual guidance](reference/spiritual-guidance.md) — retrieval and answer generation.
+- [Book generation](reference/book-generation.md) — printable Hanuman Chalisa books.
+- [Background](reference/background.md) and [Puranic context](reference/puranic-context.md) — content references.
 
----
-
-## Structure
-
-```
-docs/
-├── guides/                      # Step-by-step how-to guides
-│   ├── local-development.md     # Setup and running locally
-│   ├── adding-a-collection.md   # Add a new normative text end-to-end (source → publish)
-│   ├── content-generation.md    # Creating verses and media
-│   └── cloudflare-worker-setup.md # API proxy deployment
-├── reference/                   # Reference material
-│   ├── tech-stack.md            # Technical architecture
-│   ├── background.md            # About Hanuman Chalisa
-│   ├── book-generation.md       # PDF/print book generation
-│   ├── spiritual-guidance.md    # RAG system
-│   └── multilingual.md          # Internationalization
-├── themes/                      # Image theme configurations
-└── image-prompts/               # Scene descriptions for image generation
-```
-
-## Quick Start
-
-### Generate Single Verse (Recommended)
-
-```bash
-# Generate complete content for one verse (verse ID auto-detected from existing files)
-verse-generate --collection sundar-kaand --verse 5 --theme modern-minimalist
-```
-
-### Batch Operations
-
-```bash
-# Generate OpenAI embeddings for all collections
-verse-embeddings --multi-collection \
-  --provider openai \
-  --collections-file _data/collections.yml \
-  --output-dir data/embeddings/providers/openai/collections
-
-# Generate Bedrock Cohere embeddings for all collections
-unset AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN AWS_DEFAULT_PROFILE AWS_DEFAULT_REGION
-export AWS_PROFILE=default AWS_REGION=us-east-1
-verse-embeddings --multi-collection \
-  --provider bedrock-cohere \
-  --collections-file _data/collections.yml \
-  --output-dir data/embeddings/providers/bedrock-cohere-embed-multilingual-v3/collections
-
-# Generate Hugging Face multilingual embeddings for all collections
-verse-embeddings --multi-collection \
-  --provider huggingface \
-  --model sentence-transformers/paraphrase-multilingual-mpnet-base-v2 \
-  --collections-file _data/collections.yml \
-  --output-dir data/embeddings/providers/huggingface-paraphrase-multilingual-mpnet-base-v2/collections
-
-# Generate all images for a collection/theme
-verse-images --collection hanuman-chalisa --theme modern-minimalist
-
-# Generate all audio for a collection
-verse-audio --collection hanuman-chalisa
-```
-
-### Runtime Provider Switch
-
-See [Embedding Provider Switching](guides/embedding-provider-switching.md) for:
-- provider-specific generation commands
-- `_data/embeddings.yml` runtime config values
-- validation checklist
-
-### Commands
-
-- `verse-generate` - Orchestrate complete multimedia generation (images + audio) for verses
-- `verse-fetch-text` - Fetch traditional Devanagari text from authoritative web sources
-- `verse-embeddings` - Generate embeddings for semantic search (supports `--multi-collection`)
-- `verse-images` - Generate images using gpt-image-1
-- `verse-audio` - Generate audio using ElevenLabs
-- `verse-deploy` - Deploy Cloudflare Worker
-
-See [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk) for full SDK documentation.
-
-## Guides
-
-- **[Validation](guides/validation.md)** - Checks by change type and publication verification
-- **[Local Development](guides/local-development.md)** - Setup and run locally
-- **[Content Generation](guides/content-generation.md)** - Create verses and media
-- **[Sundar Kaand Model Evaluation](guides/sundar-kaand-model-evaluation.md)** - Preserved model trials, GPT-6.2 Sol comparison, and selection limits
-- **[Sundar Kaand Text-Only Pilot](guides/sundar-kaand-text-generation.md)** - Ten reviewed entries, source provenance, editorial changes, and validation
-- **[Cloudflare Worker](guides/cloudflare-worker-setup.md)** - Deploy API proxy
-- **[Observability](guides/observability.md)** - Open Cloudflare logs and configure provider/model views under #55
-- **[Embedding Provider Switching](guides/embedding-provider-switching.md)** - OpenAI/Bedrock/Hugging Face setup and runtime switching
-
-## Reference
-
-- **[Model Decisions](reference/model-decisions.md)** - Current choices by workflow, rejected candidates, evidence and evaluation limits
-- **[Tech Stack](reference/tech-stack.md)** - Architecture and YAML structure
-- **[Image Prompts](reference/image-prompts.md)** - Scene descriptions
-- **[Background](reference/background.md)** - About Hanuman Chalisa
-- **[Book Generation](reference/book-generation.md)** - PDF/print books
-- **[Spiritual Guidance](reference/spiritual-guidance.md)** - RAG system
-- **[Multilingual](reference/multilingual.md)** - Internationalization
-- **[Themes](themes/)** - Visual style configurations
-
-## Quick Links
-
-- 🌐 [Live Website](https://hanumanji.ai/)
-- 📦 [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk)
-- 🐙 [GitHub Repository](https://github.com/sanatan-learnings/hanuman-gpt)
+Use the linked task guide for commands rather than copying procedures into this
+index. Runtime configuration and model decisions are linked from the relevant guides.

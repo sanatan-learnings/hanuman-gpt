@@ -96,7 +96,7 @@ book:
 
 guidance:
   title: "Ask Hanuman"
-  cta_support: "Receive spiritual guidance from the Hanuman Chalisa"
+  cta_support: "Guidance inspired by verses across our published collections"
   subtitle: "Ask questions and receive wisdom from sacred texts devoted to Lord Hanuman"
   api_key_prompt: "Enter your OpenAI API key to begin"
   api_key_placeholder: "sk-..."

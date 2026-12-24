@@ -41,7 +41,7 @@ This directory contains authoritative source texts for sacred verse collections 
 
 - **File**: [sankat-mochan-hanumanashtak.txt](sankat-mochan-hanumanashtak.txt)
 - **Source**: [Sanskrit Documents: संकटमोचन हनुमानाष्टक](https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.pdf), printed pages 1-2 (PDF pages 2-3), accessed 2026-12-23. Text updated March 13, 2015; PDF typeset April 25, 2022. Encoding/transliteration by Girish Beeharry; additional proofreading by Anil Gur and Sunder Hattangadi.
-- **Structure**: Eight numbered padas and one unnumbered closing doha. The four closing prayer lines and colophon are retained separately as non-verse material. The padas are headed मत्तगयन्द छन्द in this edition.
+- **Structure**: Eight numbered padas, headed मत्तगयन्द छन्द in this edition. The PDF's appended doha, closing prayers and colophon are intentionally excluded from this collection.
 - **Project authority**: This user-selected Sanskrit Documents edition is the definitive input for this collection.
 - **Method**: Transcription from the PDF text with whitespace normalized and page furniture excluded. The file records provenance and editorial conventions. Preserve this edition's readings, including रबि, सोक, प्रान, द्रोन and जुद्ध; do not silently combine editions. This designation governs the project pipeline rather than claiming a universal edition.
 - **Status**: Normative reference for correction work. The existing canonical YAML, published explanations, audio, images and retrieval indexes have not yet been reconciled with it. Eight existing pages do **not** establish complete or accurate coverage.
@@ -50,8 +50,7 @@ This directory contains authoritative source texts for sacred verse collections 
   - Reference padas 5 (Sanjivani/Lakshman) and 6 (Nagapasha/Garuda) are absent from the current YAML.
   - Current `pada-05` corresponds to reference pada 7 (Ahiravan); current `pada-06` corresponds to reference pada 8 (the devotee's appeal).
   - Current `pada-07` and `pada-08` do not occur in this reference.
-  - The closing doha has no canonical entry or published page.
-- **Follow-up**: Reconcile all eight padas against this source, add the closing doha, review dependent explanations and navigation, and rebuild affected media and retrieval data from the corrected text. Do not merely replace Devanagari inside pages whose explanations still describe different verses.
+- **Follow-up**: Reconcile all eight padas against this source, review dependent explanations and navigation, and rebuild affected media and retrieval data from the corrected text. Do not merely replace Devanagari inside pages whose explanations still describe different verses.
 
 ## Adding New Source Texts
 

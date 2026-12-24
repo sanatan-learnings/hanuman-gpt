@@ -7,16 +7,16 @@ Text last updated: March 13, 2015
 PDF typeset: April 25, 2022
 Transliteration/encoding: Girish Beeharry
 Additional proofreading: Anil Gur and Sunder Hattangadi
-Structure: 8 numbered padas in मत्तगयन्द छन्द, followed by 1 unnumbered closing doha.
+Structure: 8 numbered padas in मत्तगयन्द छन्द.
 Project authority: User-selected definitive input for this collection.
 Project status: The existing YAML and published pages have NOT yet been reconciled with this text.
 Editorial notes:
 - Transcribed from the Sanskrit Documents PDF text, retaining this edition's wording, spelling, stanza order and Devanagari numbering.
 - Page headers, footers, page numbers and production credits are excluded from the verse body; source metadata and credits are recorded above.
 - Whitespace is normalized. Preserve printed readings such as रबि, सोक, प्रान, द्रोन and जुद्ध; do not silently modernize spelling or combine editions.
-- Closing prayers and the colophon are retained separately as non-verse material, outside the eight padas and closing doha.
+- Scope: Only the eight numbered padas are included. The PDF's appended doha, closing prayers and colophon are intentionally excluded from this collection.
 - This reference designation applies to this project's pipeline, not to all recitation traditions.
-- Only the traditional hymn and closing devotional text are transcribed; the PDF's layout and publisher's introductory material are not reproduced.
+- Only the eight-pada traditional hymn is transcribed; the PDF's layout and publisher's introductory material are not reproduced.
 
 ॥ संकटमोचन हनुमानाष्टक ॥
 मत्तगयन्द छन्द
@@ -60,14 +60,3 @@ Editorial notes:
 कौन सो संकट मोर गरीब को जो तुमसों नहिं जात है टारो ।
 बेगि हरो हनुमान महाप्रभु जो कछु संकट होय हमारो ।
 को नहिं जानत है जगमें कपि संकटमोचन नाम तिहारो ॥ ८ ॥
-
-दोहा
-लाल देह लाली लसे अरू धरि लाल लँगूर ।
-बज्र देह दानव दलन जय जय जय कपि सूर ॥
-
-Non-verse closing prayers and colophon (not part of the eight padas or closing doha):
-सियावर रामचन्द्र पद गहि रहुँ ।
-उमावर शम्भुनाथ पद गहि रहुँ ।
-महावीर बजरँगी पद गहि रहुँ ।
-शरणा गतो हरि ॥
-॥ इति गोस्वामि तुलसीदास कृत संकटमोचन हनुमानाष्टक सम्पूर्ण ॥

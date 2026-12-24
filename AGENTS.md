@@ -12,6 +12,8 @@ Jekyll-based website for sacred Hindu texts with multimedia content (images, aud
 
 **Important:** Use verse IDs from YAML `_meta.sequence` directly in commands (e.g., `chaupai-15`) to ensure correct hyphenated filenames.
 
+Before selecting or changing a model, read [model decisions](docs/reference/model-decisions.md).
+
 ## Project Structure
 ```
 _verses/{collection}/            # Verse markdown files (generated)

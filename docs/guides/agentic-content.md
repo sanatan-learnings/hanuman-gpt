@@ -52,6 +52,10 @@ provenance and citation anchors; it is not an independent content database.
 
 ## Hosting and crawler behavior
 
+A content-scoped `content/404.html` disables Cloudflare's homepage/HTTP-200 SPA
+fallback for missing exports, without changing other website routes. Clients
+should check status before parsing JSON; a 404 error body can be HTML.
+
 Initial production audit: `/robots.txt`, `/sitemap.xml` and `/llms.txt` all returned
 HTTP 404. The generator now supplies these endpoints. The sitemap intentionally
 lists published content/documentation, not preview URLs or exported duplicate

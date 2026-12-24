@@ -174,6 +174,7 @@ def check(root, destination):
     assert (destination / 'llms.txt').read_text().startswith('# Hanumanji.ai')
     assert 'GPTBot' not in (destination / 'robots.txt').read_text(), 'Unexpected training policy change'
     assert (destination / '_headers').is_file()
+    assert (destination / 'content/404.html').is_file(), 'Missing content-specific 404; hosting may serve the homepage with HTTP 200'
     result = {'verses': len(seen), 'language_records': len(records), 'decoded_chapters': len(published),
               'collections': len(inventories),
               'largest_entry_bytes': max(local(r['exports']['json']).stat().st_size for r in records),

@@ -76,6 +76,10 @@ index or cite a page. Production robots adds the sitemap without introducing
 crawler-specific or model-training policy changes. Preview builds disallow crawling
 and set `X-Robots-Tag: noindex` on Cloudflare Pages.
 
+Check the HTTP status before parsing a response. Missing exports return 404;
+the error body may be HTML. Only languages listed in an entry's inventory are
+available.
+
 All exports are generated during a normal Jekyll build from the same documents
 used by the website. The existing browser search index remains unchanged; these
 exports add bounded, citable records and Decoded content rather than another

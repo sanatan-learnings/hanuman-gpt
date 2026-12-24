@@ -40,6 +40,7 @@ class AgenticExportsTests(unittest.TestCase):
 <h2 id="interpretive-meaning">Interpretation</h2><h2 id="story">Story</h2>
 <h2 id="practical-application">Application</h2>{{ content }}</body></html>''')
         cls.write('_layouts/learning.html', '{{ content }}')
+        cls.write('content/404.html', (ROOT / 'content/404.html').read_text())
         data = {'layout': 'verse', 'collection_key': 'active', 'permalink': '/active/verse-01/',
                 'title_en': 'A title', 'title_hi': 'शीर्षक', 'verse_number': 'Verse One',
                 'devanagari': 'जय राम', 'transliteration': 'jaya rāma',
@@ -121,6 +122,7 @@ class AgenticExportsTests(unittest.TestCase):
         self.assertNotIn('noindex', (self.site / '_headers').read_text())
         self.assertIn('application/json', (self.site / '_headers').read_text())
         self.assertIn('text/markdown', (self.site / '_headers').read_text())
+        self.assertIn('Content not found', (self.site / 'content/404.html').read_text())
 
     def test_zz_new_pages_and_preview_builds_update_automatically(self):
         self.write_doc('_verses/active/verse-02.md', {**self.published,

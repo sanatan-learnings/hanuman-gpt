@@ -45,8 +45,8 @@ readiness is configured in `embedding-providers.json`:
 
 Providers without `availability.selectable: false` remain selectable. The native
 option is disabled in the rendered page and in the client-generated options.
-An English/Hindi explanation below the selector is linked with
-`aria-describedby`; the unavailable state does not depend only on color or hover.
+Its localized unavailable label communicates the state without relying only on
+color or hover. No permanent explanation is shown below the selector.
 
 A saved disabled selection recovers to the configured enabled default, currently
 OpenAI. The page shows a persistent English/Hindi recovery notice above the

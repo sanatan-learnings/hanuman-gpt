@@ -132,21 +132,13 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
                     <div class="runtime-config-fields">
                         <div class="runtime-config-field">
                             <label for="runtimeProviderSelect"><span data-lang="en">Provider</span><span data-lang="hi">प्रदाता</span></label>
-                            <select id="runtimeProviderSelect" aria-describedby="embeddingProviderAvailability">
+                            <select id="runtimeProviderSelect">
                             {% for provider_hash in embedding_providers %}
                             {% assign provider_key = provider_hash[0] %}
                             {% assign provider_value = provider_hash[1] %}
                             <option value="{{ provider_key }}"{% if provider_value.availability.selectable == false %} disabled aria-disabled="true"{% endif %}>{{ provider_value.name | escape }}{% if provider_value.availability.selectable == false %} — {{ provider_value.availability.label.en | default: "Unavailable" | escape }}{% endif %}</option>
                             {% endfor %}
                             </select>
-                            <div id="embeddingProviderAvailability" class="embedding-provider-availability">
-                            {% for provider_hash in embedding_providers %}
-                            {% assign provider_value = provider_hash[1] %}
-                            {% if provider_value.availability.selectable == false %}
-                                <p><span data-lang="en">{{ provider_value.name | escape }}: {{ provider_value.availability.label.en | escape }}. {{ provider_value.availability.reason.en | escape }}</span><span data-lang="hi">{{ provider_value.name | escape }}: {{ provider_value.availability.label.hi | escape }}। {{ provider_value.availability.reason.hi | escape }}</span></p>
-                            {% endif %}
-                            {% endfor %}
-                            </div>
                         </div>
                         <div class="runtime-config-field">
                             <label for="runtimeEmbeddingModelSelect"><span data-lang="en">Model</span><span data-lang="hi">मॉडल</span></label>
@@ -613,18 +605,6 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 
 #runtimeProviderSelect option:disabled {
     color: #6b7280;
-}
-
-.embedding-provider-availability {
-    grid-column: 1 / -1;
-    min-width: 0;
-}
-
-.embedding-provider-availability p {
-    margin: 0;
-    color: #595959;
-    font-size: 0.85em;
-    line-height: 1.5;
 }
 
 .embedding-provider-recovery {

@@ -41,6 +41,7 @@ const CHAT_PROVIDER_CONFIG_MAP = CHAT_CONFIG.providers || {};
 // An empty value selects user-provided OpenAI key mode.
 const WORKER_URL = CHAT_CONFIG.workerUrl || '';
 
+let embeddingProviderRecovery = null;
 let runtimeEmbeddingsConfig = resolveRuntimeEmbeddingsConfig();
 let runtimeChatConfig = resolveRuntimeChatConfig();
 
@@ -51,11 +52,66 @@ function savedEmbeddingModels() {
     } catch { return {}; }
 }
 
+// Selection readiness is independent of the registered adapter and credentials.
+function isEmbeddingProviderSelectable(provider) {
+    return Object.hasOwn(PROVIDER_CONFIG_MAP, provider)
+        && PROVIDER_CONFIG_MAP[provider].availability?.selectable !== false;
+}
+
+function assertEmbeddingProviderSelectable(provider) {
+    if (!Object.hasOwn(PROVIDER_CONFIG_MAP, provider)) throw new Error('Unsupported embeddings provider');
+    if (isEmbeddingProviderSelectable(provider)) return;
+    const config = PROVIDER_CONFIG_MAP[provider];
+    const lang = getCurrentLanguage() === 'hi' ? 'hi' : 'en';
+    const label = config.availability?.label?.[lang] || config.availability?.label?.en || 'Unavailable';
+    const reason = config.availability?.reason?.[lang] || config.availability?.reason?.en || '';
+    throw new Error(`${config.name}: ${label}. ${reason}`.trim());
+}
+
 function resolveRuntimeEmbeddingsConfig() {
     const saved = localStorage.getItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY);
-    const provider = Object.hasOwn(PROVIDER_CONFIG_MAP, saved) ? saved : EMBEDDINGS_CONFIG.provider;
+    const preferred = Object.hasOwn(PROVIDER_CONFIG_MAP, saved) ? saved : EMBEDDINGS_CONFIG.provider;
+    const fallback = isEmbeddingProviderSelectable(EMBEDDINGS_CONFIG.provider)
+        ? EMBEDDINGS_CONFIG.provider
+        : Object.keys(PROVIDER_CONFIG_MAP).find(isEmbeddingProviderSelectable);
+    const provider = isEmbeddingProviderSelectable(preferred) ? preferred : fallback;
+    if (!provider) throw new Error('No selectable embeddings provider is configured');
+    if (Object.hasOwn(PROVIDER_CONFIG_MAP, preferred) && !isEmbeddingProviderSelectable(preferred)) {
+        embeddingProviderRecovery = preferred;
+        // Recovery must still work when storage is read-only or full.
+        try { localStorage.setItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY, provider); } catch { /* Keep the runtime fallback. */ }
+    }
     const model = preferredEmbeddingModel(provider);
     return resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider, model);
+}
+
+function populateEmbeddingProviders() {
+    const select = document.getElementById('runtimeProviderSelect');
+    if (!select) return;
+    const lang = getCurrentLanguage() === 'hi' ? 'hi' : 'en';
+    select.replaceChildren();
+    Object.entries(PROVIDER_CONFIG_MAP).forEach(([id, config]) => {
+        const option = document.createElement('option');
+        option.value = id;
+        option.disabled = !isEmbeddingProviderSelectable(id);
+        const label = config.availability?.label?.[lang] || config.availability?.label?.en || 'Unavailable';
+        option.textContent = config.name + (option.disabled ? ` — ${label}` : '');
+        select.appendChild(option);
+    });
+    select.value = runtimeEmbeddingsConfig.provider;
+}
+
+function updateEmbeddingRecoveryNotice() {
+    const notice = document.getElementById('embeddingProviderRecovery');
+    if (!notice) return;
+    notice.hidden = !embeddingProviderRecovery;
+    if (!embeddingProviderRecovery) return;
+    const previous = PROVIDER_CONFIG_MAP[embeddingProviderRecovery];
+    const current = runtimeEmbeddingsConfig.providerConfig;
+    const en = document.getElementById('embeddingProviderRecoveryEn');
+    const hi = document.getElementById('embeddingProviderRecoveryHi');
+    if (en) en.textContent = `${previous.name} is unavailable. Using ${current.name} for embeddings. ${previous.availability?.reason?.en || ''}`.trim();
+    if (hi) hi.textContent = `${previous.name} अभी उपलब्ध नहीं है। एम्बेडिंग के लिए ${current.name} का उपयोग किया जा रहा है। ${previous.availability?.reason?.hi || ''}`.trim();
 }
 
 function preferredEmbeddingModel(provider) {
@@ -150,10 +206,8 @@ function showRuntimeConfigStatus(message, isError = false) {
 }
 
 function initRuntimeConfigPanel() {
-    const selectEl = document.getElementById('runtimeProviderSelect');
-    if (selectEl) {
-        selectEl.value = runtimeEmbeddingsConfig.provider;
-    }
+    populateEmbeddingProviders();
+    updateEmbeddingRecoveryNotice();
 
     const chatSelectEl = document.getElementById('runtimeChatProviderSelect');
     if (chatSelectEl) {
@@ -180,6 +234,7 @@ async function applyEmbeddingSelection(modelChanged) {
     }
     try {
         const provider = modelChanged ? runtimeEmbeddingsConfig.provider : providerSelect.value;
+        assertEmbeddingProviderSelectable(provider);
         const next = modelChanged
             ? resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider, modelSelect.value)
             : resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, provider,
@@ -189,6 +244,8 @@ async function applyEmbeddingSelection(modelChanged) {
         localStorage.setItem(EMBEDDINGS_OVERRIDE_STORAGE_KEY, next.provider);
         localStorage.setItem(EMBEDDINGS_MODEL_STORAGE_KEY, JSON.stringify(models));
         runtimeEmbeddingsConfig = next;
+        embeddingProviderRecovery = null;
+        updateEmbeddingRecoveryNotice();
         populateEmbeddingModels();
         updateRuntimeBadge();
         await loadEmbeddings();
@@ -394,6 +451,7 @@ async function loadEmbeddings() {
     embeddingsData = null;
     showRuntimeConfigStatus('Loading embeddings...');
     try {
+        assertEmbeddingProviderSelectable(runtimeEmbeddingsConfig.provider);
         embeddingsData = await loadEmbeddingsFromManifest(runtimeEmbeddingsConfig.indexPath);
         console.log(`Loaded per-collection embeddings: ${embeddingsData.verses.en.length} English + ${embeddingsData.verses.hi.length} Hindi verses`);
         showRuntimeConfigStatus('Embeddings loaded');
@@ -590,6 +648,7 @@ function cosineSimilarity(vecA, vecB) {
 /** Get query vectors using the registered adapter and its matching index dimensions. */
 async function getQueryEmbedding(query) {
     const selection = runtimeEmbeddingsConfig;
+    assertEmbeddingProviderSelectable(selection.provider);
     const config = selection.providerConfig;
     let url, headers = { 'Content-Type': 'application/json' }, body;
     if (WORKER_URL) {
@@ -1100,5 +1159,6 @@ if (document.readyState === 'loading') {
 window.addEventListener('storage', (e) => {
     if (e.key === 'preferredLanguage') {
         updatePlaceholders();
+        populateEmbeddingProviders();
     }
 });

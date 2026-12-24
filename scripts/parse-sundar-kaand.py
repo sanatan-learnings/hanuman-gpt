@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 
 import yaml
+from source_text import source_lines
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'data/sources/sundar-kaand-wikipedia.txt'
@@ -33,7 +34,7 @@ def clean_verse_line(line):
 
 def parse_text(text):
     # Work with nonempty lines, retaining their original 1-based locations.
-    lines = [(n, line.strip()) for n, line in enumerate(text.splitlines(), 1)
+    lines = [(n, line.strip()) for n, line in source_lines(text)
              if line.strip()]
     verses = {}
     counts = Counter()

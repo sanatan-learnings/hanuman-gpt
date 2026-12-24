@@ -1,3 +1,4 @@
+--- BEGIN SOURCE METADATA ---
 Sankat Mochan Hanumanashtak (संकटमोचन हनुमानाष्टक)
 Traditional hymn attributed to Goswami Tulsidas
 Source: https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.pdf
@@ -17,6 +18,8 @@ Editorial notes:
 - Scope: Only the eight numbered padas are included. The PDF's appended doha, closing prayers and colophon are intentionally excluded from this collection.
 - This reference designation applies to this project's pipeline, not to all recitation traditions.
 - Only the eight-pada traditional hymn is transcribed; the PDF's layout and publisher's introductory material are not reproduced.
+
+--- END SOURCE METADATA ---
 
 ॥ संकटमोचन हनुमानाष्टक ॥
 मत्तगयन्द छन्द

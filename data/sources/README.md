@@ -43,6 +43,7 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Source**: [Sanskrit Documents: संकटमोचन हनुमानाष्टक](https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.pdf), printed pages 1-2 (PDF pages 2-3), accessed 2026-12-23. Text updated March 13, 2015; PDF typeset April 25, 2022. Encoding/transliteration by Girish Beeharry; additional proofreading by Anil Gur and Sunder Hattangadi.
 - **Structure**: Eight numbered padas, headed मत्तगयन्द छन्द in this edition. The PDF's appended doha, closing prayers and colophon are intentionally excluded from this collection.
 - **Project authority**: This user-selected Sanskrit Documents edition is the definitive input for this collection.
+- **Metadata**: Provenance and editorial notes are enclosed in the leading `SOURCE METADATA` block, separate from the hymn.
 - **Method**: Transcription from the PDF text with whitespace normalized and page furniture excluded. The file records provenance and editorial conventions. Preserve this edition's readings, including रबि, सोक, प्रान, द्रोन and जुद्ध; do not silently combine editions. This designation governs the project pipeline rather than claiming a universal edition.
 - **Status**: Normative reference for correction work. The existing canonical YAML, published explanations, audio, images and retrieval indexes have not yet been reconciled with it. Eight existing pages do **not** establish complete or accurate coverage.
 - **Known discrepancies requiring correction**:
@@ -51,6 +52,33 @@ This directory contains authoritative source texts for sacred verse collections 
   - Current `pada-05` corresponds to reference pada 7 (Ahiravan); current `pada-06` corresponds to reference pada 8 (the devotee's appeal).
   - Current `pada-07` and `pada-08` do not occur in this reference.
 - **Follow-up**: Reconcile all eight padas against this source, review dependent explanations and navigation, and rebuild affected media and retrieval data from the corrected text. Do not merely replace Devanagari inside pages whose explanations still describe different verses.
+
+## Marking metadata in definitive texts
+
+Use one explicit metadata block at the beginning of any new source text:
+
+```text
+--- BEGIN SOURCE METADATA ---
+Source: https://example.org/selected-edition.pdf
+Accessed: YYYY-MM-DD
+Editorial notes: Edition details, credits and intentional exclusions.
+--- END SOURCE METADATA ---
+
+Original title and verse text begin here.
+```
+
+Parsers must read through `source_lines()` from `scripts/source_text.py` before
+interpreting verse structure. It excludes only the marked block and retains
+original file line numbers for source references. It rejects unmatched, nested,
+repeated, unterminated or non-leading blocks instead of silently discarding text.
+It does not recognize arbitrary comments or infer metadata from English words.
+
+The Sundar Kaand parser now uses this reader. Existing source files without a
+marked block remain compatible and retain their collection-specific header rules;
+this change does not migrate their headers or alter their canonical output.
+Sankat Mochan uses the marked format; its collection-specific parser remains
+follow-up work. Titles and meter headings outside the block must still be handled
+explicitly by each collection parser.
 
 ## Adding New Source Texts
 

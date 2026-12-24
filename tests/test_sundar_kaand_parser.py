@@ -5,10 +5,12 @@ from pathlib import Path
 import re
 import tempfile
 import unittest
+import sys
 
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location('sundar_parser', ROOT / 'scripts/parse-sundar-kaand.py')
 parser = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(parser)
@@ -99,6 +101,18 @@ class SundarKaandParserTests(unittest.TestCase):
                 mutated = self.source.replace('दोहा- हनूमान', marker + 'हनूमान', 1)
                 data = parser.parse_text(mutated)
                 self.assertEqual(data['doha-01'], self.data['doha-01'])
+
+    def test_marked_metadata_is_excluded_with_original_line_numbers(self):
+        prefix = ('--- BEGIN SOURCE METADATA ---\n'
+                  'Notes: metadata containing । and ॥ is not verse text\n'
+                  '--- END SOURCE METADATA ---\n')
+        data = parser.parse_text(prefix + self.source)
+        self.assertEqual(data['_meta']['sequence'], self.data['_meta']['sequence'])
+        for verse_id, expected in self.entries.items():
+            actual = dict(data[verse_id])
+            self.assertEqual(actual.pop('source_lines'),
+                             [n + 3 for n in expected['source_lines']])
+            self.assertEqual(actual, {k: v for k, v in expected.items() if k != 'source_lines'})
 
     def test_transcription_artifacts_are_not_silently_corrected(self):
         parsed = '\n'.join(v['devanagari'] for v in self.entries.values())

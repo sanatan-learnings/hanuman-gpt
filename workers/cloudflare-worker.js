@@ -22,6 +22,9 @@ import embeddingProviders from '../_data/embedding-providers.json' with { type: 
 import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
 import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse } from '../assets/js/embedding-protocol.mjs';
 
+import { handleTelemetry, writeOperationalEvent } from './operational-telemetry.mjs';
+import { elapsed } from '../assets/js/operational-events.mjs';
+
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
@@ -29,11 +32,12 @@ function chatError(message, status, type) {
   return Response.json({ error: { message, type } }, { status, headers: CORS_HEADERS });
 }
 
-async function handleChatRequest(body, env) {
+async function handleChatRequest(body, env, metrics) {
   let selection;
   try {
     const provider = body.type === 'chat_nvidia-api' ? 'nvidia-api' : 'openai';
     selection = resolveChatModel(chatProviders, provider, body.model);
+    Object.assign(metrics, { provider: selection.provider, model: selection.model });
   } catch (error) {
     return chatError(error.message, 400, 'invalid_request_error');
   }
@@ -52,7 +56,6 @@ async function handleChatRequest(body, env) {
   const configuredTimeout = Number(env.CHAT_TIMEOUT_MS);
   const timeoutMs = configuredTimeout > 0 ? Math.min(configuredTimeout, 60000) : 45000;
   const timer = setTimeout(() => controller.abort(), timeoutMs);
-  console.log('route=chat', 'provider=', selection.provider, 'model=', selection.model);
   try {
     const response = await fetch(upstream.url, {
       method: 'POST',
@@ -60,8 +63,10 @@ async function handleChatRequest(body, env) {
       body: JSON.stringify(upstream.body),
       signal: controller.signal
     });
+    metrics.upstream_status = response.status;
     if (!response.ok) {
-      console.warn('Chat upstream error', selection.provider, response.status);
+      metrics.outcome = response.status === 429 ? 'rate_limited' : 'provider_error';
+      if (response.status === 429) metrics.rate_limit_source = 'provider';
       if (response.status === 429) return chatError('The chat provider is busy or its quota is exhausted. Please try again later.', 429, 'rate_limit_error');
       if ([401, 403].includes(response.status)) return chatError('The chat provider could not authorize this model. Please contact the site operator.', 502, 'provider_auth_error');
       return chatError('The chat provider is unavailable. Please try again later.', 502, 'provider_error');
@@ -69,7 +74,11 @@ async function handleChatRequest(body, env) {
     const normalized = normalizeChatResponse(await response.json(), selection.profile.api);
     return Response.json({ ...normalized, model: selection.model, provider: selection.provider }, { headers: CORS_HEADERS });
   } catch (error) {
-    if (controller.signal.aborted) return chatError('The chat provider took too long to respond. Please try again.', 504, 'timeout_error');
+    if (controller.signal.aborted) {
+      metrics.outcome = 'timeout';
+      return chatError('The chat provider took too long to respond. Please try again.', 504, 'timeout_error');
+    }
+    metrics.outcome = 'provider_error';
     // Never relay an upstream exception: it may contain credentials or internal URLs.
     return chatError('The chat provider returned no complete answer. Please retry or choose another model.', 502, 'provider_error');
   } finally {
@@ -153,11 +162,12 @@ function getAmzDate() {
   };
 }
 
-async function handleEmbeddingRequest(body, env) {
+async function handleEmbeddingRequest(body, env, metrics) {
   let selection, request;
   try {
     const provider = Object.keys(embeddingProviders).find(id => embeddingProviders[id].worker_type === body.type);
     selection = resolveEmbeddingModel(embeddingProviders, embeddingIndexes, provider, body.model);
+    Object.assign(metrics, { provider: selection.provider, model: selection.model });
     request = buildEmbeddingRequest(selection, body.input);
   } catch (error) {
     return chatError(error.message, 400, 'invalid_request_error');
@@ -165,16 +175,24 @@ async function handleEmbeddingRequest(body, env) {
   const config = selection.providerConfig;
   const bedrock = config.api === 'bedrock_cohere';
   if (bedrock ? (!env.AWS_ACCESS_KEY_ID || !env.AWS_SECRET_ACCESS_KEY) : !env[config.secret]) {
+    metrics.outcome = 'configuration_error';
     return chatError('Embedding provider credentials are not configured', 500, 'configuration_error');
   }
+  const controller = new AbortController();
+  const configuredTimeout = Number(env.EMBEDDING_TIMEOUT_MS);
+  const timeoutMs = configuredTimeout > 0 ? Math.min(configuredTimeout, 60000) : 45000;
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const response = bedrock
-      ? await invokeBedrockEmbeddings(env, selection.model, request.body)
+      ? await invokeBedrockEmbeddings(env, selection.model, request.body, controller.signal)
       : await fetch(request.url, {
           method: 'POST', headers: { Authorization: 'Bearer ' + env[config.secret], 'Content-Type': 'application/json' },
-          body: JSON.stringify(request.body), signal: AbortSignal.timeout(45000)
+          body: JSON.stringify(request.body), signal: controller.signal
         });
+    metrics.upstream_status = response.status;
     if (!response.ok) {
+      metrics.outcome = response.status === 429 ? 'rate_limited' : 'provider_error';
+      if (response.status === 429) metrics.rate_limit_source = 'provider';
       const status = response.status === 429 ? 429 : 502;
       return chatError('Embedding provider request failed', status, status === 429 ? 'rate_limit_error' : 'upstream_error');
     }
@@ -184,11 +202,18 @@ async function handleEmbeddingRequest(body, env) {
     return Response.json(bedrock ? { provider: selection.provider, model: selection.model, embedding } : payload,
       { headers: CORS_HEADERS });
   } catch {
+    if (controller.signal.aborted) {
+      metrics.outcome = 'timeout';
+      return chatError('The embedding provider took too long to respond. Please try again.', 504, 'timeout_error');
+    }
+    metrics.outcome = 'provider_error';
     return chatError('Embedding provider returned an invalid response or is unavailable', 502, 'upstream_error');
+  } finally {
+    clearTimeout(timer);
   }
 }
 
-async function invokeBedrockEmbeddings(env, modelId, queryBody) {
+async function invokeBedrockEmbeddings(env, modelId, queryBody, signal) {
   const accessKeyId = env.AWS_ACCESS_KEY_ID;
   const secretAccessKey = env.AWS_SECRET_ACCESS_KEY;
   const sessionToken = env.AWS_SESSION_TOKEN;
@@ -253,11 +278,12 @@ async function invokeBedrockEmbeddings(env, modelId, queryBody) {
   return fetch(endpoint, {
     method: 'POST',
     headers,
-    body: requestBody
+    body: requestBody,
+    signal
   });
 }
 
-async function handleRequest(request, env) {
+async function handleRequest(request, env, metrics) {
   // Handle CORS preflight
   if (request.method === 'OPTIONS') {
     return new Response(null, {
@@ -277,6 +303,8 @@ async function handleRequest(request, env) {
     // Rate limiting (optional)
     const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
     if (!checkRateLimit(ip)) {
+      metrics.outcome = 'rate_limited';
+      metrics.rate_limit_source = 'worker';
       return new Response(JSON.stringify({
         error: {
           message: 'Rate limit exceeded. Please try again later.',
@@ -292,12 +320,18 @@ async function handleRequest(request, env) {
     }
 
     // Get request body
-    const body = await request.json();
+    let body;
+    try { body = await request.json(); } catch {
+      return chatError('Invalid JSON request', 400, 'invalid_request_error');
+    }
+    if (!body || typeof body !== 'object' || Array.isArray(body)) return chatError('Invalid request', 400, 'invalid_request_error');
 
     if (Object.values(embeddingProviders).some(config => config.worker_type === body.type)) {
-      return handleEmbeddingRequest(body, env);
+      metrics.operation = 'query_embedding';
+      return await handleEmbeddingRequest(body, env, metrics);
     } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_nvidia-api') {
-      return handleChatRequest(body, env);
+      metrics.operation = 'chat';
+      return await handleChatRequest(body, env, metrics);
     } else {
       return new Response(JSON.stringify({
         error: {
@@ -315,10 +349,10 @@ async function handleRequest(request, env) {
 
 
   } catch (error) {
-    console.error('Worker error:', error);
+    metrics.outcome = 'internal_error';
     return new Response(JSON.stringify({
       error: {
-        message: error.message || 'Internal server error',
+        message: 'Internal server error',
         type: 'internal_error',
       }
     }), {
@@ -334,6 +368,20 @@ async function handleRequest(request, env) {
 // Cloudflare Workers entry point
 export default {
   async fetch(request, env, ctx) {
-    return handleRequest(request, env);
+    if (new URL(request.url).pathname === '/telemetry') return handleTelemetry(request, embeddingProviders);
+    if (request.method === 'OPTIONS') return handleRequest(request, env, {});
+    const started = Date.now();
+    const metrics = { schema_version: 1, source: 'worker', event: 'api_request',
+      operation: 'unknown', provider: 'unknown', model: 'unknown', rate_limit_source: 'none' };
+    let response;
+    try {
+      response = await handleRequest(request, env, metrics);
+      return response;
+    } finally {
+      const status = response?.status || 500;
+      const outcome = metrics.outcome || (status < 400 ? 'success' :
+        status === 503 ? 'configuration_error' : status < 500 ? 'invalid_request' : 'internal_error');
+      writeOperationalEvent({ ...metrics, outcome, http_status: status, duration_ms: elapsed(started) });
+    }
   },
 };

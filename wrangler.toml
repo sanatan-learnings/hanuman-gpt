@@ -9,6 +9,14 @@ compatibility_date = "2026-01-29"
 # Workers configuration
 workers_dev = true
 
+# Store only application events; no automatic request invocation logs.
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+invocation_logs = false
+
 # R2 bucket binding for large embedding files (Puranic sources)
 # Public URL: https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.dev
 [[r2_buckets]]
@@ -25,6 +33,7 @@ PURANIC_EMBEDDINGS_BASE_URL = "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.d
 # OPENAI_API_KEY      -> OpenAI chat + OpenAI embeddings
 # NVIDIA_API_KEY -> NVIDIA API Catalog chat (optional for integration trials)
 # CHAT_TIMEOUT_MS    -> Optional chat timeout in milliseconds (default 45000, max 60000)
+# EMBEDDING_TIMEOUT_MS -> Optional embedding timeout in milliseconds (default 45000, max 60000)
 # HF_TOKEN            -> Hugging Face embeddings
 # AWS_ACCESS_KEY_ID   -> Bedrock embeddings
 # AWS_SECRET_ACCESS_KEY -> Bedrock embeddings

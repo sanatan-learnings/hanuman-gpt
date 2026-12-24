@@ -1,3 +1,5 @@
+import { createBrowserReporter } from '../assets/js/operational-client.mjs';
+import { elapsed } from '../assets/js/operational-events.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -26,6 +28,7 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
+        createBrowserReporter, elapsed,
         window: { EMBEDDINGS_CONFIG: { provider: 'openai', model: 'text-embedding-3-small', providers: embeddingProviders, indexes: embeddingIndexes }, CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },

@@ -21,7 +21,7 @@ data/sources/{collection}.txt   →   data/verses/{collection}.yml   →   _vers
 This is the authoritative, human-verified source of truth. Everything downstream is derived from it.
 
 - **Filename**: `{collection}.txt` (or `{collection}-{source}.txt`, e.g. `hanuman-bahuk-gita-press.txt`). Use hyphens, UTF-8, Devanagari.
-- **Header**: start the file with provenance — source URL, date retrieved, structure (verse count + meters), and any editorial notes (cleanups, OCR/number anomalies). See `data/sources/hanuman-bahuk.txt` for a worked example.
+- **Metadata**: use the explicit leading metadata block defined in [source conventions](../../data/sources/README.md#marking-metadata-in-definitive-texts) for the source URL, date, structure and editorial notes. See `data/sources/sankat-mochan-hanumanashtak.txt` for a marked example. Collection parsers use the shared reader before interpreting verse structure; older sources may retain their existing header rules.
 - **Keep meter/section markers inline** (e.g. `॥दोहा॥`, `॥चौपाई॥`, `छप्पय`, `घनाक्षरी`). These drive verse typing during parsing — see `data/sources/bajrang-baan.txt`.
 - **Register it** in `data/sources/README.md` (Files section + QA checklist).
 
@@ -61,7 +61,7 @@ set -a && source .env && set +a
   --auto-generate-scene
 ```
 
-Loop `--next` until `_meta.sequence` is exhausted. See [content-generation.md](content-generation.md) for image/audio/embedding options. (~$0.05–0.06/verse.)
+Use `--next` to select the next canonical entry and review each generated result before expanding coverage. See [content-generation.md](content-generation.md) for SDK compatibility and media options, and [model decisions](../reference/model-decisions.md) for workflow-specific choices and limits. Check actual provider usage and account pricing rather than assuming a fixed per-verse cost.
 
 Optionally pre-author `data/scenes/{collection}.yml` and `data/themes/{collection}/modern-minimalist.yml` instead of relying on `--auto-generate-scene`.
 
@@ -69,7 +69,7 @@ Optionally pre-author `data/scenes/{collection}.yml` and `data/themes/{collectio
 
 1. **`_data/collections.yml`** — add (or flip) the entry to `enabled: true`. Required fields: `key`, `name_en`/`name_hi`, `author_en`/`author_hi`, `description_en`/`description_hi`, `permalink_base`, `icon`, `subdirectory`, `enabled`. Enabling moves it from the "Coming Soon" include into the active collections grid + Library.
 2. **`_data/themes.yml`** — add a `{collection}` block with at least the `modern-minimalist` theme.
-3. **`_layouts/verse.html`** — add `{collection}` to the audio-rendering `{% raw %}{% if %}{% endraw %}` conditional, or audio players won't show.
+3. **`_layouts/verse.html`** — verify the collection's existing rendering conditions and media paths. Set `audio_available: false` for intentionally text-only pages; do not add controls for unavailable files.
 4. **`{collection}/index.html`** — the landing page (most are pre-scaffolded; it auto-populates from `site.verses` filtered by `collection_key`).
 
 ## Step 5 — Test & ship
@@ -78,7 +78,7 @@ Optionally pre-author `data/scenes/{collection}.yml` and `data/themes/{collectio
 bundle exec jekyll serve --force_polling   # http://localhost:4000/
 ```
 
-Verify verses render, navigation (prev/next) works, audio + images load, and the collection appears on the home + Library pages. Then commit (with the `Co-Authored-By` trailer) and push.
+Verify verses render, navigation (prev/next) works, audio + images load, and the collection appears on the home + Library pages. Follow the Git workflow in [AGENTS.md](../../AGENTS.md) for commits, pushes and pull requests.
 
 ---
 
@@ -89,5 +89,5 @@ Verify verses render, navigation (prev/next) works, audio + images load, and the
 - [ ] Verses generated via `verse-generate` (`_verses/`, `audio/`, `images/`, embeddings)
 - [ ] `_data/collections.yml` → `enabled: true`
 - [ ] `_data/themes.yml` block added
-- [ ] `_layouts/verse.html` audio conditional updated
-- [ ] Tested locally, then committed + pushed
+- [ ] `_layouts/verse.html` rendering checked; unavailable audio hidden
+- [ ] Appropriate [validation](validation.md) completed; Git workflow followed

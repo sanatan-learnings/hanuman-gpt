@@ -6,6 +6,8 @@
 
 [![Observability](https://img.shields.io/badge/Observability-Dashboard-F38020)](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability)
 
+Cloudflare login and access to the Hanumanji.ai account are required. [Monitoring access and current coverage](docs/guides/observability.md).
+
 _May Lord Hanuman's blessings be with all who study and recite these sacred verses._
 
 ---
@@ -35,6 +37,7 @@ This guide provides deep understanding of each verse with translations, meanings
 - **🖼️ AI-Generated Images** - Artwork for illustrated verses (gpt-image-1); the latest Sundar Kaand entries are text only
 - **💬 Spiritual Guidance** - Ask questions and receive GPT-4 powered guidance based on relevant verses → [Try it](https://hanumanji.ai/guidance) | [Learn more](docs/reference/spiritual-guidance.md)
 - **📕 Custom Books** - Generate printable books (Hanuman Chalisa only) → [Book Generator](https://hanumanji.ai/chalisa/book) | [Documentation](docs/reference/book-generation.md)
+- **📖 Learn** - Shared foundations on Hanumanji, the Ramayana, Tulsidas and chronology, plus a Hanuman Chalisa reading path (currently English) → [Explore Learn](https://hanumanji.ai/learn/) | [Chalisa path](https://hanumanji.ai/learn/hanuman-chalisa/)
 - **🔍 Search** - Find verses across all collections
 - **🧠 Hanuman Quiz** - Interactive bilingual quiz with randomized question bank
 - **📖 Context** - Stories from Ramayana and Puranic texts for deeper understanding
@@ -42,6 +45,12 @@ This guide provides deep understanding of each verse with translations, meanings
 ## For Developers
 
 Want to contribute or run this locally?
+
+### Monitoring (Cloudflare login required)
+
+[Open the Cloudflare observability dashboard](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability), sign in, and select the account that owns Hanumanji.ai. Access requires membership with the appropriate Cloudflare permissions; the README link does not grant access.
+
+The API Worker is **`hanumanji-api`**. The [observability guide](docs/guides/observability.md) explains how to reach it and distinguishes available Cloudflare views from planned instrumentation. Provider/model performance and browser retrieval health are tracked in [#55](https://github.com/sanatan-learnings/hanuman-gpt/issues/55); they are not presented as existing custom dashboards.
 
 ### Quick Start: Run Locally
 
@@ -88,6 +97,8 @@ Provider switching (OpenAI ↔ Bedrock Cohere ↔ Hugging Face), generation comm
 - [Local Development](docs/guides/local-development.md) - Setup and run locally
 - [Content Generation](docs/guides/content-generation.md) - Generate verses with AI
 - [Cloudflare Worker Setup](docs/guides/cloudflare-worker-setup.md) - Deploy API proxy
+- [Observability](docs/guides/observability.md) - Authenticated dashboard access and instrumentation status
+- [Learn Content](docs/guides/chalisa-learning.md) - Source imports and shared learning navigation
 
 **Reference:**
 - [Background](docs/reference/background.md) - About the sacred texts

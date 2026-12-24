@@ -11,6 +11,11 @@ and find guidance for everyday life.
 [Search verses](https://hanumanji.ai/search/) ·
 [Ask Hanuman](https://hanumanji.ai/guidance/)
 
+[![Observability](https://img.shields.io/badge/Observability-Dashboard-F38020)](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability)
+
+The Cloudflare dashboard requires login and access to the Hanumanji.ai account.
+See [monitoring access and current instrumentation](docs/guides/observability.md).
+
 ## Explore
 
 - **Learn:** Shared foundations on Hanumanji, the Ramayana and Tulsidas, plus a
@@ -66,11 +71,6 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the
 For AI providers and models, use the [decision record](docs/reference/model-decisions.md)
 and current [chat](docs/guides/chat-provider-switching.md) and
 [embedding configuration](docs/guides/embedding-provider-switching.md).
-
-[![Observability](https://img.shields.io/badge/Observability-Dashboard-F38020)](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability)
-
-The Cloudflare dashboard requires login and access to the Hanumanji.ai account.
-See [monitoring access and current instrumentation](docs/guides/observability.md).
 
 ## Sources and license
 

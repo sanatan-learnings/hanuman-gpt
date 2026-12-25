@@ -91,15 +91,15 @@ story:
     भक्ति, ब्रह्मचर्य और सेवा को पूर्ण सामंजस्य में संयोजित करते हैं।
 practical_application:
   teaching:
-    en: True spiritual excellence is recognized and celebrated universally across
-      all divine hierarchies and traditions.
-    hi: सच्ची आध्यात्मिक उत्कृष्टता सार्वभौमिक रूप से सभी दिव्य पदानुक्रमों और परंपराओं
-      में मान्यता प्राप्त और मनाई जाती है।
+    en: Even sages and divine beings praise Hanuman. Their example invites lifelong learning
+      and humility before qualities you have yet to develop.
+    hi: ऋषि और देवता भी हनुमान की स्तुति करते हैं। उनका उदाहरण आजीवन सीखने और अभी विकसित होने
+      वाले गुणों के प्रति विनम्र रहने की प्रेरणा देता है।
   when_to_use:
-    en: Recite this verse when you need to remember that genuine devotion and virtue
-      transcend sectarian boundaries and earn universal respect.
-    hi: इस चौपाई का पाठ करें जब आपको याद रखने की आवश्यकता हो कि वास्तविक भक्ति और
-      सद्गुण सांप्रदायिक सीमाओं को पार करते हैं और सार्वभौमिक सम्मान अर्जित करते हैं।
+    en: When you feel certain you have nothing more to learn, listen to a thoughtful perspective
+      different from your own. Choose one insight to examine patiently.
+    hi: जब लगे कि अब कुछ सीखना बाकी नहीं, अपने से भिन्न किसी विचारशील दृष्टि को सुनें। एक
+      बात चुनें और धैर्य से उस पर विचार करें।
 puranic_context:
 - id: sanaka-kumaras-and-hanuman
   type: character

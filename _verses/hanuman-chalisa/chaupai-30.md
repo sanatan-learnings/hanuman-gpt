@@ -114,24 +114,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True spiritual strength means being a gentle protector of the good while
-      being fierce in opposing evil - both flow from divine love.
-
-      '
-    hi: 'सच्ची आध्यात्मिक शक्ति का अर्थ है अच्छाई के कोमल रक्षक होना और साथ ही बुराई
-      का उग्र विरोध करना - दोनों दिव्य प्रेम से प्रवाहित होते हैं।
-
-      '
+    en: Hanuman protects those devoted to goodness and stands against harm. Let your strength
+      create safety and support people whose voices are overlooked.
+    hi: हनुमान सज्जनों की रक्षा करते हैं और हानि का प्रतिकार करते हैं। आपकी शक्ति सुरक्षा
+      दे और उन लोगों का साथ बने जिनकी बात अनसुनी होती है।
   when_to_use:
-    en: 'Recite this verse when you need to protect what is righteous or when facing
-      opposition from negative forces, drawing strength from Hanuman''s dual nature.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको धर्म की रक्षा करने की आवश्यकता हो या जब नकारात्मक
-      शक्तियों से विरोध का सामना कर रहे हों, हनुमान की दोहरी प्रकृति से शक्ति प्राप्त
-      करते हुए।
-
-      '
+    en: When someone is being mistreated, listen to what support they want. Offer practical
+      assistance or seek appropriate help, taking care of everyone's safety.
+    hi: किसी के साथ दुर्व्यवहार हो तो सुनें कि उसे कैसा सहयोग चाहिए। सबकी सुरक्षा का ध्यान
+      रखते हुए व्यावहारिक सहायता दें या उचित मदद लें।
 puranic_context:
 - id: hanuman-protector-of-saints
   type: story

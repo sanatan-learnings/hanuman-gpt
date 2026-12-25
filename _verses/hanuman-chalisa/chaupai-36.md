@@ -115,21 +115,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Simple, sincere remembrance of Hanuman is sufficient to remove all crises
-      and suffering - no elaborate rituals required.
-
-      '
-    hi: 'हनुमान का सरल, सच्चा स्मरण सभी संकटों और पीड़ाओं को दूर करने के लिए पर्याप्त
-      है - कोई विस्तृत अनुष्ठान आवश्यक नहीं।
-
-      '
+    en: Remembering Hanuman offers hope in suffering. Alongside the prayer for relief, seek
+      courage to meet the present difficulty and receive support.
+    hi: दुख में हनुमान का स्मरण आशा देता है। राहत की प्रार्थना के साथ वर्तमान कठिनाई का सामना
+      करने और सहयोग स्वीकार करने का साहस मांगें।
   when_to_use:
-    en: 'Recite this verse during any crisis or pain, knowing that sincere remembrance
-      of Hanuman brings comprehensive relief.
-
-      '
-    hi: 'किसी भी संकट या पीड़ा के दौरान इस चौपाई का पाठ करें, यह जानते हुए कि हनुमान
-      का सच्चा स्मरण व्यापक राहत लाता है।
-
-      '
+    en: When a problem remains unresolved, name what hurts without blaming yourself. Remember
+      Hanuman, ask someone trustworthy for support, and take one step you can manage today.
+    hi: समस्या बनी रहे तो स्वयं को दोष दिए बिना अपना दुख पहचानें। हनुमान को याद करें, किसी
+      विश्वसनीय व्यक्ति का सहयोग लें और आज एक ऐसा कदम उठाएं जो आपके लिए संभव हो।
 ---

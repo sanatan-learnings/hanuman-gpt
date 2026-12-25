@@ -102,21 +102,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'The highest fulfillment comes not from liberation or rewards, but from eternal,
-      joyful service to the divine.
-
-      '
-    hi: 'सर्वोच्च पूर्णता मुक्ति या पुरस्कारों से नहीं, बल्कि दिव्य की शाश्वत, आनंदमय
-      सेवा से आती है।
-
-      '
+    en: Hanuman's continuing service to Rama shows devotion enduring alongside great power.
+      Let success deepen gratitude and keep your purpose centered in service.
+    hi: महाशक्ति के साथ भी राम की सेवा में स्थित हनुमान स्थायी भक्ति का उदाहरण हैं। सफलता
+      से कृतज्ञता बढ़े और आपका उद्देश्य सेवा में केंद्रित रहे।
   when_to_use:
-    en: 'Recite this verse when you need to remember that true happiness lies in devoted
-      service, not in personal achievement or liberation.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको यह याद रखने की आवश्यकता हो कि सच्ची खुशी समर्पित
-      सेवा में निहित है, व्यक्तिगत उपलब्धि या मुक्ति में नहीं।
-
-      '
+    en: After an achievement, offer thanks to Rama and acknowledge those who helped. Return
+      to one ordinary responsibility with the same care you gave the celebrated task.
+    hi: उपलब्धि के बाद राम का धन्यवाद करें और सहयोग देने वालों का योगदान मानें। किसी सामान्य
+      जिम्मेदारी को भी उतनी ही सावधानी से निभाएं जितनी प्रशंसित काम में रखी थी।
 ---

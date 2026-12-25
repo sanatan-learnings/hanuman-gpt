@@ -98,16 +98,16 @@ story:
     का उदाहरण प्रस्तुत किया।
 practical_application:
   teaching:
-    en: When facing impossible deadlines or difficult choices, decisive action driven
-      by devotion matters more than perfect knowledge.
-    hi: जब असंभव समय-सीमा या कठिन विकल्पों का सामना करना पड़े, तो भक्ति से प्रेरित
-      निर्णायक कार्य सही ज्ञान से अधिक महत्वपूर्ण है।
+    en: Hanuman's effort to save Lakshmana joins devotion with timely care. Compassion becomes
+      service when you respond to another person's real needs.
+    hi: लक्ष्मण के प्राण बचाने का हनुमान का प्रयास भक्ति और समय पर सहायता को जोड़ता है। दूसरे
+      की वास्तविक जरूरत पूरी करने से करुणा सेवा बनती है।
   when_to_use:
-    en: Recite this verse when facing urgent challenges where you must act despite
-      uncertainty, or when you need the courage to go beyond conventional solutions.
-    hi: इस चौपाई का पाठ करें जब तत्काल चुनौतियों का सामना करना हो जहां अनिश्चितता
-      के बावजूद कार्य करना आवश्यक हो, या जब पारंपरिक समाधानों से परे जाने का साहस
-      चाहिए।
+    en: When someone is ill or overwhelmed, ask what would help and offer something specific,
+      such as arranging transport, bringing food, or helping them reach care. Follow through
+      reliably.
+    hi: कोई बीमार या परेशान हो तो पूछें कि क्या मदद चाहिए और ठोस सहायता दें, जैसे आने-जाने
+      की व्यवस्था, भोजन या उपचार तक पहुंच। जो जिम्मेदारी लें उसे निभाएं।
 puranic_context:
 - id: hanuman-fetches-sanjeevani
   type: story

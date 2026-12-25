@@ -94,13 +94,13 @@ story:
     बाल और कुंडल वानर रूप होने के बावजूद उनके दिव्य मूल को इंगित करते हैं।
 practical_application:
   teaching:
-    en: Divine beauty radiates from within - physical appearance reflects inner spiritual
-      purity and grace.
-    hi: दिव्य सुंदरता भीतर से प्रकाशित होती है - शारीरिक रूप आंतरिक आध्यात्मिक शुद्धता
-      और कृपा को प्रतिबिंबित करता है।
+    en: Hanuman's radiant appearance can inspire reflection on the dignity of a life rooted
+      in devotion. Let your presence offer calm through sincerity and considerate conduct.
+    hi: हनुमान का तेजस्वी स्वरूप भक्ति में स्थित जीवन की गरिमा पर मनन की प्रेरणा देता है।
+      सच्चाई और संवेदनशील व्यवहार से आपकी उपस्थिति दूसरों को शांति दे।
   when_to_use:
-    en: Recite this verse during meditation to visualize Hanuman's divine form, helping
-      to focus your mind and develop devotional connection.
-    hi: ध्यान के दौरान इस चौपाई का पाठ करें ताकि हनुमान के दिव्य रूप की कल्पना कर
-      सकें, जो आपके मन को केंद्रित करने और भक्ति संबंध विकसित करने में मदद करता है।
+    en: When comparison or concern about appearances unsettles you, turn attention to how
+      you treat people. Speak gently and complete one useful task without seeking praise.
+    hi: जब तुलना या बाहरी छवि की चिंता परेशान करे, ध्यान दें कि आप लोगों से कैसा व्यवहार करते
+      हैं। नम्रता से बोलें और प्रशंसा की अपेक्षा के बिना एक उपयोगी काम पूरा करें।
 ---

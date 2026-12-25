@@ -109,21 +109,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Selfless devotion and service create bonds stronger than blood relationships
-      and earn the highest recognition.
-
-      '
-    hi: 'निःस्वार्थ भक्ति और सेवा रक्त संबंधों से अधिक मजबूत बंधन बनाते हैं और सर्वोच्च
-      मान्यता अर्जित करते हैं।
-
-      '
+    en: Rama's appreciation honors devoted service. Receive recognition with gratitude while
+      remaining connected to the people and purpose behind your effort.
+    hi: राम की प्रशंसा समर्पित सेवा का सम्मान है। सराहना को कृतज्ञता से स्वीकार करें और अपने
+      प्रयास के उद्देश्य तथा साथ देने वाले लोगों से जुड़े रहें।
   when_to_use:
-    en: 'Recite this verse when you need to remember that devoted service makes you
-      family to the divine, transcending all worldly relationships.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको याद रखने की आवश्यकता हो कि समर्पित सेवा आपको
-      दिव्य का परिवार बनाती है, सभी सांसारिक संबंधों को पार करते हुए।
-
-      '
+    en: When praised, accept it graciously and acknowledge others who contributed. Ask how
+      you can continue serving well after the attention has passed.
+    hi: प्रशंसा मिले तो सहजता से स्वीकार करें और सहयोगियों का योगदान मानें। सोचें कि लोगों
+      का ध्यान हटने के बाद भी आप अच्छी सेवा कैसे जारी रखेंगे।
 ---

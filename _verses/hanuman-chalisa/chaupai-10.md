@@ -108,21 +108,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Righteous action requires the courage to be fierce against evil while remaining
-      humble and attributing success to divine grace.
-
-      '
-    hi: 'धर्मयुक्त कार्य के लिए बुराई के खिलाफ उग्र होने का साहस आवश्यक है, जबकि विनम्र
-      रहना और सफलता का श्रेय दिव्य कृपा को देना भी जरूरी है।
-
-      '
+    en: Hanuman's fierce action serves Rama's work. In daily life, let courage confront harmful
+      conduct while keeping anger from becoming the purpose of your actions.
+    hi: हनुमान का प्रचंड पराक्रम रामकाज के लिए है। दैनिक जीवन में साहस से हानिकारक व्यवहार
+      का सामना करें और क्रोध को अपने कर्मों का उद्देश्य न बनने दें।
   when_to_use:
-    en: 'Recite this verse when you need courage to stand against wrongdoing or when
-      facing opposition while working toward a righteous goal.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको गलत के खिलाफ खड़े होने का साहस चाहिए या जब एक
-      धर्मपूर्ण लक्ष्य की ओर काम करते हुए विरोध का सामना कर रहे हों।
-
-      '
+    en: When you witness unfair treatment, identify a constructive way to support the person
+      affected. Speak firmly, seek appropriate help, and avoid acting from revenge.
+    hi: अन्याय देखें तो प्रभावित व्यक्ति का साथ देने का रचनात्मक उपाय खोजें। दृढ़ता से बोलें,
+      उचित सहायता लें और बदले की भावना से बचें।
 ---

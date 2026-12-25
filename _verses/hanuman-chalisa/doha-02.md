@@ -127,15 +127,13 @@ story:
     सदा विनम्र और समर्पित रहे - ये गुण तुलसीदास अनुकरण करना चाहते थे।
 practical_application:
   teaching:
-    en: Recognizing our limitations with humility and seeking divine grace for strength,
-      wisdom, and purity is the foundation of spiritual growth.
-    hi: विनम्रता के साथ अपनी सीमाओं को पहचानना और शक्ति, बुद्धि और पवित्रता के लिए
-      दिव्य कृपा की खोज करना आध्यात्मिक विकास की नींव है।
+    en: Asking for strength, wisdom, and learning begins with accepting that you need help.
+      Humility makes room for growth and sound judgment.
+    hi: बल, बुद्धि और विद्या की प्रार्थना अपनी सहायता की आवश्यकता स्वीकार करने से शुरू होती
+      है। विनम्रता सीखने और सही निर्णय लेने का अवसर देती है।
   when_to_use:
-    en: Recite this verse when facing challenges that seem beyond your capabilities,
-      when seeking mental clarity, or when you need strength to overcome obstacles
-      and inner weaknesses.
-    hi: इस दोहे का पाठ करें जब आप ऐसी चुनौतियों का सामना कर रहे हों जो आपकी क्षमताओं
-      से परे प्रतीत हों, जब मानसिक स्पष्टता की आवश्यकता हो, या जब बाधाओं और आंतरिक
-      कमजोरियों को पार करने के लिए शक्ति की जरूरत हो।
+    en: When a task exceeds your knowledge, pray honestly, identify what you need to learn,
+      and ask a trustworthy person for help. Take one manageable step with their guidance.
+    hi: जब कोई काम आपकी समझ से बाहर लगे, सच्चे मन से प्रार्थना करें, सीखने की जरूरत पहचानें
+      और किसी विश्वसनीय व्यक्ति से सहायता लें। उनके मार्गदर्शन में एक छोटा कदम उठाएं।
 ---

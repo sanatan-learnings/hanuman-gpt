@@ -104,21 +104,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Hanuman''s glory and protection transcend time - his grace is eternally available
-      across all ages and in all circumstances.
-
-      '
-    hi: 'हनुमान का प्रताप और सुरक्षा समय से परे है - उनकी कृपा सभी युगों और सभी परिस्थितियों
-      में शाश्वत रूप से उपलब्ध है।
-
-      '
+    en: Hanuman's enduring praise invites remembrance of qualities that remain valuable through
+      change. Courage, service, and devotion can give continuity to daily life.
+    hi: युगों से गाया जाता हनुमान का यश बदलते समय में भी मूल्यवान गुणों का स्मरण कराता है।
+      साहस, सेवा और भक्ति दैनिक जीवन को स्थिर आधार दे सकते हैं।
   when_to_use:
-    en: 'Recite this verse to remember that Hanuman''s presence and blessings are
-      timeless and ever-available, regardless of the era or circumstances.
-
-      '
-    hi: 'इस चौपाई का पाठ करें यह याद रखने के लिए कि हनुमान की उपस्थिति और आशीर्वाद
-      कालातीत और सदा उपलब्ध हैं, चाहे युग या परिस्थितियां कुछ भी हों।
-
-      '
+    en: When circumstances change, choose one small practice you can sustain, such as a thoughtful
+      verse reading or an act of service. Let consistency support you without demanding perfection.
+    hi: परिस्थितियां बदलें तो कोई छोटा अभ्यास चुनें जिसे निभा सकें, जैसे अर्थ सहित एक पद पढ़ना
+      या सेवा करना। पूर्णता की मांग किए बिना नियमितता से सहारा लें।
 ---

@@ -115,21 +115,14 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Dedicated, repeated recitation of the Chalisa (100 times) can break all forms
-      of bondage and bring great happiness.
-
-      '
-    hi: 'चालीसा का समर्पित, बार-बार पाठ (100 बार) सभी प्रकार के बंधनों को तोड़ सकता
-      है और महान सुख ला सकता है।
-
-      '
+    en: Repeated recitation can provide a rhythm for sincere attention. Let regular practice
+      deepen understanding and translate gradually into thoughtful conduct.
+    hi: बार-बार पाठ सच्चे ध्यान की लय बन सकता है। नियमित अभ्यास से समझ गहरी हो और धीरे-धीरे
+      विचारपूर्ण आचरण में प्रकट हो।
   when_to_use:
-    en: 'Recite this verse when contemplating a 100-time recitation practice to overcome
-      major obstacles or achieve liberation from persistent problems.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब प्रमुख बाधाओं को पार करने या लगातार समस्याओं से मुक्ति
-      प्राप्त करने के लिए 100 बार पाठ अभ्यास पर विचार कर रहे हों।
-
-      '
+    en: When establishing a recitation habit, choose a manageable pace and attend to the meaning.
+      Afterward, notice one opportunity to act with more patience or kindness; avoid treating
+      a count as a guaranteed result.
+    hi: पाठ की आदत बनाते समय सहज गति चुनें और अर्थ पर ध्यान दें। बाद में धैर्य या करुणा से
+      व्यवहार करने का एक अवसर पहचानें; पाठ की संख्या को निश्चित फल की गारंटी न मानें।
 ---

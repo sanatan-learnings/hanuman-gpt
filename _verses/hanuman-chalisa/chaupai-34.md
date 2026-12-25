@@ -104,21 +104,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Devotion to Hanuman ensures an auspicious death and spiritual progress that
-      carries forward across lifetimes.
-
-      '
-    hi: 'हनुमान की भक्ति एक शुभ मृत्यु और आध्यात्मिक प्रगति सुनिश्चित करती है जो जीवनकाल
-      में आगे बढ़ती है।
-
-      '
+    en: This verse expresses the devotee's hope of remaining close to Rama beyond death. It
+      also invites a life shaped by the values you wish to hold at its end.
+    hi: यह चौपाई मृत्यु के पार भी राम के निकट रहने की भक्त की आशा व्यक्त करती है। यह उन मूल्यों
+      के साथ जीने की प्रेरणा भी देती है जिन्हें अंत तक संजोना चाहते हैं।
   when_to_use:
-    en: 'Recite this verse when contemplating mortality or when you want assurance
-      that your spiritual efforts create lasting benefits beyond this life.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब मृत्यु पर विचार कर रहे हों या जब आश्वासन चाहते हों
-      कि आपके आध्यात्मिक प्रयास इस जीवन से परे स्थायी लाभ उत्पन्न करते हैं।
-
-      '
+    en: When reflecting on life's uncertainty, remember Rama and ask what matters most today.
+      Make time for a loved one, repair a hurt where possible, or complete a meaningful duty.
+    hi: जीवन की अनिश्चितता पर विचार हो तो राम का स्मरण करें और पूछें कि आज सबसे जरूरी क्या
+      है। किसी प्रियजन को समय दें, संभव हो तो मनमुटाव सुधारें या सार्थक जिम्मेदारी पूरी करें।
 ---

@@ -94,14 +94,13 @@ story:
     से परे है।
 practical_application:
   teaching:
-    en: True wisdom means guiding others toward righteousness, even when it requires
-      difficult choices that challenge family or social loyalties.
-    hi: सच्चे ज्ञान का अर्थ है दूसरों को धर्म की ओर मार्गदर्शन करना, भले ही इसके लिए
-      कठिन विकल्पों की आवश्यकता हो जो पारिवारिक या सामाजिक वफादारी को चुनौती देते
-      हैं।
+    en: Vibhishana's acceptance of counsel invites the courage to choose what is right despite
+      pressure. Seek guidance that strengthens conscience and responsible action.
+    hi: विभीषण का परामर्श स्वीकार करना दबाव में भी सही मार्ग चुनने का साहस सिखाता है। ऐसा
+      मार्गदर्शन लें जो अंतरात्मा और जिम्मेदार कर्म को मजबूत करे।
   when_to_use:
-    en: Recite this verse when you need courage to give moral guidance that might
-      be unpopular, or when facing conflicts between loyalty and righteousness.
-    hi: इस चौपाई का पाठ करें जब नैतिक मार्गदर्शन देने का साहस चाहिए जो अलोकप्रिय हो
-      सकता है, या जब वफादारी और धर्म के बीच संघर्ष का सामना करना हो।
+    en: When loyalty to a group conflicts with your values, speak with a trustworthy adviser.
+      Identify one honest step and consider how to take it safely and responsibly.
+    hi: जब समूह के प्रति निष्ठा और आपके मूल्यों में टकराव हो, किसी विश्वसनीय मार्गदर्शक से
+      बात करें। एक ईमानदार कदम पहचानें और उसे सुरक्षित तथा जिम्मेदारी से उठाने का उपाय सोचें।
 ---

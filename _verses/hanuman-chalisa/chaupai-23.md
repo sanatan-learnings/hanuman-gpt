@@ -95,15 +95,15 @@ story:
     जो केवल धर्म की सेवा में उपयोग की जाती थी।
 practical_application:
   teaching:
-    en: True power lies not just in strength but in the self-control to use that strength
-      only for righteous purposes.
-    hi: सच्ची शक्ति केवल बल में नहीं बल्कि उस बल को केवल धर्म के उद्देश्यों के लिए
-      उपयोग करने के आत्म-नियंत्रण में निहित है।
+    en: Hanuman can contain his own immense power. Self-restraint is a form of strength, especially
+      when you have the ability to intimidate or retaliate.
+    hi: हनुमान अपने अपार तेज को स्वयं संभालते हैं। विशेषकर जब डराने या बदला लेने की सामर्थ्य
+      हो, तब संयम भी शक्ति का रूप है।
   when_to_use:
-    en: Recite this verse when you need to cultivate self-control over your own power,
-      anger, or abilities, ensuring they serve dharma.
-    hi: इस छंद का पाठ तब करें जब आपको अपनी शक्ति, क्रोध या क्षमताओं पर आत्म-नियंत्रण
-      विकसित करने की आवश्यकता हो, यह सुनिश्चित करते हुए कि वे धर्म की सेवा करें।
+    en: When anger rises, pause before speaking or sending a message. Decide what outcome
+      is fair, then respond firmly without humiliation or threats.
+    hi: क्रोध उठे तो बोलने या संदेश भेजने से पहले रुकें। तय करें कि न्यायपूर्ण परिणाम क्या
+      है, फिर अपमान या धमकी दिए बिना दृढ़ता से उत्तर दें।
 puranic_context:
 - id: hanuman-power-and-restraint
   type: concept

@@ -97,16 +97,15 @@ story:
     दी, यह प्रदर्शित करते हुए कि वे बंधन में रहते हुए भी राज्य को नष्ट कर सकते थे।
 practical_application:
   teaching:
-    en: Adaptability in approach - being gentle with those who need comfort and fierce
-      with those who oppose righteousness - is a sign of true wisdom.
-    hi: दृष्टिकोण में अनुकूलनशीलता - जिन्हें सांत्वना की आवश्यकता है उनके साथ कोमल
-      होना और जो धर्म का विरोध करते हैं उनके साथ कठोर होना - सच्चे ज्ञान का संकेत
-      है।
+    en: Hanuman adapts his form to the needs of the task. Wisdom includes knowing when gentleness
+      will help and when firm action is needed.
+    hi: हनुमान कार्य की आवश्यकता के अनुसार अपना रूप बदलते हैं। कब कोमलता उपयोगी है और कब दृढ़ता
+      आवश्यक है, यह पहचानना भी विवेक है।
   when_to_use:
-    en: Recite this verse when you need to adapt your approach to different situations,
-      showing gentleness or strength as circumstances require.
-    hi: इस चौपाई का पाठ करें जब आपको विभिन्न परिस्थितियों में अपने दृष्टिकोण को अनुकूलित
-      करने की आवश्यकता हो, परिस्थितियों के अनुसार कोमलता या शक्ति प्रदर्शित करते हुए।
+    en: When a familiar approach fails, consider what the situation needs. Offer patience
+      to someone distressed, or set a clear boundary where harm must stop.
+    hi: जब पुराना तरीका काम न करे, विचार करें कि परिस्थिति को किस प्रकार के व्यवहार की जरूरत
+      है। दुखी व्यक्ति को धैर्य दें या जहां हानि रोकनी हो वहां स्पष्ट सीमा रखें।
 puranic_context:
 - id: hanuman-discovers-sita
   type: story

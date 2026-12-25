@@ -92,13 +92,13 @@ story:
     करने की क्षमता से अधिक है। हनुमान की महिमा गाई जाती है लेकिन कभी समाप्त नहीं होती।
 practical_application:
   teaching:
-    en: Divine glory is infinite and beyond complete description - our attempts to
-      praise and understand should be offered with humility.
-    hi: दिव्य महिमा अनंत है और पूर्ण वर्णन से परे - हमारे प्रशंसा और समझ के प्रयास
-      विनम्रता के साथ प्रस्तुत किए जाने चाहिए।
+    en: The limits of praise invite humility about what words and judgments can capture. Give
+      sincere service room to speak through action.
+    hi: स्तुति की सीमा यह याद दिलाती है कि शब्द और हमारे आकलन सब कुछ व्यक्त नहीं कर सकते।
+      सच्ची सेवा को कर्मों के माध्यम से प्रकट होने दें।
   when_to_use:
-    en: Recite this verse when you need to cultivate humility before the divine mystery,
-      or when you recognize the limitations of words and intellect.
-    hi: इस चौपाई का पाठ करें जब दिव्य रहस्य के सामने विनम्रता विकसित करने की आवश्यकता
-      हो, या जब शब्दों और बुद्धि की सीमाओं को पहचानें।
+    en: When you feel compelled to announce your worth or compare achievements, return to
+      the task at hand. Complete one act of care without advertising it.
+    hi: जब अपनी महत्ता बताने या उपलब्धियों की तुलना करने की इच्छा हो, सामने के काम पर लौटें।
+      किसी की भलाई का एक काम उसका प्रचार किए बिना पूरा करें।
 ---

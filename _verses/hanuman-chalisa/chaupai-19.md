@@ -118,24 +118,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'When we carry divine grace and act with faith in service of a higher purpose,
-      seemingly impossible obstacles become naturally surmountable.
-
-      '
-    hi: 'जब हम दिव्य कृपा को धारण करते हैं और उच्च उद्देश्य की सेवा में विश्वास के
-      साथ कार्य करते हैं, तो असंभव प्रतीत होने वाली बाधाएं स्वाभाविक रूप से पार की
-      जा सकती हैं।
-
-      '
+    en: Carrying Rama's ring, Hanuman crosses the ocean with a clear mission. Remembering
+      a trusted purpose can help you meet uncertainty with resolve.
+    hi: राम की मुद्रिका लेकर हनुमान स्पष्ट उद्देश्य से समुद्र पार करते हैं। विश्वसनीय उद्देश्य
+      का स्मरण अनिश्चितता का सामना दृढ़ता से करने में सहारा दे सकता है।
   when_to_use:
-    en: 'Recite this verse when facing a daunting challenge in service of a righteous
-      cause, to remember that divine grace makes miracles natural.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब धर्मपूर्ण कारण की सेवा में भयावह चुनौती का सामना
-      करना हो, याद रखने के लिए कि दिव्य कृपा चमत्कारों को स्वाभाविक बनाती है।
-
-      '
+    en: Before a daunting task, recall why it matters and who can support you. Remember Rama,
+      prepare what you need, and take the next realistic step.
+    hi: कठिन काम से पहले याद करें कि वह क्यों जरूरी है और किसका सहयोग मिल सकता है। राम का
+      स्मरण करें, आवश्यक तैयारी करें और अगला संभव कदम उठाएं।
 puranic_context:
 - id: hanuman-crosses-ocean-with-rama-ring
   type: story

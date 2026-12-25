@@ -90,13 +90,13 @@ story:
     है - वे सुनिश्चित करते हैं कि केवल ईमानदार भक्त ही दिव्य के पास पहुंचें।
 practical_application:
   teaching:
-    en: Approaching the divine through sincere devotion to Hanuman ensures that your
-      path is blessed and guided by one closest to the divine.
-    hi: हनुमान के प्रति ईमानदार भक्ति के माध्यम से दिव्य की ओर जाना सुनिश्चित करता
-      है कि आपका मार्ग दिव्य के सबसे करीबी द्वारा आशीर्वादित और मार्गदर्शित है।
+    en: Hanuman's place at Rama's door invites reflection on how devotion prepares your conduct.
+      Let humility, honesty, and service guide your approach to Rama.
+    hi: राम के द्वार पर हनुमान का स्थान भक्ति के अनुरूप आचरण पर मनन की प्रेरणा देता है। विनम्रता,
+      सच्चाई और सेवा के साथ राम की ओर बढ़ें।
   when_to_use:
-    en: Recite this verse when seeking access to divine grace, remembering that Hanuman
-      guides sincere devotees toward spiritual fulfillment.
-    hi: इस चौपाई का पाठ करें जब दिव्य कृपा तक पहुंच चाहिए, याद रखते हुए कि हनुमान
-      ईमानदार भक्तों को आध्यात्मिक पूर्णता की ओर मार्गदर्शन करते हैं।
+    en: Before prayer, notice whether an unresolved action calls for repair. Apologize sincerely
+      or fulfill a neglected duty as a practical expression of devotion.
+    hi: प्रार्थना से पहले देखें कि क्या किसी व्यवहार को सुधारने की जरूरत है। सच्चे मन से क्षमा
+      मांगें या उपेक्षित कर्तव्य निभाकर भक्ति को कर्म में व्यक्त करें।
 ---

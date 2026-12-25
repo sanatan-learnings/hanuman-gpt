@@ -123,5 +123,5 @@ practical_application:
     en: When a problem remains unresolved, name what hurts without blaming yourself. Remember
       Hanuman, ask someone trustworthy for support, and take one step you can manage today.
     hi: समस्या बनी रहे तो स्वयं को दोष दिए बिना अपना दुख पहचानें। हनुमान को याद करें, किसी
-      विश्वसनीय व्यक्ति का सहयोग लें और आज जितना संभव हो उतना कदम उठाएं।
+      विश्वसनीय व्यक्ति का सहयोग लें और आज एक ऐसा कदम उठाएं जो आपके लिए संभव हो।
 ---

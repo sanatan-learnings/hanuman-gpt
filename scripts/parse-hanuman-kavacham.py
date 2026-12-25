@@ -2,6 +2,7 @@
 """Parse the selected Kavacham without normalizing its Sanskrit or numbering."""
 from pathlib import Path
 import re
+import unicodedata
 
 import yaml
 
@@ -14,6 +15,15 @@ NUMBER = re.compile(r'॥ ([0-9]+)$')
 OPENING = 'अस्य श्री हनुमत् कवचस्तोत्रमहामन्त्रस्य वसिष्ठ ऋषिः अनुष्टुप् छन्दः श्री हनुमान् देवता मारुतात्मज इति बीजं अञ्जनासूनुरिति शक्तिः वायुपुत्र इति कीलकं हनुमत्प्रसाद सिद्ध्यर्थे जपे विनियोगः ॥'
 CLOSING = 'इति श्री हनुमत् कवचम् ॥'
 LINE_COUNTS = [4, 4] + [2] * 13 + [3, 4]
+
+
+def is_sanskrit_line(line):
+    body = NUMBER.sub('', line)
+    categories = [unicodedata.category(char) if '\u0900' <= char <= '\u097f' else ''
+                  for char in body]
+    return (any(category.startswith('L') for category in categories)
+            and all(char in ' ।॥' or category.startswith(('L', 'M'))
+                    for char, category in zip(body, categories)))
 
 
 def parse_text(text):
@@ -29,7 +39,7 @@ def parse_text(text):
         position = len(verses) + 1
         if position > 17 or int(match[1]) != position or len(pending) != LINE_COUNTS[position - 1]:
             raise ValueError(f'Source line {number}: unexpected verse number or line count')
-        if any(not re.search(r'[\u0900-\u097f]', value) for _, value in pending):
+        if any(not is_sanskrit_line(value) for _, value in pending):
             raise ValueError(f'Source line {number}: unexpected non-Sanskrit material')
         verses[f'shloka-{position:02d}'] = {
             'devanagari': '\n'.join(value for _, value in pending),

@@ -60,6 +60,11 @@ class HanumanKavachamTests(unittest.TestCase):
 
     def test_unclassified_material_and_numbering_errors_fail_without_overwriting(self):
         for text in [self.source + '\nunknown material\n',
+                     self.source.replace('नमामि तं प्राञ्जलिराञ्जनेयम् ॥ 1', 'English commentary ॥ 1'),
+                     self.source.replace('उल्लङ्घ्य सिन्धोस्सलिलं सलीलं', 'English commentary ।'),
+                     self.source.replace('उल्लङ्घ्य सिन्धोस्सलिलं सलीलं', 'उल्लङ्घ्य English commentary'),
+                     self.source.replace('नमामि तं प्राञ्जलिराञ्जनेयम् ॥ 1', '॥ 1'),
+                     self.source.replace('उल्लङ्घ्य सिन्धोस्सलिलं सलीलं', 'उल्लङ्घ्य 123'),
                      self.source.replace('॥ 2', '॥ 3'),
                      self.source.replace('स्थिरां सुकीर्तिमारोग्यं लभते शाश्वतं सुखम् ॥ 16', ''),
                      self.source.replace('पादौ वायुसुतः', 'unclassified line\nपादौ वायुसुतः'),

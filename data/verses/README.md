@@ -73,6 +73,13 @@ Regenerate and validate without generating pages or calling external APIs:
   - 8 padas (`pada-01` to `pada-08`)
 - **Description**: Eight devotional verses (padas) for removing obstacles, attributed to Goswami Tulsidas
 
+### hanuman-stuti.yml
+- **Definitive input**: [selected Sanskrit Documents text](../sources/hanuman-stuti.txt).
+- **Structure**: Four two-line shlokas (`shloka-01`–`shloka-04`), with printed Devanagari numbers retained in the text and `source_number`. Inclusive `source_lines` link each entry to its unchanged source.
+- **Non-verse material**: The source title and closing `॥ ॐ तत्सत् ॥` are recorded in `_meta.nonverse`, outside the four-entry sequence. The marked source metadata is excluded by the shared reader.
+- **Reading**: All four entries have reviewed English/Hindi text-only pages. Transliteration and Roman word glosses are derived using the collection's `iso15919` setting.
+- **Regeneration**: `./venv/bin/python scripts/parse-hanuman-stuti.py`; the parser rejects unclassified material or numbering errors before writing output.
+
 ## Creating New Collections
 
 Use `TEMPLATE.yml` as a starting point for new collections. Follow these guidelines:

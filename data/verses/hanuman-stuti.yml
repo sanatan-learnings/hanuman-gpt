@@ -1,0 +1,62 @@
+# Parsed from the selected definitive Hanuman Stuti source.
+
+_meta:
+  collection: hanuman-stuti
+  source: https://sanskritdocuments.org/doc_hanumaana/hanumatstuti.html
+  source_file: data/sources/hanuman-stuti.txt
+  source_attribution: Ananda Ramayana, Manohara Kanda.13-8-11 (as attributed by the selected reference)
+  description: Four Sanskrit verses centered on Hanuman’s twelve names
+  counts:
+    shloka: 4
+  nonverse:
+  - kind: title
+    text: श्रीहनूमत्स्तुती
+    source_lines:
+    - 13
+    - 13
+  - kind: closing
+    text: ॥ ॐ तत्सत् ॥
+    source_lines:
+    - 27
+    - 27
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+shloka-01:
+  devanagari: 'हनुमानञ्जनासूनुर्वायुपुत्रो महाबलः ।
+
+    रामेष्टः फाल्गुनसखः पिङ्गाक्षोऽमितविक्रमः ॥ १॥'
+  verse_type: shloka
+  source_number: १
+  source_lines:
+  - 15
+  - 16
+shloka-02:
+  devanagari: 'उदधिक्रमणश्चैव सीताशोकविनाशनः ।
+
+    लक्ष्मणप्राणदाता च दशग्रीवस्य दर्पहा ॥ २॥'
+  verse_type: shloka
+  source_number: २
+  source_lines:
+  - 18
+  - 19
+shloka-03:
+  devanagari: 'एवं द्वादश नामानि कपीन्द्रस्य महात्मनः ।
+
+    स्वापकाले प्रबोधे च यात्राकाले च यः पठेत् ॥ ३॥'
+  verse_type: shloka
+  source_number: ३
+  source_lines:
+  - 21
+  - 22
+shloka-04:
+  devanagari: 'तस्य सर्व भयं नास्ति रणे च विजयी भवेत् ।
+
+    राजद्वारे गह्वरे च भयं नास्ति कदाचन ॥ ४॥'
+  verse_type: shloka
+  source_number: ४
+  source_lines:
+  - 24
+  - 25

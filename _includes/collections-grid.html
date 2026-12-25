@@ -5,7 +5,7 @@
         {% if coll.enabled %}
             {% assign coll_verses = site.verses | where: "collection_key", coll_key %}
             {% assign verse_count = coll_verses | size %}
-            <a href="{{ coll.permalink_base | relative_url }}" class="collection-card" style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');">
+            <a href="{{ coll.permalink_base | relative_url }}" class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
                 <div class="collection-card-overlay">
                     <div class="collection-header">
                         <span class="collection-icon">{{ coll.icon }}</span>
@@ -15,8 +15,8 @@
                                 <span data-lang="hi">{{ coll.name_hi }}</span>
                             </h3>
                             <p class="collection-author">
-                                <span data-lang="en">by {{ coll.author_en }}</span>
-                                <span data-lang="hi">{{ coll.author_hi }} द्वारा</span>
+                                <span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span>
+                                <span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span>
                             </p>
                         </div>
                     </div>
@@ -27,7 +27,7 @@
                     <div class="collection-footer">
                         <span class="verse-count">
                             <span data-lang="en">{{ verse_count }} verses</span>
-                            <span data-lang="hi">{{ verse_count }} चौपाई</span>
+                            <span data-lang="hi">{{ verse_count }} {{ coll.verse_label_hi | default: 'चौपाई' }}</span>
                         </span>
                         <span class="collection-link">
                             <span data-lang="en">Explore →</span>

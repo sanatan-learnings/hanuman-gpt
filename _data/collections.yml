@@ -80,13 +80,17 @@ hanuman-kavacham:
 
 hanuman-stuti:
   key: "hanuman-stuti"
+  canonical_entries: 4
+  transliteration_scheme: iso15919
+  text_only: true
+  verse_label_hi: "श्लोक"
   name_en: "Hanuman Stuti"
   name_hi: "हनुमान स्तुति"
   author_en: "Traditional"
   author_hi: "पारंपरिक"
-  description_en: "Hymn of praise glorifying Lord Hanuman"
-  description_hi: "भगवान हनुमान की महिमा का स्तुति गान"
+  description_en: "Four Sanskrit verses remembering Hanuman's twelve names, with English and Hindi explanations"
+  description_hi: "हनुमानजी के बारह नामों का स्मरण कराने वाले चार संस्कृत श्लोक, अंग्रेज़ी और हिंदी अर्थ सहित"
   permalink_base: "/hanuman-stuti/"
   icon: "✨"
   subdirectory: "hanuman-stuti"
-  enabled: false
+  enabled: true

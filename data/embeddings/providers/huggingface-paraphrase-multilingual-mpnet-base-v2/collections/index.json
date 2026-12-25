@@ -64,6 +64,18 @@
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
       "path": "sundar-kaand.json",
       "provider": "huggingface"
+    },
+    {
+      "collection": "hanuman-stuti",
+      "path": "hanuman-stuti.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 4,
+        "hi": 4
+      },
+      "checksum": "bf769a70b7ccad66e87a9b2992acac2206a0e8352dc98038a658fe665ec6d1db"
     }
   ]
 }

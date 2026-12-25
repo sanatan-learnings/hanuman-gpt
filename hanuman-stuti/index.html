@@ -1,62 +1,45 @@
 ---
 layout: default
 title: Hanuman Stuti
+description: Four Sanskrit verses remembering Hanumanji's twelve names, with English and Hindi explanations.
+permalink: /hanuman-stuti/
 ---
-{% assign t_en = site.data.translations.en %}
-{% assign t_hi = site.data.translations.hi %}
 {% assign coll = site.data.collections.hanuman-stuti %}
+{% assign verses = site.verses | where: "collection_key", "hanuman-stuti" | sort: "verse_number" %}
 
 <div class="hero-section">
     <div class="collection-banner">
         <span class="collection-icon-large">{{ coll.icon }}</span>
-        <h1>
-            <span data-lang="en">{{ coll.name_en }}</span>
-            <span data-lang="hi">{{ coll.name_hi }}</span>
-        </h1>
-        <p class="collection-author-large">
-            <span data-lang="en">by {{ coll.author_en }}</span>
-            <span data-lang="hi">{{ coll.author_hi }} द्वारा</span>
-        </p>
-        <p class="collection-description-large">
-            <span data-lang="en">{{ coll.description_en }}</span>
-            <span data-lang="hi">{{ coll.description_hi }}</span>
-        </p>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">Twelve names to remember Hanumanji</span><span data-lang="hi">हनुमानजी का स्मरण कराने वाले बारह नाम</span></p>
     </div>
-
+    <p class="site-description">
+        <span data-lang="en">What can a name help you remember? This short Sanskrit hymn recalls Hanumanji through his family, relationships, strength and acts of service. The first two shlokas name him in twelve ways; the next two describe remembrance in daily life and express the hymn's devotional assurance.</span>
+        <span data-lang="hi">एक नाम हमें क्या याद दिला सकता है? यह छोटी संस्कृत स्तुति हनुमानजी के परिवार, संबंधों, बल और सेवा-कार्यों के माध्यम से उनका स्मरण कराती है। पहले दो श्लोकों में उनके बारह नाम हैं; अगले दो श्लोक दैनिक जीवन में स्मरण के अवसर बताते हैं और भक्ति का आश्वासन व्यक्त करते हैं।</span>
+    </p>
+    <p><span data-lang="en">All four shlokas are available with English and Hindi explanations.</span><span data-lang="hi">चारों श्लोक अंग्रेज़ी और हिंदी अर्थ सहित उपलब्ध हैं।</span></p>
     <div class="quick-actions">
-        <a href="{{ '/chalisa/book' | relative_url }}?collection=hanuman-stuti" class="btn-primary">📕 <span data-lang="en">Generate Book</span><span data-lang="hi">पुस्तक बनाएं</span></a>
+        <a href="{{ '/hanuman-stuti/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Start with the first shloka →</span><span data-lang="hi">पहले श्लोक से पढ़ें →</span></a>
     </div>
 </div>
 
 <section class="verse-navigation">
-    <h3>✨ <span data-lang="en">Hanuman Stuti Verses</span><span data-lang="hi">हनुमान स्तुति पद</span></h3>
+    <h2><span data-lang="en">Read the four shlokas</span><span data-lang="hi">चारों श्लोक पढ़ें</span></h2>
     <div class="verse-grid">
-        {% assign verses = site.verses | where: "collection_key", "hanuman-stuti" | sort: "verse_number" %}
-        {% if verses.size > 0 %}
-            {% for verse in verses %}
-            <a href="{{ verse.url | relative_url }}" class="verse-card">
-                {% if verse.image %}
-                <div class="card-image">
-                    <img src="{{ verse.image | relative_url }}" alt="{{ verse.title_en }}" loading="lazy">
-                </div>
-                {% endif %}
-                <div class="card-content">
-                    <div class="verse-number">
-                        <span data-lang="en">Verse {{ verse.verse_number }}</span>
-                        <span data-lang="hi">पद {{ verse.verse_number }}</span>
-                    </div>
-                    <div class="verse-title">
-                        <span data-lang="en">{{ verse.title_en }}</span>
-                        <span data-lang="hi">{{ verse.title_hi }}</span>
-                    </div>
-                </div>
-            </a>
-            {% endfor %}
-        {% else %}
-            <div class="placeholder-message">
-                <p data-lang="en">📝 Verses coming soon...</p>
-                <p data-lang="hi">📝 शीघ्र ही उपलब्ध होगा...</p>
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p>{{ verse.devanagari | newline_to_br }}</p>
             </div>
-        {% endif %}
+        </a>
+        {% endfor %}
     </div>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">Source and reading context</span><span data-lang="hi">स्रोत और पाठ-संदर्भ</span></h2>
+    <p><span data-lang="en">Our <a href="https://sanskritdocuments.org/doc_hanumaana/hanumatstuti.html">selected source</a> attributes this version to the Ananda Ramayana, Manohara Kanda (13.8–11). Its wording and numbering are preserved here. The explanations and reflections are reading aids.</span><span data-lang="hi">हमारा <a href="https://sanskritdocuments.org/doc_hanumaana/hanumatstuti.html">चुना हुआ स्रोत</a> इस पाठ को आनंद रामायण, मनोहर कांड (13.8–11) से संबद्ध बताता है। यहाँ उसी के शब्द और क्रमांक रखे गए हैं। अर्थ और चिंतन पाठ को समझने में सहायक हैं।</span></p>
+    <p><span data-lang="en">The source closes with:</span><span data-lang="hi">स्रोत की समापन-पंक्ति है:</span> <span lang="sa">॥ ॐ तत्सत् ॥</span></p>
 </section>

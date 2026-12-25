@@ -42,6 +42,18 @@
         "en": 44,
         "hi": 44
       }
+    },
+    {
+      "collection": "hanuman-stuti",
+      "path": "/data/embeddings/providers/openai/collections/hanuman-stuti.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 4,
+        "hi": 4
+      },
+      "checksum": "55c35259eeb535353ea83c9ff270db27fe64fed4f0fe5f04992d1fa1345a7fa1"
     }
   ]
 }

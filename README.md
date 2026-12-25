@@ -36,11 +36,12 @@ See [monitoring access and current instrumentation](docs/guides/observability.md
 | [Bajrang Baan](https://hanumanji.ai/bajrang-baan/) | 59 |
 | [Hanuman Bahuk](https://hanumanji.ai/hanuman-bahuk/) | 44 |
 | [Sankat Mochan Hanumanashtak](https://hanumanji.ai/sankat-mochan-hanumanashtak/) | 8 |
+| [Hanuman Stuti](https://hanumanji.ai/hanuman-stuti/) | 4; text only |
 
 These counts describe published pages, not uniform translation, source-review or
 media completeness. Sundar Kaand is partial; its latest ten entries are text only.
-Hanuman Bahuk audio is also partial. Hanuman Stuti and Hanuman Kavacham are planned
-and disabled. See the [coverage audit](docs/reference/content-coverage.md) for scope,
+Hanuman Bahuk audio is also partial. Hanuman Stuti has four text-only pages;
+images and audio will come later. Hanuman Kavacham remains planned and disabled. See the [coverage audit](docs/reference/content-coverage.md) for scope,
 media counts and how to verify them.
 
 ## Run locally

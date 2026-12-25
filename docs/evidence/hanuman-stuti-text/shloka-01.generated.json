@@ -1,0 +1,101 @@
+{
+  "devanagari": "हनुमानञ्जनासूनुर्वायुपुत्रो महाबलः ।\nरामेष्टः फाल्गुनसखः पिङ्गाक्षोऽमितविक्रमः ॥ १॥",
+  "transliteration": "hanumānañjanāsūnurvāyuputro mahābalaḥ । rāmeṣṭaḥ phālgunasakhaḥ piṅgākṣo’mitavikramaḥ ॥ १॥",
+  "title_en": "Hanuman’s First Eight Names",
+  "title_hi": "हनुमान के प्रथम आठ नाम",
+  "phonetic_notes": [
+    {
+      "word": "हनुमानञ्जनासूनुर्वायुपुत्रो",
+      "phonetic": "ha-nu-mā-nañ-ja-nā-sū-nur-vā-yu-pu-tro",
+      "emphasis": "third, sixth, seventh, ninth, and twelfth syllables"
+    },
+    {
+      "word": "महाबलः",
+      "phonetic": "ma-hā-ba-laḥ",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "रामेष्टः",
+      "phonetic": "rā-meṣ-ṭaḥ",
+      "emphasis": "first and second syllables"
+    },
+    {
+      "word": "फाल्गुनसखः",
+      "phonetic": "phāl-gu-na-sa-khaḥ",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पिङ्गाक्षोऽमितविक्रमः",
+      "phonetic": "piṅ-gāk-ṣo-mi-ta-vi-kra-maḥ",
+      "emphasis": "second and third syllables"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "हनुमानञ्जनासूनुर्वायुपुत्रो",
+      "roman": "hanumānañjanāsūnurvāyuputro",
+      "meaning": {
+        "en": "Hanuman; son of Añjanā; son of Vāyu, the wind god",
+        "hi": "हनुमान; अंजना के पुत्र; वायुदेव के पुत्र"
+      }
+    },
+    {
+      "word": "महाबलः",
+      "roman": "mahābalaḥ",
+      "meaning": {
+        "en": "one of great strength",
+        "hi": "महान बल वाले"
+      }
+    },
+    {
+      "word": "रामेष्टः",
+      "roman": "rāmeṣṭaḥ",
+      "meaning": {
+        "en": "dear to Rama",
+        "hi": "राम के प्रिय"
+      }
+    },
+    {
+      "word": "फाल्गुनसखः",
+      "roman": "phālgunasakhaḥ",
+      "meaning": {
+        "en": "friend of Phālguna (Arjuna)",
+        "hi": "फाल्गुन अर्थात् अर्जुन के सखा"
+      }
+    },
+    {
+      "word": "पिङ्गाक्षोऽमितविक्रमः",
+      "roman": "piṅgākṣo’mitavikramaḥ",
+      "meaning": {
+        "en": "tawny-eyed; of immeasurable valor",
+        "hi": "पीताभ-भूरे नेत्रों वाले; असीम पराक्रम वाले"
+      }
+    }
+  ],
+  "meaning": "The first printed group joins three names by sandhi: *hanumān* (Hanuman), *añjanāsūnuḥ* (Añjanā’s son), and *vāyuputraḥ* (Vāyu’s son). Both *sūnu* and *putra* mean “son.” In *mahābalaḥ*, *mahā* means “great” and *bala* means “strength.” *Rāmeṣṭaḥ* combines *Rāma* and *iṣṭa*, meaning “dear to Rama.” *Phālgunasakhaḥ* combines *Phālguna*, a name of Arjuna, and *sakha*, “friend.” The final printed group joins *piṅgākṣaḥ* (*piṅga*, “tawny,” and *akṣa*, “eye”) with *amitavikramaḥ* (*amita*, “immeasurable,” and *vikrama*, “valor”). The avagraha (ऽ) marks the elision of the initial *a* of *amita* in recitation.",
+  "literal_translation": {
+    "en": "Hanuman, son of Añjanā, son of Vāyu, of great strength, dear to Rama, friend of Phālguna, tawny-eyed, and of immeasurable valor.",
+    "hi": "हनुमान—अंजना के पुत्र, वायुदेव के पुत्र, महान बल वाले, राम के प्रिय, फाल्गुन के सखा, पीताभ-भूरे नेत्रों वाले और असीम पराक्रम वाले।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse places Hanuman’s strength and valor alongside his bonds of affection and friendship. For a devotee, this pairing offers a way to reflect on courage guided by loyalty and expressed through service.",
+    "hi": "यह श्लोक हनुमान के बल और पराक्रम के साथ उनके स्नेह और मैत्री के संबंधों को भी याद करता है। भक्त के लिए यह स्मरण इस बात पर विचार करने का अवसर है कि साहस निष्ठा से दिशा पाकर सेवा में कैसे प्रकट हो सकता है।"
+  },
+  "story": {
+    "en": "The reference attributes this four-verse hymn to the *Ānanda Rāmāyaṇa*, Manohara Kāṇḍa 13.8–11. This opening verse lists eight names and epithets rather than narrating an episode. The next verse adds four names tied to Hanuman’s deeds, and the third identifies the resulting list as twelve names and mentions reciting them at bedtime, on waking, and when setting out on a journey.",
+    "hi": "संदर्भ के अनुसार यह चार श्लोकों की स्तुति *आनन्द रामायण* के मनोहर काण्ड (१३.८–११) से है। आरंभिक श्लोक किसी घटना का वर्णन नहीं करता, बल्कि हनुमान के आठ नाम और विशेषण गिनाता है। अगले श्लोक में उनके कार्यों से जुड़े चार और नाम आते हैं। तीसरा श्लोक इन बारह नामों का उल्लेख करता है और सोते समय, जागने पर तथा यात्रा के लिए निकलते समय उनके पाठ की बात कहता है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let loyalty and care guide your strength. In a difficult moment, ask how your courage can serve someone besides yourself.",
+      "hi": "अपने बल का उपयोग निष्ठा और दूसरों की भलाई के लिए करें। कठिन घड़ी में सोचें कि आपका साहस किसी और के काम कैसे आ सकता है।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse as part of the twelve-name hymn at bedtime, on waking, or before a journey, as a devotional practice rather than a guarantee of safety.",
+      "hi": "बारह नामों की स्तुति के अंश के रूप में इस श्लोक का पाठ सोते समय, जागने पर या यात्रा पर निकलने से पहले करें। इसे भक्ति का अभ्यास समझें, सुरक्षा की गारंटी नहीं।"
+    }
+  },
+  "translation": {
+    "en": "Hanuman, son of Añjanā, son of Vāyu, of great strength, dear to Rama, friend of Phālguna, tawny-eyed, and of immeasurable valor."
+  }
+}

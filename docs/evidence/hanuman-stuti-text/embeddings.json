@@ -1,0 +1,140 @@
+{
+  "document_builder": "SDK build_document; no existing document regeneration",
+  "reports": [
+    {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "new_vectors": 8,
+      "counts": {
+        "en": 4,
+        "hi": 4
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "api": "https://api.openai.com/v1/embeddings",
+        "usage": {
+          "prompt_tokens": 4779,
+          "total_tokens": 4779
+        }
+      },
+      "documents": [
+        {
+          "verse_id": "shloka-01",
+          "language": "en",
+          "sha256": "592063ed16107a71c82990b011e976be6711c8d2f92da4ad5ad272bb8151052d"
+        },
+        {
+          "verse_id": "shloka-01",
+          "language": "hi",
+          "sha256": "967abf05a3a3654effff2bf98539a3cfe79cba0bda96b931813a0e8742d1356f"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "en",
+          "sha256": "9282db18c46be67f23657a7b7e51bc16aa0f1bacd84a944ef37cc0958dc5517b"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "hi",
+          "sha256": "ef6dc412ad12522cf162650784ae8cac2286955d90c92c145f0809833c942e80"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "en",
+          "sha256": "ad62c0f797f5893d918ae323e7b8490c72ccf5a502156793ef667afe9d63fd2f"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "hi",
+          "sha256": "e0d374c70370bb7733d0e15169f61c22f5e6adb44cbe136a291aaa17713ac084"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "en",
+          "sha256": "cc0d7c7fcfc3fec9274e83e9eb55090251935d4579210770f8649b32831343b8"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "hi",
+          "sha256": "e2da86610d60e57f93e9d778ce77dbc31f44d0f9766498d071e173abca774f1f"
+        }
+      ]
+    },
+    {
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "new_vectors": 8,
+      "counts": {
+        "en": 4,
+        "hi": 4
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "execution": "local SentenceTransformer.encode",
+        "normalize_embeddings": false,
+        "max_seq_length": 128,
+        "model_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+        "versions": {
+          "sentence-transformers": "6.3.0",
+          "transformers": "5.27.1",
+          "torch": "2.16.0"
+        },
+        "elapsed_seconds": 2.2,
+        "baseline_checks": [
+          {
+            "language": "en",
+            "cosine_to_existing": 0.9999999584241924
+          },
+          {
+            "language": "hi",
+            "cosine_to_existing": 1.000000044189577
+          }
+        ]
+      },
+      "documents": [
+        {
+          "verse_id": "shloka-01",
+          "language": "en",
+          "sha256": "592063ed16107a71c82990b011e976be6711c8d2f92da4ad5ad272bb8151052d"
+        },
+        {
+          "verse_id": "shloka-01",
+          "language": "hi",
+          "sha256": "967abf05a3a3654effff2bf98539a3cfe79cba0bda96b931813a0e8742d1356f"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "en",
+          "sha256": "9282db18c46be67f23657a7b7e51bc16aa0f1bacd84a944ef37cc0958dc5517b"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "hi",
+          "sha256": "ef6dc412ad12522cf162650784ae8cac2286955d90c92c145f0809833c942e80"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "en",
+          "sha256": "ad62c0f797f5893d918ae323e7b8490c72ccf5a502156793ef667afe9d63fd2f"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "hi",
+          "sha256": "e0d374c70370bb7733d0e15169f61c22f5e6adb44cbe136a291aaa17713ac084"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "en",
+          "sha256": "cc0d7c7fcfc3fec9274e83e9eb55090251935d4579210770f8649b32831343b8"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "hi",
+          "sha256": "e2da86610d60e57f93e9d778ce77dbc31f44d0f9766498d071e173abca774f1f"
+        }
+      ]
+    }
+  ]
+}

@@ -70,7 +70,7 @@ description: "Generate a printable book version of Hanuman Chalisa with customiz
                     {% for collection_data in site.data.collections %}
                         {% assign coll_key = collection_data[0] %}
                         {% assign coll = collection_data[1] %}
-                        {% if coll.enabled %}
+                        {% if coll.enabled and coll.text_only != true %}
                             <option value="{{ coll_key }}">
                                 {{ coll.icon }} {{ coll.name_en }} / {{ coll.name_hi }}
                             </option>

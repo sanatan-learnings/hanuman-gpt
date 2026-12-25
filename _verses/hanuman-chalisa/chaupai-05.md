@@ -98,13 +98,13 @@ story:
     हथियार थी जिसका उपयोग उन्होंने रामायण युद्ध के दौरान धर्म की रक्षा के लिए किया।
 practical_application:
   teaching:
-    en: True worthiness comes from knowledge, devotion, and character - not from birth
-      or social status.
-    hi: सच्ची योग्यता ज्ञान, भक्ति और चरित्र से आती है - जन्म या सामाजिक स्थिति से
-      नहीं।
+    en: Hanuman's weapon and banner invite strength with a clear commitment to dharma. Let
+      your principles guide how you use authority and face conflict.
+    hi: हनुमान का वज्र और ध्वजा धर्म के प्रति स्पष्ट निष्ठा के साथ शक्ति का स्मरण कराते हैं।
+      अपने अधिकार के उपयोग और संघर्ष के समय सिद्धांतों से मार्गदर्शन लें।
   when_to_use:
-    en: Recite this verse when you need to remember that spiritual attainment is available
-      to all who seek it sincerely, regardless of their background.
-    hi: इस चौपाई का पाठ करें जब आपको याद रखने की आवश्यकता हो कि आध्यात्मिक उपलब्धि
-      सभी के लिए उपलब्ध है जो इसे ईमानदारी से चाहते हैं, उनकी पृष्ठभूमि के बावजूद।
+    en: Before a confrontation, name the value you want to uphold. Set a firm, respectful
+      boundary and choose a response proportionate to the situation.
+    hi: किसी टकराव से पहले तय करें कि आप किस मूल्य की रक्षा करना चाहते हैं। दृढ़ता और सम्मान
+      के साथ अपनी सीमा स्पष्ट करें और परिस्थिति के अनुरूप कदम चुनें।
 ---

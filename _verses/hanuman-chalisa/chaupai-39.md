@@ -110,24 +110,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Reciting the Hanuman Chalisa leads to both worldly success and spiritual
-      accomplishment, validated by the highest divine authority.
-
-      '
-    hi: 'हनुमान चालीसा का पाठ सांसारिक सफलता और आध्यात्मिक सिद्धि दोनों की ओर ले जाता
-      है, सर्वोच्च दिव्य प्राधिकरण द्वारा मान्य।
-
-      '
+    en: The verse affirms faith in the fruit of reading the Chalisa. In daily practice, attend
+      to whether devotion is nurturing honesty, steadiness, and compassionate action.
+    hi: यह चौपाई चालीसा के पाठ के फल पर विश्वास व्यक्त करती है। दैनिक अभ्यास में देखें कि
+      भक्ति सच्चाई, स्थिरता और करुणामय कर्म को कैसे पोषित कर रही है।
   when_to_use:
-    en: 'Recite this verse to affirm your faith in the Chalisa''s power, knowing that
-      its effectiveness is witnessed and guaranteed by Lord Shiva himself.
-
-      '
-    hi: 'इस चौपाई का पाठ करें चालीसा की शक्ति में अपनी आस्था की पुष्टि करने के लिए,
-      यह जानते हुए कि इसकी प्रभावशीलता भगवान शिव स्वयं द्वारा साक्षी और गारंटीकृत
-      है।
-
-      '
+    en: After reading, reflect on one recent response to anger, praise, or disappointment.
+      Recognize a helpful change and choose one behavior to work on patiently.
+    hi: पाठ के बाद क्रोध, प्रशंसा या निराशा के प्रति अपनी हाल की एक प्रतिक्रिया पर विचार करें।
+      उपयोगी बदलाव पहचानें और धैर्य से सुधारने के लिए एक व्यवहार चुनें।
 puranic_context:
 - id: shiva-hanuman-connection
   type: cross_reference

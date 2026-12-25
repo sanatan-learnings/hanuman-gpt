@@ -107,15 +107,15 @@ story:
     बन गए, यह सिद्ध करते हुए कि दिव्यता भौतिक रूप से परे है।
 practical_application:
   teaching:
-    en: True greatness combines knowledge and virtues, and divine wisdom illuminates
-      all aspects of life without discrimination.
-    hi: सच्ची महानता ज्ञान और गुणों को संयोजित करती है, और दिव्य ज्ञान जीवन के सभी
-      पहलुओं को बिना भेदभाव के प्रकाशित करता है।
+    en: Hanuman brings knowledge and good qualities together. Let what you learn deepen kindness
+      and make your abilities a source of reassurance for others.
+    hi: हनुमान ज्ञान और सद्गुणों को साथ लेकर चलते हैं। आपकी सीख करुणा बढ़ाए और आपकी योग्यताएं
+      दूसरों को भरोसा दें।
   when_to_use:
-    en: Recite this verse when seeking wisdom and enlightenment, or when you need
-      to remember that learning and virtuous qualities are limitless like the ocean.
-    hi: इस चौपाई का पाठ करें जब ज्ञान और प्रकाश की खोज कर रहे हों, या जब आपको याद
-      रखने की आवश्यकता हो कि शिक्षा और सद्गुण सागर के समान असीमित हैं।
+    en: When learning or sharing advice, ask whether your words are useful and considerate.
+      Put one thing you know into practice by helping someone patiently today.
+    hi: सीखते या सलाह देते समय पूछें कि आपकी बात उपयोगी और संवेदनशील है या नहीं। आज अपने ज्ञान
+      का उपयोग धैर्यपूर्वक किसी की सहायता करने में करें।
 puranic_context:
 - id: hanuman-ocean-of-knowledge
   type: concept

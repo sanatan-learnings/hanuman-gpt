@@ -101,13 +101,14 @@ story:
     नाम जप किया जाता है, वह स्थान नकारात्मक प्रभावों से मुक्त रहता है।
 practical_application:
   teaching:
-    en: Chanting Hanuman's name creates a protective shield against all negative forces
-      - external threats and internal fears alike.
-    hi: हनुमान के नाम का जप सभी नकारात्मक शक्तियों के विरुद्ध एक सुरक्षा कवच बनाता
-      है - बाहरी खतरे और आंतरिक भय दोनों से।
+    en: Hanuman's name is traditionally invoked for protection. In moments of fear, remembrance
+      can offer a point of attention and a sense of companionship.
+    hi: हनुमान का नाम परंपरा में रक्षा के लिए स्मरण किया जाता है। भय के क्षणों में नामस्मरण
+      ध्यान का आधार और साथ होने का भाव दे सकता है।
   when_to_use:
-    en: Recite this verse when experiencing fear of the dark, negative energies, or
-      when you need protection from harmful influences.
-    hi: इस चौपाई का पाठ करें जब अंधेरे का डर हो, नकारात्मक ऊर्जाएं महसूस हों, या जब
-      हानिकारक प्रभावों से सुरक्षा की आवश्यकता हो।
+    en: When frightening thoughts arise, sit somewhere safe, breathe naturally, and repeat
+      Hanuman's name gently if it comforts you. Notice your surroundings and seek support
+      if the fear persists.
+    hi: डरावने विचार आएं तो सुरक्षित स्थान पर बैठें, सहज सांस लें और सुकून मिले तो धीरे से
+      हनुमान का नाम लें। आसपास की वस्तुओं पर ध्यान दें और डर बना रहे तो सहायता लें।
 ---

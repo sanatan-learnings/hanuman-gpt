@@ -120,24 +120,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Single-pointed devotion to Hanuman is sufficient for complete spiritual fulfillment
-      - there''s no need to fragment your devotion across multiple deities.
-
-      '
-    hi: 'हनुमान के प्रति एकाग्र भक्ति पूर्ण आध्यात्मिक पूर्णता के लिए पर्याप्त है
-      - कई देवताओं में अपनी भक्ति को खंडित करने की आवश्यकता नहीं है।
-
-      '
+    en: Steadfast devotion can give a restless mind a familiar center. Cultivate your relationship
+      with Hanuman while honoring the sincerity of other people's worship.
+    hi: अटूट भक्ति चंचल मन को परिचित केंद्र दे सकती है। हनुमान से अपना संबंध गहरा करें और
+      दूसरों की उपासना की सच्चाई का भी सम्मान करें।
   when_to_use:
-    en: 'Recite this verse when feeling overwhelmed by religious complexity, remembering
-      that focused devotion to Hanuman encompasses all divine blessings.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब धार्मिक जटिलता से अभिभूत महसूस कर रहे हों, यह याद
-      रखते हुए कि हनुमान के प्रति केंद्रित भक्ति सभी दिव्य आशीर्वादों को समाहित करती
-      है।
-
-      '
+    en: When you keep changing practices out of anxiety, choose a simple, sustainable time
+      for remembrance. Give it patient attention and notice how it influences your conduct.
+    hi: चिंता में बार-बार साधना बदलने का मन हो तो स्मरण का सरल और नियमित समय चुनें। धैर्य
+      से ध्यान दें और देखें कि उसका आपके व्यवहार पर क्या प्रभाव पड़ता है।
 puranic_context:
 - id: hanuman-bhakti-sufficiency
   type: concept

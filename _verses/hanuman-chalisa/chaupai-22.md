@@ -106,21 +106,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Complete surrender to divine protection removes all fear and brings comprehensive
-      well-being - material, mental, and spiritual.
-
-      '
-    hi: 'दिव्य सुरक्षा के प्रति पूर्ण समर्पण सभी भय को दूर करता है और व्यापक कल्याण
-      लाता है - भौतिक, मानसिक और आध्यात्मिक।
-
-      '
+    en: Taking refuge in Hanuman offers a devotional foundation for trust. You can acknowledge
+      fear honestly while continuing to care for yourself and meet your responsibilities.
+    hi: हनुमान की शरण विश्वास का भक्तिमय आधार देती है। भय को ईमानदारी से स्वीकार करते हुए
+      अपनी देखभाल और जिम्मेदारियां निभाते रहें।
   when_to_use:
-    en: 'Recite this verse when experiencing fear, anxiety, or insecurity, to remember
-      that Hanuman''s protection is complete and all-encompassing.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब भय, चिंता या असुरक्षा का अनुभव हो, याद रखने के लिए
-      कि हनुमान की सुरक्षा पूर्ण और सर्वव्यापी है।
-
-      '
+    en: When you feel alone or afraid, tell Hanuman what troubles you in your own words. Reach
+      out to someone trustworthy and identify one practical step toward support or safety.
+    hi: अकेलापन या डर हो तो अपने शब्दों में हनुमान के सामने मन की बात रखें। किसी विश्वसनीय
+      व्यक्ति से संपर्क करें और सहारे या सुरक्षा की ओर एक व्यावहारिक कदम पहचानें।
 ---

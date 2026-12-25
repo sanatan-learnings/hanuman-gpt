@@ -111,23 +111,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True greatness combines divine connection, inherited virtues, and personal
-      humility - together they earn universal respect.
-
-      '
-    hi: 'सच्ची महानता दिव्य संबंध, विरासत में मिले गुणों और व्यक्तिगत विनम्रता को
-      संयोजित करती है - साथ मिलकर वे सार्वभौमिक सम्मान अर्जित करते हैं।
-
-      '
+    en: Remembering Hanuman's lineage can awaken gratitude for the care and teaching that
+      support your life. Honor those gifts through responsible conduct.
+    hi: हनुमान के जन्म और वंश का स्मरण जीवन को संवारने वाले स्नेह और शिक्षा के प्रति कृतज्ञता
+      जगा सकता है। जिम्मेदार आचरण से उन उपकारों का सम्मान करें।
   when_to_use:
-    en: 'Recite this verse when you need to connect with your divine nature and remember
-      that humility amplifies true glory.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको अपनी दिव्य प्रकृति से जुड़ने की आवश्यकता हो
-      और याद रखें कि विनम्रता सच्ची महिमा को बढ़ाती है।
-
-      '
+    en: When pride makes an achievement feel entirely your own, remember someone who helped
+      you grow. Thank them and pass on one lesson or act of care to another person.
+    hi: जब सफलता का पूरा श्रेय स्वयं लेने का मन हो, उस व्यक्ति को याद करें जिसने आपको आगे
+      बढ़ाया। उनका आभार मानें और उनकी एक सीख या स्नेह किसी और तक पहुंचाएं।
 puranic_context:
 - id: hanuman-shiva-avatar
   type: concept

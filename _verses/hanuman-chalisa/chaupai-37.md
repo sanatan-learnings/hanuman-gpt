@@ -101,21 +101,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Seek Hanuman''s grace not just for solving problems but for spiritual guidance
-      and transformation, like a divine guru.
-
-      '
-    hi: 'हनुमान की कृपा केवल समस्याओं को हल करने के लिए नहीं बल्कि आध्यात्मिक मार्गदर्शन
-      और परिवर्तन के लिए खोजें, एक दिव्य गुरु की तरह।
-
-      '
+    en: Asking Hanuman for a teacher's grace includes openness to correction. Growth begins
+      when you can recognize a habit that needs patient attention.
+    hi: हनुमान से गुरु जैसी कृपा मांगने में सुधार स्वीकार करने की तैयारी भी है। जिस आदत पर
+      धैर्य से काम करना है उसे पहचानना विकास की शुरुआत है।
   when_to_use:
-    en: 'Recite this verse when you need spiritual guidance, wisdom, and transformation
-      - not just material help but deep inner growth.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको आध्यात्मिक मार्गदर्शन, ज्ञान और परिवर्तन की
-      आवश्यकता हो - केवल भौतिक सहायता नहीं बल्कि गहरी आंतरिक वृद्धि।
-
-      '
+    en: When feedback feels uncomfortable, listen before defending yourself. Identify one
+      fair point, ask how to improve, and practice a small change without harsh self-judgment.
+    hi: प्रतिक्रिया सुनकर असहज हों तो सफाई देने से पहले सुनें। एक उचित बात पहचानें, सुधार
+      का उपाय पूछें और स्वयं को कठोरता से दोष दिए बिना छोटा बदलाव अपनाएं।
 ---

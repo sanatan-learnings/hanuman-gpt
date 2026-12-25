@@ -114,21 +114,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True devotion means carrying the divine constantly in your heart and finding
-      deep joy in hearing and sharing divine stories.
-
-      '
-    hi: 'सच्ची भक्ति का अर्थ है अपने हृदय में निरंतर दिव्य को धारण करना और दिव्य कथाओं
-      को सुनने और साझा करने में गहरा आनंद पाना।
-
-      '
+    en: What you repeatedly listen to helps shape your attention. Hanuman's love for Rama's
+      story invites remembrance that nourishes devotion and compassionate conduct.
+    hi: जिसे आप बार-बार सुनते हैं, वह आपके ध्यान को दिशा देता है। रामकथा के प्रति हनुमान का
+      प्रेम भक्ति और करुणामय आचरण को पोषित करने वाले स्मरण की प्रेरणा देता है।
   when_to_use:
-    en: 'Recite this verse when you want to deepen your devotional connection, or
-      when you need to remember that the divine can dwell within your own heart.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आप अपने भक्ति संबंध को गहरा करना चाहते हैं, या जब
-      आपको याद रखने की आवश्यकता हो कि दिव्य आपके अपने हृदय में निवास कर सकता है।
-
-      '
+    en: When your attention feels scattered, set aside a few quiet minutes for a verse or
+      passage about Rama. Choose one quality from it to carry into your next conversation.
+    hi: जब ध्यान बिखरा हो, राम से जुड़ा कोई पद या प्रसंग कुछ मिनट शांति से पढ़ें। उसमें से
+      एक गुण चुनें और अपनी अगली बातचीत में उसे अपनाएं।
 ---

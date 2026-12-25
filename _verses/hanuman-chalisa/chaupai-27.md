@@ -112,23 +112,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'The highest service is to serve the highest ideal - one who combines power
-      with renunciation and dharma with action.
-
-      '
-    hi: 'सर्वोच्च सेवा सर्वोच्च आदर्श की सेवा करना है - जो शक्ति को त्याग के साथ और
-      धर्म को कर्म के साथ जोड़ता है।
-
-      '
+    en: Hanuman dedicates his effort to Rama's work. A higher purpose can help align daily
+      responsibilities with honesty, care, and service.
+    hi: हनुमान अपने प्रयास रामकाज को समर्पित करते हैं। उच्च उद्देश्य दैनिक जिम्मेदारियों को
+      ईमानदारी, संवेदना और सेवा से जोड़ सकता है।
   when_to_use:
-    en: 'Recite this verse when you need to dedicate yourself fully to serving a higher
-      purpose or ideal, combining action with spiritual discipline.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको किसी उच्च उद्देश्य या आदर्श की सेवा में पूरी
-      तरह समर्पित होने की आवश्यकता हो, कर्म को आध्यात्मिक अनुशासन के साथ जोड़ते हुए।
-
-      '
+    en: At the start of your workday, choose one responsibility to carry out as an offering
+      to Rama. Give it full attention and respect the people affected by your decisions.
+    hi: काम शुरू करते समय एक जिम्मेदारी राम को अर्पित करने के भाव से चुनें। उसे पूरा ध्यान
+      दें और अपने निर्णयों से प्रभावित लोगों का सम्मान करें।
 puranic_context:
 - id: hanuman-accomplishes-rama-tasks
   type: story

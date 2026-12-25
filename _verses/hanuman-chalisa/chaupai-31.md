@@ -108,13 +108,13 @@ story:
     प्रदान कर सकते हैं।
 practical_application:
   teaching:
-    en: Hanuman's blessings encompass both spiritual powers and material prosperity
-      - devotees can seek comprehensive fulfillment through his grace.
-    hi: हनुमान के आशीर्वाद में आध्यात्मिक शक्तियां और भौतिक समृद्धि दोनों शामिल हैं
-      - भक्त उनकी कृपा से व्यापक पूर्णता की तलाश कर सकते हैं।
+    en: The gifts associated with Hanuman invite reflection on responsible stewardship. Let
+      ability, wealth, and influence remain joined to humility and generosity.
+    hi: हनुमान से जुड़ी सिद्धियां और निधियां सामर्थ्य के जिम्मेदार उपयोग पर मनन की प्रेरणा
+      देती हैं। योग्यता, धन और प्रभाव को विनम्रता तथा उदारता से जोड़ें।
   when_to_use:
-    en: Recite this verse when seeking both spiritual growth and material well-being,
-      remembering that Hanuman can bless you with comprehensive success.
-    hi: इस चौपाई का पाठ करें जब आध्यात्मिक विकास और भौतिक कल्याण दोनों की तलाश कर
-      रहे हों, यह याद रखते हुए कि हनुमान आपको व्यापक सफलता से आशीर्वादित कर सकते हैं।
+    en: When you gain money, influence, or a new skill, decide how to use a portion for someone
+      else's benefit. Check that success has not made you less willing to listen.
+    hi: धन, प्रभाव या नया कौशल मिले तो तय करें कि उसका कुछ भाग किसी और के हित में कैसे लगाएंगे।
+      देखें कि सफलता के कारण दूसरों को सुनने की इच्छा कम तो नहीं हुई।
 ---

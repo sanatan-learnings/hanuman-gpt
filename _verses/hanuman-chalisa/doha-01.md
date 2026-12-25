@@ -142,15 +142,13 @@ story:
     है कि सभी ज्ञान गुरु से शिष्य की ओर प्रवाहित होता है।
 practical_application:
   teaching:
-    en: True knowledge and spiritual progress comes through the grace of the guru
-      and a purified mind.
-    hi: सच्चा ज्ञान और आध्यात्मिक प्रगति गुरु की कृपा और शुद्ध मन से प्राप्त होती
-      है।
+    en: Begin with humility and a clear mind. Like a mirror, the mind needs attention so that
+      fear, resentment, and pride do not decide how you act.
+    hi: विनम्रता और मन की स्पष्टता से शुरुआत करें। दर्पण की तरह मन की भी देखभाल जरूरी है,
+      ताकि भय, द्वेष और अहंकार आपके व्यवहार को न चलाएं।
   when_to_use:
-    en: Recite this verse at the beginning of any sacred work, study, or spiritual
-      practice to invoke the guru's blessings and prepare your mind to receive divine
-      wisdom.
-    hi: किसी भी पवित्र कार्य, अध्ययन, या आध्यात्मिक अभ्यास की शुरुआत में इस दोहे का
-      पाठ करें, गुरु के आशीर्वाद का आह्वान करने और दिव्य ज्ञान प्राप्त करने के लिए
-      अपने मन को तैयार करने हेतु।
+    en: Before recitation or a difficult conversation, pause and name the feeling occupying
+      your mind. Notice it without judging yourself, then listen before responding.
+    hi: पाठ या कठिन बातचीत से पहले रुककर पहचानें कि मन में कौन-सा भाव है। स्वयं को दोष दिए
+      बिना उसे देखें और उत्तर देने से पहले ध्यान से सुनें।
 ---

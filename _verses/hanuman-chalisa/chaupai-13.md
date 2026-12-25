@@ -118,22 +118,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True devotion elevates the devotee to cosmic significance, earning eternal
-      praise across all realms of existence.
-
-      '
-    hi: 'सच्ची भक्ति भक्त को ब्रह्मांडीय महत्व तक ऊंचा उठाती है, अस्तित्व के सभी क्षेत्रों
-      में शाश्वत प्रशंसा अर्जित करते हुए।
-
-      '
+    en: Rama's embrace expresses affection and belonging within devotion. Let appreciation
+      strengthen loving relationships and shared service.
+    hi: राम का आलिंगन भक्ति में प्रेम और अपनापन व्यक्त करता है। सराहना को स्नेहपूर्ण संबंधों
+      और मिलकर की जाने वाली सेवा का आधार बनाएं।
   when_to_use:
-    en: 'Recite this verse when you need to remember that sincere devotion transcends
-      time and space, earning recognition even in the highest divine realms.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको याद रखने की आवश्यकता हो कि ईमानदार भक्ति समय
-      और स्थान को पार करती है, यहां तक कि सर्वोच्च दिव्य क्षेत्रों में भी मान्यता
-      अर्जित करती है।
-
-      '
+    en: When someone supports you, tell them specifically what their care means to you. Offer
+      the same attentive encouragement to someone whose efforts are easily overlooked.
+    hi: कोई साथ दे तो स्पष्ट रूप से बताएं कि उनकी सहायता आपके लिए क्यों महत्वपूर्ण है। जिस
+      व्यक्ति के प्रयास अनदेखे रह जाते हैं, उसे भी ऐसा ही ध्यान और प्रोत्साहन दें।
 ---

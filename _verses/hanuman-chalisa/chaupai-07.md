@@ -102,22 +102,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True wisdom is applying knowledge and intelligence in eager service to a
-      higher purpose, not for personal gain or recognition.
-
-      '
-    hi: 'सच्चा ज्ञान उच्च उद्देश्य की उत्सुक सेवा में ज्ञान और बुद्धि को लागू करना
-      है, व्यक्तिगत लाभ या मान्यता के लिए नहीं।
-
-      '
+    en: Knowledge, skill, and devotion find expression in readiness to serve. Let a worthy
+      purpose turn what you know into useful action.
+    hi: ज्ञान, कौशल और भक्ति सेवा की तत्परता में प्रकट होते हैं। श्रेष्ठ उद्देश्य आपकी सीख
+      को उपयोगी कर्म में बदले।
   when_to_use:
-    en: 'Recite this verse when you need to combine your skills and knowledge with
-      devotion, or when you need enthusiasm and eagerness to fulfill your duties.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपको अपने कौशल और ज्ञान को भक्ति के साथ जोड़ने की
-      आवश्यकता हो, या जब अपने कर्तव्यों को पूरा करने के लिए उत्साह और उत्सुकता की
-      जरूरत हो।
-
-      '
+    en: When you feel stuck or keep postponing a duty, identify one person your effort could
+      help. Begin a small part of that task today, with care and without waiting for recognition.
+    hi: जब मन अटके या कर्तव्य टलता रहे, पहचानें कि आपके प्रयास से किसकी सहायता हो सकती है।
+      आज उस काम का छोटा हिस्सा सावधानी से शुरू करें, सम्मान मिलने की प्रतीक्षा किए बिना।
 ---

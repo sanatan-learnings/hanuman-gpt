@@ -119,21 +119,14 @@ story:
     '
 practical_application:
   teaching:
-    en: 'True devotion requires alignment of thought, action, and speech - when these
-      three are unified in Hanuman''s remembrance, liberation from all crises follows.
-
-      '
-    hi: 'सच्ची भक्ति के लिए विचार, कर्म और वाणी का संरेखण आवश्यक है - जब ये तीनों
-      हनुमान के स्मरण में एकीकृत हो जाते हैं, तो सभी संकटों से मुक्ति मिलती है।
-
-      '
+    en: Devotion engages mind, action, and speech together. Let prayer guide what you say
+      and do when facing a difficulty.
+    hi: भक्ति में मन, कर्म और वचन साथ आते हैं। कठिनाई में प्रार्थना आपके बोलने और कार्य करने
+      की दिशा बने।
   when_to_use:
-    en: 'Recite this verse when in crisis, ensuring your thoughts, actions, and words
-      all reflect devotion and alignment with dharma.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब संकट में हों, यह सुनिश्चित करते हुए कि आपके विचार,
-      कर्म और शब्द सभी भक्ति और धर्म के साथ संरेखण को दर्शाते हैं।
-
-      '
+    en: When a crisis scatters your attention, pause for remembrance and identify what needs
+      doing first. Speak truthfully, take that step, and entrust what you cannot control to
+      Hanuman.
+    hi: संकट में ध्यान बिखरे तो स्मरण के लिए रुकें और पहचानें कि पहले क्या करना है। सत्य बोलें,
+      वह कदम उठाएं और जो आपके नियंत्रण में नहीं उसे हनुमान को समर्पित करें।
 ---

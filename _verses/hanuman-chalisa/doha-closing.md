@@ -136,13 +136,16 @@ story:
     और जीवन पूजा बन जाता है।
 practical_application:
   teaching:
-    en: The culmination of devotion is inviting the complete divine family to permanently
-      dwell in your heart, making your very being a sacred temple.
-    hi: भक्ति का चरम संपूर्ण दिव्य परिवार को अपने हृदय में स्थायी रूप से निवास करने
-      के लिए आमंत्रित करना है, अपने अस्तित्व को एक पवित्र मंदिर बनाना।
+    en: Inviting Hanuman, Rama, Lakshmana, and Sita into the heart carries devotion beyond
+      recitation. Let remembrance support courage, loving service, and gratitude in ordinary
+      life.
+    hi: हनुमान, राम, लक्ष्मण और सीता को हृदय में आमंत्रित करना भक्ति को पाठ से आगे ले जाता
+      है। स्मरण से दैनिक जीवन में साहस, प्रेमपूर्ण सेवा और कृतज्ञता का संबल लें।
   when_to_use:
-    en: Recite this closing doha as the final prayer after completing the Chalisa,
-      inviting divine presence to permanently reside within you.
-    hi: इस समापन दोहा का पाठ चालीसा पूर्ण करने के बाद अंतिम प्रार्थना के रूप में करें,
-      दिव्य उपस्थिति को अपने भीतर स्थायी रूप से निवास करने के लिए आमंत्रित करते हुए।
+    en: Before returning to your day, breathe naturally and offer thanks. Entrust what you
+      cannot control to the Lord, then choose one responsibility or act of care to fulfill
+      with attention.
+    hi: दिन के कामों में लौटने से पहले सहज सांस लें और आभार व्यक्त करें। जो आपके नियंत्रण
+      में नहीं उसे प्रभु को समर्पित करें, फिर एक जिम्मेदारी या सेवा को ध्यानपूर्वक निभाने
+      का संकल्प लें।
 ---

@@ -97,17 +97,15 @@ story:
     वानर सेना ने सीता को बचाने की खोज में राम की सहायता की।
 practical_application:
   teaching:
-    en: True service means creating connections and helping others in ways that benefit
-      all parties and serve the greater good.
-    hi: सच्ची सेवा का अर्थ है संबंध बनाना और दूसरों की ऐसे तरीकों से मदद करना जो सभी
-      पक्षों को लाभ पहुंचाए और बड़े भलाई की सेवा करे।
+    en: Hanuman helps Sugriva find friendship and a path forward. Service can restore another
+      person's confidence and connect them with trustworthy support.
+    hi: हनुमान सुग्रीव को मित्रता और आगे का मार्ग दिलाते हैं। सेवा किसी का आत्मविश्वास लौटा
+      सकती है और उसे विश्वसनीय सहयोग से जोड़ सकती है।
   when_to_use:
-    en: Recite this verse when you need wisdom to bring people together for mutual
-      benefit, or when you have the opportunity to help someone regain what they've
-      lost.
-    hi: इस चौपाई का पाठ करें जब परस्पर लाभ के लिए लोगों को एक साथ लाने के लिए ज्ञान
-      की आवश्यकता हो, या जब किसी को उनका खोया हुआ पुनः प्राप्त करने में मदद करने का
-      अवसर हो।
+    en: When someone feels isolated, listen before advising. Offer a useful introduction or
+      practical help, while respecting their choices and dignity.
+    hi: कोई अकेला महसूस करे तो सलाह देने से पहले सुनें। उनकी इच्छा और गरिमा का सम्मान करते
+      हुए उपयोगी संपर्क या व्यावहारिक सहायता दें।
 puranic_context:
 - id: sugreeva-rama-friendship
   type: story

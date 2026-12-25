@@ -120,26 +120,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Fearlessness combined with innocence and wonder are signs of extraordinary
-      potential - what seems impossible to others may be natural to those with divine
-      purpose.
-
-      '
-    hi: 'निर्दोषता और विस्मय के साथ निर्भीकता असाधारण संभावना के संकेत हैं - जो दूसरों
-      को असंभव लगता है वह दिव्य उद्देश्य वालों के लिए स्वाभाविक हो सकता है।
-
-      '
+    en: Hanuman's leap toward the sun evokes extraordinary energy and possibility. Let this
+      inspire curiosity and courage guided by preparation and discernment.
+    hi: सूर्य की ओर हनुमान की उड़ान अद्भुत ऊर्जा और संभावना का चित्र है। इससे जिज्ञासा और
+      साहस की प्रेरणा लें तथा तैयारी और विवेक साथ रखें।
   when_to_use:
-    en: 'Recite this verse when you need courage to attempt something that seems impossibly
-      distant or difficult, or when you want to approach challenges with childlike
-      fearlessness.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब ऐसे कुछ प्रयास करने का साहस चाहिए जो असंभव रूप से
-      दूर या कठिन प्रतीत हो, या जब बाल-सुलभ निर्भीकता के साथ चुनौतियों का सामना करना
-      हो।
-
-      '
+    en: When a goal feels beyond you, question one assumption about your limits. Learn what
+      the task requires and attempt a small, well-prepared step.
+    hi: जब लक्ष्य अपनी क्षमता से बाहर लगे, अपनी सीमा के बारे में एक धारणा पर प्रश्न करें।
+      काम की जरूरतें समझें और तैयारी के साथ छोटा कदम उठाएं।
 puranic_context:
 - id: hanuman-leaps-to-sun
   type: story

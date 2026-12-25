@@ -113,21 +113,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Continuous, sincere chanting of Hanuman''s name brings healing to body, mind,
-      and spirit - removing all forms of suffering.
-
-      '
-    hi: 'हनुमान के नाम का निरंतर, सच्चा जप शरीर, मन और आत्मा को उपचार देता है - सभी
-      प्रकार की पीड़ाओं को दूर करता है।
-
-      '
+    en: This verse expresses faith in Hanuman's care during illness and pain. Let devotion
+      sustain hope, patience, and compassionate attention to the body.
+    hi: यह चौपाई रोग और पीड़ा में हनुमान की कृपा के प्रति विश्वास व्यक्त करती है। भक्ति से
+      आशा, धैर्य और शरीर की संवेदनशील देखभाल का संबल लें।
   when_to_use:
-    en: 'Recite this verse when dealing with illness, chronic pain, or any form of
-      physical, emotional, or spiritual suffering.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब बीमारी, पुराने दर्द, या किसी भी प्रकार की शारीरिक,
-      भावनात्मक या आध्यात्मिक पीड़ा से जूझ रहे हों।
-
-      '
+    en: During illness, recite at a comfortable pace if you wish, rest, and seek appropriate
+      medical care. If caring for someone else, offer practical help without judging their
+      faith or recovery.
+    hi: बीमारी में इच्छा हो तो सहज गति से पाठ करें, विश्राम लें और उचित चिकित्सा सहायता लें।
+      किसी रोगी की सेवा में उसकी श्रद्धा या स्वस्थ होने की गति पर निर्णय किए बिना ठोस मदद
+      दें।
 ---

@@ -113,21 +113,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'The ultimate goal of devotion is not external worship but inviting the divine
-      to dwell permanently within your heart.
-
-      '
-    hi: 'भक्ति का परम लक्ष्य बाहरी पूजा नहीं है बल्कि दिव्य को अपने हृदय में स्थायी
-      रूप से निवास करने के लिए आमंत्रित करना है।
-
-      '
+    en: Tulsidas asks Hanuman to dwell in his heart. Carry that invitation into your choices
+      so that devotion finds expression in humility, truth, and service.
+    hi: तुलसीदास हनुमान से हृदय में बसने की प्रार्थना करते हैं। अपने निर्णयों में उस आमंत्रण
+      को स्थान दें, ताकि भक्ति विनम्रता, सत्य और सेवा में प्रकट हो।
   when_to_use:
-    en: 'Recite this verse as your personal prayer, asking Hanuman to make his permanent
-      dwelling in your heart, transforming you from within.
-
-      '
-    hi: 'इस चौपाई का पाठ अपनी व्यक्तिगत प्रार्थना के रूप में करें, हनुमान से अपने
-      हृदय में स्थायी निवास बनाने के लिए कहते हुए, भीतर से रूपांतरित होते हुए।
-
-      '
+    en: At the close of recitation, offer your worries honestly and choose one quality to
+      carry into the day. Before your next important decision, recall that intention.
+    hi: पाठ के अंत में अपनी चिंताएं सच्चे मन से अर्पित करें और दिनभर अपनाने के लिए एक गुण
+      चुनें। अगले महत्वपूर्ण निर्णय से पहले उस संकल्प को याद करें।
 ---

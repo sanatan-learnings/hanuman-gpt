@@ -100,24 +100,15 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Devotion to Hanuman is the accessible path to reaching Rama and achieving
-      freedom from the cycle of suffering across lifetimes.
-
-      '
-    hi: 'हनुमान की भक्ति राम तक पहुंचने और जीवनकाल में पीड़ा के चक्र से मुक्ति प्राप्त
-      करने का सुलभ मार्ग है।
-
-      '
+    en: Devotion to Hanuman leads toward Rama. Let remembrance deepen a relationship expressed
+      through compassion, truthfulness, and care for others.
+    hi: हनुमान की भक्ति राम की ओर ले जाती है। स्मरण उस संबंध को गहरा करे जो करुणा, सत्य और
+      दूसरों की देखभाल में व्यक्त होता है।
   when_to_use:
-    en: 'Recite this verse when seeking liberation from recurring patterns of suffering
-      or when you want to deepen your connection to the divine through Hanuman''s
-      grace.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब पीड़ा के दोहराव वाले पैटर्न से मुक्ति चाह रहे हों
-      या जब हनुमान की कृपा से दिव्य के साथ अपने संबंध को गहरा करना चाहते हों।
-
-      '
+    en: When prayer feels mechanical, read one verse slowly and consider the quality it celebrates.
+      Choose one small way to express that quality in a relationship today.
+    hi: प्रार्थना यांत्रिक लगे तो एक पद धीरे पढ़ें और उसमें वर्णित गुण पर विचार करें। आज किसी
+      संबंध में उस गुण को व्यक्त करने का छोटा उपाय चुनें।
 puranic_context:
 - id: hanuman-path-to-rama
   type: concept

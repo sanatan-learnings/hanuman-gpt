@@ -97,13 +97,13 @@ story:
     है कि बाधाएं अक्सर बड़े आशीर्वाद की ओर ले जाती हैं।
 practical_application:
   teaching:
-    en: True strength includes both physical courage and mental purity - removing
-      negative thoughts and cultivating positive wisdom.
-    hi: सच्ची शक्ति में शारीरिक साहस और मानसिक शुद्धता दोनों शामिल हैं - नकारात्मक
-      विचारों को दूर करना और सकारात्मक ज्ञान को विकसित करना।
+    en: Courage includes recognizing harmful thinking and choosing wiser action. Hanuman's
+      companionship with good judgment invites strength guided by discernment.
+    hi: साहस में हानिकारक सोच को पहचानना और विवेकपूर्ण कर्म चुनना भी शामिल है। सुमति के साथी
+      हनुमान विवेक से निर्देशित शक्ति की प्रेरणा देते हैं।
   when_to_use:
-    en: Recite this verse when struggling with negative thoughts, doubts, or mental
-      obstacles, or when you need courage and clarity of mind.
-    hi: इस चौपाई का पाठ करें जब नकारात्मक विचारों, संदेह, या मानसिक बाधाओं से जूझ
-      रहे हों, या जब साहस और मानसिक स्पष्टता की आवश्यकता हो।
+    en: When anger, envy, or self-doubt shapes a decision, pause and separate facts from assumptions.
+      Choose one response that protects dignity and avoids unnecessary harm.
+    hi: जब क्रोध, ईर्ष्या या आत्मसंदेह किसी निर्णय को प्रभावित करे, रुककर तथ्य और अनुमान अलग
+      करें। ऐसा उत्तर चुनें जो गरिमा बनाए रखे और अनावश्यक हानि से बचाए।
 ---

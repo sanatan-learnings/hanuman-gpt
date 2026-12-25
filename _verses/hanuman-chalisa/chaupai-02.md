@@ -98,15 +98,13 @@ story:
     पार किया।
 practical_application:
   teaching:
-    en: True strength is found in selfless service to a higher purpose, not in personal
-      achievement or glory.
-    hi: सच्ची शक्ति उच्च उद्देश्य की निःस्वार्थ सेवा में पाई जाती है, व्यक्तिगत उपलब्धि
-      या गौरव में नहीं।
+    en: As Rama's messenger, Hanuman places immense strength in the service of a higher purpose.
+      Dedication can give your abilities direction beyond personal recognition.
+    hi: रामदूत के रूप में हनुमान अपना अपार बल उच्च उद्देश्य की सेवा में लगाते हैं। समर्पण
+      आपकी योग्यताओं को व्यक्तिगत प्रशंसा से आगे की दिशा दे सकता है।
   when_to_use:
-    en: Recite this verse when you need to remember your purpose in serving others
-      or a higher cause, or when you need incomparable strength to fulfill an important
-      duty.
-    hi: इस चौपाई का पाठ करें जब आपको दूसरों या उच्च उद्देश्य की सेवा में अपने उद्देश्य
-      को याद रखने की आवश्यकता हो, या जब किसी महत्वपूर्ण कर्तव्य को पूरा करने के लिए
-      अतुलनीय शक्ति की आवश्यकता हो।
+    en: When you feel driven to prove yourself, remember whom your work serves. Use one skill
+      to meet a real need, and let the usefulness of the work guide your effort.
+    hi: जब स्वयं को साबित करने की बेचैनी हो, याद करें कि आपका काम किसके हित में है। किसी वास्तविक
+      जरूरत में अपना कौशल लगाएं और काम की उपयोगिता को अपने प्रयास की दिशा बनने दें।
 ---

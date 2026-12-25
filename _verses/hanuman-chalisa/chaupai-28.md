@@ -113,22 +113,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Righteous desires offered to Hanuman are fulfilled abundantly, leading to
-      both material and spiritual fruits.
-
-      '
-    hi: 'हनुमान को अर्पित धार्मिक इच्छाएं प्रचुरता से पूरी होती हैं, जो भौतिक और आध्यात्मिक
-      दोनों फलों की ओर ले जाती हैं।
-
-      '
+    en: Bringing your wishes to Hanuman can be an invitation to examine them honestly. Seek
+      outcomes with effort while nurturing gratitude and patience amid uncertainty.
+    hi: हनुमान के सामने अपनी इच्छाएं रखना उन्हें ईमानदारी से परखने का अवसर भी हो सकता है।
+      प्रयास करें और अनिश्चितता के बीच कृतज्ञता तथा धैर्य विकसित करें।
   when_to_use:
-    en: 'Recite this verse when you have sincere, righteous desires that you wish
-      to manifest, trusting that divine grace will fulfill what truly benefits you.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब आपके पास सच्ची, धार्मिक इच्छाएं हों जिन्हें आप साकार
-      करना चाहते हैं, यह विश्वास करते हुए कि दिव्य कृपा वही पूरा करेगी जो वास्तव में
-      आपके लिए लाभदायक है।
-
-      '
+    en: When a desire becomes consuming, ask whom it benefits and what is within your control.
+      Take one ethical step toward it, then name something you can appreciate today.
+    hi: जब कोई इच्छा मन पर छा जाए, पूछें कि उससे किसका हित है और क्या आपके हाथ में है। उसकी
+      ओर एक उचित कदम उठाएं, फिर आज की किसी बात के लिए आभार मानें।
 ---

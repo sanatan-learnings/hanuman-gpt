@@ -106,21 +106,13 @@ story:
     '
 practical_application:
   teaching:
-    en: 'Divine grace transforms impossible challenges into manageable tasks - invoke
-      Hanuman''s blessings when facing difficulties.
-
-      '
-    hi: 'दिव्य कृपा असंभव चुनौतियों को प्रबंधनीय कार्यों में बदल देती है - कठिनाइयों
-      का सामना करते समय हनुमान के आशीर्वाद का आह्वान करें।
-
-      '
+    en: Hanuman's grace is a source of hope when work feels difficult. Let devotion support
+      patient effort, resourcefulness, and willingness to receive help.
+    hi: कठिन काम में हनुमान की कृपा आशा का आधार है। भक्ति से धैर्यपूर्वक प्रयास करने, उपाय
+      खोजने और सहायता स्वीकार करने का संबल लें।
   when_to_use:
-    en: 'Recite this verse when confronting seemingly impossible tasks or overwhelming
-      challenges, to invoke Hanuman''s grace to make them surmountable.
-
-      '
-    hi: 'इस चौपाई का पाठ करें जब असंभव प्रतीत होने वाले कार्यों या भारी चुनौतियों
-      का सामना करना हो, हनुमान की कृपा का आह्वान करने के लिए ताकि वे पार की जा सकें।
-
-      '
+    en: When a responsibility feels like a mountain, divide it into smaller tasks. Pray for
+      steadiness, begin one part, and ask for help where your resources fall short.
+    hi: जब जिम्मेदारी पहाड़ जैसी लगे, उसे छोटे कामों में बांटें। स्थिरता की प्रार्थना करें,
+      एक हिस्सा शुरू करें और जहां साधन कम पड़ें वहां सहायता लें।
 ---

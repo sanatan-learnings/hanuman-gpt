@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-25",
+  "scope": "Local validation; no deployment or independent scholarly certification.",
+  "source_sha256": "379248c843003931d77dbfb4ce3b274fd89883708bbc4395dee7ee1f2867abe6",
+  "checks": {
+    "python_source_publication_tests": 40,
+    "python_export_build_tests": 6,
+    "node_tests": 59,
+    "jekyll_build": "passed",
+    "source_fidelity": "all 17 numbered verses plus opening and colophon; source file unchanged",
+    "publication_edits": "140 text-field edits match preserved drafts",
+    "retrieval": "OpenAI and Hugging Face: 17 English + 17 Hindi each; old payloads byte-identical to origin/main",
+    "exports": "220 verse pages; 446 language records; 6 guide chapters; 7 collections; schema/source checks passed",
+    "reading_links": "17 routes and neighboring links checked; existing Learn link checker passed",
+    "browser": "1440px desktop and 390px mobile; English/Hindi; no horizontal overflow or runtime errors; no verse images/audio/theme controls",
+    "book_selector": "excludes text-only Stuti and Kavacham, retains five illustrated collections",
+    "homepage_and_library": "Kavacham cards present without cover image; no empty Coming Soon section",
+    "docs_and_ci": "relative links and source-test triggers verified"
+  }
+}

@@ -1,62 +1,72 @@
 ---
 layout: default
 title: Hanuman Kavacham
+description: Seventeen Sanskrit verses invoking Hanumanji's protection, with English and Hindi explanations.
+permalink: /hanuman-kavacham/
+source_nonverse:
+- kind: viniyoga
+  text: अस्य श्री हनुमत् कवचस्तोत्रमहामन्त्रस्य वसिष्ठ ऋषिः अनुष्टुप् छन्दः श्री हनुमान् देवता मारुतात्मज इति बीजं अञ्जनासूनुरिति शक्तिः वायुपुत्र इति कीलकं हनुमत्प्रसाद सिद्ध्यर्थे जपे विनियोगः ॥
+  source_lines:
+  - 11
+  - 11
+- kind: colophon
+  text: इति श्री हनुमत् कवचम् ॥
+  source_lines:
+  - 71
+  - 71
 ---
-{% assign t_en = site.data.translations.en %}
-{% assign t_hi = site.data.translations.hi %}
 {% assign coll = site.data.collections.hanuman-kavacham %}
+{% assign verses = site.verses | where: "collection_key", "hanuman-kavacham" | sort: "verse_number" %}
 
 <div class="hero-section">
     <div class="collection-banner">
         <span class="collection-icon-large">{{ coll.icon }}</span>
-        <h1>
-            <span data-lang="en">{{ coll.name_en }}</span>
-            <span data-lang="hi">{{ coll.name_hi }}</span>
-        </h1>
-        <p class="collection-author-large">
-            <span data-lang="en">by {{ coll.author_en }}</span>
-            <span data-lang="hi">{{ coll.author_hi }} द्वारा</span>
-        </p>
-        <p class="collection-description-large">
-            <span data-lang="en">{{ coll.description_en }}</span>
-            <span data-lang="hi">{{ coll.description_hi }}</span>
-        </p>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">What does it mean to put on a prayer?</span><span data-lang="hi">प्रार्थना को कवच बनाने का क्या अर्थ है?</span></p>
     </div>
-
+    <p class="site-description">
+        <span data-lang="en">Kavacham means “armor.” This Sanskrit prayer remembers Hanumanji’s qualities and service to Shri Ram, then asks for protection of the body, by day and by night. Read it as an expression of devotion and trust, with room to reflect on how you care for yourself and others.</span>
+        <span data-lang="hi">कवचम् का अर्थ है “कवच।” यह संस्कृत प्रार्थना हनुमानजी के गुणों और श्रीराम के प्रति उनकी सेवा का स्मरण करती है, फिर दिन-रात शरीर की रक्षा की प्रार्थना करती है। इसे भक्ति और विश्वास की अभिव्यक्ति के रूप में पढ़ें और सोचें कि हम अपनी तथा दूसरों की देखभाल कैसे कर सकते हैं।</span>
+    </p>
+    <p><span data-lang="en">All seventeen numbered shlokas are available with English and Hindi explanations. The opening viniyoga and closing line are kept separately below.</span><span data-lang="hi">सभी सत्रह क्रमांकित श्लोक अंग्रेज़ी और हिंदी अर्थ सहित उपलब्ध हैं। आरंभ का विनियोग और समापन-पंक्ति नीचे अलग रखे गए हैं।</span></p>
     <div class="quick-actions">
-        <a href="{{ '/chalisa/book' | relative_url }}?collection=hanuman-kavacham" class="btn-primary">📕 <span data-lang="en">Generate Book</span><span data-lang="hi">पुस्तक बनाएं</span></a>
+        <a href="{{ '/hanuman-kavacham/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Start with the first shloka →</span><span data-lang="hi">पहले श्लोक से पढ़ें →</span></a>
     </div>
 </div>
 
+<section class="resources">
+    <h2><span data-lang="en">How does the prayer unfold?</span><span data-lang="hi">प्रार्थना का क्रम क्या है?</span></h2>
+    <ul>
+        <li><span data-lang="en"><strong>Shlokas 1–4:</strong> praise Hanumanji’s strength, wisdom and service.</span><span data-lang="hi"><strong>श्लोक 1–4:</strong> हनुमानजी के बल, बुद्धि और सेवा की स्तुति।</span></li>
+        <li><span data-lang="en"><strong>Shloka 5:</strong> praise the name of Ram.</span><span data-lang="hi"><strong>श्लोक 5:</strong> रामनाम की महिमा।</span></li>
+        <li><span data-lang="en"><strong>Shlokas 6–14:</strong> invoke protection, from feet to head and through the day and night.</span><span data-lang="hi"><strong>श्लोक 6–14:</strong> पैरों से सिर तक तथा दिन-रात रक्षा की प्रार्थना।</span></li>
+        <li><span data-lang="en"><strong>Shlokas 15–17:</strong> describe recitation, express its devotional assurances and close the prayer. The sentence in shloka 15 continues into 16.</span><span data-lang="hi"><strong>श्लोक 15–17:</strong> पाठ और उसके भक्तिपरक फल का वर्णन तथा समापन। श्लोक 15 का वाक्य श्लोक 16 में पूरा होता है।</span></li>
+    </ul>
+</section>
+
 <section class="verse-navigation">
-    <h3>⚔️ <span data-lang="en">Hanuman Kavacham Verses</span><span data-lang="hi">हनुमान कवचम् पद</span></h3>
+    <h2><span data-lang="en">Read the seventeen shlokas</span><span data-lang="hi">सत्रह श्लोक पढ़ें</span></h2>
     <div class="verse-grid">
-        {% assign verses = site.verses | where: "collection_key", "hanuman-kavacham" | sort: "verse_number" %}
-        {% if verses.size > 0 %}
-            {% for verse in verses %}
-            <a href="{{ verse.url | relative_url }}" class="verse-card">
-                {% if verse.image %}
-                <div class="card-image">
-                    <img src="{{ verse.image | relative_url }}" alt="{{ verse.title_en }}" loading="lazy">
-                </div>
-                {% endif %}
-                <div class="card-content">
-                    <div class="verse-number">
-                        <span data-lang="en">Verse {{ verse.verse_number }}</span>
-                        <span data-lang="hi">पद {{ verse.verse_number }}</span>
-                    </div>
-                    <div class="verse-title">
-                        <span data-lang="en">{{ verse.title_en }}</span>
-                        <span data-lang="hi">{{ verse.title_hi }}</span>
-                    </div>
-                </div>
-            </a>
-            {% endfor %}
-        {% else %}
-            <div class="placeholder-message">
-                <p data-lang="en">📝 Verses coming soon...</p>
-                <p data-lang="hi">📝 शीघ्र ही उपलब्ध होगा...</p>
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p>{{ verse.devanagari | newline_to_br }}</p>
             </div>
-        {% endif %}
+        </a>
+        {% endfor %}
     </div>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">What is the opening viniyoga?</span><span data-lang="hi">आरंभ का विनियोग क्या है?</span></h2>
+    <p lang="sa">{{ page.source_nonverse[0].text }}</p>
+    <p><span data-lang="en">Viniyoga states the recitation’s traditional framework and purpose. This opening names Vasistha as rishi, Anushtubh as meter and Hanuman as deity; it uses names connected with Vayu and Anjana as ritual terms—bija (seed), shakti (power) and kilaka (key)—and dedicates the recitation to seeking Hanuman’s grace. These are the opening’s own attributions, rather than a verified history of authorship or a meter analysis of every verse.</span><span data-lang="hi">विनियोग पाठ की पारंपरिक रूपरेखा और उद्देश्य बताता है। यहाँ वसिष्ठ को ऋषि, अनुष्टुप् को छंद और हनुमानजी को देवता कहा गया है। वायु और अंजना से जुड़े नामों को बीज, शक्ति और कीलक जैसे मंत्र-संबंधी पदों में रखा गया है तथा पाठ का उद्देश्य हनुमानजी की कृपा बताया गया है। ये आरंभिक पाठ के अपने कथन हैं; इन्हें ऐतिहासिक रचनाकार की पुष्टि या हर श्लोक के छंद का विश्लेषण न समझें।</span></p>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">Source and reading context</span><span data-lang="hi">स्रोत और पाठ-संदर्भ</span></h2>
+    <p><span data-lang="en">This is the seventeen-verse version in our <a href="https://shlokam.org/shloka/hanuman-kavacham.htm">selected Shlokam reference</a>, distinct from Panchamukha Hanuman Kavacham. Its Sanskrit and printed numbering are preserved. Unusual readings in shlokas 10 and 17 are flagged on those pages; the explanations make uncertainty explicit. The promises of protection, health and victory express the prayer’s devotional assurances, not guarantees of physical safety or medical outcomes.</span><span data-lang="hi">यह हमारे <a href="https://shlokam.org/shloka/hanuman-kavacham.htm">चुने हुए श्लोकम् स्रोत</a> का सत्रह श्लोकों वाला पाठ है, जो पंचमुख हनुमान कवच से अलग है। संस्कृत और मुद्रित क्रमांक यथावत् हैं। श्लोक 10 और 17 के असामान्य पाठ उन्हीं पृष्ठों पर बताए गए हैं और अर्थ में अनिश्चितता स्पष्ट की गई है। रक्षा, आरोग्य और विजय के कथन प्रार्थना के भक्तिपरक आश्वासन हैं, शारीरिक सुरक्षा या चिकित्सा-परिणाम की गारंटी नहीं।</span></p>
+    <p><span data-lang="en">The source closes with:</span><span data-lang="hi">स्रोत की समापन-पंक्ति है:</span> <span lang="sa">{{ page.source_nonverse[1].text }}</span></p>
 </section>

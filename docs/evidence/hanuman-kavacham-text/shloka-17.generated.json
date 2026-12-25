@@ -1,0 +1,179 @@
+{
+  "devanagari": "इति निगदितवाक्यवृत्त तुभ्यं\nसकलमपि स्वयमाञ्जनेय वृत्तम् ।\nअपि निजजनरक्षणैकदीक्षो\nवशग तदीय महामनुप्रभावः ॥ 17",
+  "transliteration": "iti nigaditavākyavṛtta tubhyaṃ sakalamapi svayamāñjaneya vṛttam । api nijajanarakṣaṇaikadīkṣo vaśaga tadīya mahāmanuprabhāvaḥ ॥ 17",
+  "title_en": "Hanuman’s Protective Vow",
+  "title_hi": "हनुमानजी का रक्षा-संकल्प",
+  "phonetic_notes": [
+    {
+      "word": "इति",
+      "phonetic": "i-ti",
+      "emphasis": "neither syllable; both vowels are short"
+    },
+    {
+      "word": "निगदितवाक्यवृत्त",
+      "phonetic": "ni-ga-di-ta-vā-kya-vṛt-ta",
+      "emphasis": "fifth syllable (vā)"
+    },
+    {
+      "word": "तुभ्यं",
+      "phonetic": "tu-bhyaṃ",
+      "emphasis": "second syllable; close with the nasal sound"
+    },
+    {
+      "word": "सकलमपि",
+      "phonetic": "sa-ka-la-ma-pi",
+      "emphasis": "none; all vowels are short"
+    },
+    {
+      "word": "स्वयमाञ्जनेय",
+      "phonetic": "sva-ya-māñ-ja-ne-ya",
+      "emphasis": "third and fifth syllables (māñ, ne)"
+    },
+    {
+      "word": "वृत्तम्",
+      "phonetic": "vṛt-tam",
+      "emphasis": "neither vowel is long; sound both t’s and the final m"
+    },
+    {
+      "word": "अपि",
+      "phonetic": "a-pi",
+      "emphasis": "neither syllable; both vowels are short"
+    },
+    {
+      "word": "निजजनरक्षणैकदीक्षो",
+      "phonetic": "ni-ja-ja-na-rak-ṣa-ṇai-ka-dīk-ṣo",
+      "emphasis": "seventh, ninth, and tenth syllables (ṇai, dīk, ṣo)"
+    },
+    {
+      "word": "वशग",
+      "phonetic": "va-śa-ga",
+      "emphasis": "none; all vowels are short"
+    },
+    {
+      "word": "तदीय",
+      "phonetic": "ta-dī-ya",
+      "emphasis": "second syllable (dī)"
+    },
+    {
+      "word": "महामनुप्रभावः",
+      "phonetic": "ma-hā-ma-nu-pra-bhā-vaḥ",
+      "emphasis": "second and sixth syllables (hā, bhā); release the final ḥ softly"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "इति",
+      "roman": "iti",
+      "meaning": {
+        "en": "thus; so",
+        "hi": "इस प्रकार; ऐसा"
+      }
+    },
+    {
+      "word": "निगदितवाक्यवृत्त",
+      "roman": "nigaditavākyavṛtta",
+      "meaning": {
+        "en": "“stated,” “utterance,” and “account” or “conduct”; the compound’s exact sense is uncertain",
+        "hi": "‘कहा हुआ’, ‘वचन’ और ‘वृत्तांत’ या ‘आचरण’; समस्त पद का ठीक अर्थ अनिश्चित है"
+      }
+    },
+    {
+      "word": "तुभ्यं",
+      "roman": "tubhyaṃ",
+      "meaning": {
+        "en": "to you; for you",
+        "hi": "तुम्हें; तुम्हारे लिए"
+      }
+    },
+    {
+      "word": "सकलमपि",
+      "roman": "sakalamapi",
+      "meaning": {
+        "en": "all of it; the whole of it",
+        "hi": "सब कुछ; पूरा का पूरा"
+      }
+    },
+    {
+      "word": "स्वयमाञ्जनेय",
+      "roman": "svayamāñjaneya",
+      "meaning": {
+        "en": "oneself or personally (svayam); Āñjaneya, son of Añjanā, possibly addressed directly",
+        "hi": "स्वयं; अञ्जना के पुत्र आञ्जनेय, संभवतः संबोधन में"
+      }
+    },
+    {
+      "word": "वृत्तम्",
+      "roman": "vṛttam",
+      "meaning": {
+        "en": "what occurred; an account or course of conduct",
+        "hi": "जो घटित हुआ; वृत्तांत या चरित"
+      }
+    },
+    {
+      "word": "अपि",
+      "roman": "api",
+      "meaning": {
+        "en": "also; even",
+        "hi": "भी; तक"
+      }
+    },
+    {
+      "word": "निजजनरक्षणैकदीक्षो",
+      "roman": "nijajanarakṣaṇaikadīkṣo",
+      "meaning": {
+        "en": "solely vowed to protecting his own people; the printed ending is syntactically uncertain",
+        "hi": "अपने जनों की रक्षा के लिए एकनिष्ठ संकल्प लेने वाला; मुद्रित पदांत का वाक्यगत संबंध स्पष्ट नहीं है"
+      }
+    },
+    {
+      "word": "वशग",
+      "roman": "vaśaga",
+      "meaning": {
+        "en": "subject to control; obedient; its connection here is uncertain",
+        "hi": "वश में रहने वाला; अधीन; यहाँ इसका संबंध स्पष्ट नहीं है"
+      }
+    },
+    {
+      "word": "तदीय",
+      "roman": "tadīya",
+      "meaning": {
+        "en": "his; belonging to him or to that",
+        "hi": "उसका; उससे संबंधित"
+      }
+    },
+    {
+      "word": "महामनुप्रभावः",
+      "roman": "mahāmanuprabhāvaḥ",
+      "meaning": {
+        "en": "the power of a great mantra; manu likely means “mantra” here",
+        "hi": "महामंत्र का प्रभाव; यहाँ ‘मनु’ का संभावित अर्थ ‘मंत्र’ है"
+      }
+    }
+  ],
+  "meaning": "Iti (“thus”) signals a conclusion. Nigaditavākyavṛtta contains words for stating, speech, and an account or conduct, but its role in the sentence is unclear. Tubhyaṃ (“to you”), sakalamapi (“all of it”), and vṛttam (“what happened” or “the account”) suggest that an account has been related in full. Svayamāñjaneya joins svayam (“personally”) with Āñjaneya, a name of Hanuman; Āñjaneya may be a direct address, but the wording does not securely show who relates the account. The second api adds “also” or “even.” Nijajanarakṣaṇaikadīkṣo conveys a single-minded vow to protect one’s own people. The printed sequence vaśaga tadīya mahāmanuprabhāvaḥ gives the ideas of being subject to control, belonging to him, and the power of a great mantra, but does not clearly establish what is under whose control.",
+  "literal_translation": {
+    "en": "“Thus, to you, the whole account [has been told], personally—[O] Āñjaneya. Also, [one] solely vowed to protecting his own people … subject to control … his great mantra’s power.” This is a tentative, fragmentary rendering: the printed wording does not securely connect the phrases, and Āñjaneya as a direct address is also uncertain.",
+    "hi": "“इस प्रकार तुम्हें सारा वृत्तांत स्वयं [कहा गया]—[हे] आञ्जनेय। साथ ही, अपने जनों की रक्षा के लिए एकनिष्ठ संकल्प लेने वाला … वश में … उसके महामंत्र का प्रभाव।” यह खंडित और संभावित शाब्दिक अनुवाद है। मुद्रित पाठ में पदों का आपसी संबंध स्पष्ट नहीं है; ‘आञ्जनेय’ का संबोधन होना भी निश्चित नहीं है।"
+  },
+  "interpretive_meaning": {
+    "en": "The closing verse can be read as an expression of trust in Hanuman’s unwavering resolve to protect those devoted to him. On this reading, the reference to his mantra’s power invites the devotee to remember that resolve in prayer.",
+    "hi": "इस समापन श्लोक में अपने भक्तों की रक्षा के प्रति हनुमानजी के अटल संकल्प पर भरोसा व्यक्त होता है। उनके मंत्र के प्रभाव का उल्लेख भक्त को प्रार्थना के समय उस संकल्प का स्मरण करने की प्रेरणा देता है।"
+  },
+  "story": {
+    "en": "This verse closes the selected Hanuman Kavacham. The two preceding verses connect reciting or hearing the kavacham with devotional blessings, including long life, strength, health, and the overcoming of enemies. The closing verse returns to the theme of protection through the reference to a protective vow and the apparent reference to mantra power; it does not establish a separate episode or identify a speaker.",
+    "hi": "यह श्लोक हनुमान कवच का समापन करता है। इससे पहले के दो श्लोक कवच के पाठ या श्रवण के फल के रूप में दीर्घायु, बल, आरोग्य और शत्रुओं पर विजय का उल्लेख करते हैं। समापन में रक्षा-संकल्प और संभवतः मंत्र की शक्ति का उल्लेख फिर से रक्षा के भाव को सामने लाता है। यहाँ न किसी अलग प्रसंग का वर्णन है, न वक्ता की पहचान दी गई है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let Hanuman’s protective resolve inspire steadiness in prayer and practical care for those who depend on you.",
+      "hi": "हनुमानजी के रक्षा-संकल्प से प्रेरणा लें कि प्रार्थना में मन स्थिर रखें और अपने पर आश्रित लोगों की देखभाल करें।"
+    },
+    "when_to_use": {
+      "en": "Recite it at the close of the kavacham or when seeking courage and reassurance. Treat it as a devotional practice, not as a substitute for practical safety measures or medical care.",
+      "hi": "कवच-पाठ के अंत में, या जब साहस और मन की स्थिरता चाहिए, तब इसका पाठ करें। इसे भक्ति का अभ्यास समझें, सुरक्षा के उपायों या चिकित्सा का विकल्प नहीं।"
+    }
+  },
+  "translation": {
+    "en": "“Thus, to you, the whole account [has been told], personally—[O] Āñjaneya. Also, [one] solely vowed to protecting his own people … subject to control … his great mantra’s power.” This is a tentative, fragmentary rendering: the printed wording does not securely connect the phrases, and Āñjaneya as a direct address is also uncertain."
+  }
+}

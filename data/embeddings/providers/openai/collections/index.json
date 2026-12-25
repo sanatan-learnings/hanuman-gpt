@@ -54,6 +54,18 @@
         "hi": 4
       },
       "checksum": "55c35259eeb535353ea83c9ff270db27fe64fed4f0fe5f04992d1fa1345a7fa1"
+    },
+    {
+      "collection": "hanuman-kavacham",
+      "path": "/data/embeddings/providers/openai/collections/hanuman-kavacham.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "checksum": "ad2f0138bcbbcbc4e3137011290bbd214bab50f66208d606bc69c618b1a6beea"
     }
   ]
 }

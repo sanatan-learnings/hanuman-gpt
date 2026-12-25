@@ -1,0 +1,166 @@
+{
+  "devanagari": "कण्ठं पातु कपिश्रेष्ठो मुखं रावणदर्पहा ।\nवक्त्रं च वक्तृप्रवणो नेत्रे देवगणस्तुतः ॥ 11",
+  "transliteration": "kaṇṭhaṃ pātu kapiśreṣṭho mukhaṃ rāvaṇadarpahā । vaktraṃ ca vaktṛpravaṇo netre devagaṇastutaḥ ॥ 11",
+  "title_en": "Protection of Throat and Face",
+  "title_hi": "कंठ और मुख की रक्षा",
+  "phonetic_notes": [
+    {
+      "word": "कण्ठं",
+      "phonetic": "kaṇ-ṭhaṃ",
+      "emphasis": "first and second syllables"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "कपिश्रेष्ठो",
+      "phonetic": "ka-pi-śreṣ-ṭho",
+      "emphasis": "third and fourth syllables"
+    },
+    {
+      "word": "मुखं",
+      "phonetic": "mu-khaṃ",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "रावणदर्पहा",
+      "phonetic": "rā-va-ṇa-dar-pa-hā",
+      "emphasis": "first, fourth, and sixth syllables"
+    },
+    {
+      "word": "वक्त्रं",
+      "phonetic": "vak-traṃ",
+      "emphasis": "first and second syllables"
+    },
+    {
+      "word": "च",
+      "phonetic": "ca",
+      "emphasis": "sole syllable, kept short"
+    },
+    {
+      "word": "वक्तृप्रवणो",
+      "phonetic": "vak-tṛ-pra-va-ṇo",
+      "emphasis": "first, second, and fifth syllables"
+    },
+    {
+      "word": "नेत्रे",
+      "phonetic": "ne-tre",
+      "emphasis": "first and second syllables"
+    },
+    {
+      "word": "देवगणस्तुतः",
+      "phonetic": "de-va-ga-ṇas-tu-taḥ",
+      "emphasis": "first, fourth, and sixth syllables"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "कण्ठं",
+      "roman": "kaṇṭhaṃ",
+      "meaning": {
+        "en": "the throat",
+        "hi": "कंठ को"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "कपिश्रेष्ठो",
+      "roman": "kapiśreṣṭho",
+      "meaning": {
+        "en": "the foremost among the vanaras",
+        "hi": "वानरों में श्रेष्ठ"
+      }
+    },
+    {
+      "word": "मुखं",
+      "roman": "mukhaṃ",
+      "meaning": {
+        "en": "the mouth; also the face",
+        "hi": "मुँह को; मुख को"
+      }
+    },
+    {
+      "word": "रावणदर्पहा",
+      "roman": "rāvaṇadarpahā",
+      "meaning": {
+        "en": "the destroyer of Ravana’s pride",
+        "hi": "रावण का घमंड चूर करने वाले"
+      }
+    },
+    {
+      "word": "वक्त्रं",
+      "roman": "vaktraṃ",
+      "meaning": {
+        "en": "the face; also the mouth",
+        "hi": "चेहरे को; मुख को"
+      }
+    },
+    {
+      "word": "च",
+      "roman": "ca",
+      "meaning": {
+        "en": "and; also",
+        "hi": "और; भी"
+      }
+    },
+    {
+      "word": "वक्तृप्रवणो",
+      "roman": "vaktṛpravaṇo",
+      "meaning": {
+        "en": "one favorably disposed toward speakers",
+        "hi": "वक्ताओं के प्रति अनुकूल रहने वाले"
+      }
+    },
+    {
+      "word": "नेत्रे",
+      "roman": "netre",
+      "meaning": {
+        "en": "both eyes",
+        "hi": "दोनों आँखों को"
+      }
+    },
+    {
+      "word": "देवगणस्तुतः",
+      "roman": "devagaṇastutaḥ",
+      "meaning": {
+        "en": "one praised by the hosts of gods",
+        "hi": "देवगणों द्वारा स्तुत"
+      }
+    }
+  ],
+  "meaning": "कण्ठं is “the throat,” and पातु is the prayer “may he protect.” कपिश्रेष्ठो (कपि + श्रेष्ठ) names Hanuman as the foremost among the vanaras. मुखं is paired with रावणदर्पहा (रावण + दर्प + हा), “the destroyer of Ravana’s pride.” वक्त्रं च adds “and the face,” paired with वक्तृप्रवणो (वक्तृ + प्रवण), literally “one inclined toward speakers.” मुखं and वक्त्रं overlap in meaning; “mouth” and “face” distinguish them here without implying a strict anatomical distinction. नेत्रे is dual, “both eyes,” and देवगणस्तुतः (देवगण + स्तुत) means “praised by the hosts of gods.” The verb पातु is stated once and understood in the remaining clauses.",
+  "literal_translation": {
+    "en": "May the foremost among the vanaras protect the throat; may the destroyer of Ravana’s pride protect the mouth; may he who is favorably disposed toward speakers protect the face as well; and may he who is praised by the hosts of gods protect both eyes.",
+    "hi": "वानरों में श्रेष्ठ हनुमान जी कंठ की रक्षा करें; रावण का घमंड चूर करने वाले मुँह की रक्षा करें; वक्ताओं के प्रति अनुकूल रहने वाले चेहरे की भी रक्षा करें; और देवगणों द्वारा स्तुत हनुमान जी दोनों आँखों की रक्षा करें।"
+  },
+  "interpretive_meaning": {
+    "en": "The prayer for protection of the throat, mouth, and eyes can also be read as a reminder to speak with care and look with discernment. The epithet “destroyer of Ravana’s pride” invites the devotee to resist pride in their own words and judgments.",
+    "hi": "कंठ, मुख और नेत्रों की रक्षा की यह प्रार्थना सोच-समझकर बोलने और विवेक से देखने की प्रेरणा भी देती है। रावण का घमंड चूर करने वाले हनुमान जी का स्मरण भक्त को अपनी वाणी और अपने निर्णयों में अहंकार से बचने की याद दिलाता है।"
+  },
+  "story": {
+    "en": "This verse belongs to the Kavacham’s sequence of prayers for bodily protection. The preceding verses name parts of the torso and upper limbs; this verse turns to the throat, mouth, face, and eyes, and the following verses continue with other parts of the face and head. The reference to Ravana recalls Hanuman’s triumph over his pride through an epithet, without narrating a separate episode.",
+    "hi": "यह श्लोक कवच के उस क्रम का हिस्सा है जिसमें शरीर के अलग-अलग अंगों की रक्षा के लिए प्रार्थना की गई है। पिछले श्लोकों में धड़, भुजाओं और हाथों का उल्लेख है; यहाँ कंठ, मुँह, चेहरे और आँखों की रक्षा माँगी गई है। आगे चेहरे और सिर के अन्य अंगों का उल्लेख आता है। रावण का घमंड चूर करने का संकेत हनुमान जी के विशेषण में मिलता है; श्लोक उस प्रसंग की कथा नहीं कहता।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Speak with care and courage, and pause to notice when pride is shaping what you say or how you judge others.",
+      "hi": "सोच-समझकर और साहस के साथ बोलें। जब आपकी बात या दूसरों के बारे में आपका निर्णय अहंकार से प्रभावित हो, तो ठहरकर विचार करें।"
+    },
+    "when_to_use": {
+      "en": "Recite it during Hanuman worship or before a difficult conversation as a devotional prayer for protection and a reminder to speak calmly.",
+      "hi": "हनुमान जी की पूजा के समय या किसी कठिन बातचीत से पहले रक्षा की प्रार्थना और शांत भाव से बोलने के स्मरण के रूप में इसका पाठ करें।"
+    }
+  },
+  "translation": {
+    "en": "May the foremost among the vanaras protect the throat; may the destroyer of Ravana’s pride protect the mouth; may he who is favorably disposed toward speakers protect the face as well; and may he who is praised by the hosts of gods protect both eyes."
+  }
+}

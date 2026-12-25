@@ -1,0 +1,179 @@
+{
+  "devanagari": "आञ्जनेयः कटिं पातु नाभिं सौमित्रिजीवनः ।\nउदरं पातु हृद्गेही हृदयं च महाबलः ॥ 8",
+  "transliteration": "āñjaneyaḥ kaṭiṃ pātu nābhiṃ saumitrijīvanaḥ । udaraṃ pātu hṛdgehī hṛdayaṃ ca mahābalaḥ ॥ 8",
+  "title_en": "Hanuman’s Protection of the Torso",
+  "title_hi": "धड़ की रक्षा की प्रार्थना",
+  "phonetic_notes": [
+    {
+      "word": "आञ्जनेयः",
+      "phonetic": "āñ-ja-ne-yaḥ",
+      "emphasis": "first and third syllables (long vowels)"
+    },
+    {
+      "word": "कटिं",
+      "phonetic": "ka-ṭiṃ",
+      "emphasis": "no fixed stress"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable (long vowel)"
+    },
+    {
+      "word": "नाभिं",
+      "phonetic": "nā-bhiṃ",
+      "emphasis": "first syllable (long vowel)"
+    },
+    {
+      "word": "सौमित्रिजीवनः",
+      "phonetic": "sau-mi-tri-jī-va-naḥ",
+      "emphasis": "first and fourth syllables (long diphthong and long vowel)"
+    },
+    {
+      "word": "उदरं",
+      "phonetic": "u-da-raṃ",
+      "emphasis": "no fixed stress"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable (long vowel)"
+    },
+    {
+      "word": "हृद्गेही",
+      "phonetic": "hṛd-ge-hī",
+      "emphasis": "second and third syllables (long vowels)"
+    },
+    {
+      "word": "हृदयं",
+      "phonetic": "hṛ-da-yaṃ",
+      "emphasis": "no fixed stress"
+    },
+    {
+      "word": "च",
+      "phonetic": "ca",
+      "emphasis": "sole syllable (short vowel)"
+    },
+    {
+      "word": "महाबलः",
+      "phonetic": "ma-hā-ba-laḥ",
+      "emphasis": "second syllable (long vowel)"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "आञ्जनेयः",
+      "roman": "āñjaneyaḥ",
+      "meaning": {
+        "en": "Añjanā’s son",
+        "hi": "अंजना के पुत्र"
+      }
+    },
+    {
+      "word": "कटिं",
+      "roman": "kaṭiṃ",
+      "meaning": {
+        "en": "the waist",
+        "hi": "कमर को"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "नाभिं",
+      "roman": "nābhiṃ",
+      "meaning": {
+        "en": "the navel",
+        "hi": "नाभि को"
+      }
+    },
+    {
+      "word": "सौमित्रिजीवनः",
+      "roman": "saumitrijīvanaḥ",
+      "meaning": {
+        "en": "the restorer of Saumitri’s life (Saumitri is Lakshmana, Sumitra’s son)",
+        "hi": "सुमित्रापुत्र लक्ष्मण को जीवनदान देने वाले"
+      }
+    },
+    {
+      "word": "उदरं",
+      "roman": "udaraṃ",
+      "meaning": {
+        "en": "the abdomen",
+        "hi": "उदर को"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "हृद्गेही",
+      "roman": "hṛdgehī",
+      "meaning": {
+        "en": "he who dwells in the heart",
+        "hi": "हृदय में निवास करने वाले"
+      }
+    },
+    {
+      "word": "हृदयं",
+      "roman": "hṛdayaṃ",
+      "meaning": {
+        "en": "the heart",
+        "hi": "हृदय को"
+      }
+    },
+    {
+      "word": "च",
+      "roman": "ca",
+      "meaning": {
+        "en": "and",
+        "hi": "और"
+      }
+    },
+    {
+      "word": "महाबलः",
+      "roman": "mahābalaḥ",
+      "meaning": {
+        "en": "the mighty one",
+        "hi": "महान बल वाले"
+      }
+    }
+  ],
+  "meaning": "Āñjaneyaḥ (“Añjanā’s son”) is asked to protect the kaṭiṃ (“waist”), and saumitrijīvanaḥ (“the restorer of Lakshmana’s life”) is asked to protect the nābhiṃ (“navel”). Hṛdgehī (“he who dwells in the heart”) is asked to protect the udaraṃ (“abdomen”), and mahābalaḥ (“the mighty one”) is asked to protect the hṛdayaṃ (“heart”). All four titles refer to Hanuman. Pātu (“may he protect”) is stated twice and understood in the clauses about the navel and the heart; ca (“and”) links the final clause to what precedes it.",
+  "literal_translation": {
+    "en": "May Añjanā’s son protect the waist, and may the restorer of Lakshmana’s life protect the navel. May he who dwells in the heart protect the abdomen, and may the mighty one protect the heart.",
+    "hi": "अंजना के पुत्र कमर की रक्षा करें और लक्ष्मण को जीवनदान देने वाले नाभि की रक्षा करें। हृदय में निवास करने वाले उदर की रक्षा करें और महाबली हृदय की रक्षा करें।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse brings together Hanuman’s strength and his closeness to the devotee: the mighty protector is also the one who dwells in the heart. Naming each part of the body in turn can make the prayer a way of attending to the body with care and devotion.",
+    "hi": "इस श्लोक में हनुमान जी का बल और भक्त से उनकी निकटता साथ-साथ दिखाई देते हैं: जो महाबली रक्षक हैं, वही हृदय में निवास करते हैं। शरीर के अंगों का एक-एक करके स्मरण करना अपने शरीर के प्रति सजगता और भक्ति का अभ्यास बन सकता है।"
+  },
+  "story": {
+    "en": "In the Kavacham’s sequence of protective prayers, this verse turns from the legs and pelvic region toward the waist, navel, abdomen, and heart. The following verse continues with the chest, sides, and arms. The epithet *saumitrijīvanaḥ* recalls Hanuman’s role in restoring Lakshmana’s life, but the verse does not narrate that episode.",
+    "hi": "कवच की रक्षाप्रार्थनाओं के क्रम में यह श्लोक पैरों और कटि से नीचे के अंगों के बाद कमर, नाभि, उदर और हृदय की रक्षा माँगता है। अगले श्लोक में वक्ष, पार्श्व और भुजाओं की रक्षा की प्रार्थना आगे बढ़ती है। ‘सौमित्रिजीवनः’ नाम लक्ष्मण को जीवनदान देने में हनुमान जी की भूमिका का स्मरण कराता है, पर श्लोक उस प्रसंग का वर्णन नहीं करता।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let the remembrance of Hanuman’s strength encourage courage, and let the image of him dwelling in the heart encourage steadiness.",
+      "hi": "हनुमान जी के बल का स्मरण साहस दे और हृदय में उनके निवास का भाव मन को स्थिर करे।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse during daily worship or when seeking courage and calm in a moment of worry.",
+      "hi": "इसे दैनिक पूजा में या चिंता के समय साहस और शांति के लिए पढ़ें।"
+    }
+  },
+  "translation": {
+    "en": "May Añjanā’s son protect the waist, and may the restorer of Lakshmana’s life protect the navel. May he who dwells in the heart protect the abdomen, and may the mighty one protect the heart."
+  }
+}

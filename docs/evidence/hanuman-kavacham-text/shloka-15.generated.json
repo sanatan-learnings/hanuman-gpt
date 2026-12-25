@@ -1,0 +1,153 @@
+{
+  "devanagari": "ब्रह्मादिदेवतादत्तवरः पातु निरन्तरम् ।\nय इदं कवचं नित्यं पठेच्च शृणुयान्नरः ॥ 15",
+  "transliteration": "brahmādidevatādattavaraḥ pātu nirantaram । ya idaṃ kavacaṃ nityaṃ paṭhecca śṛṇuyānnaraḥ ॥ 15",
+  "title_en": "Hanuman’s Protection and Daily Recitation",
+  "title_hi": "हनुमानजी की रक्षा और नित्य पाठ",
+  "phonetic_notes": [
+    {
+      "word": "ब्रह्मादिदेवतादत्तवरः",
+      "phonetic": "brah-mā-di-de-va-tā-dat-ta-va-raḥ",
+      "emphasis": "no fixed stress; hold mā, de, and tā long"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable, pā, is long"
+    },
+    {
+      "word": "निरन्तरम्",
+      "phonetic": "ni-ran-ta-ram",
+      "emphasis": "no fixed stress; all vowels are short"
+    },
+    {
+      "word": "य",
+      "phonetic": "ya",
+      "emphasis": "only syllable, with a short vowel"
+    },
+    {
+      "word": "इदं",
+      "phonetic": "i-daṃ",
+      "emphasis": "no fixed stress; nasal ending on the second syllable"
+    },
+    {
+      "word": "कवचं",
+      "phonetic": "ka-va-caṃ",
+      "emphasis": "no fixed stress; nasal ending on the third syllable"
+    },
+    {
+      "word": "नित्यं",
+      "phonetic": "ni-tyaṃ",
+      "emphasis": "no fixed stress; nasal ending on the second syllable"
+    },
+    {
+      "word": "पठेच्च",
+      "phonetic": "pa-ṭhec-ca",
+      "emphasis": "second syllable contains long e; sustain the doubled c"
+    },
+    {
+      "word": "शृणुयान्नरः",
+      "phonetic": "śṛ-ṇu-yān-na-raḥ",
+      "emphasis": "third syllable contains long ā; sustain the doubled n"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "ब्रह्मादिदेवतादत्तवरः",
+      "roman": "brahmādidevatādattavaraḥ",
+      "meaning": {
+        "en": "he who was granted a boon by Brahmā and the other deities",
+        "hi": "जिन्हें ब्रह्मा आदि देवताओं ने वरदान दिया"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "वे रक्षा करें"
+      }
+    },
+    {
+      "word": "निरन्तरम्",
+      "roman": "nirantaram",
+      "meaning": {
+        "en": "continuously; without interruption",
+        "hi": "निरंतर; बिना रुकावट"
+      }
+    },
+    {
+      "word": "य",
+      "roman": "ya",
+      "meaning": {
+        "en": "who; whoever (the sandhi form of yaḥ here)",
+        "hi": "जो; जो कोई"
+      }
+    },
+    {
+      "word": "इदं",
+      "roman": "idaṃ",
+      "meaning": {
+        "en": "this",
+        "hi": "इस"
+      }
+    },
+    {
+      "word": "कवचं",
+      "roman": "kavacaṃ",
+      "meaning": {
+        "en": "protective hymn; literally, armor",
+        "hi": "रक्षा का स्तोत्र; शाब्दिक अर्थ, कवच"
+      }
+    },
+    {
+      "word": "नित्यं",
+      "roman": "nityaṃ",
+      "meaning": {
+        "en": "daily; regularly",
+        "hi": "नित्य; प्रतिदिन"
+      }
+    },
+    {
+      "word": "पठेच्च",
+      "roman": "paṭhecca",
+      "meaning": {
+        "en": "should recite, and (paṭhet + ca)",
+        "hi": "पाठ करे, और"
+      }
+    },
+    {
+      "word": "शृणुयान्नरः",
+      "roman": "śṛṇuyānnaraḥ",
+      "meaning": {
+        "en": "a person should listen (śṛṇuyāt + naraḥ)",
+        "hi": "कोई व्यक्ति सुने"
+      }
+    }
+  ],
+  "meaning": "In **ब्रह्मादिदेवतादत्तवरः**, *brahmādi-devatā* means “Brahmā and the other deities,” *datta* means “given,” and *vara* means “boon.” The compound describes Hanumanji as the recipient of the boon. **पातु निरन्तरम्** asks him to protect without interruption. **य** introduces “the person who,” **इदं कवचं** identifies “this protective hymn,” and **नित्यं** specifies daily practice. **पठेच्च** joins *paṭhet* (“should recite”) with *ca* (“and”), while **शृणुयान्नरः** joins *śṛṇuyāt* (“should listen”) with *naraḥ* (“a person”). The two verbs share the same subject. The verse ends before stating what follows for that person.",
+  "literal_translation": {
+    "en": "May he who was granted a boon by Brahmā and the other deities protect continuously. The person who daily recites and listens to this protective hymn …",
+    "hi": "जिन्हें ब्रह्मा आदि देवताओं ने वरदान दिया है, वे निरंतर रक्षा करें। जो व्यक्ति नित्य इस कवच का पाठ करे और इसे सुने …"
+  },
+  "interpretive_meaning": {
+    "en": "The prayer for continuous protection is paired with a daily practice: reciting the hymn and listening to it. Together, they suggest that devotion involves not only speaking the words of prayer but also giving them sustained attention.",
+    "hi": "निरंतर रक्षा की प्रार्थना के साथ यह श्लोक नित्य पाठ और श्रवण को जोड़ता है। इसका भाव है कि भक्ति केवल प्रार्थना के शब्द बोलने में नहीं, उन्हें ध्यान से सुनने और याद रखने में भी है।"
+  },
+  "story": {
+    "en": "The preceding verses ask Hanumanji to protect the body and to guard the devotee by day, by night, and at twilight. This verse gathers those requests into a prayer for uninterrupted protection and identifies Hanumanji as the recipient of a boon from Brahmā and the other deities, without narrating how it was given. The second half begins a statement about the person who recites and listens daily; the next verse supplies the result.",
+    "hi": "पिछले श्लोकों में हनुमानजी से शरीर की तथा दिन, रात और दोनों संध्याओं में रक्षा की प्रार्थना की गई है। यह श्लोक उन प्रार्थनाओं को निरंतर रक्षा की कामना में समेटता है और हनुमानजी को ब्रह्मा आदि देवताओं से वरदान प्राप्त करने वाले के रूप में स्मरण करता है; वरदान मिलने की कथा यहाँ नहीं कही गई है। दूसरे चरण में नित्य पाठ और श्रवण करने वाले व्यक्ति का उल्लेख है, जिसका फल अगले श्लोक में बताया गया है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Make room for both recitation and attentive listening in a regular devotional practice.",
+      "hi": "अपनी नित्य उपासना में पाठ और ध्यानपूर्वक श्रवण, दोनों को स्थान दें।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse as part of your daily Hanuman Kavacham practice or when you wish to offer a prayer for protection.",
+      "hi": "इसे हनुमान कवच के नित्य पाठ में या रक्षा की प्रार्थना करते समय पढ़ें।"
+    }
+  },
+  "translation": {
+    "en": "May he who was granted a boon by Brahmā and the other deities protect continuously. The person who daily recites and listens to this protective hymn …"
+  }
+}

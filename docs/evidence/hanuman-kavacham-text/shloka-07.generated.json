@@ -1,0 +1,179 @@
+{
+  "devanagari": "जानुनी मारुतिः पातु ऊरू पात्वसुरान्तकः ।\nगुह्यं वज्रतनुः पातु जघनं तु जगद्धितः ॥ 7",
+  "transliteration": "jānunī mārutiḥ pātu ūrū pātvasurāntakaḥ । guhyaṃ vajratanuḥ pātu jaghanaṃ tu jagaddhitaḥ ॥ 7",
+  "title_en": "Hanuman’s Protection of the Lower Body",
+  "title_hi": "शरीर के निचले भाग की रक्षा",
+  "phonetic_notes": [
+    {
+      "word": "जानुनी",
+      "phonetic": "jā-nu-nī",
+      "emphasis": "first and third syllables"
+    },
+    {
+      "word": "मारुतिः",
+      "phonetic": "mā-ru-tiḥ",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "ऊरू",
+      "phonetic": "ū-rū",
+      "emphasis": "first and second syllables"
+    },
+    {
+      "word": "पात्वसुरान्तकः",
+      "phonetic": "pā-tva-su-rān-ta-kaḥ",
+      "emphasis": "first and fourth syllables"
+    },
+    {
+      "word": "गुह्यं",
+      "phonetic": "guh-yaṃ",
+      "emphasis": "none"
+    },
+    {
+      "word": "वज्रतनुः",
+      "phonetic": "vaj-ra-ta-nuḥ",
+      "emphasis": "none"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "जघनं",
+      "phonetic": "ja-gha-naṃ",
+      "emphasis": "none"
+    },
+    {
+      "word": "तु",
+      "phonetic": "tu",
+      "emphasis": "none"
+    },
+    {
+      "word": "जगद्धितः",
+      "phonetic": "ja-gad-dhi-taḥ",
+      "emphasis": "none"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "जानुनी",
+      "roman": "jānunī",
+      "meaning": {
+        "en": "both knees",
+        "hi": "दोनों घुटने"
+      }
+    },
+    {
+      "word": "मारुतिः",
+      "roman": "mārutiḥ",
+      "meaning": {
+        "en": "son of the Wind, Hanuman",
+        "hi": "पवनपुत्र हनुमान"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "ऊरू",
+      "roman": "ūrū",
+      "meaning": {
+        "en": "both thighs",
+        "hi": "दोनों जाँघें"
+      }
+    },
+    {
+      "word": "पात्वसुरान्तकः",
+      "roman": "pātvasurāntakaḥ",
+      "meaning": {
+        "en": "may the destroyer of asuras protect",
+        "hi": "असुरों का अंत करने वाले रक्षा करें"
+      }
+    },
+    {
+      "word": "गुह्यं",
+      "roman": "guhyaṃ",
+      "meaning": {
+        "en": "the private parts",
+        "hi": "गुप्तांग"
+      }
+    },
+    {
+      "word": "वज्रतनुः",
+      "roman": "vajratanuḥ",
+      "meaning": {
+        "en": "the one whose body is hard as a thunderbolt",
+        "hi": "वज्र के समान दृढ़ शरीर वाले"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "जघनं",
+      "roman": "jaghanaṃ",
+      "meaning": {
+        "en": "the pelvic region",
+        "hi": "श्रोणि प्रदेश"
+      }
+    },
+    {
+      "word": "तु",
+      "roman": "tu",
+      "meaning": {
+        "en": "and, as for",
+        "hi": "और, वहीं"
+      }
+    },
+    {
+      "word": "जगद्धितः",
+      "roman": "jagaddhitaḥ",
+      "meaning": {
+        "en": "the benefactor of the world",
+        "hi": "जगत का हित करने वाले"
+      }
+    }
+  ],
+  "meaning": "जानुनी and ऊरू are dual forms, referring to both knees and both thighs, respectively. मारुतिः names Hanuman as the son of the Wind, and पातु expresses the prayer “may he protect.” In पात्वसुरान्तकः, sandhi joins पातु and असुरान्तकः, “the destroyer of asuras.” गुह्यं denotes the private parts, and वज्रतनुः describes Hanuman as having a body as hard as a thunderbolt. जघनं denotes the pelvic region; तु marks the transition to this final clause, and जगद्धितः describes Hanuman as the benefactor of the world. The verb पातु is understood in the final clause.",
+  "literal_translation": {
+    "en": "May the son of the Wind protect both knees; may the destroyer of asuras protect both thighs. May the one whose body is hard as a thunderbolt protect the private parts, and may the benefactor of the world protect the pelvic region.",
+    "hi": "पवनपुत्र दोनों घुटनों की रक्षा करें और असुरों का अंत करने वाले दोनों जाँघों की रक्षा करें। वज्र के समान दृढ़ शरीर वाले हनुमान गुप्तांगों की रक्षा करें और जगत का हित करने वाले हनुमान श्रोणि प्रदेश की रक्षा करें।"
+  },
+  "interpretive_meaning": {
+    "en": "By naming even the most private parts of the body, the prayer expresses trust that no part of embodied life lies outside divine care. The epithets bring Hanuman’s strength and concern for the world together, presenting strength as a means of protection.",
+    "hi": "शरीर के सबसे निजी अंगों का भी उल्लेख करके यह प्रार्थना विश्वास व्यक्त करती है कि शरीर का कोई भी अंग ईश्वरीय संरक्षण से बाहर नहीं है। हनुमान के विशेषण उनके बल और जगत के प्रति उनके हितभाव को साथ रखते हैं, जिससे बल का उद्देश्य रक्षा के रूप में सामने आता है।"
+  },
+  "story": {
+    "en": "This verse continues the kavacham’s sequence of prayers for bodily protection. The preceding verse reaches the lower legs, this verse moves through the knees and thighs to the private parts and pelvic region, and the following verse continues with the waist and torso. The verse does not narrate an episode; it invokes the same Hanuman under four different epithets.",
+    "hi": "यह श्लोक कवच में शरीर के अंगों की रक्षा के लिए की गई प्रार्थनाओं का क्रम आगे बढ़ाता है। पिछले श्लोक में पिंडलियों तक का उल्लेख है, इस श्लोक में घुटनों और जाँघों से लेकर गुप्तांगों और श्रोणि प्रदेश तक की रक्षा माँगी गई है, और अगले श्लोक में क्रम कमर और धड़ की ओर बढ़ता है। यहाँ किसी प्रसंग का वर्णन नहीं है; एक ही हनुमान का चार अलग-अलग विशेषणों से आह्वान किया गया है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Care for every part of the body with respect, and use your strength to protect others.",
+      "hi": "शरीर के हर अंग की देखभाल सम्मानपूर्वक करें और अपने बल का उपयोग दूसरों की रक्षा के लिए करें।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse as part of the Hanuman Kavacham or in daily prayer when seeking courage and a sense of protection.",
+      "hi": "साहस और संरक्षण का भाव पाने के लिए इस श्लोक का पाठ हनुमान कवच के साथ या दैनिक प्रार्थना में करें।"
+    }
+  },
+  "translation": {
+    "en": "May the son of the Wind protect both knees; may the destroyer of asuras protect both thighs. May the one whose body is hard as a thunderbolt protect the private parts, and may the benefactor of the world protect the pelvic region."
+  }
+}

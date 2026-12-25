@@ -683,6 +683,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 </style>
 
 <script>
+window.OPERATIONAL_TELEMETRY = { enabled: {{ site.operational_telemetry_enabled | default: false | jsonify }} };
 window.EMBEDDINGS_CONFIG = {
     provider: "{{ active_provider_key }}",
     model: {{ active_embedding_model | jsonify }},

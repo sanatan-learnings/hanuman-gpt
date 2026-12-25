@@ -1,3 +1,5 @@
+import { createBrowserReporter } from './operational-client.mjs';
+import { elapsed } from './operational-events.mjs';
 import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
 import { buildSystemPrompt } from './chat-prompt.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
@@ -40,6 +42,11 @@ const CHAT_PROVIDER_CONFIG_MAP = CHAT_CONFIG.providers || {};
 // Jekyll injects this from _config.yml; _config.dev.yml points to the local Worker.
 // An empty value selects user-provided OpenAI key mode.
 const WORKER_URL = CHAT_CONFIG.workerUrl || '';
+const reportOperationalEvent = createBrowserReporter({
+    enabled: window.OPERATIONAL_TELEMETRY?.enabled === true,
+    workerUrl: WORKER_URL, providers: PROVIDER_CONFIG_MAP,
+    send: (url, options) => fetch(url, options)
+});
 
 let embeddingProviderRecovery = null;
 let runtimeEmbeddingsConfig = resolveRuntimeEmbeddingsConfig();
@@ -447,20 +454,26 @@ async function loadEmbeddingsFromManifest(indexPath, selection = runtimeEmbeddin
  * Load embeddings data from per-collection manifest/files.
  */
 async function loadEmbeddings() {
+    const started = Date.now();
+    const selection = runtimeEmbeddingsConfig;
+    let outcome = 'failure';
     isLoadingEmbeddings = true;
     embeddingsData = null;
     showRuntimeConfigStatus('Loading embeddings...');
     try {
         assertEmbeddingProviderSelectable(runtimeEmbeddingsConfig.provider);
-        embeddingsData = await loadEmbeddingsFromManifest(runtimeEmbeddingsConfig.indexPath);
+        embeddingsData = await loadEmbeddingsFromManifest(selection.indexPath, selection);
+        outcome = 'success';
         console.log(`Loaded per-collection embeddings: ${embeddingsData.verses.en.length} English + ${embeddingsData.verses.hi.length} Hindi verses`);
         showRuntimeConfigStatus('Embeddings loaded');
     } catch (error) {
-        console.error('Error loading embeddings:', error);
+        console.error('Verse index loading failed.');
         embeddingsData = null;
         showRuntimeConfigStatus('Failed to load embeddings', true);
         showError('Failed to load verse embeddings. Please refresh the page.');
     } finally {
+        reportOperationalEvent({ event: 'index_load', provider: selection.provider, model: selection.model,
+            duration_ms: elapsed(started), outcome, mode: WORKER_URL ? 'worker' : 'direct' });
         isLoadingEmbeddings = false;
     }
 }
@@ -823,14 +836,7 @@ async function getGuidance(query, verses, lang) {
 
         if (!response.ok) {
             const error = await response.json();
-            console.error('API Error Response:', error);
-            console.error('HTTP Status:', response.status);
-            console.error('Error details:', {
-                message: error.error?.message,
-                type: error.error?.type,
-                code: error.error?.code,
-                param: error.error?.param
-            });
+            console.error('Chat request failed with HTTP status:', response.status);
             const apiError = new Error(error.error?.message || `HTTP ${response.status}`);
             apiError.type = error.error?.type;
             apiError.status = response.status;
@@ -841,8 +847,7 @@ async function getGuidance(query, verses, lang) {
         const normalized = normalizeChatResponse(data, WORKER_URL ? 'chat_completions' : selection.profile.api);
         return normalized.choices[0].message.content;
     } catch (error) {
-        console.error('Error getting guidance:', error);
-        console.error('Error stack:', error.stack);
+        console.error('Guidance request failed.');
         throw error;
     }
 }
@@ -883,6 +888,15 @@ async function handleSendQuery() {
     }
 
     isProcessing = true;
+    const retrievalStarted = Date.now();
+    const retrievalSelection = runtimeEmbeddingsConfig;
+    let retrievalReported = false;
+    const reportRetrieval = (outcome, method, reason) => {
+        reportOperationalEvent({ event: 'retrieval', provider: retrievalSelection.provider,
+            model: retrievalSelection.model, duration_ms: elapsed(retrievalStarted),
+            outcome, method, reason, mode: WORKER_URL ? 'worker' : 'direct' });
+        retrievalReported = true;
+    };
 
     // Clear input and disable send button
     queryInput.value = '';
@@ -908,15 +922,17 @@ async function handleSendQuery() {
         // Step 3: Generate query embedding and run retrieval
         console.log(`Generating query embedding via ${runtimeEmbeddingsConfig.provider}/${runtimeEmbeddingsConfig.model}...`);
         let queryEmbedding = null;
+        let fallbackReason = 'query_embedding_empty';
         try {
             queryEmbedding = await getQueryEmbedding(query);
         } catch (embeddingError) {
+            fallbackReason = 'query_embedding_failed';
             const mustUseEmbeddings = runtimeEmbeddingsConfig.provider === 'bedrock-cohere';
             if (mustUseEmbeddings) {
                 throw new Error(`Bedrock embeddings unavailable: ${embeddingError.message}`);
             }
             // Keep guidance available for non-Bedrock providers if live embedding lookup fails.
-            console.warn('Query embedding failed, falling back to keyword retrieval:', embeddingError);
+            console.warn('Query embedding failed; using keyword retrieval.');
         }
         let relevantVerses;
         if (queryEmbedding) {
@@ -929,7 +945,7 @@ async function handleSendQuery() {
             console.log('No query embedding available for active provider; using keyword fallback.');
             relevantVerses = findRelevantVersesByKeywords(query, queryLang, TOP_K);
         }
-        console.log(`Found ${relevantVerses.length} relevant verses:`, relevantVerses.map(v => v.title));
+        reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
 
         // Step 4: Get GPT guidance
         console.log('Getting spiritual guidance...');
@@ -955,14 +971,8 @@ async function handleSendQuery() {
     } catch (error) {
         hideLoading();
 
-        // Log detailed error information to console
-        console.error('=== ERROR IN RAG PIPELINE ===');
-        console.error('Error message:', error.message);
-        console.error('Error object:', error);
-        console.error('Error stack:', error.stack);
-        console.error('API key (first 8 chars):', apiKey ? apiKey.substring(0, 8) + '...' : 'NOT SET');
-        console.error('Query:', query);
-        console.error('==============================');
+        if (!retrievalReported) reportRetrieval('failure', 'none', 'retrieval_failed');
+        console.error('Guidance pipeline failed.');
 
         const lang = getCurrentLanguage();
         let errorMsg = lang === 'hi'

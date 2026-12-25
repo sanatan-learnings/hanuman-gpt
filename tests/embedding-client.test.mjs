@@ -1,3 +1,5 @@
+import { createBrowserReporter } from '../assets/js/operational-client.mjs';
+import { elapsed } from '../assets/js/operational-events.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -23,7 +25,8 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     }
     const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
-        window: { location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
+        createBrowserReporter, elapsed,
+        window: { OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
         ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
@@ -217,4 +220,70 @@ test('a deliberate configuration flag can re-enable the existing Bedrock adapter
     assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'bedrock-cohere');
     assert.equal(b.elements.get('runtimeProviderSelect').options.find(option => option.value === 'bedrock-cohere').disabled, false);
     assert.equal(b.elements.get('embeddingProviderRecovery').hidden, true);
+});
+
+function telemetryBrowser() {
+    const b = browser({}, true, false, { telemetry: true });
+    const events = [];
+    b.context.fetch = async (url, init) => {
+        assert.equal(url, 'http://worker.local/telemetry');
+        if (init.method === 'GET') return Response.json({ operational_telemetry: 1 });
+        events.push(JSON.parse(init.body));
+        // Delivery failure must not change retrieval or UI state.
+        throw Error('Telemetry unavailable');
+    };
+    return { ...b, events };
+}
+
+test('index load telemetry records success and failure without retaining stale vectors', async () => {
+    const b = telemetryBrowser();
+    b.context.loadEmbeddingsFromManifest = async () => ({ verses: { en: [], hi: [] } });
+    await b.context.loadEmbeddings();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(b.events.length, 1);
+    assert.equal(b.events[0].event, 'index_load');
+    assert.equal(b.events[0].outcome, 'success');
+    b.context.loadEmbeddingsFromManifest = async () => { throw Error('private-index-error'); };
+    await b.context.loadEmbeddings();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(b.events.length, 2);
+    assert.equal(b.events[1].outcome, 'failure');
+    assert.equal(b.run('embeddingsData'), null);
+    assert.equal(b.run('isLoadingEmbeddings'), false);
+    assert.doesNotMatch(JSON.stringify(b.events), /private-index-error/);
+});
+
+test('real query pipeline reports one retrieval outcome across semantic, fallback and failure paths', async () => {
+    for (const scenario of ['semantic', 'embedding_error', 'empty_embedding', 'retrieval_error', 'chat_error']) {
+        const b = telemetryBrowser();
+        b.elements.set('queryInput', { value: 'private-question-sentinel' });
+        for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        b.context.detectLanguage = () => 'en';
+        b.context.getCurrentLanguage = () => 'en';
+        b.context.getQueryEmbedding = async () => {
+            if (scenario === 'embedding_error') throw Error('private-error-sentinel');
+            return scenario === 'empty_embedding' ? null : [1, 2];
+        };
+        b.context.findRelevantVerses = () => {
+            if (scenario === 'retrieval_error') throw Error('private-error-sentinel');
+            return [];
+        };
+        b.context.findRelevantVersesByKeywords = () => [];
+        b.context.getGuidance = async () => {
+            if (scenario === 'chat_error') throw Error('private-error-sentinel');
+            return 'private-answer-sentinel';
+        };
+        b.run("embeddingsData = { verses: { en: [], hi: [] } }; apiKey = 'private-key-sentinel'");
+        await b.context.handleSendQuery();
+        await new Promise(resolve => setImmediate(resolve));
+        assert.equal(b.events.length, 1, scenario);
+        const event = b.events[0];
+        assert.equal(event.event, 'retrieval');
+        assert.equal(event.outcome, scenario === 'retrieval_error' ? 'failure' : 'success');
+        assert.equal(event.method, ['embedding_error', 'empty_embedding'].includes(scenario) ? 'keyword' : scenario === 'retrieval_error' ? 'none' : 'semantic');
+        assert.equal(event.reason, scenario === 'embedding_error' ? 'query_embedding_failed' : scenario === 'empty_embedding' ? 'query_embedding_empty' : scenario === 'retrieval_error' ? 'retrieval_failed' : 'none');
+        assert.equal(b.run('isProcessing'), false);
+        assert.doesNotMatch(JSON.stringify(b.events), /private-/);
+        if (scenario === 'semantic') assert.equal(b.run('conversationHistory.length'), 2);
+    }
 });

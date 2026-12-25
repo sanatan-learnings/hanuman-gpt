@@ -1,0 +1,400 @@
+{
+  "document_builder": "SDK build_document; no existing document regeneration",
+  "reports": [
+    {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "new_vectors": 34,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "api": "https://api.openai.com/v1/embeddings",
+        "usage": {
+          "prompt_tokens": 19581,
+          "total_tokens": 19581
+        }
+      },
+      "documents": [
+        {
+          "verse_id": "shloka-01",
+          "language": "en",
+          "sha256": "ab75695ddb82a2f6b737e93efcd0a9c63a32514c645d997593705d0a03c60aba"
+        },
+        {
+          "verse_id": "shloka-01",
+          "language": "hi",
+          "sha256": "dd53d7f78c49abaad4112cec8fb702003554362f31ceb88a135c0b9ae34fde61"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "en",
+          "sha256": "d305c1d1e638f0ca71bbab72048a914a0db9c7e64dedbd5d310e594b503d5779"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "hi",
+          "sha256": "8cde009c355e1aa065cfc5a16c98e2da1a90a74ba3ebfaee771ef283da483770"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "en",
+          "sha256": "4809cbf664d3295977246567f8133af5c39733b0905682361ce8cfda0cda836a"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "hi",
+          "sha256": "3d66602ed358bf7e5e78b70397368e1d1437510ce4ac95ef510cd6160431231b"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "en",
+          "sha256": "e042efc5ab3fa1fda2dd43fb2cd7cde76379b9674be3b7b7748d75892b175040"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "hi",
+          "sha256": "aec4b0bc7b36e0f783d4d28b2d11ba8569ea75a2cc6b6851be644a8446757d30"
+        },
+        {
+          "verse_id": "shloka-05",
+          "language": "en",
+          "sha256": "04cabf42f9a600da73b45eb3ae12c3b8a0cd7078019750e12b94b79af86f46c4"
+        },
+        {
+          "verse_id": "shloka-05",
+          "language": "hi",
+          "sha256": "a74958a75eb394a8ade28d080151fe73d0ab6c2f8a45955e686dbfe6457ff9cf"
+        },
+        {
+          "verse_id": "shloka-06",
+          "language": "en",
+          "sha256": "743d6c5504fadb0ce495ae4984d83a358d42aadb9fcf5cdbc70bd19f67e6a766"
+        },
+        {
+          "verse_id": "shloka-06",
+          "language": "hi",
+          "sha256": "640af8509b5a212d65abef3e87b038cfecc235ef00980b470a715bf975ffdf5f"
+        },
+        {
+          "verse_id": "shloka-07",
+          "language": "en",
+          "sha256": "9c2061ccf87accd72de559b054c131290f1080819a04564f844128db686911ce"
+        },
+        {
+          "verse_id": "shloka-07",
+          "language": "hi",
+          "sha256": "ac44d6d3123c623812968961c41a469bb2c97e67acdd8d0268124b5312bf9aab"
+        },
+        {
+          "verse_id": "shloka-08",
+          "language": "en",
+          "sha256": "b1e7e09be5011a4be6fdce0f36e5908c13610dca7a0dd612678d7860f6388905"
+        },
+        {
+          "verse_id": "shloka-08",
+          "language": "hi",
+          "sha256": "c0726b2451f5e6d503e26e87c5bbe44cdf6f00567379177bdd977b20e09cbf9f"
+        },
+        {
+          "verse_id": "shloka-09",
+          "language": "en",
+          "sha256": "15532249a4917a32e8eec194696f51179f626a9387ca483cd9bd94f513f3cea3"
+        },
+        {
+          "verse_id": "shloka-09",
+          "language": "hi",
+          "sha256": "163d258fa44f2021b897be4e60c4f472e9db1929fa7ba19bf577f75b27865f75"
+        },
+        {
+          "verse_id": "shloka-10",
+          "language": "en",
+          "sha256": "84aa79c84584f4f5606ec27afa8702d809f06edf3b4be344a0e8bef03cf4ba1f"
+        },
+        {
+          "verse_id": "shloka-10",
+          "language": "hi",
+          "sha256": "e8326e16255853bd07d23f64643decc3a404b7d8e8fd0aacbfe7c9a05e2ffbcc"
+        },
+        {
+          "verse_id": "shloka-11",
+          "language": "en",
+          "sha256": "acb314d6c3021b097cd735c52e9d2e6c9ac370516b36010b2d05835ec861ba8c"
+        },
+        {
+          "verse_id": "shloka-11",
+          "language": "hi",
+          "sha256": "2d8c9370cbe9758515a7068482ab82d327349e0f5b4c3c6ca599de8bc4f96b73"
+        },
+        {
+          "verse_id": "shloka-12",
+          "language": "en",
+          "sha256": "69aaf0b565ea0155a07c0823d299763a1e51e5d36b817ed519711d72cd0ab445"
+        },
+        {
+          "verse_id": "shloka-12",
+          "language": "hi",
+          "sha256": "52fc78a52408ee893a3b9d47d46584aa36b76feba79c7c4e00b83b9c8b312432"
+        },
+        {
+          "verse_id": "shloka-13",
+          "language": "en",
+          "sha256": "849c234390c2bf1f5656d0154a65c235f1a51c63bb4b01d52d3baa22e0eeb9fe"
+        },
+        {
+          "verse_id": "shloka-13",
+          "language": "hi",
+          "sha256": "675b4bfcbc1c9ead7e5e7eea044fe47160536a3737f6931b59a248dfa4c3d464"
+        },
+        {
+          "verse_id": "shloka-14",
+          "language": "en",
+          "sha256": "a02d7534e963a61ea1c0ed4a69f30c8c355c012c21116c31d280986b92329cdf"
+        },
+        {
+          "verse_id": "shloka-14",
+          "language": "hi",
+          "sha256": "144246db6cf7c0a3b6f667710d67ed8b0a89ac37bd303e0f7f6baaab50bafd82"
+        },
+        {
+          "verse_id": "shloka-15",
+          "language": "en",
+          "sha256": "e28dbddccc68bb1e7333453bf09e759528a11529ac8a6c97e63bd9270f61f051"
+        },
+        {
+          "verse_id": "shloka-15",
+          "language": "hi",
+          "sha256": "4011c2054605a5116dcaaa868a68c15ab4ec1356f0dd315ed1e1261696124388"
+        },
+        {
+          "verse_id": "shloka-16",
+          "language": "en",
+          "sha256": "eed25a8f421fa2c55d04501842b97927411ab80c34c661325285a86550dc2fc9"
+        },
+        {
+          "verse_id": "shloka-16",
+          "language": "hi",
+          "sha256": "65db48273f5eb0fe0ebc2e10b68de91c3ff22c6cb82b57391dec199103d4a5f4"
+        },
+        {
+          "verse_id": "shloka-17",
+          "language": "en",
+          "sha256": "27461a45020268bc0cc768a77d444816f99dd62f212dcb98daabb2030a4ec4f1"
+        },
+        {
+          "verse_id": "shloka-17",
+          "language": "hi",
+          "sha256": "624476e4a69b3abcdb1c8ce9eaa05e811c4159964743ffe4b5056895a0e6e93f"
+        }
+      ]
+    },
+    {
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "new_vectors": 34,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "execution": "local SentenceTransformer.encode",
+        "normalize_embeddings": false,
+        "max_seq_length": 128,
+        "model_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+        "versions": {
+          "sentence-transformers": "6.3.0",
+          "transformers": "5.27.1",
+          "torch": "2.16.0"
+        },
+        "elapsed_seconds": 2.74,
+        "baseline_checks": [
+          {
+            "language": "en",
+            "cosine_to_existing": 0.9999999584241924
+          },
+          {
+            "language": "hi",
+            "cosine_to_existing": 1.000000044189577
+          }
+        ]
+      },
+      "documents": [
+        {
+          "verse_id": "shloka-01",
+          "language": "en",
+          "sha256": "ab75695ddb82a2f6b737e93efcd0a9c63a32514c645d997593705d0a03c60aba"
+        },
+        {
+          "verse_id": "shloka-01",
+          "language": "hi",
+          "sha256": "dd53d7f78c49abaad4112cec8fb702003554362f31ceb88a135c0b9ae34fde61"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "en",
+          "sha256": "d305c1d1e638f0ca71bbab72048a914a0db9c7e64dedbd5d310e594b503d5779"
+        },
+        {
+          "verse_id": "shloka-02",
+          "language": "hi",
+          "sha256": "8cde009c355e1aa065cfc5a16c98e2da1a90a74ba3ebfaee771ef283da483770"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "en",
+          "sha256": "4809cbf664d3295977246567f8133af5c39733b0905682361ce8cfda0cda836a"
+        },
+        {
+          "verse_id": "shloka-03",
+          "language": "hi",
+          "sha256": "3d66602ed358bf7e5e78b70397368e1d1437510ce4ac95ef510cd6160431231b"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "en",
+          "sha256": "e042efc5ab3fa1fda2dd43fb2cd7cde76379b9674be3b7b7748d75892b175040"
+        },
+        {
+          "verse_id": "shloka-04",
+          "language": "hi",
+          "sha256": "aec4b0bc7b36e0f783d4d28b2d11ba8569ea75a2cc6b6851be644a8446757d30"
+        },
+        {
+          "verse_id": "shloka-05",
+          "language": "en",
+          "sha256": "04cabf42f9a600da73b45eb3ae12c3b8a0cd7078019750e12b94b79af86f46c4"
+        },
+        {
+          "verse_id": "shloka-05",
+          "language": "hi",
+          "sha256": "a74958a75eb394a8ade28d080151fe73d0ab6c2f8a45955e686dbfe6457ff9cf"
+        },
+        {
+          "verse_id": "shloka-06",
+          "language": "en",
+          "sha256": "743d6c5504fadb0ce495ae4984d83a358d42aadb9fcf5cdbc70bd19f67e6a766"
+        },
+        {
+          "verse_id": "shloka-06",
+          "language": "hi",
+          "sha256": "640af8509b5a212d65abef3e87b038cfecc235ef00980b470a715bf975ffdf5f"
+        },
+        {
+          "verse_id": "shloka-07",
+          "language": "en",
+          "sha256": "9c2061ccf87accd72de559b054c131290f1080819a04564f844128db686911ce"
+        },
+        {
+          "verse_id": "shloka-07",
+          "language": "hi",
+          "sha256": "ac44d6d3123c623812968961c41a469bb2c97e67acdd8d0268124b5312bf9aab"
+        },
+        {
+          "verse_id": "shloka-08",
+          "language": "en",
+          "sha256": "b1e7e09be5011a4be6fdce0f36e5908c13610dca7a0dd612678d7860f6388905"
+        },
+        {
+          "verse_id": "shloka-08",
+          "language": "hi",
+          "sha256": "c0726b2451f5e6d503e26e87c5bbe44cdf6f00567379177bdd977b20e09cbf9f"
+        },
+        {
+          "verse_id": "shloka-09",
+          "language": "en",
+          "sha256": "15532249a4917a32e8eec194696f51179f626a9387ca483cd9bd94f513f3cea3"
+        },
+        {
+          "verse_id": "shloka-09",
+          "language": "hi",
+          "sha256": "163d258fa44f2021b897be4e60c4f472e9db1929fa7ba19bf577f75b27865f75"
+        },
+        {
+          "verse_id": "shloka-10",
+          "language": "en",
+          "sha256": "84aa79c84584f4f5606ec27afa8702d809f06edf3b4be344a0e8bef03cf4ba1f"
+        },
+        {
+          "verse_id": "shloka-10",
+          "language": "hi",
+          "sha256": "e8326e16255853bd07d23f64643decc3a404b7d8e8fd0aacbfe7c9a05e2ffbcc"
+        },
+        {
+          "verse_id": "shloka-11",
+          "language": "en",
+          "sha256": "acb314d6c3021b097cd735c52e9d2e6c9ac370516b36010b2d05835ec861ba8c"
+        },
+        {
+          "verse_id": "shloka-11",
+          "language": "hi",
+          "sha256": "2d8c9370cbe9758515a7068482ab82d327349e0f5b4c3c6ca599de8bc4f96b73"
+        },
+        {
+          "verse_id": "shloka-12",
+          "language": "en",
+          "sha256": "69aaf0b565ea0155a07c0823d299763a1e51e5d36b817ed519711d72cd0ab445"
+        },
+        {
+          "verse_id": "shloka-12",
+          "language": "hi",
+          "sha256": "52fc78a52408ee893a3b9d47d46584aa36b76feba79c7c4e00b83b9c8b312432"
+        },
+        {
+          "verse_id": "shloka-13",
+          "language": "en",
+          "sha256": "849c234390c2bf1f5656d0154a65c235f1a51c63bb4b01d52d3baa22e0eeb9fe"
+        },
+        {
+          "verse_id": "shloka-13",
+          "language": "hi",
+          "sha256": "675b4bfcbc1c9ead7e5e7eea044fe47160536a3737f6931b59a248dfa4c3d464"
+        },
+        {
+          "verse_id": "shloka-14",
+          "language": "en",
+          "sha256": "a02d7534e963a61ea1c0ed4a69f30c8c355c012c21116c31d280986b92329cdf"
+        },
+        {
+          "verse_id": "shloka-14",
+          "language": "hi",
+          "sha256": "144246db6cf7c0a3b6f667710d67ed8b0a89ac37bd303e0f7f6baaab50bafd82"
+        },
+        {
+          "verse_id": "shloka-15",
+          "language": "en",
+          "sha256": "e28dbddccc68bb1e7333453bf09e759528a11529ac8a6c97e63bd9270f61f051"
+        },
+        {
+          "verse_id": "shloka-15",
+          "language": "hi",
+          "sha256": "4011c2054605a5116dcaaa868a68c15ab4ec1356f0dd315ed1e1261696124388"
+        },
+        {
+          "verse_id": "shloka-16",
+          "language": "en",
+          "sha256": "eed25a8f421fa2c55d04501842b97927411ab80c34c661325285a86550dc2fc9"
+        },
+        {
+          "verse_id": "shloka-16",
+          "language": "hi",
+          "sha256": "65db48273f5eb0fe0ebc2e10b68de91c3ff22c6cb82b57391dec199103d4a5f4"
+        },
+        {
+          "verse_id": "shloka-17",
+          "language": "en",
+          "sha256": "27461a45020268bc0cc768a77d444816f99dd62f212dcb98daabb2030a4ec4f1"
+        },
+        {
+          "verse_id": "shloka-17",
+          "language": "hi",
+          "sha256": "624476e4a69b3abcdb1c8ce9eaa05e811c4159964743ffe4b5056895a0e6e93f"
+        }
+      ]
+    }
+  ]
+}

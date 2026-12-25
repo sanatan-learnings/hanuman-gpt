@@ -1,0 +1,192 @@
+{
+  "devanagari": "करावक्ष जयी पातु हनुमांश्च तदङ्गुलीः ।\nपृष्ठं भविष्यद्र्बह्मा च स्कन्धौ मति मतां वरः ॥ 10",
+  "transliteration": "karāvakṣa jayī pātu hanumāṃśca tadaṅgulīḥ । pṛṣṭhaṃ bhaviṣyadrbahmā ca skandhau mati matāṃ varaḥ ॥ 10",
+  "title_en": "Protection of Hands and Shoulders",
+  "title_hi": "हाथों और कंधों की रक्षा",
+  "phonetic_notes": [
+    {
+      "word": "करावक्ष",
+      "phonetic": "ka-rā-va-kṣa",
+      "emphasis": "second syllable (long ā)"
+    },
+    {
+      "word": "जयी",
+      "phonetic": "ja-yī",
+      "emphasis": "second syllable (long ī)"
+    },
+    {
+      "word": "पातु",
+      "phonetic": "pā-tu",
+      "emphasis": "first syllable (long ā)"
+    },
+    {
+      "word": "हनुमांश्च",
+      "phonetic": "ha-nu-māṃś-ca",
+      "emphasis": "third syllable (long ā)"
+    },
+    {
+      "word": "तदङ्गुलीः",
+      "phonetic": "ta-daṅ-gu-līḥ",
+      "emphasis": "fourth syllable (long ī)"
+    },
+    {
+      "word": "पृष्ठं",
+      "phonetic": "pṛṣ-ṭhaṃ",
+      "emphasis": "first syllable (closed syllable)"
+    },
+    {
+      "word": "भविष्यद्र्बह्मा",
+      "phonetic": "bha-vi-ṣyad-rbah-mā",
+      "emphasis": "fifth syllable (long ā)"
+    },
+    {
+      "word": "च",
+      "phonetic": "ca",
+      "emphasis": "sole syllable (short)"
+    },
+    {
+      "word": "स्कन्धौ",
+      "phonetic": "skan-dhau",
+      "emphasis": "second syllable (diphthong au)"
+    },
+    {
+      "word": "मति",
+      "phonetic": "ma-ti",
+      "emphasis": "neither syllable (both short)"
+    },
+    {
+      "word": "मतां",
+      "phonetic": "ma-tāṃ",
+      "emphasis": "second syllable (long ā)"
+    },
+    {
+      "word": "वरः",
+      "phonetic": "va-raḥ",
+      "emphasis": "second syllable (ends in visarga)"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "करावक्ष",
+      "roman": "karāvakṣa",
+      "meaning": {
+        "en": "probably “the two hands,” followed by “Akṣa,” whose name goes with जयी",
+        "hi": "संभवतः “दोनों हाथ”; इसके बाद “अक्ष” नाम है, जो जयी से जुड़ता है"
+      }
+    },
+    {
+      "word": "जयी",
+      "roman": "jayī",
+      "meaning": {
+        "en": "victor; probably “conqueror of Akṣa” with the preceding name",
+        "hi": "विजेता; पिछले पद के साथ संभवतः “अक्ष को जीतने वाले”"
+      }
+    },
+    {
+      "word": "पातु",
+      "roman": "pātu",
+      "meaning": {
+        "en": "may he protect",
+        "hi": "रक्षा करें"
+      }
+    },
+    {
+      "word": "हनुमांश्च",
+      "roman": "hanumāṃśca",
+      "meaning": {
+        "en": "and Hanuman",
+        "hi": "और हनुमान जी"
+      }
+    },
+    {
+      "word": "तदङ्गुलीः",
+      "roman": "tadaṅgulīḥ",
+      "meaning": {
+        "en": "the fingers of those hands",
+        "hi": "उन हाथों की उँगलियाँ"
+      }
+    },
+    {
+      "word": "पृष्ठं",
+      "roman": "pṛṣṭhaṃ",
+      "meaning": {
+        "en": "the back",
+        "hi": "पीठ"
+      }
+    },
+    {
+      "word": "भविष्यद्र्बह्मा",
+      "roman": "bhaviṣyadrbahmā",
+      "meaning": {
+        "en": "probably “future Brahmā”; the printed form is irregular",
+        "hi": "संभवतः “भावी ब्रह्मा”; मुद्रित रूप असामान्य है"
+      }
+    },
+    {
+      "word": "च",
+      "roman": "ca",
+      "meaning": {
+        "en": "and",
+        "hi": "और"
+      }
+    },
+    {
+      "word": "स्कन्धौ",
+      "roman": "skandhau",
+      "meaning": {
+        "en": "the two shoulders",
+        "hi": "दोनों कंधे"
+      }
+    },
+    {
+      "word": "मति",
+      "roman": "mati",
+      "meaning": {
+        "en": "intellect or discernment; probably the first part of a form split in print",
+        "hi": "बुद्धि या विवेक; संभवतः छपाई में अलग हुए पद का पहला अंश"
+      }
+    },
+    {
+      "word": "मतां",
+      "roman": "matāṃ",
+      "meaning": {
+        "en": "probably the ending of the combined form meaning “among the discerning,” not a separate word here",
+        "hi": "संभवतः अलग छपे पद का अंतिम अंश; मति के साथ मिलकर “बुद्धिमानों में” का अर्थ देता है"
+      }
+    },
+    {
+      "word": "वरः",
+      "roman": "varaḥ",
+      "meaning": {
+        "en": "the foremost or best",
+        "hi": "श्रेष्ठ या सर्वश्रेष्ठ"
+      }
+    }
+  ],
+  "meaning": "The printed करावक्ष जयी most likely brings together “the two hands” and “conqueror of Akṣa”: the hands are what पातु asks him to protect. In हनुमांश्च, the joined particle means “and,” while तदङ्गुलीः refers to the fingers of those hands. The same protection verb is understood for the fingers, the back (पृष्ठं), and both shoulders (स्कन्धौ). The irregular भविष्यद्र्बह्मा probably means “future Brahmā.” The spacing in मति मतां is also unusual: read together with वरः, the likely sense is “the foremost among the discerning.”",
+  "literal_translation": {
+    "en": "May the conqueror of Akṣa protect the two hands [probable reading], and may Hanuman protect their fingers. May the future Brahmā [probable reading] protect the back, and may the foremost among the discerning [probable reading] protect both shoulders.",
+    "hi": "अक्ष को जीतने वाले दोनों हाथों की रक्षा करें [संभावित पाठार्थ], और हनुमान जी उन हाथों की उँगलियों की रक्षा करें। भावी ब्रह्मा [संभावित पाठार्थ] पीठ की रक्षा करें, और बुद्धिमानों में श्रेष्ठ [संभावित पाठार्थ] दोनों कंधों की रक्षा करें।"
+  },
+  "interpretive_meaning": {
+    "en": "The hands and fingers suggest the care we bring to our actions; the back and shoulders suggest the strength to carry responsibilities. The verse can be read as a prayer to bring both courage and discernment to everyday work.",
+    "hi": "हाथ और उँगलियाँ काम में बरती जाने वाली सावधानी की याद दिलाते हैं, जबकि पीठ और कंधे ज़िम्मेदारियाँ सँभालने की शक्ति का संकेत देते हैं। इस श्लोक को अपने दैनिक कार्यों में साहस और विवेक बनाए रखने की प्रार्थना के रूप में पढ़ा जा सकता है।"
+  },
+  "story": {
+    "en": "This verse belongs to the Kavacham’s sequence of prayers for bodily protection. The preceding verse includes the arms; this one names the hands and their fingers, then the back and shoulders. The following verse turns to the throat, face, and eyes. Here, the probable reference to victory over Akṣa serves as a protective epithet, not as a narrated episode.",
+    "hi": "यह श्लोक कवच के उस क्रम का हिस्सा है जिसमें शरीर के अंगों की रक्षा माँगी जाती है। पिछले श्लोक में भुजाओं का उल्लेख है; यहाँ हाथों और उनकी उँगलियों के बाद पीठ और कंधों का नाम आता है। अगला श्लोक कंठ, मुख और नेत्रों की ओर बढ़ता है। यहाँ अक्ष पर विजय का संभावित उल्लेख रक्षा के लिए प्रयुक्त विशेषण है, किसी प्रसंग का वर्णन नहीं।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Work with steady hands and sound judgment, and carry responsibilities with courage.",
+      "hi": "काम में सावधानी और विवेक रखें, और अपनी ज़िम्मेदारियाँ साहस से निभाएँ।"
+    },
+    "when_to_use": {
+      "en": "Recite it as part of the Kavacham or before work that calls for care and steadiness.",
+      "hi": "कवच-पाठ के दौरान या ऐसा काम शुरू करने से पहले इसका पाठ करें जिसमें सावधानी और धैर्य की आवश्यकता हो।"
+    }
+  },
+  "translation": {
+    "en": "May the conqueror of Akṣa protect the two hands [probable reading], and may Hanuman protect their fingers. May the future Brahmā [probable reading] protect the back, and may the foremost among the discerning [probable reading] protect both shoulders."
+  }
+}

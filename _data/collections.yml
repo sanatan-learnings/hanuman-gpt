@@ -67,16 +67,20 @@ sankat-mochan-hanumanashtak:
 
 hanuman-kavacham:
   key: "hanuman-kavacham"
+  canonical_entries: 17
+  transliteration_scheme: iso15919
+  text_only: true
+  verse_label_hi: "श्लोक"
   name_en: "Hanuman Kavacham"
   name_hi: "हनुमान कवचम्"
   author_en: "Traditional"
   author_hi: "पारंपरिक"
-  description_en: "Protective armor prayer to Lord Hanuman"
-  description_hi: "भगवान हनुमान का रक्षा कवच मंत्र"
+  description_en: "Seventeen Sanskrit verses invoking Hanuman's protection, with English and Hindi explanations"
+  description_hi: "हनुमानजी की रक्षा-प्रार्थना के सत्रह संस्कृत श्लोक, अंग्रेज़ी और हिंदी अर्थ सहित"
   permalink_base: "/hanuman-kavacham/"
   icon: "⚔️"
   subdirectory: "hanuman-kavacham"
-  enabled: false
+  enabled: true
 
 hanuman-stuti:
   key: "hanuman-stuti"

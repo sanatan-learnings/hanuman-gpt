@@ -76,6 +76,18 @@
         "hi": 4
       },
       "checksum": "bf769a70b7ccad66e87a9b2992acac2206a0e8352dc98038a658fe665ec6d1db"
+    },
+    {
+      "collection": "hanuman-kavacham",
+      "path": "hanuman-kavacham.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "checksum": "55e4ad3c964a69bae70a751ce44dcfd068880ec71a32a7ed39e07cb2641bca05"
     }
   ]
 }

@@ -1,0 +1,985 @@
+{
+  "note": "Text-field edits from unmodified SDK-parsed drafts to reviewed pages. Page/navigation/source/media/generation metadata are assembled separately.",
+  "changes": [
+    {
+      "verse_id": "shloka-01",
+      "field": "transliteration",
+      "before": "ullaṅghya sindhossalilaṃ salīlaṃ yaśśokavahniṃ janakātmajāyāḥ । ādāya tenaiva dadāha laṅkāṃ namāmi taṃ prāñjalirāñjaneyam ॥ 1",
+      "after": "ullaṅghya sindhōssalilaṁ salīlaṁ yaśśōkavahniṁ janakātmajāyāḥ । ādāya tēnaiva dadāha laṅkāṁ namāmi taṁ prāñjalirāñjanēyam ॥ 1",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.1.roman",
+      "before": "sindhossalilaṃ",
+      "after": "sindhōssalilaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.2.roman",
+      "before": "salīlaṃ",
+      "after": "salīlaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.3.roman",
+      "before": "yaśśokavahniṃ",
+      "after": "yaśśōkavahniṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.6.roman",
+      "before": "tenaiva",
+      "after": "tēnaiva",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.8.roman",
+      "before": "laṅkāṃ",
+      "after": "laṅkāṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.10.roman",
+      "before": "taṃ",
+      "after": "taṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.11.roman",
+      "before": "prāñjalirāñjaneyam",
+      "after": "prāñjalirāñjanēyam",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.en",
+      "before": "This opening verse belongs to the Kavacham’s initial praise of Hanuman. It recalls his effortless crossing of the ocean and portrays the burning of Lanka through the image of Sita’s grief as fire. The verse ends by turning that recollection into a personal salutation to Anjaneya.",
+      "after": "The opening salutation recalls the ocean leap and Lanka’s burning. It pictures Sita’s grief as the fire Hanumanji carries: this is poetic imagery linking his strength with his response to her sorrow.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच के आरंभ में आने वाली हनुमान-स्तुति का हिस्सा है। इसमें हनुमानजी के सहज समुद्र-लाँघन का स्मरण है और लंका-दहन को सीता के शोक की अग्नि के रूपक से चित्रित किया गया है। अंत में भक्त हाथ जोड़कर आंजनेय को प्रणाम करता है।",
+      "after": "आरंभ का प्रणाम समुद्र-लाँघन और लंका-दहन का स्मरण करता है। सीता के शोक को उस अग्नि के रूप में चित्रित किया गया है जिसे हनुमानजी ले जाते हैं; यह उनके बल को सीता की पीड़ा के प्रति उनकी संवेदना से जोड़ने वाला काव्यात्मक रूपक है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "transliteration",
+      "before": "manojavaṃ mārutatulyavegaṃ jitendriyaṃ buddhimatāṃ variṣṭham । vātātmajaṃ vānarayūthamukhyaṃ śrīrāmadūtaṃ śirasā namāmi ॥ 2",
+      "after": "manōjavaṁ mārutatulyavēgaṁ jitēndriyaṁ buddhimatāṁ variṣṭham । vātātmajaṁ vānarayūthamukhyaṁ śrīrāmadūtaṁ śirasā namāmi ॥ 2",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.0.roman",
+      "before": "manojavaṃ",
+      "after": "manōjavaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.1.roman",
+      "before": "mārutatulyavegaṃ",
+      "after": "mārutatulyavēgaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.2.roman",
+      "before": "jitendriyaṃ",
+      "after": "jitēndriyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.3.roman",
+      "before": "buddhimatāṃ",
+      "after": "buddhimatāṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.5.roman",
+      "before": "vātātmajaṃ",
+      "after": "vātātmajaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.6.roman",
+      "before": "vānarayūthamukhyaṃ",
+      "after": "vānarayūthamukhyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.7.roman",
+      "before": "śrīrāmadūtaṃ",
+      "after": "śrīrāmadūtaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.en",
+      "before": "This verse belongs to the opening praise of Hanuman in the Hanuman Kavacham. The preceding verse recalls his crossing of the ocean and burning of Lanka; this verse moves from deeds to qualities, saluting him as swift, self-controlled, wise, and devoted to his role as Rama’s messenger.",
+      "after": "After the opening recollection of his deeds, the prayer bows to Hanumanji as Shri Ram’s messenger. Speed, mastery of the senses, wisdom and leadership appear together in this description.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.hi",
+      "before": "यह श्लोक हनुमान कवच के आरम्भिक स्तुति-भाग में आता है। पिछले श्लोक में हनुमानजी के समुद्र लाँघने और लंका जलाने का स्मरण है; यहाँ उनके कार्यों के बजाय उनके वेग, आत्मसंयम और बुद्धि पर ध्यान देते हुए उन्हें श्रीराम के दूत के रूप में नमन किया गया है।",
+      "after": "आरंभ में उनके कार्यों का स्मरण करने के बाद प्रार्थना हनुमानजी को श्रीराम के दूत के रूप में प्रणाम करती है। इस वर्णन में वेग, इंद्रिय-संयम, बुद्धि और नेतृत्व साथ आते हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "transliteration",
+      "before": "udyadādityasaṅkāśaṃ udārabhujavikramam । kandarpakoṭilāvaṇyaṃ sarvavidyāviśāradam ॥ 3",
+      "after": "udyadādityasaṅkāśaṁ udārabhujavikramam । kandarpakōṭilāvaṇyaṁ sarvavidyāviśāradam ॥ 3",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.0.roman",
+      "before": "udyadādityasaṅkāśaṃ",
+      "after": "udyadādityasaṅkāśaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.2.roman",
+      "before": "kandarpakoṭilāvaṇyaṃ",
+      "after": "kandarpakōṭilāvaṇyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.en",
+      "before": "This verse belongs to the opening praise of Hanuman in the Hanuman Kavacham. The preceding verses recall his crossing of the ocean and the burning of Lanka, then salute him as Rama’s messenger. Here the focus shifts from deeds and role to personal qualities; the next verse continues the praise by presenting him as a source of joy to Rama and a giver of fearlessness and boons to devotees.",
+      "after": "The praise now turns to radiance, strength, beauty and learning. These descriptions continue into the next verse, where the reciter explicitly says “I contemplate.”",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.hi",
+      "before": "यह श्लोक हनुमान कवच के आरंभिक स्तुतिपरक भाग में आता है। पिछले श्लोकों में हनुमानजी के समुद्र लाँघने और लंका जलाने का स्मरण है, फिर उन्हें श्रीराम के दूत के रूप में प्रणाम किया गया है। यहाँ उनके कार्यों और भूमिका के बजाय उनके गुणों का वर्णन है। अगले श्लोक में उन्हें श्रीराम के हृदय को आनंद देने वाले और भक्तों को अभय तथा वर देने वाले रूप में स्मरण किया गया है।",
+      "after": "अब स्तुति में तेज, बल, सौंदर्य और विद्या का वर्णन है। ये विशेषण अगले श्लोक के ध्यान से जुड़े हैं, जहाँ पाठ करने वाला स्पष्ट रूप से कहता है, “मैं ध्यान करता हूँ।”",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "transliteration",
+      "before": "śrīrāmahṛdayānandaṃ bhaktakalpamahīruham । abhayaṃ varadaṃ dorbhyāṃ kalaye mārutātmajam ॥ 4",
+      "after": "śrīrāmahr̥dayānandaṁ bhaktakalpamahīruham । abhayaṁ varadaṁ dōrbhyāṁ kalayē mārutātmajam ॥ 4",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.0.roman",
+      "before": "śrīrāmahṛdayānandaṃ",
+      "after": "śrīrāmahr̥dayānandaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.2.roman",
+      "before": "abhayaṃ",
+      "after": "abhayaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.3.roman",
+      "before": "varadaṃ",
+      "after": "varadaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.4.roman",
+      "before": "dorbhyāṃ",
+      "after": "dōrbhyāṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.5.roman",
+      "before": "kalaye",
+      "after": "kalayē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.en",
+      "before": "This verse closes the opening praise of Hanuman. The preceding verses praise his swiftness, self-mastery, valor, and learning; here the focus shifts to what he means to Śrī Rāma and to devotees. The verse describes an act of contemplation rather than narrating an episode. The praise of Rāma’s name follows, and the text then begins its invocations for bodily protection.",
+      "after": "This verse completes the opening contemplation of Hanumanji, relating him to Shri Ram and to devotees. The wish-fulfilling tree and the gestures of giving fearlessness and boons are devotional images; Ram’s name is praised next.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.hi",
+      "before": "यह श्लोक हनुमान की आरंभिक स्तुति का समापन करता है। पिछले श्लोकों में उनके वेग, इंद्रिय-संयम, पराक्रम और विद्या का गुणगान है; यहाँ श्रीराम और भक्तों से उनके संबंध पर ध्यान है। यह किसी घटना का वर्णन नहीं, बल्कि हनुमान का ध्यान है। इसके बाद रामनाम की महिमा कही गई है और फिर शरीर के अंगों की रक्षा के लिए प्रार्थनाएँ शुरू होती हैं।",
+      "after": "यह श्लोक आरंभ के हनुमान-ध्यान को पूरा करता है और श्रीराम तथा भक्तों से उनका संबंध बताता है। कल्पवृक्ष और अभय-वर देने की मुद्राएँ भक्तिपरक छवियाँ हैं। इसके बाद रामनाम की महिमा आती है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "transliteration",
+      "before": "śrīrāma rāma rāmeti rame rāme manorame । sahasranāma tattulyaṃ rāmanāma varānane ॥ 5",
+      "after": "śrīrāma rāma rāmēti ramē rāmē manōramē । sahasranāma tattulyaṁ rāmanāma varānanē ॥ 5",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.2.roman",
+      "before": "rāmeti",
+      "after": "rāmēti",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.3.roman",
+      "before": "rame",
+      "after": "ramē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.4.roman",
+      "before": "rāme",
+      "after": "rāmē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.5.roman",
+      "before": "manorame",
+      "after": "manōramē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.7.roman",
+      "before": "tattulyaṃ",
+      "after": "tattulyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.9.roman",
+      "before": "varānane",
+      "after": "varānanē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.en",
+      "before": "The opening verses praise Hanuman, and the verse immediately before this one describes him as the delight of Rama’s heart. This verse turns from praise of Hanuman to praise of Rama’s name, just before the kavacham begins invoking Hanuman’s protection for parts of the body. The speaker expresses delight in the first person, but the text here does not identify the speaker or name the listener.",
+      "after": "This verse places remembrance of Ram’s name between the opening praise of Hanumanji and the body-protection prayers. It addresses a “fair-faced one,” but this selected text does not identify the speaker or listener.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.hi",
+      "before": "आरंभिक श्लोकों में हनुमानजी की स्तुति है और ठीक पिछले श्लोक में उन्हें श्रीराम के हृदय को आनंद देने वाला कहा गया है। यहाँ राम नाम की महिमा कही गई है; इसके बाद कवच में शरीर के अंगों की रक्षा के लिए हनुमानजी का आह्वान शुरू होता है। वक्ता अपने आनंद की बात कहता है, पर यहाँ न वक्ता की पहचान दी गई है, न संबोधित स्त्री का नाम।",
+      "after": "यह श्लोक हनुमानजी की आरंभिक स्तुति और शरीर की रक्षा की प्रार्थनाओं के बीच रामनाम का स्मरण रखता है। इसमें “सुंदर मुख वाली” को संबोधन है, पर चुने हुए पाठ में वक्ता या श्रोता का नाम नहीं दिया गया है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "transliteration",
+      "before": "pādau vāyusutaḥ pātu rāmadūtastadaṅgulīḥ । gulphau harīśvaraḥ pātu jaṅghe cārṇavalaṅghanaḥ ॥ 6",
+      "after": "pādau vāyusutaḥ pātu rāmadūtastadaṅgulīḥ । gulphau harīśvaraḥ pātu jaṅghē cārṇavalaṅghanaḥ ॥ 6",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.7.roman",
+      "before": "jaṅghe",
+      "after": "jaṅghē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.en",
+      "before": "After the praise of Hanuman and of Rāma’s name, this verse begins the Kavacham’s prayers for bodily protection. It starts with the feet and lower legs; the next verse moves to the knees and thighs. All four titles here refer to Hanuman, and the final epithet recalls his ocean leap without narrating the episode.",
+      "after": "The body-protection sequence begins with feet, toes, ankles and lower legs. Each name invokes Hanumanji; the ocean-leaper epithet recalls the strength with which he carries out his mission.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.hi",
+      "before": "हनुमानजी की स्तुति और रामनाम की महिमा के बाद इस पद से कवच में शरीर की रक्षा की प्रार्थना आरम्भ होती है। यहाँ चरणों से पिंडलियों तक की रक्षा माँगी गई है; अगले पद में प्रार्थना घुटनों और जाँघों तक आगे बढ़ती है। इस पद के चारों विशेषण हनुमानजी के हैं। अंतिम विशेषण उनके समुद्र लाँघने का स्मरण कराता है, पर उस प्रसंग का वर्णन नहीं करता।",
+      "after": "शरीर की रक्षा का क्रम चरणों, उँगलियों, टखनों और पिंडलियों से शुरू होता है। हर नाम हनुमानजी का आह्वान है; समुद्र-लाँघन का विशेषण उनके कार्य को पूरा करने वाले बल का स्मरण कराता है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "transliteration",
+      "before": "jānunī mārutiḥ pātu ūrū pātvasurāntakaḥ । guhyaṃ vajratanuḥ pātu jaghanaṃ tu jagaddhitaḥ ॥ 7",
+      "after": "jānunī mārutiḥ pātu ūrū pātvasurāntakaḥ । guhyaṁ vajratanuḥ pātu jaghanaṁ tu jagaddhitaḥ ॥ 7",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.5.roman",
+      "before": "guhyaṃ",
+      "after": "guhyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.8.roman",
+      "before": "jaghanaṃ",
+      "after": "jaghanaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.en",
+      "before": "This verse continues the kavacham’s sequence of prayers for bodily protection. The preceding verse reaches the lower legs, this verse moves through the knees and thighs to the private parts and pelvic region, and the following verse continues with the waist and torso. The verse does not narrate an episode; it invokes the same Hanuman under four different epithets.",
+      "after": "The prayer moves upward from the lower legs to knees, thighs and the private and pelvic regions. It includes the whole body respectfully, invoking Hanumanji’s strength as protection.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच में शरीर के अंगों की रक्षा के लिए की गई प्रार्थनाओं का क्रम आगे बढ़ाता है। पिछले श्लोक में पिंडलियों तक का उल्लेख है, इस श्लोक में घुटनों और जाँघों से लेकर गुप्तांगों और श्रोणि प्रदेश तक की रक्षा माँगी गई है, और अगले श्लोक में क्रम कमर और धड़ की ओर बढ़ता है। यहाँ किसी प्रसंग का वर्णन नहीं है; एक ही हनुमान का चार अलग-अलग विशेषणों से आह्वान किया गया है।",
+      "after": "पिंडलियों के बाद प्रार्थना घुटनों, जाँघों, गुप्तांगों और श्रोणि प्रदेश की ओर बढ़ती है। शरीर के हर भाग का सम्मानपूर्वक उल्लेख है और हनुमानजी के बल से रक्षा माँगी जाती है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "transliteration",
+      "before": "āñjaneyaḥ kaṭiṃ pātu nābhiṃ saumitrijīvanaḥ । udaraṃ pātu hṛdgehī hṛdayaṃ ca mahābalaḥ ॥ 8",
+      "after": "āñjanēyaḥ kaṭiṁ pātu nābhiṁ saumitrijīvanaḥ । udaraṁ pātu hr̥dgēhī hr̥dayaṁ ca mahābalaḥ ॥ 8",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.0.roman",
+      "before": "āñjaneyaḥ",
+      "after": "āñjanēyaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.1.roman",
+      "before": "kaṭiṃ",
+      "after": "kaṭiṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.3.roman",
+      "before": "nābhiṃ",
+      "after": "nābhiṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.5.roman",
+      "before": "udaraṃ",
+      "after": "udaraṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.7.roman",
+      "before": "hṛdgehī",
+      "after": "hr̥dgēhī",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.8.roman",
+      "before": "hṛdayaṃ",
+      "after": "hr̥dayaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "story.en",
+      "before": "In the Kavacham’s sequence of protective prayers, this verse turns from the legs and pelvic region toward the waist, navel, abdomen, and heart. The following verse continues with the chest, sides, and arms. The epithet *saumitrijīvanaḥ* recalls Hanuman’s role in restoring Lakshmana’s life, but the verse does not narrate that episode.",
+      "after": "The waist, navel, abdomen and heart bring the prayer toward the torso. “Restorer of Lakshman’s life” and “dweller in the heart” place remembered service beside devotional closeness.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "story.hi",
+      "before": "कवच की रक्षाप्रार्थनाओं के क्रम में यह श्लोक पैरों और कटि से नीचे के अंगों के बाद कमर, नाभि, उदर और हृदय की रक्षा माँगता है। अगले श्लोक में वक्ष, पार्श्व और भुजाओं की रक्षा की प्रार्थना आगे बढ़ती है। ‘सौमित्रिजीवनः’ नाम लक्ष्मण को जीवनदान देने में हनुमान जी की भूमिका का स्मरण कराता है, पर श्लोक उस प्रसंग का वर्णन नहीं करता।",
+      "after": "कमर, नाभि, उदर और हृदय के उल्लेख के साथ प्रार्थना धड़ की ओर आती है। “लक्ष्मण को जीवन देने वाले” और “हृदय में रहने वाले” विशेषण सेवा के स्मरण को भक्ति की निकटता से जोड़ते हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "transliteration",
+      "before": "vakṣo vālāyudhaḥ pātu stanau cā'mitavikramaḥ । pārśvau jitendriyaḥ pātu bāhū sugrīvamantrakṛt ॥ 9",
+      "after": "vakṣō vālāyudhaḥ pātu stanau cā'mitavikramaḥ । pārśvau jitēndriyaḥ pātu bāhū sugrīvamantrakr̥t ॥ 9",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.0.roman",
+      "before": "vakṣo",
+      "after": "vakṣō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.6.roman",
+      "before": "jitendriyaḥ",
+      "after": "jitēndriyaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.9.roman",
+      "before": "sugrīvamantrakṛt",
+      "after": "sugrīvamantrakr̥t",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "story.en",
+      "before": "This verse continues the Kavacham’s prayers for individual parts of the body. Following the invocation for the waist, navel, abdomen, and heart, it turns to the chest, breasts, sides of the torso, and arms. The reference to Sugrīva recalls Hanuman’s role as a counselor without recounting any particular episode.",
+      "after": "The prayer continues through the chest, breasts, sides and arms. “Tail as a weapon,” self-mastery and counsel to Sugriv bring physical prowess and judgment together in Hanumanji’s epithets.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच में शरीर के अलग-अलग अंगों की रक्षा के लिए की गई प्रार्थना को आगे बढ़ाता है। कटि, नाभि, उदर और हृदय के बाद यहाँ छाती, दोनों स्तनों, धड़ के दोनों पार्श्वों और भुजाओं की रक्षा माँगी गई है। सुग्रीव का उल्लेख हनुमानजी की परामर्शदाता की भूमिका का स्मरण कराता है, पर श्लोक किसी विशेष प्रसंग का वर्णन नहीं करता।",
+      "after": "प्रार्थना छाती, स्तनों, पार्श्वों और भुजाओं की रक्षा की ओर बढ़ती है। पूँछ को अस्त्र बनाने, इंद्रिय-संयम और सुग्रीव को परामर्श देने के विशेषण हनुमानजी के शारीरिक बल और विवेक को साथ रखते हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "transliteration",
+      "before": "karāvakṣa jayī pātu hanumāṃśca tadaṅgulīḥ । pṛṣṭhaṃ bhaviṣyadrbahmā ca skandhau mati matāṃ varaḥ ॥ 10",
+      "after": "karāvakṣa jayī pātu hanumāṁśca tadaṅgulīḥ । pr̥ṣṭhaṁ bhaviṣyadrbahmā ca skandhau mati matāṁ varaḥ ॥ 10",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.3.roman",
+      "before": "hanumāṃśca",
+      "after": "hanumāṁśca",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.5.roman",
+      "before": "pṛṣṭhaṃ",
+      "after": "pr̥ṣṭhaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.10.roman",
+      "before": "matāṃ",
+      "after": "matāṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "literal_translation.en",
+      "before": "May the conqueror of Akṣa protect the two hands [probable reading], and may Hanuman protect their fingers. May the future Brahmā [probable reading] protect the back, and may the foremost among the discerning [probable reading] protect both shoulders.",
+      "after": "Probable sense: May the conqueror of Aksha protect both hands, and Hanuman their fingers. May the future Brahma protect the back, and the foremost among the discerning both shoulders. The printed forms behind these epithets are irregular; their intended readings are not certain.",
+      "reason": "State the provisional reading once and retain uncertainty without repeating bracketed qualifications for every phrase."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "literal_translation.hi",
+      "before": "अक्ष को जीतने वाले दोनों हाथों की रक्षा करें [संभावित पाठार्थ], और हनुमान जी उन हाथों की उँगलियों की रक्षा करें। भावी ब्रह्मा [संभावित पाठार्थ] पीठ की रक्षा करें, और बुद्धिमानों में श्रेष्ठ [संभावित पाठार्थ] दोनों कंधों की रक्षा करें।",
+      "after": "संभावित अर्थ: अक्ष को जीतने वाले दोनों हाथों की और हनुमानजी उनकी उँगलियों की रक्षा करें। भावी ब्रह्मा पीठ की और बुद्धिमानों में श्रेष्ठ दोनों कंधों की रक्षा करें। इन विशेषणों के मुद्रित रूप असामान्य हैं, इसलिए उनका अभिप्रेत पाठ निश्चित नहीं है।",
+      "reason": "State the provisional reading once and retain uncertainty without repeating bracketed qualifications for every phrase."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "story.en",
+      "before": "This verse belongs to the Kavacham’s sequence of prayers for bodily protection. The preceding verse includes the arms; this one names the hands and their fingers, then the back and shoulders. The following verse turns to the throat, face, and eyes. Here, the probable reference to victory over Akṣa serves as a protective epithet, not as a narrated episode.",
+      "after": "The prayer moves from arms to hands, fingers, back and shoulders. The source prints “करावक्ष जयी”, “भविष्यद्र्बह्मा” and “मति मतां”. The glosses give probable senses—conqueror of Aksha, future Brahma, foremost among the discerning—while retaining the exact Sanskrit. This verse does not explain those epithets through a separate story.",
+      "reason": "Make the specific source-reading difficulty visible beside its explanation without inventing an episode."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच के उस क्रम का हिस्सा है जिसमें शरीर के अंगों की रक्षा माँगी जाती है। पिछले श्लोक में भुजाओं का उल्लेख है; यहाँ हाथों और उनकी उँगलियों के बाद पीठ और कंधों का नाम आता है। अगला श्लोक कंठ, मुख और नेत्रों की ओर बढ़ता है। यहाँ अक्ष पर विजय का संभावित उल्लेख रक्षा के लिए प्रयुक्त विशेषण है, किसी प्रसंग का वर्णन नहीं।",
+      "after": "भुजाओं के बाद यहाँ हाथों, उँगलियों, पीठ और कंधों की रक्षा की प्रार्थना है। स्रोत में “करावक्ष जयी”, “भविष्यद्र्बह्मा” और “मति मतां” मुद्रित हैं। संस्कृत को बदले बिना इनके संभावित अर्थ अक्ष-विजेता, भावी ब्रह्मा और बुद्धिमानों में श्रेष्ठ दिए गए हैं। यह श्लोक इन विशेषणों की कोई अलग कथा नहीं बताता।",
+      "reason": "Make the specific source-reading difficulty visible beside its explanation without inventing an episode."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "translation.en",
+      "before": "May the conqueror of Akṣa protect the two hands [probable reading], and may Hanuman protect their fingers. May the future Brahmā [probable reading] protect the back, and may the foremost among the discerning [probable reading] protect both shoulders.",
+      "after": "Probable sense: May the conqueror of Aksha protect both hands, and Hanuman their fingers. May the future Brahma protect the back, and the foremost among the discerning both shoulders. The printed forms behind these epithets are irregular; their intended readings are not certain.",
+      "reason": "Keep the compatibility translation field aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "transliteration",
+      "before": "kaṇṭhaṃ pātu kapiśreṣṭho mukhaṃ rāvaṇadarpahā । vaktraṃ ca vaktṛpravaṇo netre devagaṇastutaḥ ॥ 11",
+      "after": "kaṇṭhaṁ pātu kapiśrēṣṭhō mukhaṁ rāvaṇadarpahā । vaktraṁ ca vaktr̥pravaṇō nētrē dēvagaṇastutaḥ ॥ 11",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.0.roman",
+      "before": "kaṇṭhaṃ",
+      "after": "kaṇṭhaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.2.roman",
+      "before": "kapiśreṣṭho",
+      "after": "kapiśrēṣṭhō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.3.roman",
+      "before": "mukhaṃ",
+      "after": "mukhaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.5.roman",
+      "before": "vaktraṃ",
+      "after": "vaktraṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.7.roman",
+      "before": "vaktṛpravaṇo",
+      "after": "vaktr̥pravaṇō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.8.roman",
+      "before": "netre",
+      "after": "nētrē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.9.roman",
+      "before": "devagaṇastutaḥ",
+      "after": "dēvagaṇastutaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "story.en",
+      "before": "This verse belongs to the Kavacham’s sequence of prayers for bodily protection. The preceding verses name parts of the torso and upper limbs; this verse turns to the throat, mouth, face, and eyes, and the following verses continue with other parts of the face and head. The reference to Ravana recalls Hanuman’s triumph over his pride through an epithet, without narrating a separate episode.",
+      "after": "The prayer reaches the throat, mouth, face and eyes. Epithets recalling Ravana’s pride and the gods’ praise connect these requests with Hanumanji’s qualities.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच के उस क्रम का हिस्सा है जिसमें शरीर के अलग-अलग अंगों की रक्षा के लिए प्रार्थना की गई है। पिछले श्लोकों में धड़, भुजाओं और हाथों का उल्लेख है; यहाँ कंठ, मुँह, चेहरे और आँखों की रक्षा माँगी गई है। आगे चेहरे और सिर के अन्य अंगों का उल्लेख आता है। रावण का घमंड चूर करने का संकेत हनुमान जी के विशेषण में मिलता है; श्लोक उस प्रसंग की कथा नहीं कहता।",
+      "after": "अब कंठ, मुँह, चेहरे और नेत्रों की रक्षा की प्रार्थना है। रावण के गर्व और देवगणों की स्तुति से जुड़े विशेषण इन प्रार्थनाओं को हनुमानजी के गुणों से जोड़ते हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "transliteration",
+      "before": "brahmāstrasanmānakaro bhruvau me pātu sarvadā । kāmarūpaḥ kapole me phālaṃ vajranakho’vatu ॥ 12",
+      "after": "brahmāstrasanmānakarō bhruvau mē pātu sarvadā । kāmarūpaḥ kapōlē mē phālaṁ vajranakhō'vatu ॥ 12",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.0.roman",
+      "before": "brahmāstrasanmānakaro",
+      "after": "brahmāstrasanmānakarō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.2.roman",
+      "before": "me",
+      "after": "mē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.6.roman",
+      "before": "kapole",
+      "after": "kapōlē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.7.roman",
+      "before": "me",
+      "after": "mē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.8.roman",
+      "before": "phālaṃ",
+      "after": "phālaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.9.roman",
+      "before": "vajranakho’vatu",
+      "after": "vajranakhō'vatu",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "story.en",
+      "before": "This verse belongs to the Kavacham’s sequence of prayers for bodily protection. The preceding verse invokes protection for the throat, face, and eyes; this verse names the eyebrows, cheeks, and forehead; and the following verse extends the prayer to the head and the whole body. The reference to the Brahmastra appears as an epithet of Hanuman, not as a narrated episode.",
+      "after": "Eyebrows, cheeks and forehead continue the protection of the face. Honoring the Brahmastra is named as an epithet alongside the ability to assume forms and vajra-like nails.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "story.hi",
+      "before": "यह श्लोक कवच में शरीर की रक्षा के लिए की गई प्रार्थनाओं की शृंखला का भाग है। पिछले श्लोक में कंठ, मुख और नेत्रों की रक्षा माँगी गई है; यहाँ भौंहों, गालों और ललाट की, और अगले श्लोक में सिर तथा पूरे शरीर की। ब्रह्मास्त्र का उल्लेख हनुमान जी के एक विशेषण में है; यहाँ उससे जुड़ा प्रसंग नहीं सुनाया गया है।",
+      "after": "भौंहों, गालों और ललाट के उल्लेख से चेहरे की रक्षा की प्रार्थना आगे बढ़ती है। ब्रह्मास्त्र के सम्मान का विशेषण इच्छानुसार रूप धारण करने और वज्र जैसे नखों के साथ आता है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "transliteration",
+      "before": "śiro me pātu satataṃ jānakīśokanāśanaḥ । śrīrāmabhaktapravaraḥ pātu sarvakalevaram ॥ 13",
+      "after": "śirō mē pātu satataṁ jānakīśōkanāśanaḥ । śrīrāmabhaktapravaraḥ pātu sarvakalēbaram ॥ 13",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.0.roman",
+      "before": "śiro",
+      "after": "śirō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.1.roman",
+      "before": "me",
+      "after": "mē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.3.roman",
+      "before": "satataṃ",
+      "after": "satataṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.4.roman",
+      "before": "jānakīśokanāśanaḥ",
+      "after": "jānakīśōkanāśanaḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.7.roman",
+      "before": "sarvakalevaram",
+      "after": "sarvakalēbaram",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "story.en",
+      "before": "In this part of the Hanuman Kavacham, the preceding verses invoke protection for specific parts of the body. This verse asks first for protection of the head and then gathers the whole body into a single prayer; the next verse extends the appeal to different times of day. The reference to Janaki recalls Hanuman through his role in relieving her sorrow, without recounting the episode.",
+      "after": "The head is named before the prayer gathers the whole body into one request. Hanumanji is remembered through the relief of Sita’s sorrow and his devotion to Shri Ram.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "story.hi",
+      "before": "हनुमान कवच के इस भाग में पिछले श्लोक शरीर के अलग-अलग अंगों की रक्षा माँगते हैं। यह श्लोक पहले सिर की और फिर पूरे शरीर की रक्षा की प्रार्थना करता है; अगला श्लोक इस प्रार्थना को दिन, रात और दोनों संध्याओं तक बढ़ाता है। यहाँ जानकी के शोक का उल्लेख हनुमानजी के उस कार्य का स्मरण कराता है, पर उसकी कथा नहीं बताता।",
+      "after": "सिर के बाद पूरे शरीर की रक्षा की एक साथ प्रार्थना है। सीता का शोक दूर करने और श्रीराम के प्रति भक्ति के माध्यम से हनुमानजी का स्मरण किया गया है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "transliteration",
+      "before": "māmahni pātu sarvajñaḥ pātu rātrau mahāyaśāḥ । vivasvadantevāsī ca sandhyayoḥ pātu sarvadā ॥ 14",
+      "after": "māmahni pātu sarvajñaḥ pātu rātrau mahāyaśāḥ । vivasvadantēvāsī ca sandhyayōḥ pātu sarvadā ॥ 14",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "word_meanings.6.roman",
+      "before": "vivasvadantevāsī",
+      "after": "vivasvadantēvāsī",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "word_meanings.8.roman",
+      "before": "sandhyayoḥ",
+      "after": "sandhyayōḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "story.en",
+      "before": "The preceding verses ask Hanuman to protect particular parts of the body and then the body as a whole. This verse shifts from bodily protection to protection at different times, invoking Hanuman as all-knowing, greatly renowned, and a pupil of the Sun. The verse names that teacher–pupil relationship without recounting an episode about it; the following verse continues the prayer for protection and turns toward reciting and hearing the kavacham.",
+      "after": "Having named the whole body, the prayer now spans day, night and both twilights. “Pupil of Vivasvat” recalls Hanumanji’s relationship with Surya as teacher.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "story.hi",
+      "before": "पिछले श्लोकों में हनुमानजी से पहले शरीर के अलग-अलग अंगों की और फिर पूरे शरीर की रक्षा माँगी गई है। इस श्लोक में ध्यान शरीर से हटकर दिन, रात और दोनों संध्याओं पर आता है। यहाँ हनुमानजी को सर्वज्ञ, महान यश वाले और सूर्य का शिष्य कहा गया है, पर उनके शिष्यत्व की कोई कथा नहीं सुनाई गई है। अगला श्लोक रक्षा की प्रार्थना आगे बढ़ाते हुए कवच के पाठ और श्रवण की ओर ध्यान ले जाता है।",
+      "after": "पूरे शरीर का उल्लेख करने के बाद प्रार्थना दिन, रात और दोनों संध्याओं तक फैलती है। “विवस्वान के शिष्य” विशेषण से सूर्यदेव और हनुमानजी के गुरु-शिष्य संबंध का स्मरण होता है।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "transliteration",
+      "before": "brahmādidevatādattavaraḥ pātu nirantaram । ya idaṃ kavacaṃ nityaṃ paṭhecca śṛṇuyānnaraḥ ॥ 15",
+      "after": "brahmādidēvatādattavaraḥ pātu nirantaram । ya idaṁ kavacaṁ nityaṁ paṭhēcca śr̥ṇuyānnaraḥ ॥ 15",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.0.roman",
+      "before": "brahmādidevatādattavaraḥ",
+      "after": "brahmādidēvatādattavaraḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.4.roman",
+      "before": "idaṃ",
+      "after": "idaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.5.roman",
+      "before": "kavacaṃ",
+      "after": "kavacaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.6.roman",
+      "before": "nityaṃ",
+      "after": "nityaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.7.roman",
+      "before": "paṭhecca",
+      "after": "paṭhēcca",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.8.roman",
+      "before": "śṛṇuyānnaraḥ",
+      "after": "śr̥ṇuyānnaraḥ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "story.en",
+      "before": "The preceding verses ask Hanumanji to protect the body and to guard the devotee by day, by night, and at twilight. This verse gathers those requests into a prayer for uninterrupted protection and identifies Hanumanji as the recipient of a boon from Brahmā and the other deities, without narrating how it was given. The second half begins a statement about the person who recites and listens daily; the next verse supplies the result.",
+      "after": "The request for continuous protection recalls the boons of Brahma and other deities. The second line begins a sentence about daily recitation and listening; its promised results follow in shloka 16.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "story.hi",
+      "before": "पिछले श्लोकों में हनुमानजी से शरीर की तथा दिन, रात और दोनों संध्याओं में रक्षा की प्रार्थना की गई है। यह श्लोक उन प्रार्थनाओं को निरंतर रक्षा की कामना में समेटता है और हनुमानजी को ब्रह्मा आदि देवताओं से वरदान प्राप्त करने वाले के रूप में स्मरण करता है; वरदान मिलने की कथा यहाँ नहीं कही गई है। दूसरे चरण में नित्य पाठ और श्रवण करने वाले व्यक्ति का उल्लेख है, जिसका फल अगले श्लोक में बताया गया है।",
+      "after": "निरंतर रक्षा की प्रार्थना में ब्रह्मा और अन्य देवताओं के वरदानों का स्मरण है। दूसरी पंक्ति में नित्य पाठ और श्रवण करने वाले का उल्लेख शुरू होता है; उसके फल श्लोक 16 में आते हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "transliteration",
+      "before": "dīrghamāyuravāpnoti balaṃ dṛṣṭiṃ ca vindati । pādākrāntā bhaviṣyanti paṭhatastasya śatravaḥ । sthirāṃ sukīrtimārogyaṃ labhate śāśvataṃ sukham ॥ 16",
+      "after": "dīrghamāyuravāpnōti balaṁ dr̥ṣṭiṁ ca vindati । pādākrāntā bhaviṣyanti paṭhatastasya śatravaḥ । sthirāṁ sukīrtimārōgyaṁ labhatē śāśvataṁ sukham ॥ 16",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.0.roman",
+      "before": "dīrghamāyuravāpnoti",
+      "after": "dīrghamāyuravāpnōti",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.1.roman",
+      "before": "balaṃ",
+      "after": "balaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.2.roman",
+      "before": "dṛṣṭiṃ",
+      "after": "dr̥ṣṭiṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.9.roman",
+      "before": "sthirāṃ",
+      "after": "sthirāṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.10.roman",
+      "before": "sukīrtimārogyaṃ",
+      "after": "sukīrtimārōgyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.11.roman",
+      "before": "labhate",
+      "after": "labhatē",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.12.roman",
+      "before": "śāśvataṃ",
+      "after": "śāśvataṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.en",
+      "before": "This verse completes the conditional begun in the preceding verse, which speaks of a person who regularly recites and listens to the kavacham. After the earlier invocations for protection of the body and at different times of day, this verse states the fruits of recitation. It is a statement of devotional benefits, not a narrative episode.",
+      "after": "This verse completes the sentence begun in shloka 15, listing longevity, strength, sight, victory, good reputation, health and lasting happiness. These are the text’s devotional assurances; the interpretation and reflection are kept separate from those literal claims.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.hi",
+      "before": "यह श्लोक पिछले श्लोक में शुरू हुई बात को पूरा करता है, जहाँ कवच का नित्य पाठ और श्रवण करने वाले व्यक्ति का उल्लेख है। शरीर की और दिन-रात के अलग-अलग समयों में रक्षा की प्रार्थनाओं के बाद यहाँ कवच-पाठ का फल बताया गया है। यह भक्ति के फल का वर्णन है, कोई कथा-प्रसंग नहीं।",
+      "after": "यह श्लोक श्लोक 15 का वाक्य पूरा करता है और दीर्घायु, बल, दृष्टि, विजय, सुकीर्ति, आरोग्य तथा स्थायी सुख का उल्लेख करता है। ये पाठ के भक्तिपरक आश्वासन हैं; व्याख्या और चिंतन इनके शाब्दिक कथन से अलग रखे गए हैं।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "transliteration",
+      "before": "iti nigaditavākyavṛtta tubhyaṃ sakalamapi svayamāñjaneya vṛttam । api nijajanarakṣaṇaikadīkṣo vaśaga tadīya mahāmanuprabhāvaḥ ॥ 17",
+      "after": "iti nigaditavākyavr̥tta tubhyaṁ sakalamapi svayamāñjanēya vr̥ttam । api nijajanarakṣaṇaikadīkṣō vaśaga tadīya mahāmanuprabhāvaḥ ॥ 17",
+      "reason": "Derive ISO 15919 deterministically from the unchanged Sanskrit source, retaining printed numbering."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.1.roman",
+      "before": "nigaditavākyavṛtta",
+      "after": "nigaditavākyavr̥tta",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.2.roman",
+      "before": "tubhyaṃ",
+      "after": "tubhyaṁ",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.4.roman",
+      "before": "svayamāñjaneya",
+      "after": "svayamāñjanēya",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.5.roman",
+      "before": "vṛttam",
+      "after": "vr̥ttam",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.7.roman",
+      "before": "nijajanarakṣaṇaikadīkṣo",
+      "after": "nijajanarakṣaṇaikadīkṣō",
+      "reason": "Derive the Roman word form from its exact source token using ISO 15919."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "story.en",
+      "before": "This verse closes the selected Hanuman Kavacham. The two preceding verses connect reciting or hearing the kavacham with devotional blessings, including long life, strength, health, and the overcoming of enemies. The closing verse returns to the theme of protection through the reference to a protective vow and the apparent reference to mantra power; it does not establish a separate episode or identify a speaker.",
+      "after": "The selected text closes with references to an account of Anjaneya, a protective vow and apparently the power of his mantra. Its irregular syntax leaves the full connection uncertain; the reading offered here is provisional and does not identify a speaker.",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "story.hi",
+      "before": "यह श्लोक हनुमान कवच का समापन करता है। इससे पहले के दो श्लोक कवच के पाठ या श्रवण के फल के रूप में दीर्घायु, बल, आरोग्य और शत्रुओं पर विजय का उल्लेख करते हैं। समापन में रक्षा-संकल्प और संभवतः मंत्र की शक्ति का उल्लेख फिर से रक्षा के भाव को सामने लाता है। यहाँ न किसी अलग प्रसंग का वर्णन है, न वक्ता की पहचान दी गई है।",
+      "after": "चुने हुए पाठ के अंत में आञ्जनेय के वृत्तांत, रक्षा-संकल्प और संभवतः उनके मंत्र के प्रभाव का उल्लेख है। असामान्य वाक्यरचना के कारण पूरा संबंध निश्चित नहीं है; यहाँ दिया अर्थ संभावित है और किसी वक्ता की पहचान नहीं करता।",
+      "reason": "Shorten repeated context, distinguish poetry and prayer from narrated events, and preserve reading continuity."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.4.meaning.en",
+      "before": "oneself or personally (svayam); Āñjaneya, son of Añjanā, possibly addressed directly",
+      "after": "oneself or personally (svayam); Anjaneya, son of Anjana; the syntactic connection here is uncertain",
+      "reason": "Keep the gloss cautious without supplying a direct address absent from the selected reading."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.4.meaning.hi",
+      "before": "स्वयं; अञ्जना के पुत्र आञ्जनेय, संभवतः संबोधन में",
+      "after": "स्वयं; अंजना के पुत्र आञ्जनेय; यहाँ पदों का वाक्यगत संबंध अनिश्चित है",
+      "reason": "Keep the gloss cautious without supplying a direct address absent from the selected reading."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "literal_translation.en",
+      "before": "“Thus, to you, the whole account [has been told], personally—[O] Āñjaneya. Also, [one] solely vowed to protecting his own people … subject to control … his great mantra’s power.” This is a tentative, fragmentary rendering: the printed wording does not securely connect the phrases, and Āñjaneya as a direct address is also uncertain.",
+      "after": "Tentative sense: Thus, to you [is related] the whole account concerning Anjaneya himself. [He is] solely vowed to protecting his own people … subject to … the power of his great mantra. The printed syntax does not securely connect these phrases, so this is a provisional rendering rather than a settled translation.",
+      "reason": "Avoid introducing an unsupported direct address to Anjaneya; retain a clearly provisional sense and unresolved connections."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "literal_translation.hi",
+      "before": "“इस प्रकार तुम्हें सारा वृत्तांत स्वयं [कहा गया]—[हे] आञ्जनेय। साथ ही, अपने जनों की रक्षा के लिए एकनिष्ठ संकल्प लेने वाला … वश में … उसके महामंत्र का प्रभाव।” यह खंडित और संभावित शाब्दिक अनुवाद है। मुद्रित पाठ में पदों का आपसी संबंध स्पष्ट नहीं है; ‘आञ्जनेय’ का संबोधन होना भी निश्चित नहीं है।",
+      "after": "संभावित भावार्थ: इस प्रकार तुम्हें स्वयं आञ्जनेय से संबंधित पूरा वृत्तांत [बताया गया है]। [वे] अपने जनों की रक्षा के लिए एकनिष्ठ संकल्प वाले हैं … वश में … उनके महामंत्र का प्रभाव। मुद्रित वाक्य में इन पदों का संबंध स्पष्ट नहीं है; यह संभावित अर्थ है, निश्चित अनुवाद नहीं।",
+      "reason": "Avoid introducing an unsupported direct address to Anjaneya; retain a clearly provisional sense and unresolved connections."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "interpretive_meaning.hi",
+      "before": "इस समापन श्लोक में अपने भक्तों की रक्षा के प्रति हनुमानजी के अटल संकल्प पर भरोसा व्यक्त होता है। उनके मंत्र के प्रभाव का उल्लेख भक्त को प्रार्थना के समय उस संकल्प का स्मरण करने की प्रेरणा देता है।",
+      "after": "इस समापन श्लोक को अपने भक्तों की रक्षा के प्रति हनुमानजी के अटल संकल्प पर भरोसे की अभिव्यक्ति के रूप में पढ़ा जा सकता है। इस संभावित पाठार्थ में मंत्र के प्रभाव का उल्लेख प्रार्थना के समय उस संकल्प का स्मरण कराता है।",
+      "reason": "Qualify the Hindi interpretation consistently with the uncertain literal reading and English interpretation."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "translation.en",
+      "before": "“Thus, to you, the whole account [has been told], personally—[O] Āñjaneya. Also, [one] solely vowed to protecting his own people … subject to control … his great mantra’s power.” This is a tentative, fragmentary rendering: the printed wording does not securely connect the phrases, and Āñjaneya as a direct address is also uncertain.",
+      "after": "Tentative sense: Thus, to you [is related] the whole account concerning Anjaneya himself. [He is] solely vowed to protecting his own people … subject to … the power of his great mantra. The printed syntax does not securely connect these phrases, so this is a provisional rendering rather than a settled translation.",
+      "reason": "Keep the compatibility translation field aligned with the reviewed literal translation."
+    }
+  ]
+}

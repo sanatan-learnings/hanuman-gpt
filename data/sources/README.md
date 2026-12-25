@@ -60,7 +60,7 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Structure**: One opening viniyoga, 17 numbered verses and one closing colophon. Preserve the opening and closing separately from the numbered sequence; verse lengths vary.
 - **Extraction**: Only Sanskrit display fields, in page order. Original readings and ASCII verse numbers are retained, including unusual wording/spacing in verse 10; no spelling or grammatical corrections were made. Provenance and editorial notes are inside the marked metadata block.
 - **Scope**: This is the shorter Hanuman Kavacham, distinct from Panchamukha Hanumat Kavacham. English translations, transliteration and page commentary are not included.
-- **Status**: Definitive source added; collection-specific parsing, canonical YAML, published pages, media and retrieval indexes remain follow-up work. A source file does not establish published verse coverage.
+- **Publication**: `scripts/parse-hanuman-kavacham.py` preserves all seventeen numbered verses with source line ranges; the opening and colophon remain separate. Text-only English/Hindi pages and OpenAI/Hugging Face indexes cover the sequence. Unusual readings in verses 10 and 17 are qualified in the explanations. Images and audio remain deferred; see [publication notes](../../docs/guides/hanuman-kavacham-text.md).
 
 ### Hanuman Stuti reference
 

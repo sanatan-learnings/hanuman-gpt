@@ -146,3 +146,14 @@ data/verses/
 - All verse markdown files in `_verses/` are generated from these canonical files
 - When regenerating verses, always use `--regenerate-content` flag to pull from these files
 - Changes to Devanagari text should be made here, not in individual verse markdown files
+
+### hanuman-kavacham.yml
+
+Seventeen `shloka-01`–`shloka-17` entries parsed by
+[`parse-hanuman-kavacham.py`](../../scripts/parse-hanuman-kavacham.py) from the
+[selected source](../sources/hanuman-kavacham.txt). The four-line openings,
+three-line verse 16 and four-line closing verse retain their printed boundaries.
+Original ASCII numbers and inclusive source line ranges are recorded separately
+from the global reading position. The opening viniyoga and closing colophon are
+`_meta.nonverse` entries; neither adds a numbered verse. Unusual source readings
+in verses 10 and 17 are preserved and qualified in the explanations.

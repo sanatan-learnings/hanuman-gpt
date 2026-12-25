@@ -1,6 +1,6 @@
 # Published content coverage
 
-Repository audit: 2026-12-24. Counts describe the checked-in publication state,
+Repository audit: 2026-12-25. Counts describe the checked-in publication state,
 not a claim that all translations, stories or source references have been reviewed
 to the same depth, nor that every tradition uses the same verse boundaries.
 
@@ -13,6 +13,7 @@ to the same depth, nor that every tradition uses the same verse boundaries.
 | Bajrang Baan | 59 / 59 | 59 | 59 |
 | Hanuman Bahuk | 44 / 44 | 44 | 21 |
 | Sankat Mochan Hanumanashtak | 8 / 8 | 8 | 8 |
+| Hanuman Kavacham | 17 / 17 | 0 | 0 |
 | Hanuman Stuti | 4 / 4 | 0 | 0 |
 
 For each enabled collection, published page IDs match a subset of its canonical
@@ -32,7 +33,8 @@ These media counts check tracked paths, not playback, image quality or deployed
 availability. Hanuman Stuti is enabled with four reviewed text-only shlokas;
 all four set `audio_available: false` and have no image reference. Its source
 title and closing formula are retained separately from the verse sequence.
-Hanuman Kavacham remains configured but disabled, without published verse pages.
+Hanuman Kavacham has seventeen text-only shlokas, also without image references or audio
+controls. Its opening viniyoga and closing colophon are separate from the verse sequence.
 
 ## Learn and guidance
 

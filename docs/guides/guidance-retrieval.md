@@ -44,6 +44,15 @@ to six canonical IDs in relevance order, or none. This adds one chat request per
 nonempty turn. There is no automatic model switch, retry or collection quota.
 Setting `rerank_enabled: false` uses the dense-only selection described above.
 
+For subsequent turns, the preceding answer's cited IDs are also candidates,
+deduplicated with standalone matches within the configured pool limit. They are
+verified against published records in the current query language. This lets a
+follow-up such as “Why?” work even when keyword search has no matches. The
+reranker receives the last two user/assistant pairs, with citation order and
+practices intact, only to resolve conversational references. Earlier assistant
+claims are not evidence, and an unrelated new question may still select no sources.
+Clearing the conversation removes this context.
+
 Before either model step, the browser verifies source identity, collection,
 language and route against the existing `/content/v1/` verse records. It takes
 quotations from their published `literal_translation`, not model output or stale
@@ -54,6 +63,8 @@ The answer model returns a strict JSON object with `source_ids`, `reflection`,
 `practices` and `uncertainty`. IDs must be a unique subset of the supplied passages.
 Invalid selection stops generation; an invalid answer shows a neutral inability
 to connect the answer to sources. Raw invalid model text is never rendered.
+Prose cannot contain canonical IDs or numbered references in any supported meter,
+including English/Hindi “entry” labels; citations remain application-owned.
 
 Readers see Reflection, optional practical suggestions, and **one visible Sources
 section containing only cited passages**. Each card links to the verse in the
@@ -75,7 +86,8 @@ limitations. Human review remains necessary.
 Only when `developer_diagnostics: true`, inspect
 `window.hanumanGuidanceDiagnostics` in the local browser console. It contains
 candidate IDs/scores, dense selections, reranked IDs, cited IDs and source-loading
-failures. It contains no question or answer text and is not sent as telemetry.
+failures, plus prior-context IDs without invented scores. It contains no question
+or answer text and is not sent as telemetry.
 Leave this disabled for normal publication. Diagnostics are separate from the
 reader's Sources section. Existing bounded operational telemetry remains in use;
 the retrieval duration now includes source verification and reranking.

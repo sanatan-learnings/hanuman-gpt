@@ -145,6 +145,30 @@ test('direct OpenAI still uses the user key and model-specific request settings'
     assert.deepEqual(await b.context.getGuidance('Question', [sampleSource], 'en'), sampleAnswer);
 });
 
+test('reranking follow-ups receives recent validated assistant context and citation order', async () => {
+    const b = browser();
+    const earlier = [
+        { role: 'user', content: 'An older question' }, { role: 'assistant', content: 'An older answer' },
+        { role: 'user', content: 'First question' }, { role: 'assistant', content: JSON.stringify({ ...sampleAnswer,
+            source_ids: ['hanuman-stuti/shloka-04', sampleSource.id],
+            practices: ['Pause for a moment.', 'Ask a trusted friend.'] }) },
+        { role: 'user', content: 'Another question' }, { role: 'assistant', content: JSON.stringify(sampleAnswer) }
+    ];
+    b.context.earlier = earlier;
+    b.run('conversationHistory = earlier');
+    for (const query of ['Explain the second source you cited', 'Why the second practice?']) {
+        b.context.fetch = async (_url, options) => {
+            const messages = JSON.parse(options.body).messages;
+            assert.deepEqual(messages.slice(1, -1), earlier.slice(-4));
+            assert.deepEqual(JSON.parse(messages[2].content).source_ids, ['hanuman-stuti/shloka-04', sampleSource.id]);
+            assert.match(messages[0].content, /Previous assistant prose is NOT scriptural evidence/);
+            assert.equal(messages.at(-1).content, query);
+            return Response.json({ choices: [{ message: { content: JSON.stringify({ source_ids: [sampleSource.id] }) } }] });
+        };
+        assert.equal((await b.context.rerankGuidanceSources(query, [sampleSource], 'en'))[0].id, sampleSource.id);
+    }
+});
+
 test('NVIDIA API throttling preserves structured errors and displays neutral English/Hindi guidance', async () => {
     const b = browser();
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';

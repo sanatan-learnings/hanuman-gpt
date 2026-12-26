@@ -98,6 +98,23 @@ test('known fear-related unsupported claims are rejected rather than displayed a
     }
 });
 
+test('all supported meter, entry-label and canonical-ID references are blocked in prose', () => {
+    const meters = ['Chaupai', 'Doha', 'Shloka', 'Pada', 'Chhanda', 'Soratha',
+        'Chhappay', 'Jhulna', 'Ghanakshari', 'Savaiya', 'चौपाई', 'दोहा', 'श्लोक',
+        'पद', 'छंद', 'सोरठा', 'छप्पय', 'झूलना', 'घनाक्षरी', 'सवैया'];
+    const references = meters.flatMap(meter => [`${meter} 99`, `${meter} entry 99`, `${meter} प्रविष्टि ९९`]);
+    references.push('hanuman-bahuk/ghanakshari-99', 'Chaupai entry 99',
+        'hanuman-chalisa/doha-opening', 'future-text/newmeter-99');
+    for (const reference of references) {
+        for (const field of ['reflection', 'practices', 'uncertainty']) {
+            const value = { ...valid, [field]: field === 'practices' ? [`Read ${reference}.`] : `Read ${reference}.` };
+            assert.throws(() => parseGroundedAnswer(JSON.stringify(value), [source]), `${field}: ${reference}`);
+        }
+    }
+    assert.doesNotThrow(() => parseGroundedAnswer(JSON.stringify({ ...valid,
+        reflection: 'The prayer invites reflection. Try one small step today.' }), [source]));
+});
+
 test('both prompts use stable IDs without ordinal Verse 1 labels or a model-written reference block', () => {
     const prompt = buildSystemPrompt([source], 'en'), rank = buildRerankPrompt([source], 'hi', 6);
     assert.ok(prompt.includes(source.id)); assert.ok(prompt.includes(source.quote));

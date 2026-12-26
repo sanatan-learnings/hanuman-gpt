@@ -5,6 +5,12 @@ const UNITS = {
     chhappay: ['Chhappay', 'छप्पय'], jhulna: ['Jhulna', 'झूलना'],
     ghanakshari: ['Ghanakshari', 'घनाक्षरी'], savaiya: ['Savaiya', 'सवैया']
 };
+// Prose must not create a second citation channel. Derive meter names from the
+// same registry as display labels, including its English/Hindi entry forms.
+const REFERENCE_IN_PROSE = new RegExp(
+    `(?:^|[^\\p{L}\\p{M}])(?:verse|passage|${Object.values(UNITS).flat().join('|')})s?`
+    + '[\\s:#-]*(?:(?:entry|प्रविष्टि)[\\s:#-]*)?[0-9०-९]+', 'iu');
+const CANONICAL_ID_IN_PROSE = /[a-z][a-z0-9-]*\/[a-z]+-(?:[0-9०-९]+|opening|closing)/iu;
 
 export function sourceIdentity(verse, collections) {
     const match = /^\/([a-z][a-z0-9-]*)\/([a-z]+-(?:[0-9]+|opening|closing))\/$/u.exec(verse?.url || '');
@@ -105,7 +111,8 @@ export function parseGroundedAnswer(content, sources) {
     }
     const prose = [answer.reflection, ...answer.practices, answer.uncertainty].join('\n');
     const claim = [answer.reflection, ...answer.practices].join('\n');
-    if (prose.length > 4000 || /[<>\[\]]|https?:|www\.|\b(?:verse|chaupai|shloka|doha|pada)\s*[-:#]?\s*[0-9०-९]+|(?:श्लोक|चौपाई|दोहा|छंद|पद)\s*[-:#]?\s*[0-9०-९]+/iu.test(prose)
+    if (prose.length > 4000 || /[<>\[\]]|https?:|www\./iu.test(prose)
+        || REFERENCE_IN_PROSE.test(prose) || CANONICAL_ID_IN_PROSE.test(prose)
         || /birthright|divine consciousness|fear\s+(?:is|means)\s+(?:a\s+)?(?:distrust\s+(?:of|in)\s+God|(?:lack|absence)\s+of\s+faith)|डर\s+ईश्वर\s+के\s+प्रति\s+अविश्वास\s+है/iu.test(claim)) {
         throw Error('Unverified reference, markup or unsupported claim');
     }

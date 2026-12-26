@@ -743,7 +743,7 @@ async function verifyGuidanceCandidates(verses, lang) {
 async function rerankGuidanceSources(query, sources, lang) {
     const content = await requestGuidanceChat([
         { role: 'system', content: buildRerankPrompt(sources, lang, GUIDANCE_CONFIG.context_verse_limit) },
-        ...conversationHistory.filter(turn => turn.role === 'user').slice(-2),
+        ...conversationHistory.slice(-4),
         { role: 'user', content: query }
     ]);
     try { return parseSourceSelection(content, sources, GUIDANCE_CONFIG.context_verse_limit); }
@@ -752,6 +752,26 @@ async function rerankGuidanceSources(query, sources, lang) {
         error.code = 'guidance_unverified_selection';
         throw error;
     }
+}
+
+// History contains validated answers, but only current published records may
+// supply evidence. Preserve citation order while rebuilding paths from registry.
+function previousGuidanceCandidates() {
+    try {
+        const turn = conversationHistory.at(-1);
+        if (turn?.role !== 'assistant') return [];
+        const answer = JSON.parse(turn.content);
+        if (!Array.isArray(answer.source_ids)) return [];
+        return answer.source_ids.slice(0, GUIDANCE_CONFIG.context_verse_limit).flatMap(id => {
+            if (typeof id !== 'string') return [];
+            const [collection, localId, extra] = id.split('/');
+            const base = GUIDANCE_COLLECTIONS[collection]?.permalink_base;
+            if (!base || extra !== undefined) return [];
+            const verse = { collection, url: `${base}${localId}/` };
+            try { return sourceIdentity(verse, GUIDANCE_COLLECTIONS).id === id ? [verse] : []; }
+            catch { return []; }
+        });
+    } catch { return []; }
 }
 
 async function getGuidance(query, sources, lang, diagnostics = null) {
@@ -864,9 +884,18 @@ async function handleSendQuery() {
             retrieval = findRelevantVersesByKeywords(query, queryLang);
         }
         const minimum = queryEmbedding ? GUIDANCE_CONFIG.min_semantic_similarity : GUIDANCE_CONFIG.keyword_min_coverage;
-        const candidates = GUIDANCE_CONFIG.rerank_enabled
+        const standaloneCandidates = GUIDANCE_CONFIG.rerank_enabled
             ? retrieval.candidates.filter(verse => verse.similarity > 0 && verse.similarity >= minimum)
             : retrieval.selected;
+        // A short follow-up may have no standalone matches. Reverify preceding
+        // citations in this query's language before concluding evidence is absent.
+        const priorCandidates = previousGuidanceCandidates();
+        const seen = new Set();
+        const candidates = [...priorCandidates, ...standaloneCandidates].filter(verse => {
+            if (seen.has(verse.url)) return false;
+            seen.add(verse.url);
+            return true;
+        }).slice(0, GUIDANCE_CONFIG.candidate_pool_size);
         let diagnostics = null;
         if (GUIDANCE_CONFIG.developer_diagnostics) {
             const describe = verse => {
@@ -875,6 +904,7 @@ async function handleSendQuery() {
             };
             diagnostics = { method: queryEmbedding ? 'semantic' : 'keyword',
                 candidates: retrieval.candidates.map(describe), dense_selected: retrieval.selected.map(describe),
+                prior_context: priorCandidates.map(verse => sourceIdentity(verse, GUIDANCE_COLLECTIONS).id),
                 rerank_enabled: GUIDANCE_CONFIG.rerank_enabled, reranked: [], cited: [] };
             window.hanumanGuidanceDiagnostics = diagnostics;
         } else delete window.hanumanGuidanceDiagnostics;

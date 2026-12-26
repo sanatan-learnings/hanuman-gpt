@@ -28,7 +28,7 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
         createBrowserReporter, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
-        window: { GUIDANCE_CONFIG: options.guidance, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
+        window: { GUIDANCE_CONFIG: options.guidance, GUIDANCE_COLLECTIONS: options.collections || {}, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
         ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
@@ -373,4 +373,83 @@ test('reranking can select a directly relevant candidate outside the old relativ
     assert.equal(report.cited[0], 'hanuman-chalisa/chaupai-22');
     assert.equal(report.candidates.length, 2);
     assert.doesNotMatch(JSON.stringify(report), /private-question-sentinel|practical reflection|Published translation/);
+});
+
+function followupBrowser(lang = 'en', options = {}) {
+    const collections = { 'hanuman-kavacham': { enabled: true, permalink_base: '/hanuman-kavacham/',
+        name_en: 'Hanuman Kavacham', name_hi: 'हनुमान कवचम्' } };
+    const b = browser({}, false, false, { lang, collections, guidance: { developer_diagnostics: true } });
+    const id = 'hanuman-kavacham/shloka-04', calls = [], messages = [], records = [];
+    b.elements.set('queryInput', { value: lang === 'hi' ? 'क्यों?' : 'Why?' });
+    for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+    b.context.addMessage = (...args) => messages.push(args);
+    b.context.detectLanguage = () => lang;
+    b.context.getCurrentLanguage = () => lang;
+    b.context.getQueryEmbedding = async () => { throw Error('Embedding service unavailable'); };
+    b.context.previousTurns = [{ role: 'user', content: 'How can I face fear?' },
+        { role: 'assistant', content: JSON.stringify({ source_ids: [id], reflection: 'Earlier reflection, not evidence.',
+            practices: ['Pause.', 'Ask a friend.'], uncertainty: '' }) }];
+    b.run('conversationHistory = previousTurns; embeddingsData = { verses: { en: [], hi: [] } }');
+    b.context.fetch = async url => {
+        records.push(url);
+        assert.equal(url, `/content/v1/${lang}/verses/${id}.json`);
+        if (options.unavailable) return new Response('', { status: 404 });
+        return Response.json({ schema_version: '1.0', type: 'verse', id, language: lang,
+            collection: 'hanuman-kavacham', canonical_url: 'https://hanumanji.ai/hanuman-kavacham/shloka-04/',
+            source: { text: 'अभयं वरदं दोर्भ्यां कलये मारुतात्मजम्', printed_reference: '4' },
+            content: { literal_translation: lang === 'hi' ? 'अभय और वर प्रदान करते हैं।' : 'Grants fearlessness and boons.' } });
+    };
+    b.context.requestGuidanceChat = async turns => {
+        calls.push(turns);
+        if (turns[0].content.includes('Candidate source passages:')) {
+            return JSON.stringify({ source_ids: options.unrelated ? [] : [id] });
+        }
+        return JSON.stringify({ source_ids: [id], reflection: 'Consider this as encouragement for a small step.',
+            practices: [], uncertainty: '' });
+    };
+    return { ...b, id, calls, messages, records };
+}
+
+test('English/Hindi empty standalone follow-ups reverify prior citations before ranking and answering', async () => {
+    for (const lang of ['en', 'hi']) {
+        const b = followupBrowser(lang);
+        await b.context.handleSendQuery();
+        assert.equal(b.records.length, 1);
+        assert.equal(b.calls.length, 2);
+        assert.deepEqual(JSON.parse(b.calls[0][2].content).source_ids, [b.id]);
+        assert.match(b.calls[0][0].content, lang === 'hi' ? /अभय और वर प्रदान/ : /Grants fearlessness/);
+        assert.equal(b.messages.at(-1)[2][0].id, b.id);
+        assert.equal(b.messages.at(-1)[2][0].label, lang === 'hi' ? 'हनुमान कवचम् · श्लोक 4' : 'Hanuman Kavacham · Shloka 4');
+        assert.deepEqual(Array.from(b.context.window.hanumanGuidanceDiagnostics.prior_context), [b.id]);
+        assert.equal(b.context.window.hanumanGuidanceDiagnostics.candidates.length, 0);
+        assert.equal(b.run('conversationHistory.length'), 4);
+    }
+});
+
+test('prior citations cannot bypass current source verification or force an unrelated answer', async () => {
+    for (const unavailable of [false, true]) {
+        const b = followupBrowser('en', { unavailable, unrelated: !unavailable });
+        b.elements.get('queryInput').value = 'How do I repair my dishwasher pump?';
+        const errors = [];
+        b.context.showError = text => errors.push(text);
+        await b.context.handleSendQuery();
+        assert.equal(b.records.length, 1);
+        assert.equal(b.calls.length, unavailable ? 0 : 1);
+        if (unavailable) assert.match(errors[0], /couldn’t verify/);
+        else assert.deepEqual(Array.from(b.messages.at(-1)[1].source_ids), []);
+        assert.equal(b.run('conversationHistory.length'), 2);
+    }
+});
+
+test('prior context is deduplicated and cleared with conversation history', async () => {
+    const b = followupBrowser();
+    b.context.getQueryEmbedding = async () => [1, 0];
+    const duplicate = { collection: 'hanuman-kavacham', url: '/hanuman-kavacham/shloka-04/', similarity: 0.9 };
+    b.context.findRelevantVerses = () => ({ candidates: [duplicate], selected: [duplicate] });
+    await b.context.handleSendQuery();
+    assert.equal(b.records.length, 1);
+    const candidateText = b.calls[0][0].content.split('Candidate source passages:\n')[1].trim();
+    assert.equal(JSON.parse(candidateText).length, 1);
+    b.run('conversationHistory = []');
+    assert.equal(b.context.previousGuidanceCandidates().length, 0);
 });

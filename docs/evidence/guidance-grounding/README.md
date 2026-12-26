@@ -37,3 +37,8 @@ only cited cards, exact quotations, language-preserving links, disabled develope
 diagnostics and no horizontal overflow. They do not establish live answer quality.
 
 See the [guide](../../guides/guidance-retrieval.md) for configuration and reruns.
+
+The review revision adds offline English/Hindi follow-up regressions and broader
+reference validation. These live reports retain their original prompt hashes;
+they do not evaluate the revised conversational prompt or establish live
+follow-up quality. No additional provider calls were made for that revision.

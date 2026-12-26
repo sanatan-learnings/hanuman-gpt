@@ -1,0 +1,95 @@
+# Parsed from the selected definitive Hanumat Pancharatnam source.
+
+_meta:
+  collection: hanumat-pancharatnam
+  source: https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html
+  source_file: data/sources/hanumat-pancharatnam.txt
+  source_attribution: Traditionally attributed to Adi Shankaracharya; selected source colophon names Shankara Bhagavat
+  description: Five Sanskrit verses on Hanuman and a sixth concluding verse describing the fruit of recitation
+  counts:
+    shloka: 6
+  section_counts:
+    principal: 5
+    phalashruti: 1
+  nonverse:
+  - kind: title
+    text: श्रीहनुमत् पञ्चरत्नम्
+    source_lines:
+    - 13
+    - 13
+  - kind: colophon
+    text: इति श्रीमच्छङ्करभगवतः कृतौ हनुमत्पञ्चरत्नं सम्पूर्णम् ॥
+    source_lines:
+    - 35
+    - 35
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+shloka-01:
+  devanagari: 'वीताखिलविषयेच्छं जातानन्दाश्रु-पुलकमत्यच्छम् ।
+
+    सीतापतिदूताद्यं वातात्मजमद्य भावये हृद्यम् ॥ १॥'
+  verse_type: shloka
+  source_number: १
+  section: principal
+  source_lines:
+  - 15
+  - 16
+shloka-02:
+  devanagari: 'तरुणारुणमुखकमलं करुणारसपूरपूरितापाङ्गम् ।
+
+    सञ्जीवनमाशासे मञ्जुलमहिमानमञ्जनाभाग्यम् ॥ २॥'
+  verse_type: shloka
+  source_number: २
+  section: principal
+  source_lines:
+  - 18
+  - 19
+shloka-03:
+  devanagari: 'शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम् ।
+
+    कम्बुगलमनिलदिष्टं बिम्बज्वलितोष्ठमेकमवलम्बे ॥ ३॥'
+  verse_type: shloka
+  source_number: ३
+  section: principal
+  source_lines:
+  - 21
+  - 22
+shloka-04:
+  devanagari: 'दूरीकृतसीतार्तिः प्रकटीकृतरामवैभवस्फूर्तिः ।
+
+    दारितदशमुखकीर्तिः पुरतो मम भातु हनुमतो मूर्तिः ॥ ४॥'
+  verse_type: shloka
+  source_number: ४
+  section: principal
+  source_lines:
+  - 24
+  - 25
+shloka-05:
+  devanagari: 'वानरनिकराध्यक्षं दानवकुलकुमुदरविकरसदृक्षम् ।
+
+    दीनजनावनदीक्षं पवनतपः पाकपुञ्जमद्राक्षम् ॥ ५॥'
+  verse_type: shloka
+  source_number: ५
+  section: principal
+  source_lines:
+  - 27
+  - 28
+shloka-06:
+  devanagari: 'एतत्पवनसुतस्य स्तोत्रं
+
+    यः पठति पञ्चरत्नाख्यम् ।
+
+    चिरमिह निखिलान् भोगान् भुङ्क्त्वा
+
+    श्रीरामभक्तिभाग्भवति ॥ ६॥'
+  verse_type: shloka
+  source_number: ६
+  section: phalashruti
+  source_lines:
+  - 30
+  - 33

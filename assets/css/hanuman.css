@@ -684,6 +684,12 @@ main {
 
 .verse-content li {
     margin: 0.5rem 0;
+    overflow-wrap: anywhere;
+}
+
+/* Long Sanskrit compounds must remain readable on narrow verse cards. */
+.verse-card p[lang="sa"] {
+    overflow-wrap: anywhere;
 }
 
 .verse-content strong {

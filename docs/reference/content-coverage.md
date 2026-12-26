@@ -1,6 +1,6 @@
 # Published content coverage
 
-Repository audit: 2026-12-25. Counts describe the checked-in publication state,
+Repository audit: 2026-12-26. Counts describe the checked-in publication state,
 not a claim that all translations, stories or source references have been reviewed
 to the same depth, nor that every tradition uses the same verse boundaries.
 
@@ -15,6 +15,7 @@ to the same depth, nor that every tradition uses the same verse boundaries.
 | Sankat Mochan Hanumanashtak | 8 / 8 | 8 | 8 |
 | Hanuman Kavacham | 17 / 17 | 0 | 0 |
 | Hanuman Stuti | 4 / 4 | 0 | 0 |
+| Hanumat Pancharatnam | 6 / 6 | 0 | 0 |
 
 For each enabled collection, published page IDs match a subset of its canonical
 sequence, with no extra IDs. Sundar Kaand has 553 unpublished canonical entries;
@@ -35,6 +36,8 @@ all four set `audio_available: false` and have no image reference. Its source
 title and closing formula are retained separately from the verse sequence.
 Hanuman Kavacham has seventeen text-only shlokas, also without image references or audio
 controls. Its opening viniyoga and closing colophon are separate from the verse sequence.
+Hanumat Pancharatnam has six text-only pages: five principal verses and a sixth
+concluding phalashruti, with a separate title and colophon.
 
 ## Learn and guidance
 

@@ -66,6 +66,18 @@
         "hi": 17
       },
       "checksum": "ad2f0138bcbbcbc4e3137011290bbd214bab50f66208d606bc69c618b1a6beea"
+    },
+    {
+      "collection": "hanumat-pancharatnam",
+      "path": "/data/embeddings/providers/openai/collections/hanumat-pancharatnam.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 6,
+        "hi": 6
+      },
+      "checksum": "15b35900c344ef4e7fe6a50cf13d9d989476cfcca87de2cb2c7855b2c6d261b3"
     }
   ]
 }

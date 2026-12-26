@@ -1,0 +1,101 @@
+{
+  "devanagari": "वानरनिकराध्यक्षं दानवकुलकुमुदरविकरसदृक्षम् ।\nदीनजनावनदीक्षं पवनतपः पाकपुञ्जमद्राक्षम् ॥ ५॥",
+  "transliteration": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam । dīnajanāvanadīkṣaṃ pavanatapaḥ pākapuñjamadrākṣam ॥ ५॥",
+  "title_en": "Hanuman, Protector of the Distressed",
+  "title_hi": "हनुमान: दीन जनों के रक्षक",
+  "phonetic_notes": [
+    {
+      "word": "वानरनिकराध्यक्षं",
+      "phonetic": "vā-na-ra-ni-ka-rā-dhyak-ṣaṃ",
+      "emphasis": "first and sixth syllables (long ā)"
+    },
+    {
+      "word": "दानवकुलकुमुदरविकरसदृक्षम्",
+      "phonetic": "dā-na-va-ku-la-ku-mu-da-ra-vi-ka-ra-sa-dṛk-ṣam",
+      "emphasis": "first syllable (long ā)"
+    },
+    {
+      "word": "दीनजनावनदीक्षं",
+      "phonetic": "dī-na-ja-nā-va-na-dīk-ṣaṃ",
+      "emphasis": "first, fourth, and seventh syllables (long vowels)"
+    },
+    {
+      "word": "पवनतपः",
+      "phonetic": "pa-va-na-ta-paḥ",
+      "emphasis": "no fixed stress; release ḥ lightly on the fifth syllable"
+    },
+    {
+      "word": "पाकपुञ्जमद्राक्षम्",
+      "phonetic": "pā-ka-puñ-ja-ma-drāk-ṣam",
+      "emphasis": "first and sixth syllables (long ā)"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "वानरनिकराध्यक्षं",
+      "roman": "vānaranikarādhyakṣaṃ",
+      "meaning": {
+        "en": "leader (adhyakṣa) of the host (nikara) of monkeys (vānara)",
+        "hi": "वानरों के समूह के अधिपति"
+      }
+    },
+    {
+      "word": "दानवकुलकुमुदरविकरसदृक्षम्",
+      "roman": "dānavakulakumudaravikarasadṛkṣam",
+      "meaning": {
+        "en": "like (sadṛkṣa) a ray (kara) of the sun (ravi) to the night-blooming water lily (kumuda) that represents the demon clan (dānava-kula)",
+        "hi": "कुमुद के समान दानवकुल के लिए सूर्य की किरण के सदृश"
+      }
+    },
+    {
+      "word": "दीनजनावनदीक्षं",
+      "roman": "dīnajanāvanadīkṣaṃ",
+      "meaning": {
+        "en": "one who has taken a vow (dīkṣā) to protect (avana) distressed people (dīna-jana)",
+        "hi": "दीन-दुखी जनों की रक्षा का व्रत लेने वाले"
+      }
+    },
+    {
+      "word": "पवनतपः",
+      "roman": "pavanatapaḥ",
+      "meaning": {
+        "en": "the austerity (tapas) of the Wind (pavana); read with pākapuñjam",
+        "hi": "पवन की तपस्या; इसका संबंध आगे आए ‘पाकपुञ्ज’ से है"
+      }
+    },
+    {
+      "word": "पाकपुञ्जमद्राक्षम्",
+      "roman": "pākapuñjamadrākṣam",
+      "meaning": {
+        "en": "“I saw” (adrākṣam) the full fruition (pākapuñjam); pāka means ripening, and puñja means a mass or an accumulation",
+        "hi": "“मैंने देखा” (अद्राक्षम्); ‘पाकपुञ्जम्’ का अर्थ है परिपक्व फल की समग्र अभिव्यक्ति, जहाँ ‘पाक’ परिपक्वता और ‘पुञ्ज’ समष्टि का बोध कराता है"
+      }
+    }
+  ],
+  "meaning": "The first three compounds describe Hanuman, the person the speaker saw. In the first, *nikara* means a host or multitude, and *adhyakṣa* is its leader. In the second, the demon clan is pictured as a night-blooming water lily, and Hanuman is compared to the sun’s ray before which it closes. In the third, *jana* and *avana* join as *janāvana*: protection of people. The vow is specifically to protect those in distress. The printed **पवनतपः पाकपुञ्जमद्राक्षम्** spans two tokens. *Pavanatapaḥ* supplies “the Wind’s austerity,” while the second token joins *pākapuñjam* (“the full fruition”) and *adrākṣam* (“I saw”). The speaker thus calls Hanuman the full fruition of the Wind’s austerity. “I saw” is the main verb and governs all these descriptions.",
+  "literal_translation": {
+    "en": "I saw Hanuman, the leader of the monkey host, like a sunbeam to the night-blooming lily that is the demon clan, vowed to protect the distressed, the full fruition of the Wind’s austerity.",
+    "hi": "मैंने हनुमान को देखा—वे वानरसमूह के अधिपति हैं, कुमुदरूपी दानवकुल के लिए सूर्यकिरण के समान हैं, दीन-दुखियों की रक्षा का व्रत लिए हुए हैं और पवन की तपस्या के परिपक्व फल हैं।"
+  },
+  "interpretive_meaning": {
+    "en": "The sunbeam image shows the force of Hanuman’s presence: what flourishes in darkness cannot flourish in his light. Yet the verse measures his strength by what he has vowed to do with it—protect those in distress. Calling him the fruit of austerity invites us to see disciplined effort as finding its fulfillment in service.",
+    "hi": "सूर्यकिरण का बिंब बताता है कि जो अँधेरे में पनपता है, वह हनुमान के तेज के सामने नहीं टिकता। उनकी शक्ति की सार्थकता इस बात में है कि उन्होंने उसे दीन-दुखियों की रक्षा में लगाने का व्रत लिया है। उन्हें तपस्या का फल कहना यह संकेत देता है कि साधना सेवा में फलित होती है।"
+  },
+  "story": {
+    "en": "This is the fifth and last of the five principal verses of the *Hanumat Pancharatnam*, the hymn beginning *vītākhilaviṣayecchaṃ* and traditionally attributed in its colophon to Adi Shankaracharya. The preceding verse asks that Hanuman’s form shine before the speaker; this verse answers that wish poetically with “I saw,” without naming a place or recounting a separate episode. The sixth verse is the concluding *phalashruti*: it calls Hanuman the Wind’s son and states that one who recites the hymn enjoys worldly pleasures here for a long time and comes to share in devotion to Shri Ram.",
+    "hi": "यह ‘वीताखिलविषयेच्छं’ से आरंभ होने वाले *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में अंतिम है। ग्रंथ की पुष्पिका में इस स्तोत्र का कर्तृत्व परंपरागत रूप से आदि शंकराचार्य को दिया गया है। पिछले श्लोक में वक्ता कामना करता है कि हनुमान की मूर्ति उसके सामने प्रकाशित हो; यहाँ “मैंने देखा” उस कामना को काव्यात्मक रूप से पूरा करता है, बिना किसी स्थान या अलग घटना का वर्णन किए। छठा श्लोक समापन की फलश्रुति है: उसमें हनुमान को पवनपुत्र कहा गया है और पाठ करने वाले के लिए यहाँ दीर्घकाल तक सांसारिक भोगों का आनंद तथा श्रीराम की भक्ति प्राप्त होना बताया गया है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Use your strength or authority to protect someone who has less power. Make that commitment concrete by listening first and offering help they actually need.",
+      "hi": "अपनी शक्ति या अधिकार का उपयोग ऐसे व्यक्ति की रक्षा के लिए करें जिसकी स्थिति आपसे कमज़ोर है। पहले उसकी बात सुनें, फिर ऐसी सहायता दें जिसकी उसे सचमुच ज़रूरत है।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse before a difficult conversation in which you need to stand up for someone, or before taking on a caregiving duty that calls for patience and resolve.",
+      "hi": "जब किसी के पक्ष में कठिन बातचीत करनी हो, या धैर्य और दृढ़ता के साथ किसी की देखभाल का दायित्व निभाना हो, तब इस श्लोक का पाठ करें।"
+    }
+  },
+  "translation": {
+    "en": "I saw Hanuman, the leader of the monkey host, like a sunbeam to the night-blooming lily that is the demon clan, vowed to protect the distressed, the full fruition of the Wind’s austerity."
+  }
+}

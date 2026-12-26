@@ -157,3 +157,13 @@ Original ASCII numbers and inclusive source line ranges are recorded separately
 from the global reading position. The opening viniyoga and closing colophon are
 `_meta.nonverse` entries; neither adds a numbered verse. Unusual source readings
 in verses 10 and 17 are preserved and qualified in the explanations.
+
+### hanumat-pancharatnam.yml
+
+Six `shloka-01`–`shloka-06` entries parsed from the selected
+[source](../sources/hanumat-pancharatnam.txt) by
+[`parse-hanumat-pancharatnam.py`](../../scripts/parse-hanumat-pancharatnam.py).
+Entries 1–5 have `section: principal`; entry 6 is a four-line `phalashruti`
+(concluding statement of the fruit of recitation). The title and colophon are
+separate `_meta.nonverse` entries. Original wording, Devanagari numbers,
+punctuation and inclusive source line references are retained.

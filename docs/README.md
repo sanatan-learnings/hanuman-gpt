@@ -24,6 +24,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 | Preserve source wording and canonical IDs | [Source conventions](../data/sources/README.md), [canonical data](../data/verses/README.md) |
 | Review the seventeen-verse Hanuman Kavacham text collection | [Kavacham publication notes](guides/hanuman-kavacham-text.md) |
 | Review the four-verse Hanuman Stuti text collection | [Stuti publication notes](guides/hanuman-stuti-text.md) |
+| Review the six-verse Hanumat Pancharatnam text collection | [Pancharatnam publication notes](guides/hanumat-pancharatnam-text.md) |
 | Generate and review Sundar Kaand text | [Text-only workflow](guides/sundar-kaand-text-generation.md), [ISO 15919 transliteration](guides/sundar-kaand-transliteration.md) |
 | Generate images and audio | [Content generation](guides/content-generation.md) |
 | Update shared Learn content and the Chalisa reading path | [Pinned source imports](guides/chalisa-learning.md) |

@@ -1,0 +1,291 @@
+{
+  "verified_at": "2026-12-26T07:58:30+00:00",
+  "source_commit": "78c3f27fdaa44ef4d8ad459588bbce152377be2d",
+  "production": {
+    "verified_at": "2026-12-25T08:13:07.838762+00:00",
+    "worker_version": "3705d0db-32b1-4f15-ac56-7c6670ae8952",
+    "source_commit": "db45ceca3345e0674195f664266b57cb1ae79617",
+    "observability": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "redact_query_string": true,
+      "logs": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "persist": true,
+        "invocation_logs": false
+      },
+      "traces": {
+        "enabled": false,
+        "persist": true,
+        "head_sampling_rate": 1
+      }
+    },
+    "provider_secrets_present": true,
+    "populated_views": {
+      "api_volume": {
+        "success": true,
+        "groups": [
+          {
+            "groups": [
+              {
+                "key": "operation",
+                "value": "query_embedding"
+              },
+              {
+                "key": "provider",
+                "value": "openai"
+              },
+              {
+                "key": "model",
+                "value": "text-embedding-3-small"
+              }
+            ],
+            "count": 1
+          },
+          {
+            "groups": [
+              {
+                "key": "operation",
+                "value": "chat"
+              },
+              {
+                "key": "provider",
+                "value": "nvidia-api"
+              },
+              {
+                "key": "model",
+                "value": "nvidia/nemotron-3.5-lightning-30b-a3b"
+              }
+            ],
+            "count": 1
+          }
+        ]
+      },
+      "index_health": {
+        "success": true,
+        "event_count": 1
+      },
+      "retrieval_health": {
+        "success": true,
+        "event_count": 1
+      }
+    }
+  },
+  "account_usage": {
+    "plan": "free",
+    "status": "normal",
+    "sample_rate": 1,
+    "resets_at": null,
+    "limit": {
+      "unit": "bytes",
+      "daily": 500000000
+    }
+  },
+  "controlled_deployed_scenarios": {
+    "worker": "hanumanji-scenarios-verify-20261226",
+    "upstreams": "Mocked in temporary wrapper importing the repository Worker; no live provider calls or production bindings",
+    "http_results": [
+      {
+        "scenario": "chat_success",
+        "status": [
+          200
+        ]
+      },
+      {
+        "scenario": "embedding_success",
+        "status": [
+          200
+        ]
+      },
+      {
+        "scenario": "chat_provider_error",
+        "status": [
+          502
+        ]
+      },
+      {
+        "scenario": "embedding_provider_error",
+        "status": [
+          502
+        ]
+      },
+      {
+        "scenario": "chat_timeout",
+        "status": [
+          504
+        ]
+      },
+      {
+        "scenario": "embedding_timeout",
+        "status": [
+          504
+        ]
+      },
+      {
+        "scenario": "chat_provider_throttle",
+        "status": [
+          429
+        ]
+      },
+      {
+        "scenario": "embedding_provider_throttle",
+        "status": [
+          429
+        ]
+      },
+      {
+        "scenario": "worker_throttle",
+        "status": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          429
+        ]
+      },
+      {
+        "scenario": "index_failure",
+        "status": [
+          204
+        ]
+      },
+      {
+        "scenario": "keyword_fallback",
+        "status": [
+          204
+        ]
+      }
+    ],
+    "stored_event_count": 21,
+    "stored_event_groups": [
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "chat",
+        "outcome": "success",
+        "rate_limit_source": "none",
+        "count": 11
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "chat",
+        "outcome": "timeout",
+        "rate_limit_source": "none",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "query_embedding",
+        "outcome": "provider_error",
+        "rate_limit_source": "none",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "query_embedding",
+        "outcome": "rate_limited",
+        "rate_limit_source": "provider",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "unknown",
+        "outcome": "rate_limited",
+        "rate_limit_source": "worker",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "chat",
+        "outcome": "provider_error",
+        "rate_limit_source": "none",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "chat",
+        "outcome": "rate_limited",
+        "rate_limit_source": "provider",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "query_embedding",
+        "outcome": "success",
+        "rate_limit_source": "none",
+        "count": 1
+      },
+      {
+        "source": "worker",
+        "event": "api_request",
+        "operation": "query_embedding",
+        "outcome": "timeout",
+        "rate_limit_source": "none",
+        "count": 1
+      },
+      {
+        "source": "browser",
+        "event": "index_load",
+        "outcome": "failure",
+        "count": 1
+      },
+      {
+        "source": "browser",
+        "event": "retrieval",
+        "outcome": "success",
+        "method": "keyword",
+        "reason": "query_embedding_failed",
+        "count": 1
+      }
+    ],
+    "privacy_sentinels_absent": true,
+    "worker_removed": true
+  },
+  "automatic_alert": {
+    "worker": "hanumanji-log-match-verify-20261225",
+    "policy_created_at": "2026-12-26T07:45:46+00:00",
+    "query_change_only_worker_name": true,
+    "threshold": 3,
+    "automatic_time_range": "1m",
+    "execution_interval": "1m",
+    "average_over": "1m",
+    "repeat_interval": "1h",
+    "negative_control": {
+      "stored_success_events": 4,
+      "success_events_matching_failure_query": 0
+    },
+    "last_sample": {
+      "at": "2026-12-26T07:52:34+00:00",
+      "matching_failures": 12,
+      "notifications": [
+        {
+          "sent": "2026-12-26T07:52:05.199015Z",
+          "result": "16",
+          "threshold": "3",
+          "operator": ">=",
+          "alert_start_time": "2026-12-26T07:48:47.821379563Z"
+        }
+      ]
+    },
+    "post_stop_failure_count": 0,
+    "post_stop_checked_at": "2026-12-26T07:53:50+00:00",
+    "temporary_policy_removed": true,
+    "temporary_worker_removed": true,
+    "production_settings_unchanged": true,
+    "recovery_email_verified": false
+  }
+}

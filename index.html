@@ -1,39 +1,57 @@
 ---
 layout: default
 title: Home
+home: true
 teaching_carousel: true
 ---
-{% assign t_en = site.data.translations.en %}
-{% assign t_hi = site.data.translations.hi %}
-
-<div class="hero-section">
-    <div class="title-image-container">
-        <img src="{{ '/images/hanuman-gpt-title.png' | relative_url }}" alt="Hanumanji" class="title-page-image">
+<div class="home-intro">
+    <div>
+        <p class="home-greeting"><span data-lang="en">🚩 Jai Hanuman · Jai Shri Ram</span><span data-lang="hi">🚩 जय हनुमान · जय श्री राम</span></p>
+        <h2><span data-lang="en">Hanumanji’s wisdom, for your everyday life</span><span data-lang="hi">आपके दैनिक जीवन के लिए हनुमानजी की सीख</span></h2>
+        <p><span data-lang="en">Discover his life and devotion to Shri Ram, explore a sacred text, or find perspective on what’s on your mind.</span><span data-lang="hi">उनके जीवन और श्रीराम के प्रति भक्ति को जानें, कोई पवित्र ग्रंथ पढ़ें या अपने मन की उलझनों के लिए मार्गदर्शन पाएं।</span></p>
     </div>
-
-    <p class="site-description">
-        <span data-lang="en">Discover Hanumanji’s wisdom, courage and devotion to Shri Ram. Learn about his life, explore sacred scriptures through their verses, meanings and stories, and find guidance for everyday life.</span>
-        <span data-lang="hi">हनुमानजी के ज्ञान, साहस और श्रीराम के प्रति उनकी भक्ति को जानें। उनके जीवन के बारे में सीखें, पवित्र ग्रंथों को उनके पदों, अर्थों और कथाओं के माध्यम से समझें और दैनिक जीवन के लिए मार्गदर्शन पाएँ।</span>
-    </p>
-
-    <div class="quick-actions">
-        <div class="primary-cta">
-            <a href="{{ '/guidance' | relative_url }}" class="btn-primary">💬 <span data-lang="en">{{ t_en.guidance.title }}</span><span data-lang="hi">{{ t_hi.guidance.title }}</span></a>
-            <p class="cta-support">
-                <span data-lang="en">{{ t_en.guidance.cta_support }}</span>
-                <span data-lang="hi">{{ t_hi.guidance.cta_support }}</span>
-            </p>
-        </div>
-        <a href="{{ '/learn/' | relative_url }}" class="btn-secondary">📖 <span data-lang="en">Learn</span><span data-lang="hi">सीखें</span></a>
-        <a href="{{ '/search' | relative_url }}" class="btn-secondary">🔍 <span data-lang="en">{{ t_en.home.search_verses }}</span><span data-lang="hi">{{ t_hi.home.search_verses }}</span></a>
-        <a href="{{ '/quiz' | relative_url }}" class="btn-secondary">🧠 <span data-lang="en">Hanuman Quiz</span><span data-lang="hi">हनुमान प्रश्नोत्तरी</span></a>
-    </div>
+    <img class="home-intro-image" src="{{ '/images/hanuman-gpt-title.png' | relative_url }}" alt="Hanumanji" width="180" height="120">
 </div>
+
+<section class="home-start" aria-labelledby="home-start-heading">
+    <h2 id="home-start-heading"><span data-lang="en">Where would you like to begin?</span><span data-lang="hi">आप कहां से शुरुआत करना चाहेंगे?</span></h2>
+    <div class="home-paths">
+        <a class="home-path" href="{{ '/learn/foundations/who-is-hanumanji/' | relative_url }}?lang=en" data-fixed-lang="en">
+            <span class="home-path-icon" aria-hidden="true">🌱</span>
+            <div class="home-path-copy">
+                <h3><span data-lang="en">I’m new to Hanumanji</span><span data-lang="hi">हनुमानजी को जानना है</span></h3>
+                <p><span data-lang="en">Meet Hanumanji through his story, courage, and devotion to Shri Ram.</span><span data-lang="hi">उनकी कथा, साहस और श्रीराम के प्रति भक्ति से परिचय पाएं। परिचय अंग्रेज़ी में उपलब्ध है।</span></p>
+                <span class="home-path-action"><span data-lang="en">Start learning</span><span data-lang="hi">जानना शुरू करें</span> <span aria-hidden="true">→</span></span>
+            </div>
+        </a>
+        <a class="home-path" href="#sacred-texts">
+            <span class="home-path-icon" aria-hidden="true">📖</span>
+            <div class="home-path-copy">
+                <h3><span data-lang="en">I want to read or recite</span><span data-lang="hi">पढ़ना या पाठ करना है</span></h3>
+                <p><span data-lang="en">Choose a sacred text. Follow its verses and meanings, with audio where available.</span><span data-lang="hi">कोई पवित्र ग्रंथ चुनें। पदों और अर्थों को पढ़ें, और जहां उपलब्ध हो वहां पाठ सुनें।</span></p>
+                <span class="home-path-action"><span data-lang="en">Choose a text</span><span data-lang="hi">ग्रंथ चुनें</span> <span aria-hidden="true">↓</span></span>
+            </div>
+        </a>
+        <a class="home-path home-path-guidance" href="{{ '/guidance/' | relative_url }}">
+            <span class="home-path-icon" aria-hidden="true">💬</span>
+            <div class="home-path-copy">
+                <h3><span data-lang="en">I’m looking for guidance</span><span data-lang="hi">मार्गदर्शन चाहिए</span></h3>
+                <p><span data-lang="en">Bring a question about fear, change, or finding direction. Explore guidance inspired by the texts.</span><span data-lang="hi">डर, बदलाव या जीवन की दिशा से जुड़ा प्रश्न पूछें। पवित्र ग्रंथों से प्रेरित मार्गदर्शन पाएं।</span></p>
+                <span class="home-path-action"><span data-lang="en">Ask Hanuman</span><span data-lang="hi">हनुमान से पूछें</span> <span aria-hidden="true">→</span></span>
+            </div>
+        </a>
+    </div>
+</section>
+
+<nav class="home-tools" aria-label="More ways to explore">
+    <a href="{{ '/search/' | relative_url }}"><span data-lang="en">Search for a verse</span><span data-lang="hi">कोई पद खोजें</span> <span aria-hidden="true">→</span></a>
+    <a href="{{ '/quiz/' | relative_url }}"><span data-lang="en">Try the Hanuman quiz</span><span data-lang="hi">हनुमान प्रश्नोत्तरी आज़माएं</span> <span aria-hidden="true">→</span></a>
+</nav>
 
 {% include home-teachings.html %}
 
-<section class="collections-section">
-    <h2><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>
+<section class="collections-section" aria-labelledby="sacred-texts">
+    <h2 id="sacred-texts" tabindex="-1"><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>
     {% include collections-grid.html %}
 </section>
 

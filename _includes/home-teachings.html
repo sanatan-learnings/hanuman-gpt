@@ -1,12 +1,21 @@
-{% assign chalisa_verses = site.verses | where: "collection_key", "hanuman-chalisa" %}
 <section class="home-teachings" aria-labelledby="home-teachings-heading" data-teaching-carousel>
     <h2 id="home-teachings-heading"><span data-lang="en">Bring Hanuman into your everyday life</span><span data-lang="hi">हनुमान को अपने दैनिक जीवन में लाएं</span></h2>
     <div class="home-teachings-track" id="home-teachings-track">
         {% for teaching in site.data.home-teachings %}
-        {% assign verse_path = '/chalisa/' | append: teaching.verse-id | append: '/' %}
-        {% assign verse = chalisa_verses | where: "url", verse_path | first %}
+        {% assign collection = site.data.collections[teaching.collection-key] %}
+        {% assign collection_verses = site.verses | where: "collection_key", teaching.collection-key %}
+        {% assign verse_path = collection.permalink_base | append: teaching.verse-id | append: '/' %}
+        {% assign verse = collection_verses | where: "url", verse_path | first %}
+        {% assign verse_kind = teaching.verse-id | split: '-' | first %}
+        {% assign verse_number = teaching.verse-id | split: '-' | last | plus: 0 %}
+        {% assign verse_label_hi = 'पद' %}
+        {% case verse_kind %}
+            {% when 'chaupai' %}{% assign verse_label_hi = 'चौपाई' %}
+            {% when 'shloka' %}{% assign verse_label_hi = 'श्लोक' %}
+            {% when 'ghanakshari' %}{% assign verse_label_hi = 'घनाक्षरी' %}
+        {% endcase %}
         <article class="home-teaching" role="group" aria-labelledby="home-teaching-title-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
-            <p class="home-teaching-source"><span data-lang="en">Hanuman Chalisa · Chaupai {{ verse.verse_number }}</span><span data-lang="hi">हनुमान चालीसा · चौपाई {{ verse.verse_number }}</span></p>
+            <p class="home-teaching-source"><span data-lang="en">{{ collection.name_en | escape }} · {{ verse_kind | capitalize }} {{ verse_number }}</span><span data-lang="hi">{{ collection.name_hi | escape }} · {{ verse_label_hi }} {{ verse_number }}</span></p>
             <h3 id="home-teaching-title-{{ forloop.index }}"><span data-lang="en">{{ teaching.title.en | escape }}</span><span data-lang="hi">{{ teaching.title.hi | escape }}</span></h3>
             <p class="home-teaching-insight"><span data-lang="en">{{ verse.practical_application.teaching.en | escape }}</span><span data-lang="hi">{{ verse.practical_application.teaching.hi | escape }}</span></p>
             <p class="home-teaching-practice"><strong><span data-lang="en">Try today:</span><span data-lang="hi">आज का अभ्यास:</span></strong> <span data-lang="en">{{ verse.practical_application.when_to_use.en | escape }}</span><span data-lang="hi">{{ verse.practical_application.when_to_use.hi | escape }}</span></p>

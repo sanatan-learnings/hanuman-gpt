@@ -6,7 +6,10 @@
       "metadata": {
         "transliteration": "Jai Hanuman gyan gun sagar",
         "literal_translation": "Praise to Hanuman, ocean of knowledge and virtue."
-      }
+      },
+      "id": "hanuman-chalisa/chaupai-01",
+      "label": "Hanuman Chalisa · Chaupai 1",
+      "quote": "Praise to Hanuman, ocean of knowledge and virtue."
     },
     {
       "title": "Hanuman Chalisa, chaupai 2: Service to Shri Ram",
@@ -14,7 +17,10 @@
       "metadata": {
         "transliteration": "Ram doot atulit bal dhama",
         "literal_translation": "Shri Ram's messenger, the abode of incomparable strength."
-      }
+      },
+      "id": "hanuman-chalisa/chaupai-02",
+      "label": "Hanuman Chalisa · Chaupai 2",
+      "quote": "Shri Ram's messenger, the abode of incomparable strength."
     }
   ],
   "cases": [

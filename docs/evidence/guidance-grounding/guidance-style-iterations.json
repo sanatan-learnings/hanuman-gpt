@@ -1,0 +1,727 @@
+{
+  "scope": "Public fear questions only. Intermediate prompt iterations; valid_contract means schema and ID validation, not editorial acceptance. Invalid raw model output was not retained. Temperature 0.2 was experimental and reverted.",
+  "runs": [
+    {
+      "iteration": "lightning",
+      "generated_at": "2026-12-26T08:20:33.831Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "failed",
+          "validation_error": "invalid_json",
+          "reranked_ids": [
+            "hanuman-chalisa/chaupai-22",
+            "sundar-kaand/chaupai-15",
+            "bajrang-baan/chaupai-19",
+            "sankat-mochan-hanumanashtak/pada-02",
+            "hanuman-bahuk/ghanakshari-22",
+            "hanuman-stuti/shloka-04"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "aa8f3a75027b58c45001ab2e95a2da1b2c38ba275bb05dc5fbaec79d367de390",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2279,
+                "completion_tokens": 90,
+                "total_tokens": 2369,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1929
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "1c92105cae4a35161eb6aab5c7ab8ac649d4546a62576edd73001bdce18210be",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1192,
+                "completion_tokens": 377,
+                "total_tokens": 1569,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 26054
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "failed",
+          "validation_error": "invalid_json",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-29",
+            "bajrang-baan/chaupai-19",
+            "hanuman-chalisa/chaupai-33",
+            "bajrang-baan/chaupai-48",
+            "bajrang-baan/chaupai-54",
+            "sundar-kaand/chaupai-06"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "ed573ab0be142c27211d2032944ec9cc521f0c8f37122c028dac35f1138815c3",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2312,
+                "completion_tokens": 103,
+                "total_tokens": 2415,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1269
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "b5a3e55601470b13105e01c70a3c5f61d4f6a110ab7d3663b3f89bb544cb442e",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1074,
+                "completion_tokens": 507,
+                "total_tokens": 1581,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 10568
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-json",
+      "generated_at": "2026-12-26T08:21:45.777Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "failed",
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "aa8f3a75027b58c45001ab2e95a2da1b2c38ba275bb05dc5fbaec79d367de390",
+              "status": "failed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2279,
+                "completion_tokens": 2048,
+                "total_tokens": 4327,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 26393
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "failed",
+          "reranked_ids": [
+            "hanuman-kavacham/shloka-13",
+            "bajrang-baan/chaupai-03",
+            "sundar-kaand/chaupai-06"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "ed573ab0be142c27211d2032944ec9cc521f0c8f37122c028dac35f1138815c3",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2312,
+                "completion_tokens": 57,
+                "total_tokens": 2369,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 888
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "7d5a17a78e094350993394f2fafd21bbc5c83c7018640970e4f41732d903cdb0",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 814,
+                "completion_tokens": 301,
+                "total_tokens": 1115,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 4360
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-concise",
+      "generated_at": "2026-12-26T08:23:25.194Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "hanuman-chalisa/chaupai-22",
+            "sankat-mochan-hanumanashtak/pada-05",
+            "bajrang-baan/chaupai-19",
+            "hanuman-bahuk/ghanakshari-22",
+            "sundar-kaand/chaupai-15",
+            "hanuman-stuti/shloka-04"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "1f8dbac80e536ccb30b225a772d2b3034e508586ccf90f0a46741f314847541f",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2223,
+                "completion_tokens": 90,
+                "total_tokens": 2313,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 4162
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "879f97348af29fcfaea39690556f8a295752e668d1c1151001bd78b631d9a8be",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1072,
+                "completion_tokens": 318,
+                "total_tokens": 1390,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 5709
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "failed",
+          "validation_error": "answer_schema",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-29",
+            "bajrang-baan/chaupai-19",
+            "hanuman-kavacham/shloka-13"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "15ccbfd834144104103caabc144a6420e926e637404039b237b7ed1e937538a5",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2256,
+                "completion_tokens": 47,
+                "total_tokens": 2303,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1351
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "57d8e9392a65d531531451b4d810e41c04e3454db326207aa91c99d54e15d034",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 763,
+                "completion_tokens": 254,
+                "total_tokens": 1017,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 3763
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-reader",
+      "generated_at": "2026-12-26T08:25:08.286Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "hanuman-chalisa/chaupai-22",
+            "sankat-mochan-hanumanashtak/pada-05",
+            "bajrang-baan/chaupai-19"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "1f8dbac80e536ccb30b225a772d2b3034e508586ccf90f0a46741f314847541f",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2223,
+                "completion_tokens": 51,
+                "total_tokens": 2274,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1011
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "e80724556c53e76d2b42014c43666399a2e48f7c43e4376939889356c7e45ae1",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 749,
+                "completion_tokens": 233,
+                "total_tokens": 982,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 23387
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "bajrang-baan/chaupai-19",
+            "hanuman-kavacham/shloka-08"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "15ccbfd834144104103caabc144a6420e926e637404039b237b7ed1e937538a5",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2256,
+                "completion_tokens": 33,
+                "total_tokens": 2289,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 638
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "9fb3da6ebaca881d74dd421180651ba9d0b3186e4215bbf633a0f3fa77360d82",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 632,
+                "completion_tokens": 308,
+                "total_tokens": 940,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 10319
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-actions",
+      "generated_at": "2026-12-26T08:26:15.353Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-29",
+            "hanuman-chalisa/chaupai-22",
+            "sankat-mochan-hanumanashtak/pada-05",
+            "hanuman-stuti/shloka-04",
+            "bajrang-baan/chaupai-19",
+            "hanuman-kavacham/shloka-04"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "8c80749775febc567763c4012f1ed96d2161c5887a670af17bf9a189c28af1b9",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2269,
+                "completion_tokens": 89,
+                "total_tokens": 2358,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 3737
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "68db28ba875a290035873a474fd2c68c715b740248ab051b88daa2485d609c34",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1016,
+                "completion_tokens": 230,
+                "total_tokens": 1246,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 3161
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-06",
+            "bajrang-baan/chaupai-19",
+            "hanuman-chalisa/chaupai-33"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "a070160810af1617c752d080305c45a9e1f88ed22a287986f91c349144d8aadc",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2302,
+                "completion_tokens": 47,
+                "total_tokens": 2349,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1071
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "db75ad88cec613c5ecc3704e96c0a6de5892181eec448d74df3aa283765c0c63",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 718,
+                "completion_tokens": 243,
+                "total_tokens": 961,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 7340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-final",
+      "generated_at": "2026-12-26T08:27:46.426Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 1,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "valid_contract",
+          "reranked_ids": [
+            "hanuman-bahuk/ghanakshari-22",
+            "hanuman-chalisa/chaupai-22",
+            "hanuman-bahuk/ghanakshari-18",
+            "bajrang-baan/chaupai-19",
+            "sundar-kaand/chaupai-29",
+            "hanuman-stuti/shloka-04"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "8c80749775febc567763c4012f1ed96d2161c5887a670af17bf9a189c28af1b9",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2269,
+                "completion_tokens": 201,
+                "total_tokens": 2470,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1911
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "0f1b07246d2d4e9c81c6ddac02eebe38a175afd7c1e77e8af3bb722216be79a1",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1126,
+                "completion_tokens": 268,
+                "total_tokens": 1394,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 4250
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "failed",
+          "validation_error": "invalid_json",
+          "reranked_ids": [
+            "hanuman-kavacham/shloka-13",
+            "bajrang-baan/chaupai-19",
+            "sundar-kaand/chaupai-06"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "a070160810af1617c752d080305c45a9e1f88ed22a287986f91c349144d8aadc",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2302,
+                "completion_tokens": 57,
+                "total_tokens": 2359,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 809
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "886626aded67808119db2611b8e4f3f96955b57d2f81d07c0d5a970e724bfb7d",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 795,
+                "completion_tokens": 318,
+                "total_tokens": 1113,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 4411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "iteration": "lightning-low-temperature",
+      "generated_at": "2026-12-26T08:29:01.689Z",
+      "provider": "nvidia-api",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 0.2,
+      "cases": [
+        {
+          "case": "fear-en",
+          "status": "failed",
+          "validation_error": "answer_schema",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-29",
+            "hanuman-chalisa/chaupai-22",
+            "hanuman-stuti/shloka-04",
+            "bajrang-baan/chaupai-19"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "8c80749775febc567763c4012f1ed96d2161c5887a670af17bf9a189c28af1b9",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2269,
+                "completion_tokens": 58,
+                "total_tokens": 2327,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 1083
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "2a0c92f7911439332f1ef9b0985c930a18d2a696c4f3b954eec19b8783110e6e",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 823,
+                "completion_tokens": 238,
+                "total_tokens": 1061,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 5399
+            }
+          ]
+        },
+        {
+          "case": "fear-hi",
+          "status": "failed",
+          "validation_error": "answer_schema",
+          "reranked_ids": [
+            "sundar-kaand/chaupai-06",
+            "sundar-kaand/chaupai-29",
+            "bajrang-baan/chaupai-19",
+            "hanuman-chalisa/chaupai-33",
+            "bajrang-baan/chaupai-03",
+            "hanuman-kavacham/shloka-06"
+          ],
+          "stages": [
+            {
+              "stage": "rerank",
+              "prompt_sha256": "a070160810af1617c752d080305c45a9e1f88ed22a287986f91c349144d8aadc",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 2302,
+                "completion_tokens": 103,
+                "total_tokens": 2405,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2112
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 990
+            },
+            {
+              "stage": "answer",
+              "prompt_sha256": "605b08da0066b35354ef111cfd63ff5ea8183767494c7f036c21778376433d11",
+              "status": "completed",
+              "http_status": 200,
+              "usage": {
+                "prompt_tokens": 1047,
+                "completion_tokens": 312,
+                "total_tokens": 1359,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "elapsed_ms": 5074
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

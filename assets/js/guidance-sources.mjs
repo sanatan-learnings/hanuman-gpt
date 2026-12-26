@@ -1,0 +1,126 @@
+// Source identity and quotations belong to published records, never model output.
+const UNITS = {
+    chaupai: ['Chaupai', 'चौपाई'], doha: ['Doha', 'दोहा'], shloka: ['Shloka', 'श्लोक'],
+    pada: ['Pada', 'पद'], chhanda: ['Chhanda', 'छंद'], soratha: ['Soratha', 'सोरठा'],
+    chhappay: ['Chhappay', 'छप्पय'], jhulna: ['Jhulna', 'झूलना'],
+    ghanakshari: ['Ghanakshari', 'घनाक्षरी'], savaiya: ['Savaiya', 'सवैया']
+};
+// Prose must not create a second citation channel. Derive meter names from the
+// same registry as display labels, including its English/Hindi entry forms.
+const REFERENCE_IN_PROSE = new RegExp(
+    `(?:^|[^\\p{L}\\p{M}])(?:verse|passage|${Object.values(UNITS).flat().join('|')})s?`
+    + '[\\s:#-]*(?:(?:entry|प्रविष्टि)[\\s:#-]*)?[0-9०-९]+', 'iu');
+const CANONICAL_ID_IN_PROSE = /[a-z][a-z0-9-]*\/[a-z]+-(?:[0-9०-९]+|opening|closing)/iu;
+
+export function sourceIdentity(verse, collections) {
+    const match = /^\/([a-z][a-z0-9-]*)\/([a-z]+-(?:[0-9]+|opening|closing))\/$/u.exec(verse?.url || '');
+    if (!match) throw Error('Invalid indexed source path');
+    const key = Object.keys(collections).find(key => collections[key].enabled === true
+        && collections[key].permalink_base === `/${match[1]}/`);
+    if (!key || (verse.collection && verse.collection !== key)) throw Error('Unknown or mismatched collection');
+    return { id: `${key}/${match[2]}`, collection: key, localId: match[2], url: verse.url };
+}
+
+export function verifiedSource(verse, record, collections, lang) {
+    const identity = sourceIdentity(verse, collections);
+    if (!record || record.id !== identity.id || record.type !== 'verse'
+        || record.collection !== identity.collection || record.language !== lang
+        || !['1.0', '1.0.0'].includes(record.schema_version)) throw Error('Published source metadata mismatch');
+    const canonical = new URL(record.canonical_url);
+    if (!['https:', 'http:'].includes(canonical.protocol) || canonical.pathname !== identity.url) throw Error('Published source URL mismatch');
+    const quote = record.content?.literal_translation;
+    if (typeof quote !== 'string' || !quote.trim() || typeof record.source?.text !== 'string'
+        || !record.source.text.trim()) throw Error('Published source text is missing');
+    const [kind, suffix] = [identity.localId.slice(0, identity.localId.lastIndexOf('-')),
+        identity.localId.slice(identity.localId.lastIndexOf('-') + 1)];
+    const hi = lang === 'hi', unit = UNITS[kind]?.[hi ? 1 : 0] || (hi ? 'पद' : 'Passage');
+    const config = collections[identity.collection];
+    const name = (hi ? config.name_hi : config.name_en) || config.name_en;
+    const printed = record.source.printed_reference;
+    let reference;
+    if ((typeof printed === 'string' && printed.trim()) || (typeof printed === 'number' && Number.isFinite(printed))) {
+        const number = String(printed).trim();
+        reference = `${unit} ${hi ? number : number.replace(/[०-९]/gu, char => String(char.codePointAt(0) - 0x966))}`;
+    }
+    else if (/^[0-9]+$/u.test(suffix)) {
+        // Chalisa's chaupai IDs are its conventional 1–40 numbering. Elsewhere,
+        // identify a canonical entry without claiming it is a printed verse number.
+        reference = `${unit}${identity.collection === 'hanuman-chalisa' ? '' : hi ? ' प्रविष्टि' : ' entry'} ${Number(suffix)}`;
+    } else reference = `${suffix === 'opening' ? hi ? 'आरंभिक' : 'Opening' : hi ? 'समापन' : 'Closing'} ${unit}`;
+    return { ...identity, label: `${name} · ${reference}`, quote: quote.trim(),
+        original: record.source.text, contentHash: record.provenance?.content_sha256 || null };
+}
+
+export async function loadVerifiedSources(verses, collections, lang, fetchRecord, cache = new Map()) {
+    const failed = [];
+    const loaded = await Promise.all(verses.map(async verse => {
+        let identity;
+        try {
+            identity = sourceIdentity(verse, collections);
+            const key = `${lang}/${identity.id}`;
+            if (!cache.has(key)) cache.set(key, Promise.resolve().then(() => fetchRecord(`/content/v1/${lang}/verses/${identity.id}.json`)));
+            let record;
+            try { record = await cache.get(key); }
+            catch (error) { cache.delete(key); throw error; }
+            return verifiedSource(verse, record, collections, lang);
+        } catch {
+            if (identity) cache.delete(`${lang}/${identity.id}`);
+            failed.push(identity?.id || 'invalid-source');
+            return null;
+        }
+    }));
+    const seen = new Set();
+    return { sources: loaded.filter(source => {
+        if (!source || seen.has(source.id)) return false;
+        seen.add(source.id);
+        return true;
+    }), failed };
+}
+
+export function parseSourceSelection(content, sources, limit) {
+    const value = parseJsonObject(content);
+    const reject = code => { const error = Error('Unverified source selection'); error.code = code; throw error; };
+    if (Object.keys(value).join(',') !== 'source_ids' || !Array.isArray(value.source_ids)) reject('selection_schema');
+    if (value.source_ids.length > limit) reject('selection_limit');
+    if (new Set(value.source_ids).size !== value.source_ids.length) reject('selection_duplicates');
+    if (value.source_ids.some(id => typeof id !== 'string' || !sources.some(source => source.id === id))) reject('selection_unknown_id');
+    return value.source_ids.map(id => sources.find(source => source.id === id));
+}
+
+export function parseJsonObject(content) {
+    if (typeof content !== 'string') throw Error('Expected JSON answer');
+    let value;
+    try { value = JSON.parse(content.trim().replace(/^```(?:json)?\s*\n([\s\S]*?)\n```$/iu, '$1')); }
+    catch { const error = Error('Invalid JSON answer'); error.code = 'invalid_json'; throw error; }
+    if (!value || typeof value !== 'object' || Array.isArray(value)) throw Error('Expected JSON object');
+    return value;
+}
+
+export function parseGroundedAnswer(content, sources) {
+    const answer = parseJsonObject(content);
+    const keys = Object.keys(answer).sort().join(',');
+    if (keys !== 'practices,reflection,source_ids,uncertainty' || !Array.isArray(answer.source_ids)
+        || answer.source_ids.length > sources.length || new Set(answer.source_ids).size !== answer.source_ids.length
+        || answer.source_ids.some(id => typeof id !== 'string' || !sources.some(source => source.id === id))
+        || typeof answer.reflection !== 'string' || typeof answer.uncertainty !== 'string'
+        || !Array.isArray(answer.practices) || answer.practices.length > 3
+        || answer.practices.some(value => typeof value !== 'string' || !value.trim())
+        || (answer.source_ids.length && !answer.reflection.trim())
+        || (!answer.source_ids.length && (answer.reflection.trim() || answer.practices.length || !answer.uncertainty.trim()))) {
+        throw Error('Invalid grounded answer');
+    }
+    const prose = [answer.reflection, ...answer.practices, answer.uncertainty].join('\n');
+    const claim = [answer.reflection, ...answer.practices].join('\n');
+    if (prose.length > 4000 || /[<>\[\]]|https?:|www\./iu.test(prose)
+        || REFERENCE_IN_PROSE.test(prose) || CANONICAL_ID_IN_PROSE.test(prose)
+        || /birthright|divine consciousness|fear\s+(?:is|means)\s+(?:a\s+)?(?:distrust\s+(?:of|in)\s+God|(?:lack|absence)\s+of\s+faith)|डर\s+ईश्वर\s+के\s+प्रति\s+अविश्वास\s+है/iu.test(claim)) {
+        throw Error('Unverified reference, markup or unsupported claim');
+    }
+    return answer;
+}
+
+export function unavailableAnswer(lang) {
+    return { source_ids: [], reflection: '', practices: [], uncertainty: lang === 'hi'
+        ? 'इन अंशों से उत्तर को विश्वसनीय रूप से जोड़ नहीं पाया। किसी खास पद या प्रसंग के बारे में पूछें।'
+        : 'I couldn’t reliably connect an answer to these passages. Please ask about a specific verse or episode.' };
+}

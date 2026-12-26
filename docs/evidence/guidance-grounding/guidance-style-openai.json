@@ -1,0 +1,261 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T08:30:01.840Z",
+  "provider": "openai",
+  "model": "gpt-5.4-mini",
+  "model_parameters": {
+    "reasoning_effort": "none",
+    "max_completion_tokens": 1024
+  },
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-en",
+      "query": "How do I overcome fear?",
+      "language": "en",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-50",
+        "sundar-kaand/chaupai-29",
+        "hanuman-bahuk/ghanakshari-18",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-15",
+        "hanuman-bahuk/ghanakshari-28",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "bajrang-baan/chaupai-29",
+        "hanuman-bahuk/ghanakshari-29",
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-31",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-52",
+        "sundar-kaand/chaupai-26",
+        "sankat-mochan-hanumanashtak/pada-05",
+        "hanuman-bahuk/ghanakshari-22",
+        "bajrang-baan/chaupai-56",
+        "hanuman-chalisa/chaupai-24"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "8c80749775febc567763c4012f1ed96d2161c5887a670af17bf9a189c28af1b9",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 79,
+            "total_tokens": 2201,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 1995
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "5255f2ac317c310487ac582954391dd1d2b7b2793a3b2cf4e0d52603fcbb4272",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1011,
+            "completion_tokens": 244,
+            "total_tokens": 1255,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 3128
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "sundar-kaand/chaupai-29",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "hanuman-chalisa/chaupai-22",
+        "hanuman-kavacham/shloka-04",
+        "hanuman-stuti/shloka-04",
+        "bajrang-baan/chaupai-19"
+      ],
+      "answer": {
+        "source_ids": [
+          "sundar-kaand/chaupai-29",
+          "hanuman-chalisa/chaupai-22",
+          "bajrang-baan/chaupai-19"
+        ],
+        "reflection": "Fear is real, and it can make even ordinary paths feel heavy. These passages point to a steadier way: Hanuman ji is shown moving forward, and the prayers around him speak of refuge and protection rather than panic. You may not erase fear instantly, but you can let devotion help you take the next step instead of stopping there.",
+        "practices": [
+          "When fear rises, choose one small next action you can still do, like continuing the task or walking into the room you have been avoiding; this reflects the courage shown in moving toward the mountain instead of turning back.",
+          "If it helps, quietly remember that refuge in Hanuman ji is associated here with fearlessness; use that remembrance before a difficult conversation or decision as a brief anchor, not as a guarantee.",
+          "Look at one ordinary place you fear most—home, work, travel, or a crowded setting—and bring a simple prayerful attention there, letting devotion soften the moment rather than demanding that the fear vanish immediately."
+        ],
+        "uncertainty": ""
+      },
+      "sources": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "label": "Sundar Kaand · Chaupai entry 29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "quote": "Seeing a huge mountain ahead, he ran towards it and climbed on it, abandoning his fear.",
+          "content_sha256": "c281fbef62ca67b785e9a304b205cd63309bea705c708acf460e7063e4a494d7"
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "label": "Hanuman Chalisa · Chaupai 22",
+          "url": "/chalisa/chaupai-22/",
+          "quote": "Taking refuge in you, one obtains all happiness; when you are the protector, there is no fear.",
+          "content_sha256": "20b05e408b02c150d90e45d2b8f56e28fb27746abb0a94a11f6edab97445bf3d"
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "label": "Bajrang Baan · Chaupai entry 19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "quote": "In the forest, garden, water, land, and home, we are not afraid because of your power.",
+          "content_sha256": "51dd0e6b8ae711dc6ad0f9cfe53026a8a11793a1f8600d0a8efb9689a2e10e5b"
+        }
+      ]
+    },
+    {
+      "case": "fear-hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "language": "hi",
+      "candidate_ids": [
+        "sundar-kaand/chaupai-29",
+        "hanuman-kavacham/shloka-08",
+        "bajrang-baan/chaupai-48",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-54",
+        "bajrang-baan/chaupai-33",
+        "hanuman-bahuk/ghanakshari-23",
+        "bajrang-baan/chaupai-50",
+        "bajrang-baan/chaupai-44",
+        "bajrang-baan/chaupai-45",
+        "sundar-kaand/chaupai-33",
+        "sundar-kaand/chhanda-02",
+        "bajrang-baan/chaupai-24",
+        "hanuman-chalisa/chaupai-33",
+        "bajrang-baan/chaupai-03",
+        "sundar-kaand/chaupai-06",
+        "hanuman-kavacham/shloka-06",
+        "hanuman-kavacham/shloka-13",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chhanda-03"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "a070160810af1617c752d080305c45a9e1f88ed22a287986f91c349144d8aadc",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 2051,
+            "completion_tokens": 72,
+            "total_tokens": 2123,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 1224
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "607ff644b1e59e598287720d43e363b79a01588f09bf3f4c5175f433fd624e26",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 934,
+            "completion_tokens": 258,
+            "total_tokens": 1192,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 3279
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "sundar-kaand/chaupai-29",
+        "sundar-kaand/chaupai-06",
+        "hanuman-chalisa/chaupai-18",
+        "sundar-kaand/chaupai-33",
+        "bajrang-baan/chaupai-50",
+        "hanuman-chalisa/chaupai-33"
+      ],
+      "answer": {
+        "source_ids": [
+          "sundar-kaand/chaupai-29",
+          "sundar-kaand/chaupai-06",
+          "bajrang-baan/chaupai-50"
+        ],
+        "reflection": "डर महसूस होना स्वाभाविक है, और इसे दबाने के बजाय धीरे-धीरे संभालना ही पहला कदम हो सकता है। इन पंक्तियों में हनुमान जी का उदाहरण यह दिखाता है कि स्मरण के साथ कदम बढ़ाना और डर को छोड़कर आगे बढ़ना संभव है; आपके लिए भी भक्ति का सहारा, हिम्मत को एक छोटा रास्ता दे सकता है।",
+        "practices": [
+          "जब डर उठे, कोई एक छोटा और सुरक्षित काम चुनें और उसे टालने के बजाय अभी करें; यह बड़े कदम से पहले भरोसे की छोटी अभिव्यक्ति बन सकता है।",
+          "कुछ क्षण राम का नाम या स्मरण मन में दोहराकर फिर अगला कदम लें; यह भय के बीच ध्यान को संभालने में मदद कर सकता है।",
+          "यदि डर बहुत भारी लगे, तो किसी भरोसेमंद व्यक्ति से उसे कह दें और मदद माँगें; अकेले दबाने के बजाय साझा करना कमजोरी नहीं है।"
+        ],
+        "uncertainty": ""
+      },
+      "sources": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "quote": "उसने आगे एक विशाल पर्वत देखा, उसकी ओर दौड़ा और उस पर चढ़ गया, अपने डर को त्यागते हुए।",
+          "content_sha256": "c281fbef62ca67b785e9a304b205cd63309bea705c708acf460e7063e4a494d7"
+        },
+        {
+          "id": "sundar-kaand/chaupai-06",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 6",
+          "url": "/sundar-kaand/chaupai-06/",
+          "quote": "बार बार रघुवीर को स्मरण करके, पवनपुत्र (हनुमान) ने अपनी अत्यधिक शक्ति से पार किया।",
+          "content_sha256": "ee2cde7a1886ad43e4286d4c189c4ec3ab4e767966378ab516b0683e4d6a0809"
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "quote": "दुर्बलता, भय, आदि को नष्ट करो। प्राकृतिक यंत्र और मंत्र नहीं नष्ट करते।",
+          "content_sha256": "a7cf6f76307980b20d4f476ebc5b8e81e66b27b9a2547a959c1a7bd0c1705cbc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T07:53:47.756Z",
+  "provider": "openai",
+  "model": "gpt-5.4-mini",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-en",
+      "query": "How do I overcome fear?",
+      "language": "en",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-50",
+        "sundar-kaand/chaupai-29",
+        "hanuman-bahuk/ghanakshari-18",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-15",
+        "hanuman-bahuk/ghanakshari-28",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "bajrang-baan/chaupai-29",
+        "hanuman-bahuk/ghanakshari-29",
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-31",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-52",
+        "sundar-kaand/chaupai-26",
+        "sankat-mochan-hanumanashtak/pada-05",
+        "hanuman-bahuk/ghanakshari-22",
+        "bajrang-baan/chaupai-56",
+        "hanuman-chalisa/chaupai-24"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "a134cf13d9c034d99628904c3e0b79c5a1c0776dd80b47f0c435365c42ca5971",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1993,
+            "completion_tokens": 79,
+            "total_tokens": 2072,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 1702
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "2a119d6517eacfdac489d1396930866cb2cbf159a8920f2444d472da081d734a",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 821,
+            "completion_tokens": 147,
+            "total_tokens": 968,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "elapsed_ms": 1596
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "hanuman-chalisa/chaupai-22",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "hanuman-stuti/shloka-04",
+        "sundar-kaand/chaupai-29",
+        "sankat-mochan-hanumanashtak/pada-05"
+      ],
+      "answer": {
+        "source_ids": [
+          "hanuman-chalisa/chaupai-22",
+          "hanuman-stuti/shloka-04",
+          "sundar-kaand/chaupai-29"
+        ],
+        "reflection": "These passages make me think fear can be met by seeking support, remembering courage, and taking the next step even when something feels large or difficult.",
+        "practices": [
+          "Pause, breathe, and ask for help in a way that feels sincere to you.",
+          "Notice one fearful situation and take one small step toward it.",
+          "Recall a moment of courage and let it steady you."
+        ],
+        "uncertainty": "These passages speak about fearless protection and bravery, but they do not say how every kind of fear should be handled in daily life."
+      },
+      "sources": [
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "label": "Hanuman Chalisa · Chaupai 22",
+          "url": "/chalisa/chaupai-22/",
+          "quote": "Taking refuge in you, one obtains all happiness; when you are the protector, there is no fear.",
+          "content_sha256": "20b05e408b02c150d90e45d2b8f56e28fb27746abb0a94a11f6edab97445bf3d"
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "label": "Hanuman Stuti · Shloka 4",
+          "url": "/hanuman-stuti/shloka-04/",
+          "quote": "That person has no fear of any kind and would be victorious in battle. At the royal gate and in a cavern, there is never any fear for that person.",
+          "content_sha256": "dd95cdeeb37f860603fb8102daddcd5eeb9f0e0aa6da2c34017f96fd23fe8f24"
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "label": "Sundar Kaand · Chaupai entry 29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "quote": "Seeing a huge mountain ahead, he ran towards it and climbed on it, abandoning his fear.",
+          "content_sha256": "c281fbef62ca67b785e9a304b205cd63309bea705c708acf460e7063e4a494d7"
+        }
+      ]
+    }
+  ]
+}

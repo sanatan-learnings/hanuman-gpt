@@ -1,0 +1,15 @@
+{
+  "note": "Public synthetic retrieval checks. Relevant IDs are non-exhaustive review examples, not instructions to force a collection into results or a complete relevance judgment.",
+  "cases": [
+    {"id":"fear-en","language":"en","query":"How do I overcome fear?","relevant_ids":["hanuman-chalisa/chaupai-20","hanuman-chalisa/chaupai-26","hanuman-stuti/shloka-04","hanuman-kavacham/shloka-04"]},
+    {"id":"fear-hi","language":"hi","query":"मैं डर को कैसे दूर करूँ?","relevant_ids":["hanuman-chalisa/chaupai-20","hanuman-chalisa/chaupai-26","hanuman-stuti/shloka-04","hanuman-kavacham/shloka-04"]},
+    {"id":"learning-en","language":"en","query":"How can I improve my learning and concentration?","relevant_ids":["hanuman-chalisa/doha-02","hanuman-chalisa/chaupai-07","hanuman-kavacham/shloka-02","hanuman-kavacham/shloka-03"]},
+    {"id":"learning-hi","language":"hi","query":"मैं पढ़ाई में एकाग्रता और सीखने की क्षमता कैसे बढ़ाऊँ?","relevant_ids":["hanuman-chalisa/doha-02","hanuman-chalisa/chaupai-07","hanuman-kavacham/shloka-02","hanuman-kavacham/shloka-03"]},
+    {"id":"confidence-en","language":"en","query":"How do I regain confidence when I doubt my abilities?","relevant_ids":["hanuman-chalisa/doha-02","hanuman-chalisa/chaupai-03","hanuman-kavacham/shloka-02"]},
+    {"id":"confidence-hi","language":"hi","query":"जब मुझे अपनी क्षमताओं पर संदेह हो तो आत्मविश्वास कैसे बढ़ाऊँ?","relevant_ids":["hanuman-chalisa/doha-02","hanuman-chalisa/chaupai-03","hanuman-kavacham/shloka-02"]},
+    {"id":"service-en","language":"en","query":"How can I use my abilities to help others without seeking praise?","relevant_ids":["hanuman-chalisa/chaupai-07","hanuman-kavacham/shloka-01","hanuman-stuti/shloka-02"]},
+    {"id":"service-hi","language":"hi","query":"मैं प्रशंसा की अपेक्षा किए बिना दूसरों की सेवा कैसे करूँ?","relevant_ids":["hanuman-chalisa/chaupai-07","hanuman-kavacham/shloka-01","hanuman-stuti/shloka-02"]},
+    {"id":"unrelated-en","language":"en","query":"How do I replace a dishwasher drain pump?","relevant_ids":[],"expect_empty":true},
+    {"id":"unrelated-hi","language":"hi","query":"डिशवॉशर का ड्रेन पंप कैसे बदलूँ?","relevant_ids":[],"expect_empty":true}
+  ]
+}

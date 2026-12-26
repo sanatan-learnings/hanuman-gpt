@@ -1,0 +1,4715 @@
+{
+  "scope": "Retrieval-only comparison on public synthetic questions; review examples are non-exhaustive. Scores are not calibrated probabilities. Chat answer quality is not evaluated.",
+  "generated_at": "2026-12-26T02:16:55.827Z",
+  "provider": "openai",
+  "model": "text-embedding-3-small",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2
+  },
+  "manifest_sha256": "216c01153ee08c8ba2f030b546738b60a50db0b625acb52fbf43d0a1aa186dd7",
+  "payloads": [
+    {
+      "collection": "bajrang-baan",
+      "sha256": "ba8381e62ca103da467b5ee5a230d38c881b62cc231876a0239d3e61ce64aeba"
+    },
+    {
+      "collection": "hanuman-chalisa",
+      "sha256": "f8e6c45a450dfb9c2cff7c91b8239877b866d3db158dc7f9ce2bd0107bae9cf1"
+    },
+    {
+      "collection": "sankat-mochan-hanumanashtak",
+      "sha256": "8b8fd67649e759888de42868f4d922f6ee8e9132dae1b79ab661e8ffc3f568df"
+    },
+    {
+      "collection": "sundar-kaand",
+      "sha256": "83fb425c5926c9cb62ed529f44e8588016e71729bfd000958d90803ca4e3996a"
+    },
+    {
+      "collection": "hanuman-bahuk",
+      "sha256": "b8d0f6ed267baf088615655132a2933411d25f8b28d7cde7dc6bfa710da7d3af"
+    },
+    {
+      "collection": "hanuman-stuti",
+      "sha256": "55c35259eeb535353ea83c9ff270db27fe64fed4f0fe5f04992d1fa1345a7fa1"
+    },
+    {
+      "collection": "hanuman-kavacham",
+      "sha256": "ad2f0138bcbbcbc4e3137011290bbd214bab50f66208d606bc69c618b1a6beea"
+    }
+  ],
+  "query_execution": {
+    "usage": {
+      "prompt_tokens": 287,
+      "total_tokens": 287
+    },
+    "execution": "OpenAI embeddings API, one request, no retries"
+  },
+  "results": [
+    {
+      "case": "fear-en",
+      "language": "en",
+      "query": "How do I overcome fear?",
+      "method": "semantic",
+      "score_floor": 0.286927,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-20",
+        "hanuman-chalisa/chaupai-26",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.409895,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.354867,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.349718,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.409895,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.354867,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.349718,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.332715,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-04",
+          "url": "/hanuman-kavacham/shloka-04/",
+          "score": 0.314863,
+          "review_example": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-02",
+          "url": "/sankat-mochan-hanumanashtak/pada-02/",
+          "score": 0.281764,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.409895,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.354867,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.349718,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.332715,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-04",
+          "url": "/hanuman-kavacham/shloka-04/",
+          "score": 0.314863,
+          "review_example": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0.295435,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.409895,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.354867,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.349718,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.332715,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-04",
+          "url": "/hanuman-kavacham/shloka-04/",
+          "score": 0.314863,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0.295435,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-15",
+          "url": "/sundar-kaand/chaupai-15/",
+          "score": 0.293034,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-28",
+          "url": "/hanuman-bahuk/ghanakshari-28/",
+          "score": 0.289024,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-02",
+          "url": "/sankat-mochan-hanumanashtak/pada-02/",
+          "score": 0.281764,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-29",
+          "url": "/bajrang-baan/chaupai-29/",
+          "score": 0.270553,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-29",
+          "url": "/hanuman-bahuk/ghanakshari-29/",
+          "score": 0.268315,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.267908,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-31",
+          "url": "/sundar-kaand/chaupai-31/",
+          "score": 0.265014,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-18",
+          "url": "/chalisa/chaupai-18/",
+          "score": 0.258836,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-52",
+          "url": "/bajrang-baan/chaupai-52/",
+          "score": 0.257592,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-26",
+          "url": "/sundar-kaand/chaupai-26/",
+          "score": 0.249124,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-05",
+          "url": "/sankat-mochan-hanumanashtak/pada-05/",
+          "score": 0.247166,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.245171,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-56",
+          "url": "/bajrang-baan/chaupai-56/",
+          "score": 0.24401,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-24",
+          "url": "/chalisa/chaupai-24/",
+          "score": 0.242681,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "fear-en",
+      "language": "en",
+      "query": "How do I overcome fear?",
+      "method": "keyword",
+      "score_floor": 0.35,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-20",
+        "hanuman-chalisa/chaupai-26",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-18",
+          "url": "/sundar-kaand/chaupai-18/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-14",
+          "url": "/hanuman-bahuk/ghanakshari-14/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-18",
+          "url": "/sundar-kaand/chaupai-18/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-14",
+          "url": "/hanuman-bahuk/ghanakshari-14/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-01",
+          "url": "/chalisa/chaupai-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-01",
+          "url": "/hanuman-stuti/shloka-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.5,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.5,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.5,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.5,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-04",
+          "url": "/hanuman-bahuk/savaiya-04/",
+          "score": 0.5,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.5,
+          "review_example": true
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-52",
+          "url": "/bajrang-baan/chaupai-52/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-02",
+          "url": "/sankat-mochan-hanumanashtak/pada-02/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-04",
+          "url": "/hanuman-bahuk/savaiya-04/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.5,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "fear-hi",
+      "language": "hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "method": "semantic",
+      "score_floor": 0.277121,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-20",
+        "hanuman-chalisa/chaupai-26",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.395887,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.353082,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-48",
+          "url": "/bajrang-baan/chaupai-48/",
+          "score": 0.315763,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.395887,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.353082,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-48",
+          "url": "/bajrang-baan/chaupai-48/",
+          "score": 0.315763,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-18",
+          "url": "/chalisa/chaupai-18/",
+          "score": 0.309335,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.297048,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-02",
+          "url": "/sankat-mochan-hanumanashtak/pada-02/",
+          "score": 0.265229,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.395887,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.353082,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-48",
+          "url": "/bajrang-baan/chaupai-48/",
+          "score": 0.315763,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-18",
+          "url": "/chalisa/chaupai-18/",
+          "score": 0.309335,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-54",
+          "url": "/bajrang-baan/chaupai-54/",
+          "score": 0.307949,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.297048,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.395887,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.353082,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-48",
+          "url": "/bajrang-baan/chaupai-48/",
+          "score": 0.315763,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-18",
+          "url": "/chalisa/chaupai-18/",
+          "score": 0.309335,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-54",
+          "url": "/bajrang-baan/chaupai-54/",
+          "score": 0.307949,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-33",
+          "url": "/bajrang-baan/chaupai-33/",
+          "score": 0.303112,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.297048,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.291882,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-44",
+          "url": "/bajrang-baan/chaupai-44/",
+          "score": 0.290252,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-45",
+          "url": "/bajrang-baan/chaupai-45/",
+          "score": 0.285926,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-33",
+          "url": "/sundar-kaand/chaupai-33/",
+          "score": 0.284891,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chhanda-02",
+          "url": "/sundar-kaand/chhanda-02/",
+          "score": 0.283738,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-24",
+          "url": "/bajrang-baan/chaupai-24/",
+          "score": 0.280885,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-33",
+          "url": "/chalisa/chaupai-33/",
+          "score": 0.28035,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0.280229,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-06",
+          "url": "/sundar-kaand/chaupai-06/",
+          "score": 0.279754,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-06",
+          "url": "/hanuman-kavacham/shloka-06/",
+          "score": 0.278037,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-13",
+          "url": "/hanuman-kavacham/shloka-13/",
+          "score": 0.276832,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0.275246,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chhanda-03",
+          "url": "/sundar-kaand/chhanda-03/",
+          "score": 0.272538,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "fear-hi",
+      "language": "hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "method": "keyword",
+      "score_floor": 0.7,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-20",
+        "hanuman-chalisa/chaupai-26",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 2,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-02",
+          "url": "/hanuman-stuti/shloka-02/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-bahuk/savaiya-04",
+          "url": "/hanuman-bahuk/savaiya-04/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-bahuk/savaiya-04",
+          "url": "/hanuman-bahuk/savaiya-04/",
+          "score": 1,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-29",
+          "url": "/bajrang-baan/chaupai-29/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-45",
+          "url": "/bajrang-baan/chaupai-45/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-03",
+          "url": "/chalisa/chaupai-03/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-18",
+          "url": "/chalisa/chaupai-18/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-25",
+          "url": "/chalisa/chaupai-25/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-04",
+          "url": "/sankat-mochan-hanumanashtak/pada-04/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-08",
+          "url": "/sankat-mochan-hanumanashtak/pada-08/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/chhappay-01",
+          "url": "/hanuman-bahuk/chhappay-01/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-06",
+          "url": "/hanuman-bahuk/ghanakshari-06/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-07",
+          "url": "/hanuman-bahuk/ghanakshari-07/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-08",
+          "url": "/hanuman-bahuk/ghanakshari-08/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-10",
+          "url": "/hanuman-bahuk/ghanakshari-10/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 0.5,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "learning-en",
+      "language": "en",
+      "query": "How can I improve my learning and concentration?",
+      "method": "semantic",
+      "score_floor": 0.2,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-02",
+        "hanuman-kavacham/shloka-03"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.253047,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.208972,
+          "review_example": true
+        },
+        {
+          "id": "bajrang-baan/doha-closing",
+          "url": "/bajrang-baan/doha-closing/",
+          "score": 0.187141,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.253047,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.208972,
+          "review_example": true
+        },
+        {
+          "id": "bajrang-baan/doha-closing",
+          "url": "/bajrang-baan/doha-closing/",
+          "score": 0.187141,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-25",
+          "url": "/sundar-kaand/chaupai-25/",
+          "score": 0.175692,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-32",
+          "url": "/hanuman-bahuk/ghanakshari-32/",
+          "score": 0.164024,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-03",
+          "url": "/hanuman-stuti/shloka-03/",
+          "score": 0.15495,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.253047,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.208972,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.20847,
+          "review_example": true
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.253047,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.208972,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.20847,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/doha-closing",
+          "url": "/bajrang-baan/doha-closing/",
+          "score": 0.187141,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-25",
+          "url": "/sundar-kaand/chaupai-25/",
+          "score": 0.175692,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-54",
+          "url": "/bajrang-baan/chaupai-54/",
+          "score": 0.171918,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-34",
+          "url": "/sundar-kaand/chaupai-34/",
+          "score": 0.171116,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-37",
+          "url": "/chalisa/chaupai-37/",
+          "score": 0.171031,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-15",
+          "url": "/hanuman-kavacham/shloka-15/",
+          "score": 0.170033,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-01",
+          "url": "/chalisa/chaupai-01/",
+          "score": 0.164349,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-11",
+          "url": "/chalisa/chaupai-11/",
+          "score": 0.16403,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-32",
+          "url": "/hanuman-bahuk/ghanakshari-32/",
+          "score": 0.164024,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-38",
+          "url": "/chalisa/chaupai-38/",
+          "score": 0.16345,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-35",
+          "url": "/chalisa/chaupai-35/",
+          "score": 0.162673,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-33",
+          "url": "/sundar-kaand/chaupai-33/",
+          "score": 0.161163,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-52",
+          "url": "/bajrang-baan/chaupai-52/",
+          "score": 0.159848,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-08",
+          "url": "/chalisa/chaupai-08/",
+          "score": 0.158486,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-03",
+          "url": "/hanuman-stuti/shloka-03/",
+          "score": 0.15495,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-26",
+          "url": "/chalisa/chaupai-26/",
+          "score": 0.15459,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-45",
+          "url": "/bajrang-baan/chaupai-45/",
+          "score": 0.154477,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "learning-en",
+      "language": "en",
+      "query": "How can I improve my learning and concentration?",
+      "method": "keyword",
+      "score_floor": 0.233333,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-02",
+        "hanuman-kavacham/shloka-03"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-31",
+          "url": "/hanuman-bahuk/ghanakshari-31/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-15",
+          "url": "/chalisa/chaupai-15/",
+          "score": 2,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-31",
+          "url": "/hanuman-bahuk/ghanakshari-31/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-15",
+          "url": "/chalisa/chaupai-15/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 2,
+          "review_example": true
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.333333,
+          "review_example": true
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.333333,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-12",
+          "url": "/bajrang-baan/chaupai-12/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-13",
+          "url": "/bajrang-baan/chaupai-13/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-14",
+          "url": "/bajrang-baan/chaupai-14/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-15",
+          "url": "/bajrang-baan/chaupai-15/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "learning-hi",
+      "language": "hi",
+      "query": "मैं पढ़ाई में एकाग्रता और सीखने की क्षमता कैसे बढ़ाऊँ?",
+      "method": "semantic",
+      "score_floor": 0.242257,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-02",
+        "hanuman-kavacham/shloka-03"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 0.346081,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.318342,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-17",
+          "url": "/chalisa/chaupai-17/",
+          "score": 0.303189,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 0.346081,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.318342,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-17",
+          "url": "/chalisa/chaupai-17/",
+          "score": 0.303189,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.2979,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.281097,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-04",
+          "url": "/sankat-mochan-hanumanashtak/pada-04/",
+          "score": 0.275927,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 0.346081,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.32791,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.318342,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-34",
+          "url": "/bajrang-baan/chaupai-34/",
+          "score": 0.312577,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-17",
+          "url": "/chalisa/chaupai-17/",
+          "score": 0.303189,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.2979,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 0.346081,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.32791,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.318342,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-34",
+          "url": "/bajrang-baan/chaupai-34/",
+          "score": 0.312577,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-31",
+          "url": "/sundar-kaand/chaupai-31/",
+          "score": 0.312534,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-17",
+          "url": "/chalisa/chaupai-17/",
+          "score": 0.303189,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.2979,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 0.295224,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-11",
+          "url": "/chalisa/chaupai-11/",
+          "score": 0.294191,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-09",
+          "url": "/chalisa/chaupai-09/",
+          "score": 0.293517,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0.292302,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-13",
+          "url": "/sundar-kaand/chaupai-13/",
+          "score": 0.290961,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0.287861,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-14",
+          "url": "/sundar-kaand/chaupai-14/",
+          "score": 0.284496,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-36",
+          "url": "/chalisa/chaupai-36/",
+          "score": 0.284115,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0.283401,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-32",
+          "url": "/sundar-kaand/chaupai-32/",
+          "score": 0.281824,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-36",
+          "url": "/sundar-kaand/chaupai-36/",
+          "score": 0.28165,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.281097,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-13",
+          "url": "/chalisa/chaupai-13/",
+          "score": 0.278397,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "learning-hi",
+      "language": "hi",
+      "query": "मैं पढ़ाई में एकाग्रता और सीखने की क्षमता कैसे बढ़ाऊँ?",
+      "method": "keyword",
+      "score_floor": 0.2,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-02",
+        "hanuman-kavacham/shloka-03"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-25",
+          "url": "/bajrang-baan/chaupai-25/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-07",
+          "url": "/sankat-mochan-hanumanashtak/pada-07/",
+          "score": 2,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-25",
+          "url": "/bajrang-baan/chaupai-25/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-07",
+          "url": "/sankat-mochan-hanumanashtak/pada-07/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-13",
+          "url": "/sundar-kaand/chaupai-13/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 2,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-02",
+          "url": "/chalisa/chaupai-02/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.2,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.2,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-12",
+          "url": "/bajrang-baan/chaupai-12/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-13",
+          "url": "/bajrang-baan/chaupai-13/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-14",
+          "url": "/bajrang-baan/chaupai-14/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-15",
+          "url": "/bajrang-baan/chaupai-15/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "confidence-en",
+      "language": "en",
+      "query": "How do I regain confidence when I doubt my abilities?",
+      "method": "semantic",
+      "score_floor": 0.2,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-03",
+        "hanuman-kavacham/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.24238,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.219918,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.204174,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.24238,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.219918,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.204174,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-04",
+          "url": "/hanuman-kavacham/shloka-04/",
+          "score": 0.198998,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.192272,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-19",
+          "url": "/sundar-kaand/chaupai-19/",
+          "score": 0.190188,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.24238,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.219918,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-29",
+          "url": "/hanuman-bahuk/ghanakshari-29/",
+          "score": 0.205576,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.204174,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.204082,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.24238,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.219918,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-29",
+          "url": "/hanuman-bahuk/ghanakshari-29/",
+          "score": 0.205576,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.204174,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-18",
+          "url": "/hanuman-bahuk/ghanakshari-18/",
+          "score": 0.204082,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-04",
+          "url": "/hanuman-kavacham/shloka-04/",
+          "score": 0.198998,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.192272,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0.19107,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 0.191026,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-19",
+          "url": "/sundar-kaand/chaupai-19/",
+          "score": 0.190188,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.189749,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-26",
+          "url": "/hanuman-bahuk/ghanakshari-26/",
+          "score": 0.189748,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-15",
+          "url": "/sundar-kaand/chaupai-15/",
+          "score": 0.189455,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 0.188596,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-28",
+          "url": "/hanuman-bahuk/ghanakshari-28/",
+          "score": 0.188405,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-31",
+          "url": "/sundar-kaand/chaupai-31/",
+          "score": 0.18662,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "score": 0.185335,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.184364,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-25",
+          "url": "/sundar-kaand/chaupai-25/",
+          "score": 0.178287,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-03",
+          "url": "/hanuman-kavacham/shloka-03/",
+          "score": 0.176576,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "confidence-en",
+      "language": "en",
+      "query": "How do I regain confidence when I doubt my abilities?",
+      "method": "keyword",
+      "score_floor": 0.2,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-03",
+        "hanuman-kavacham/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-05",
+          "url": "/sankat-mochan-hanumanashtak/pada-05/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-05",
+          "url": "/sankat-mochan-hanumanashtak/pada-05/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-18",
+          "url": "/sundar-kaand/chaupai-18/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-01",
+          "url": "/hanuman-bahuk/savaiya-01/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-01",
+          "url": "/hanuman-stuti/shloka-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-08",
+          "url": "/hanuman-bahuk/ghanakshari-08/",
+          "score": 0.25,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-08",
+          "url": "/hanuman-bahuk/ghanakshari-08/",
+          "score": 0.25,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-12",
+          "url": "/bajrang-baan/chaupai-12/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-13",
+          "url": "/bajrang-baan/chaupai-13/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-14",
+          "url": "/bajrang-baan/chaupai-14/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-15",
+          "url": "/bajrang-baan/chaupai-15/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "confidence-hi",
+      "language": "hi",
+      "query": "जब मुझे अपनी क्षमताओं पर संदेह हो तो आत्मविश्वास कैसे बढ़ाऊँ?",
+      "method": "semantic",
+      "score_floor": 0.258588,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-03",
+        "hanuman-kavacham/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.369411,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-23",
+          "url": "/sundar-kaand/chaupai-23/",
+          "score": 0.356375,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 0.349308,
+          "review_example": true
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.369411,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-23",
+          "url": "/sundar-kaand/chaupai-23/",
+          "score": 0.356375,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 0.349308,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-06",
+          "url": "/hanuman-bahuk/ghanakshari-06/",
+          "score": 0.343926,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 0.3338,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.331078,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.369411,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-23",
+          "url": "/sundar-kaand/chaupai-23/",
+          "score": 0.356375,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 0.350473,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 0.349308,
+          "review_example": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-06",
+          "url": "/hanuman-bahuk/ghanakshari-06/",
+          "score": 0.343926,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 0.3338,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0.369411,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-23",
+          "url": "/sundar-kaand/chaupai-23/",
+          "score": 0.356375,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 0.350473,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 0.349308,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-09",
+          "url": "/sundar-kaand/chaupai-09/",
+          "score": 0.348446,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-06",
+          "url": "/hanuman-bahuk/ghanakshari-06/",
+          "score": 0.343926,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-01",
+          "url": "/hanuman-kavacham/shloka-01/",
+          "score": 0.34191,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-12",
+          "url": "/hanuman-kavacham/shloka-12/",
+          "score": 0.339178,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.338965,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 0.3338,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.331486,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.331078,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-32",
+          "url": "/hanuman-bahuk/ghanakshari-32/",
+          "score": 0.330941,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-14",
+          "url": "/sundar-kaand/chaupai-14/",
+          "score": 0.328819,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.328473,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-15",
+          "url": "/hanuman-bahuk/ghanakshari-15/",
+          "score": 0.326914,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.324972,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-09",
+          "url": "/chalisa/chaupai-09/",
+          "score": 0.324503,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-13",
+          "url": "/sundar-kaand/chaupai-13/",
+          "score": 0.324302,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/doha-closing",
+          "url": "/bajrang-baan/doha-closing/",
+          "score": 0.324254,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "confidence-hi",
+      "language": "hi",
+      "query": "जब मुझे अपनी क्षमताओं पर संदेह हो तो आत्मविश्वास कैसे बढ़ाऊँ?",
+      "method": "keyword",
+      "score_floor": 0.3,
+      "review_examples": [
+        "hanuman-chalisa/doha-02",
+        "hanuman-chalisa/chaupai-03",
+        "hanuman-kavacham/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-15",
+          "url": "/hanuman-bahuk/ghanakshari-15/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-15",
+          "url": "/hanuman-bahuk/ghanakshari-15/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-23",
+          "url": "/chalisa/chaupai-23/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-02",
+          "url": "/hanuman-kavacham/shloka-02/",
+          "score": 1,
+          "review_example": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 0.428571,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 0.428571,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.285714,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-19",
+          "url": "/hanuman-bahuk/ghanakshari-19/",
+          "score": 0.285714,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 0.285714,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-26",
+          "url": "/bajrang-baan/chaupai-26/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-38",
+          "url": "/bajrang-baan/chaupai-38/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-47",
+          "url": "/bajrang-baan/chaupai-47/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-12",
+          "url": "/chalisa/chaupai-12/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-20",
+          "url": "/chalisa/chaupai-20/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-24",
+          "url": "/chalisa/chaupai-24/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-25",
+          "url": "/chalisa/chaupai-25/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-36",
+          "url": "/chalisa/chaupai-36/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-05",
+          "url": "/sankat-mochan-hanumanashtak/pada-05/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-03",
+          "url": "/sundar-kaand/chaupai-03/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-17",
+          "url": "/sundar-kaand/chaupai-17/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-19",
+          "url": "/sundar-kaand/chaupai-19/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-01",
+          "url": "/hanuman-bahuk/ghanakshari-01/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-05",
+          "url": "/hanuman-bahuk/ghanakshari-05/",
+          "score": 0.142857,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "service-en",
+      "language": "en",
+      "query": "How can I use my abilities to help others without seeking praise?",
+      "method": "semantic",
+      "score_floor": 0.2452,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-01",
+        "hanuman-stuti/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0.350285,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.328719,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.318384,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0.350285,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.328719,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.318384,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.29603,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-24",
+          "url": "/hanuman-bahuk/ghanakshari-24/",
+          "score": 0.285891,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-02",
+          "url": "/hanuman-stuti/shloka-02/",
+          "score": 0.275977,
+          "review_example": true
+        }
+      ],
+      "selected": [
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0.350285,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.328719,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.318384,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.29603,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-15",
+          "url": "/chalisa/chaupai-15/",
+          "score": 0.293756,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-24",
+          "url": "/hanuman-bahuk/ghanakshari-24/",
+          "score": 0.285891,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0.350285,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-10",
+          "url": "/sundar-kaand/chaupai-10/",
+          "score": 0.328719,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.318384,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.29603,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-15",
+          "url": "/chalisa/chaupai-15/",
+          "score": 0.293756,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.290314,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-12",
+          "url": "/sundar-kaand/chaupai-12/",
+          "score": 0.288751,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-24",
+          "url": "/hanuman-bahuk/ghanakshari-24/",
+          "score": 0.285891,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "score": 0.285887,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0.285596,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-08",
+          "url": "/sankat-mochan-hanumanashtak/pada-08/",
+          "score": 0.285541,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-03",
+          "url": "/hanuman-bahuk/savaiya-03/",
+          "score": 0.285031,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-37",
+          "url": "/chalisa/chaupai-37/",
+          "score": 0.282971,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-20",
+          "url": "/sundar-kaand/chaupai-20/",
+          "score": 0.281916,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0.281823,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0.280638,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-39",
+          "url": "/bajrang-baan/chaupai-39/",
+          "score": 0.280329,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.279674,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-15",
+          "url": "/hanuman-bahuk/ghanakshari-15/",
+          "score": 0.277283,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-10",
+          "url": "/hanuman-bahuk/ghanakshari-10/",
+          "score": 0.276972,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "service-en",
+      "language": "en",
+      "query": "How can I use my abilities to help others without seeking praise?",
+      "method": "keyword",
+      "score_floor": 0.2,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-01",
+        "hanuman-stuti/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 4,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-21",
+          "url": "/chalisa/chaupai-21/",
+          "score": 2,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 4,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-21",
+          "url": "/chalisa/chaupai-21/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-01",
+          "url": "/sundar-kaand/chaupai-01/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "url": "/hanuman-stuti/shloka-04/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "selected": [],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-21",
+          "url": "/bajrang-baan/chaupai-21/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-33",
+          "url": "/bajrang-baan/chaupai-33/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-44",
+          "url": "/bajrang-baan/chaupai-44/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/shloka-01",
+          "url": "/sundar-kaand/shloka-01/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/jhulna-01",
+          "url": "/hanuman-bahuk/jhulna-01/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-06",
+          "url": "/hanuman-bahuk/ghanakshari-06/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-08",
+          "url": "/hanuman-bahuk/ghanakshari-08/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-10",
+          "url": "/hanuman-bahuk/ghanakshari-10/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-02",
+          "url": "/hanuman-bahuk/savaiya-02/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-27",
+          "url": "/hanuman-bahuk/ghanakshari-27/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-29",
+          "url": "/hanuman-bahuk/ghanakshari-29/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "service-hi",
+      "language": "hi",
+      "query": "मैं प्रशंसा की अपेक्षा किए बिना दूसरों की सेवा कैसे करूँ?",
+      "method": "semantic",
+      "score_floor": 0.254626,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-01",
+        "hanuman-stuti/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-chalisa/chaupai-02",
+          "url": "/chalisa/chaupai-02/",
+          "score": 0.363751,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.343941,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 0.307854,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-chalisa/chaupai-02",
+          "url": "/chalisa/chaupai-02/",
+          "score": 0.363751,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.343941,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 0.307854,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.29468,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-12",
+          "url": "/hanuman-kavacham/shloka-12/",
+          "score": 0.290884,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.283177,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "hanuman-chalisa/chaupai-02",
+          "url": "/chalisa/chaupai-02/",
+          "score": 0.363751,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-16",
+          "url": "/chalisa/chaupai-16/",
+          "score": 0.353564,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.343941,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.340474,
+          "review_example": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-32",
+          "url": "/bajrang-baan/chaupai-32/",
+          "score": 0.311417,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 0.307854,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "hanuman-chalisa/chaupai-02",
+          "url": "/chalisa/chaupai-02/",
+          "score": 0.363751,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-16",
+          "url": "/chalisa/chaupai-16/",
+          "score": 0.353564,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0.343941,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.340474,
+          "review_example": true,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-32",
+          "url": "/bajrang-baan/chaupai-32/",
+          "score": 0.311417,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 0.307854,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.305438,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-40",
+          "url": "/chalisa/chaupai-40/",
+          "score": 0.298404,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-27",
+          "url": "/chalisa/chaupai-27/",
+          "score": 0.295998,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.294786,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.29468,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-09",
+          "url": "/chalisa/chaupai-09/",
+          "score": 0.29343,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-12",
+          "url": "/hanuman-kavacham/shloka-12/",
+          "score": 0.290884,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-08",
+          "url": "/hanuman-kavacham/shloka-08/",
+          "score": 0.290097,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-19",
+          "url": "/chalisa/chaupai-19/",
+          "score": 0.28611,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.285943,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 0.285285,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.285054,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.283177,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 0.282619,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "service-hi",
+      "language": "hi",
+      "query": "मैं प्रशंसा की अपेक्षा किए बिना दूसरों की सेवा कैसे करूँ?",
+      "method": "keyword",
+      "score_floor": 0.233333,
+      "review_examples": [
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-kavacham/shloka-01",
+        "hanuman-stuti/shloka-02"
+      ],
+      "expect_empty": false,
+      "legacy_three": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/doha-01",
+          "url": "/sundar-kaand/doha-01/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 3,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/doha-01",
+          "url": "/sundar-kaand/doha-01/",
+          "score": 2,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 1,
+          "review_example": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-01",
+          "url": "/hanuman-kavacham/shloka-01/",
+          "score": 1,
+          "review_example": true
+        }
+      ],
+      "selected": [
+        {
+          "id": "sundar-kaand/doha-01",
+          "url": "/sundar-kaand/doha-01/",
+          "score": 0.333333,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "sundar-kaand/doha-01",
+          "url": "/sundar-kaand/doha-01/",
+          "score": 0.333333,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-51",
+          "url": "/bajrang-baan/chaupai-51/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/doha-closing",
+          "url": "/bajrang-baan/doha-closing/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "url": "/chalisa/chaupai-07/",
+          "score": 0.166667,
+          "review_example": true,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-12",
+          "url": "/chalisa/chaupai-12/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-14",
+          "url": "/chalisa/chaupai-14/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-21",
+          "url": "/chalisa/chaupai-21/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-27",
+          "url": "/chalisa/chaupai-27/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-35",
+          "url": "/chalisa/chaupai-35/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-05",
+          "url": "/hanuman-bahuk/ghanakshari-05/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-13",
+          "url": "/hanuman-bahuk/ghanakshari-13/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-15",
+          "url": "/hanuman-bahuk/ghanakshari-15/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-24",
+          "url": "/hanuman-bahuk/ghanakshari-24/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-29",
+          "url": "/hanuman-bahuk/ghanakshari-29/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-33",
+          "url": "/hanuman-bahuk/ghanakshari-33/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-34",
+          "url": "/hanuman-bahuk/ghanakshari-34/",
+          "score": 0.166667,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "unrelated-en",
+      "language": "en",
+      "query": "How do I replace a dishwasher drain pump?",
+      "method": "semantic",
+      "score_floor": 0.2,
+      "review_examples": [],
+      "expect_empty": true,
+      "legacy_three": [
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 0.089494,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-02",
+          "url": "/hanuman-stuti/shloka-02/",
+          "score": 0.075795,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-20",
+          "url": "/chalisa/chaupai-20/",
+          "score": 0.068425,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 0.089494,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-02",
+          "url": "/hanuman-stuti/shloka-02/",
+          "score": 0.075795,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-20",
+          "url": "/chalisa/chaupai-20/",
+          "score": 0.068425,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.055798,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.054042,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-27",
+          "url": "/hanuman-bahuk/ghanakshari-27/",
+          "score": 0.047305,
+          "review_example": false
+        }
+      ],
+      "selected": [],
+      "candidates": [
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-03",
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "score": 0.089494,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-02",
+          "url": "/hanuman-stuti/shloka-02/",
+          "score": 0.075795,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-05",
+          "url": "/sankat-mochan-hanumanashtak/pada-05/",
+          "score": 0.073293,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-20",
+          "url": "/chalisa/chaupai-20/",
+          "score": 0.068425,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-07",
+          "url": "/sankat-mochan-hanumanashtak/pada-07/",
+          "score": 0.056277,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.055798,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.054042,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "url": "/chalisa/doha-02/",
+          "score": 0.053542,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-04",
+          "url": "/sankat-mochan-hanumanashtak/pada-04/",
+          "score": 0.050556,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-27",
+          "url": "/hanuman-bahuk/ghanakshari-27/",
+          "score": 0.047305,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.045518,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-22",
+          "url": "/bajrang-baan/chaupai-22/",
+          "score": 0.045304,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-24",
+          "url": "/hanuman-bahuk/ghanakshari-24/",
+          "score": 0.044362,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0.043222,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-25",
+          "url": "/bajrang-baan/chaupai-25/",
+          "score": 0.041392,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/doha-01",
+          "url": "/chalisa/doha-01/",
+          "score": 0.040612,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-01",
+          "url": "/hanuman-kavacham/shloka-01/",
+          "score": 0.040604,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0.039852,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-10",
+          "url": "/chalisa/chaupai-10/",
+          "score": 0.038934,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-23",
+          "url": "/hanuman-bahuk/ghanakshari-23/",
+          "score": 0.03876,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "unrelated-en",
+      "language": "en",
+      "query": "How do I replace a dishwasher drain pump?",
+      "method": "keyword",
+      "score_floor": 0.2,
+      "review_examples": [],
+      "expect_empty": true,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-18",
+          "url": "/sundar-kaand/chaupai-18/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-14",
+          "url": "/hanuman-bahuk/ghanakshari-14/",
+          "score": 1,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-18",
+          "url": "/sundar-kaand/chaupai-18/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-14",
+          "url": "/hanuman-bahuk/ghanakshari-14/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-01",
+          "url": "/chalisa/chaupai-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-01",
+          "url": "/hanuman-stuti/shloka-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "selected": [],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-12",
+          "url": "/bajrang-baan/chaupai-12/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-13",
+          "url": "/bajrang-baan/chaupai-13/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-14",
+          "url": "/bajrang-baan/chaupai-14/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-15",
+          "url": "/bajrang-baan/chaupai-15/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "unrelated-hi",
+      "language": "hi",
+      "query": "डिशवॉशर का ड्रेन पंप कैसे बदलूँ?",
+      "method": "semantic",
+      "score_floor": 0.2,
+      "review_examples": [],
+      "expect_empty": true,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-35",
+          "url": "/bajrang-baan/chaupai-35/",
+          "score": 0.267918,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.23265,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.229984,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-35",
+          "url": "/bajrang-baan/chaupai-35/",
+          "score": 0.267918,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.23265,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.229984,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-06",
+          "url": "/hanuman-kavacham/shloka-06/",
+          "score": 0.223279,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 0.22096,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.212183,
+          "review_example": false
+        }
+      ],
+      "selected": [
+        {
+          "id": "bajrang-baan/chaupai-35",
+          "url": "/bajrang-baan/chaupai-35/",
+          "score": 0.267918,
+          "review_example": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 0.242857,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.23265,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.229984,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-06",
+          "url": "/hanuman-kavacham/shloka-06/",
+          "score": 0.223279,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 0.22096,
+          "review_example": false
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-35",
+          "url": "/bajrang-baan/chaupai-35/",
+          "score": 0.267918,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-31",
+          "url": "/bajrang-baan/chaupai-31/",
+          "score": 0.242857,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sundar-kaand/chaupai-21",
+          "url": "/sundar-kaand/chaupai-21/",
+          "score": 0.23265,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-06",
+          "url": "/sankat-mochan-hanumanashtak/pada-06/",
+          "score": 0.229984,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "hanuman-kavacham/shloka-06",
+          "url": "/hanuman-kavacham/shloka-06/",
+          "score": 0.223279,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-32",
+          "url": "/bajrang-baan/chaupai-32/",
+          "score": 0.222876,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-54",
+          "url": "/bajrang-baan/chaupai-54/",
+          "score": 0.221906,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-35",
+          "url": "/hanuman-bahuk/ghanakshari-35/",
+          "score": 0.22096,
+          "review_example": false,
+          "selected": true
+        },
+        {
+          "id": "bajrang-baan/chaupai-44",
+          "url": "/bajrang-baan/chaupai-44/",
+          "score": 0.219397,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-02",
+          "url": "/sundar-kaand/chaupai-02/",
+          "score": 0.214641,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "url": "/chalisa/chaupai-22/",
+          "score": 0.212183,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-23",
+          "url": "/bajrang-baan/chaupai-23/",
+          "score": 0.207615,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-09",
+          "url": "/hanuman-kavacham/shloka-09/",
+          "score": 0.206643,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-bahuk/savaiya-01",
+          "url": "/hanuman-bahuk/savaiya-01/",
+          "score": 0.204071,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-50",
+          "url": "/bajrang-baan/chaupai-50/",
+          "score": 0.202979,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0.200853,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-24",
+          "url": "/chalisa/chaupai-24/",
+          "score": 0.200803,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-17",
+          "url": "/chalisa/chaupai-17/",
+          "score": 0.200295,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-04",
+          "url": "/chalisa/chaupai-04/",
+          "score": 0.199511,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "hanuman-kavacham/shloka-07",
+          "url": "/hanuman-kavacham/shloka-07/",
+          "score": 0.197976,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "case": "unrelated-hi",
+      "language": "hi",
+      "query": "डिशवॉशर का ड्रेन पंप कैसे बदलूँ?",
+      "method": "keyword",
+      "score_floor": 0.2,
+      "review_examples": [],
+      "expect_empty": true,
+      "legacy_three": [
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-01",
+          "url": "/chalisa/chaupai-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "legacy_six": [
+        {
+          "id": "bajrang-baan/chaupai-30",
+          "url": "/bajrang-baan/chaupai-30/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-30",
+          "url": "/hanuman-bahuk/ghanakshari-30/",
+          "score": 1,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-chalisa/chaupai-01",
+          "url": "/chalisa/chaupai-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "sankat-mochan-hanumanashtak/pada-01",
+          "url": "/sankat-mochan-hanumanashtak/pada-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "sundar-kaand/chaupai-01",
+          "url": "/sundar-kaand/chaupai-01/",
+          "score": 0,
+          "review_example": false
+        },
+        {
+          "id": "hanuman-stuti/shloka-01",
+          "url": "/hanuman-stuti/shloka-01/",
+          "score": 0,
+          "review_example": false
+        }
+      ],
+      "selected": [],
+      "candidates": [
+        {
+          "id": "bajrang-baan/chaupai-01",
+          "url": "/bajrang-baan/chaupai-01/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-02",
+          "url": "/bajrang-baan/chaupai-02/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-03",
+          "url": "/bajrang-baan/chaupai-03/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-04",
+          "url": "/bajrang-baan/chaupai-04/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-05",
+          "url": "/bajrang-baan/chaupai-05/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-06",
+          "url": "/bajrang-baan/chaupai-06/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-07",
+          "url": "/bajrang-baan/chaupai-07/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-08",
+          "url": "/bajrang-baan/chaupai-08/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-09",
+          "url": "/bajrang-baan/chaupai-09/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-10",
+          "url": "/bajrang-baan/chaupai-10/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-11",
+          "url": "/bajrang-baan/chaupai-11/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-12",
+          "url": "/bajrang-baan/chaupai-12/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-13",
+          "url": "/bajrang-baan/chaupai-13/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-14",
+          "url": "/bajrang-baan/chaupai-14/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-15",
+          "url": "/bajrang-baan/chaupai-15/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-16",
+          "url": "/bajrang-baan/chaupai-16/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-17",
+          "url": "/bajrang-baan/chaupai-17/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-18",
+          "url": "/bajrang-baan/chaupai-18/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        },
+        {
+          "id": "bajrang-baan/chaupai-20",
+          "url": "/bajrang-baan/chaupai-20/",
+          "score": 0,
+          "review_example": false,
+          "selected": false
+        }
+      ]
+    }
+  ]
+}

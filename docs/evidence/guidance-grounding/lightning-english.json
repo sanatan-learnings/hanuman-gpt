@@ -1,0 +1,119 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T07:44:50.031Z",
+  "provider": "nvidia-api",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-en",
+      "query": "How do I overcome fear?",
+      "language": "en",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-50",
+        "sundar-kaand/chaupai-29",
+        "hanuman-bahuk/ghanakshari-18",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-15",
+        "hanuman-bahuk/ghanakshari-28",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "bajrang-baan/chaupai-29",
+        "hanuman-bahuk/ghanakshari-29",
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-31",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-52",
+        "sundar-kaand/chaupai-26",
+        "sankat-mochan-hanumanashtak/pada-05",
+        "hanuman-bahuk/ghanakshari-22",
+        "bajrang-baan/chaupai-56",
+        "hanuman-chalisa/chaupai-24"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "acd2819556ef143ab7f9a88a33aff07ebe8b117a9e8e0893a25d207656df5f6b",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1830,
+            "completion_tokens": 47,
+            "total_tokens": 1877,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 896
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "c780b6720895233183e703d3af0f80c5a47f214b750c037566a2b811f6ae9115",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 583,
+            "completion_tokens": 162,
+            "total_tokens": 745,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 2764
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-29",
+        "bajrang-baan/chaupai-52"
+      ],
+      "answer": {
+        "source_ids": [
+          "hanuman-chalisa/chaupai-22",
+          "sundar-kaand/chaupai-29"
+        ],
+        "reflection": "Surrendering to the divine and pressing forward despite obstacles can reshape how fear is experienced.",
+        "practices": [
+          "When fear arises, pause and recall a steadfast presence or purpose greater than the momentary worry.",
+          "Take one small step toward the challenge, mirroring Hanuman’s action of moving toward the mountain despite its size.",
+          "If fear feels overwhelming, share it with a trusted friend, counselor, or spiritual guide."
+        ],
+        "uncertainty": "These passages suggest refuge and action as aids, but do not establish that devotion alone eliminates all fear or replaces professional support for deep distress."
+      },
+      "sources": [
+        {
+          "id": "hanuman-chalisa/chaupai-22",
+          "label": "Hanuman Chalisa · Chaupai 22",
+          "url": "/chalisa/chaupai-22/",
+          "quote": "Taking refuge in you, one obtains all happiness; when you are the protector, there is no fear.",
+          "content_sha256": "20b05e408b02c150d90e45d2b8f56e28fb27746abb0a94a11f6edab97445bf3d"
+        },
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "label": "Sundar Kaand · Chaupai entry 29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "quote": "Seeing a huge mountain ahead, he ran towards it and climbed on it, abandoning his fear.",
+          "content_sha256": "c281fbef62ca67b785e9a304b205cd63309bea705c708acf460e7063e4a494d7"
+        }
+      ]
+    }
+  ]
+}

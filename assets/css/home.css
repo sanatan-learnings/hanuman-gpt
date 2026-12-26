@@ -51,19 +51,30 @@
 
 .home-intro {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 144px;
+    grid-template-columns: minmax(0, 1fr) 200px;
     align-items: center;
     gap: 2rem;
     margin-bottom: 1.5rem;
 }
 
-.home-greeting {
-    color: #8b461f;
-    font-size: 0.9rem;
-    margin-bottom: 0.35rem;
+.home-intro-copy h2 {
+    color: #392113;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
 }
 
-.home-intro p:last-child {
+.home-intro-portrait {
+    margin: 0;
+    text-align: center;
+}
+
+.home-greeting {
+    color: #8b461f;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.home-intro-copy p {
     max-width: 680px;
     color: #555;
 }
@@ -175,32 +186,23 @@
     }
 
     .home-intro {
-        grid-template-columns: minmax(0, 1fr) 64px;
-        gap: 0.45rem 0.85rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
         margin-bottom: 1.2rem;
     }
 
-    .home-intro > div {
-        display: contents;
+    .home-intro-portrait {
+        width: 180px;
+        max-width: 100%;
+        justify-self: center;
     }
 
-    .home-intro-image {
-        grid-column: 2;
-        grid-row: 1;
-        align-self: start;
-    }
-
-    .home-intro p:last-child {
-        grid-column: 1 / -1;
-        grid-row: 2;
+    .home-intro-copy p {
         font-size: 0.9rem;
     }
 
     .home-greeting {
-        grid-column: 1;
-        grid-row: 1;
         font-size: 0.75rem;
-        margin-bottom: 0;
     }
 
     .home-paths {

@@ -1,0 +1,36 @@
+# Select existing verses across collections; guidance comes from their frontmatter.
+- collection-key: hanuman-chalisa
+  verse-id: chaupai-07
+  title:
+    en: Put your abilities into service
+    hi: अपनी योग्यताओं को सेवा में लगाएं
+- collection-key: sundar-kaand
+  verse-id: chaupai-33
+  title:
+    en: Choose a thoughtful approach
+    hi: सोच-समझकर उपाय चुनें
+- collection-key: bajrang-baan
+  verse-id: chaupai-18
+  title:
+    en: Approach devotion with sincerity
+    hi: सच्चे मन से भक्ति करें
+- collection-key: hanuman-bahuk
+  verse-id: ghanakshari-30
+  title:
+    en: Find comfort in difficult moments
+    hi: कठिन समय में भक्ति से संबल पाएं
+- collection-key: sankat-mochan-hanumanashtak
+  verse-id: pada-06
+  title:
+    en: Bring your everyday worries to Hanuman
+    hi: अपनी रोजमर्रा की चिंताएं हनुमान के सामने रखें
+- collection-key: hanuman-stuti
+  verse-id: shloka-03
+  title:
+    en: Make remembrance part of your routine
+    hi: स्मरण को अपनी दिनचर्या का हिस्सा बनाएं
+- collection-key: hanuman-kavacham
+  verse-id: shloka-02
+  title:
+    en: Act with care and good judgment
+    hi: संवेदना और विवेक से काम करें

@@ -1,0 +1,224 @@
+/* Homepage entry paths; keep verse and collection layouts unchanged. */
+.home-page > header {
+    padding: 0.7rem 0;
+}
+
+.home-page > header .container,
+.home-page > main.container {
+    max-width: 1120px;
+}
+
+.home-page > header .header-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    text-align: left;
+}
+
+.home-page > header .header-title {
+    text-align: left;
+}
+
+.home-page > header h1 {
+    margin: 0;
+}
+
+.home-page > header .site-tagline {
+    margin: 0.3rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.home-page > header .subtitle {
+    display: none;
+}
+
+.home-page > header .header-controls {
+    order: initial;
+    width: auto;
+    max-width: none;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.home-page > header .language-switcher select {
+    min-height: 44px;
+}
+
+.home-page > main.container {
+    padding: 1.5rem 20px;
+}
+
+.home-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 144px;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.home-greeting {
+    color: #8b461f;
+    font-size: 0.9rem;
+    margin-bottom: 0.35rem;
+}
+
+.home-intro p:last-child {
+    max-width: 680px;
+    color: #555;
+}
+
+.home-intro-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.home-start > h2 {
+    color: #392113;
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.home-paths {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.home-path {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 0.65rem;
+    padding: 1.15rem;
+    border: 1px solid #e4cbb9;
+    border-radius: 12px;
+    background: #fff;
+    color: #392113;
+    text-decoration: none;
+}
+
+.home-path-guidance {
+    background: #fff6ec;
+    border-color: #ca7438;
+}
+
+.home-path:hover {
+    border-color: #913b16;
+    box-shadow: 0 3px 12px #71351614;
+}
+
+.home-path-icon {
+    font-size: 1.35rem;
+    line-height: 1.4;
+}
+
+.home-path-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.home-path h3 {
+    font-size: 1.1rem;
+    line-height: 1.35;
+    margin: 0 0 0.5rem;
+}
+
+.home-path p {
+    color: #5c5049;
+    font-size: 0.94rem;
+    margin-bottom: 0.8rem;
+}
+
+.home-path-action {
+    margin-top: auto;
+    color: #913b16;
+    font-weight: 600;
+    font-size: 0.94rem;
+}
+
+.home-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin-top: 0.6rem;
+}
+
+.home-tools a {
+    display: inline-block;
+    padding: 0.65rem 0;
+    color: #713516;
+    font-size: 0.9rem;
+    text-underline-offset: 3px;
+}
+
+.home-start a:focus-visible,
+.home-tools a:focus-visible,
+#sacred-texts:focus-visible {
+    outline: 3px solid #713516;
+    outline-offset: 4px;
+}
+
+#sacred-texts {
+    scroll-margin-top: 1rem;
+}
+
+.home-page .home-teachings {
+    margin: 1.25rem 0 2rem;
+}
+
+@media (max-width: 700px) {
+    .home-page > main.container {
+        padding: 1rem 16px;
+    }
+
+    .home-intro {
+        grid-template-columns: minmax(0, 1fr) 64px;
+        gap: 0.45rem 0.85rem;
+        margin-bottom: 1.2rem;
+    }
+
+    .home-intro > div {
+        display: contents;
+    }
+
+    .home-intro-image {
+        grid-column: 2;
+        grid-row: 1;
+        align-self: start;
+    }
+
+    .home-intro p:last-child {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 0.9rem;
+    }
+
+    .home-greeting {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 0.75rem;
+        margin-bottom: 0;
+    }
+
+    .home-paths {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+    }
+
+    .home-path {
+        padding: 0.8rem;
+    }
+
+    .home-path h3 {
+        margin-bottom: 0.25rem;
+        font-size: 1.05rem;
+    }
+
+    .home-path p {
+        margin-bottom: 0.35rem;
+        font-size: 0.88rem;
+    }
+}

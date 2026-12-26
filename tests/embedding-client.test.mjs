@@ -1,3 +1,4 @@
+import * as guidanceRetrieval from '../assets/js/guidance-retrieval.mjs';
 import { createBrowserReporter } from '../assets/js/operational-client.mjs';
 import { elapsed } from '../assets/js/operational-events.mjs';
 import test from 'node:test';
@@ -25,8 +26,8 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     }
     const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
-        createBrowserReporter, elapsed,
-        window: { OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
+        createBrowserReporter, elapsed, ...guidanceRetrieval,
+        window: { GUIDANCE_CONFIG: options.guidance, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
         ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
@@ -266,9 +267,9 @@ test('real query pipeline reports one retrieval outcome across semantic, fallbac
         };
         b.context.findRelevantVerses = () => {
             if (scenario === 'retrieval_error') throw Error('private-error-sentinel');
-            return [];
+            return [{ url: '/chalisa/chaupai-26/' }];
         };
-        b.context.findRelevantVersesByKeywords = () => [];
+        b.context.findRelevantVersesByKeywords = () => [{ url: '/chalisa/chaupai-26/' }];
         b.context.getGuidance = async () => {
             if (scenario === 'chat_error') throw Error('private-error-sentinel');
             return 'private-answer-sentinel';
@@ -285,5 +286,44 @@ test('real query pipeline reports one retrieval outcome across semantic, fallbac
         assert.equal(b.run('isProcessing'), false);
         assert.doesNotMatch(JSON.stringify(b.events), /private-/);
         if (scenario === 'semantic') assert.equal(b.run('conversationHistory.length'), 2);
+    }
+});
+
+test('no matching passages produce a bilingual message without a chat request or invented history', async () => {
+    for (const lang of ['en', 'hi']) {
+        const b = browser();
+        const messages = [];
+        b.elements.set('queryInput', { value: 'dishwasher pump' });
+        for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        b.context.addMessage = (...args) => messages.push(args);
+        b.context.detectLanguage = () => lang;
+        b.context.getQueryEmbedding = async () => [1, 0];
+        b.context.findRelevantVerses = () => [];
+        b.context.getGuidance = async () => { throw Error('Chat must not be called for empty context'); };
+        b.run("embeddingsData = { verses: { en: [], hi: [] } }");
+        await b.context.handleSendQuery();
+        assert.equal(messages.length, 2);
+        assert.equal(messages[1][0], 'assistant');
+        assert.match(messages[1][1], lang === 'hi' ? /पर्याप्त प्रासंगिक पद नहीं मिले/ : /couldn’t find sufficiently relevant/);
+        assert.equal(b.run('conversationHistory.length'), 0);
+        assert.equal(b.run('isProcessing'), false);
+    }
+});
+
+test('runtime passage limits reach the model context through the real retrieval functions', async () => {
+    for (const limit of [2, 6]) {
+        const b = browser({}, false, false, { guidance: { context_verse_limit: limit } });
+        b.elements.set('queryInput', { value: 'courage' });
+        for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        b.context.getQueryEmbedding = async () => [1, 0];
+        b.run(`embeddingsData = { verses: { en: Array.from({ length: 8 }, (_, i) => ({
+            collection: 'hanuman-chalisa', url: '/chalisa/v' + i + '/', embedding: [1, 0],
+            title: 'Passage ' + i, metadata: { literal_translation: 'Courage in service' }
+        })), hi: [] } }`);
+        let supplied;
+        b.context.getGuidance = async (_query, verses) => { supplied = verses; return 'Answer'; };
+        await b.context.handleSendQuery();
+        assert.equal(supplied.length, limit);
+        assert.equal(new Set(supplied.map(v => v.collection)).size, 1);
     }
 });

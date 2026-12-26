@@ -365,7 +365,16 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     font-weight: bold;
     color: #666;
     font-size: 0.9em;
+    cursor: pointer;
+}
+
+.verse-citations[open] > .citation-header {
     margin-bottom: 10px;
+}
+
+.citation-header:focus-visible {
+    outline: 2px solid #c44b17;
+    outline-offset: 4px;
 }
 
 .citation-card {
@@ -683,6 +692,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 </style>
 
 <script>
+window.GUIDANCE_CONFIG = {{ site.data.guidance | jsonify }};
 window.OPERATIONAL_TELEMETRY = { enabled: {{ site.operational_telemetry_enabled | default: false | jsonify }} };
 window.EMBEDDINGS_CONFIG = {
     provider: "{{ active_provider_key }}",

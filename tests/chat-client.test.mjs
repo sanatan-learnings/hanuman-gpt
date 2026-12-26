@@ -1,3 +1,4 @@
+import * as guidanceRetrieval from '../assets/js/guidance-retrieval.mjs';
 import { createBrowserReporter } from '../assets/js/operational-client.mjs';
 import { elapsed } from '../assets/js/operational-events.mjs';
 import test from 'node:test';
@@ -28,7 +29,7 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
-        createBrowserReporter, elapsed,
+        createBrowserReporter, elapsed, ...guidanceRetrieval,
         window: { EMBEDDINGS_CONFIG: { provider: 'openai', model: 'text-embedding-3-small', providers: embeddingProviders, indexes: embeddingIndexes }, CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
@@ -160,4 +161,28 @@ test('NVIDIA API throttling preserves structured errors and displays neutral Eng
     });
     assert.ok(b.context.getChatRateLimitMessage({ status: 429 }, 'en'));
     assert.equal(b.context.getChatRateLimitMessage({ status: 502, type: 'provider_auth_error' }, 'en'), null);
+});
+
+test('retrieved passages are collapsed, counted and retain language-preserving links', () => {
+    for (const lang of ['en', 'hi']) {
+        const b = browser();
+        const element = tagName => ({ tagName, children: [], open: false,
+            appendChild(child) { this.children.push(child); } });
+        const list = element('div');
+        b.elements.set('messageList', list);
+        b.context.document.createElement = element;
+        b.context.getCurrentLanguage = () => lang;
+        b.context.scrollToBottom = () => {};
+        const verses = Array.from({ length: 6 }, (_, i) => ({ title: `Passage ${i + 1}`,
+            url: `/chalisa/chaupai-0${i + 1}/`, collection: 'hanuman-chalisa',
+            metadata: { devanagari: 'जय हनुमान' } }));
+        b.context.addMessage('assistant', 'Answer', verses);
+        const details = list.children[0].children[0].children[0];
+        assert.equal(details.tagName, 'details');
+        assert.equal(details.open, false);
+        assert.equal(details.children[0].tagName, 'summary');
+        assert.equal(details.children[0].textContent, lang === 'hi' ? 'देखे गए पद (6)' : 'Retrieved passages (6)');
+        assert.equal(details.children.length, 7);
+        assert.equal(details.children[1].children[0].children[0].href, `/chalisa/chaupai-01/?lang=${lang}`);
+    }
 });

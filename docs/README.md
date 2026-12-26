@@ -12,6 +12,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 | Build and validate changes | [Validation](guides/validation.md) |
 | Deploy the API Worker and manage hosting | [Deployment](guides/cloudflare-worker-setup.md) |
 | Access authenticated Cloudflare views | [Observability](guides/observability.md) |
+| Configure Guidance passage selection and compare retrieval | [Guidance retrieval](guides/guidance-retrieval.md) |
 | Configure embedding providers and matching indexes | [Embeddings](guides/embedding-provider-switching.md) |
 | Understand the site architecture | [Tech stack](reference/tech-stack.md) |
 

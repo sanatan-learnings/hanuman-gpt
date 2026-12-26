@@ -1,3 +1,4 @@
+import { normalizeRetrievalConfig, retrieveSemanticVerses, retrieveKeywordVerses } from './guidance-retrieval.mjs';
 import { createBrowserReporter } from './operational-client.mjs';
 import { elapsed } from './operational-events.mjs';
 import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
@@ -24,7 +25,7 @@ let isProcessing = false;
 
 // Configuration
 const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
-const TOP_K = 3; // Number of relevant verses to retrieve
+const GUIDANCE_CONFIG = normalizeRetrievalConfig(window.GUIDANCE_CONFIG);
 const EMBEDDINGS_CONFIG = (typeof window !== 'undefined' && window.EMBEDDINGS_CONFIG)
     ? window.EMBEDDINGS_CONFIG
     : {};
@@ -630,34 +631,6 @@ function detectLanguage(text) {
     return devanagariRegex.test(text) ? 'hi' : 'en';
 }
 
-/**
- * Calculate cosine similarity between two vectors
- */
-function cosineSimilarity(vecA, vecB) {
-    if (vecA.length !== vecB.length) {
-        throw new Error('Vectors must have same length');
-    }
-
-    let dotProduct = 0;
-    let magnitudeA = 0;
-    let magnitudeB = 0;
-
-    for (let i = 0; i < vecA.length; i++) {
-        dotProduct += vecA[i] * vecB[i];
-        magnitudeA += vecA[i] * vecA[i];
-        magnitudeB += vecB[i] * vecB[i];
-    }
-
-    magnitudeA = Math.sqrt(magnitudeA);
-    magnitudeB = Math.sqrt(magnitudeB);
-
-    if (magnitudeA === 0 || magnitudeB === 0) {
-        return 0;
-    }
-
-    return dotProduct / (magnitudeA * magnitudeB);
-}
-
 /** Get query vectors using the registered adapter and its matching index dimensions. */
 async function getQueryEmbedding(query) {
     const selection = runtimeEmbeddingsConfig;
@@ -684,105 +657,15 @@ async function getQueryEmbedding(query) {
     return normalizeEmbeddingResponse(selection, data);
 }
 
-/**
- * Find top-K most relevant verses using keyword-based search
- * (Fallback when embeddings are not available)
- */
-function findRelevantVersesByKeywords(query, lang, k = TOP_K) {
-    const verses = embeddingsData.verses[lang];
-    const queryLower = query.toLowerCase();
-    const queryWords = queryLower.split(/\s+/).filter(w => w.length > 2);
-
-    // Score verses based on keyword matches
-    const scored = verses.map(verse => {
-        let score = 0;
-        const searchText = (
-            verse.title + ' ' +
-            verse.metadata.transliteration + ' ' +
-            verse.metadata.literal_translation + ' ' +
-            verse.metadata.devanagari
-        ).toLowerCase();
-
-        // Count keyword matches
-        queryWords.forEach(word => {
-            if (searchText.includes(word)) {
-                score += 1;
-            }
-        });
-
-        // Boost if query substring appears
-        if (searchText.includes(queryLower)) {
-            score += 5;
-        }
-
-        return { ...verse, similarity: score };
-    });
-
-    // Sort by score and take top-K
-    scored.sort((a, b) => b.similarity - a.similarity);
-
-    // Diversify results across collections to avoid over-clustering on one text.
-    const topScored = diversifyByCollection(scored, k);
-
-    // If no matches, keep diversified default selection.
-    if (topScored[0] && topScored[0].similarity === 0) {
-        console.log('No keyword matches found, using diversified verses as default');
-    }
-
-    return topScored;
+/** Find keyword matches without padding empty searches with unrelated verses. */
+function findRelevantVersesByKeywords(query, lang) {
+    return retrieveKeywordVerses(embeddingsData.verses[lang] || [], query, GUIDANCE_CONFIG).selected;
 }
 
-/**
- * Diversify top results so multiple collections are represented.
- * Keeps per-collection rank order while selecting in round-robin.
- */
-function diversifyByCollection(scoredVerses, k) {
-    const grouped = new Map();
-
-    scoredVerses.forEach(verse => {
-        const collection = verse.collection || inferCollectionFromUrl(verse.url) || 'unknown';
-        if (!grouped.has(collection)) {
-            grouped.set(collection, []);
-        }
-        grouped.get(collection).push(verse);
-    });
-
-    const result = [];
-    let addedInPass = true;
-
-    while (result.length < k && addedInPass) {
-        addedInPass = false;
-        for (const bucket of grouped.values()) {
-            if (bucket.length > 0 && result.length < k) {
-                result.push(bucket.shift());
-                addedInPass = true;
-            }
-        }
-    }
-
-    return result;
-}
-
-/**
- * Find top-K most relevant verses using semantic search
- */
-function findRelevantVerses(queryEmbedding, lang, k = TOP_K) {
-    // Use keyword search as fallback if no query embedding
-    if (!queryEmbedding) {
-        return findRelevantVersesByKeywords(embeddingsData.lastQuery || '', lang, k);
-    }
-
-    const verses = embeddingsData.verses[lang];
-
-    // Calculate similarity scores
-    const scored = verses.map(verse => ({
-        ...verse,
-        similarity: cosineSimilarity(queryEmbedding, verse.embedding)
-    }));
-
-    // Sort by similarity (highest first) and diversify by collection.
-    scored.sort((a, b) => b.similarity - a.similarity);
-    return diversifyByCollection(scored, k);
+/** Rank all verses, then select a bounded, relevance-first context. */
+function findRelevantVerses(queryEmbedding, lang) {
+    if (!queryEmbedding) return findRelevantVersesByKeywords(embeddingsData.lastQuery || '', lang);
+    return retrieveSemanticVerses(embeddingsData.verses[lang] || [], queryEmbedding, GUIDANCE_CONFIG).selected;
 }
 
 /**
@@ -937,15 +820,23 @@ async function handleSendQuery() {
         let relevantVerses;
         if (queryEmbedding) {
             console.log('Finding relevant verses using semantic similarity...');
-            relevantVerses = findRelevantVerses(queryEmbedding, queryLang, TOP_K);
+            relevantVerses = findRelevantVerses(queryEmbedding, queryLang);
         } else {
             if (runtimeEmbeddingsConfig.provider === 'bedrock-cohere') {
                 throw new Error('Bedrock embeddings unavailable: query embedding is empty');
             }
             console.log('No query embedding available for active provider; using keyword fallback.');
-            relevantVerses = findRelevantVersesByKeywords(query, queryLang, TOP_K);
+            relevantVerses = findRelevantVersesByKeywords(query, queryLang);
         }
         reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
+
+        if (!relevantVerses.length) {
+            hideLoading();
+            addMessage('assistant', queryLang === 'hi'
+                ? 'इस प्रश्न के लिए पर्याप्त प्रासंगिक पद नहीं मिले। हनुमानजी की कथाओं, भक्ति या दैनिक जीवन की किसी सीख के बारे में अधिक स्पष्ट प्रश्न पूछें।'
+                : 'I couldn’t find sufficiently relevant passages for this question. Try a more specific question about Hanumanji’s stories, devotion, or lessons for daily life.');
+            return;
+        }
 
         // Step 4: Get GPT guidance
         console.log('Getting spiritual guidance...');
@@ -1040,11 +931,11 @@ function addMessage(role, content, verses = null) {
 
     // Add verse citations if provided
     if (verses && verses.length > 0) {
-        const citationsDiv = document.createElement('div');
+        const citationsDiv = document.createElement('details');
         citationsDiv.className = 'verse-citations';
 
-        const headerText = lang === 'hi' ? 'प्रासंगिक श्लोक:' : 'Relevant Verses:';
-        const header = document.createElement('div');
+        const headerText = lang === 'hi' ? `देखे गए पद (${verses.length})` : `Retrieved passages (${verses.length})`;
+        const header = document.createElement('summary');
         header.className = 'citation-header';
         header.textContent = headerText;
         citationsDiv.appendChild(header);

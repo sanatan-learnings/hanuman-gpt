@@ -1,0 +1,195 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T08:27:46.426Z",
+  "provider": "nvidia-api",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-en",
+      "query": "How do I overcome fear?",
+      "language": "en",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-50",
+        "sundar-kaand/chaupai-29",
+        "hanuman-bahuk/ghanakshari-18",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-15",
+        "hanuman-bahuk/ghanakshari-28",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "bajrang-baan/chaupai-29",
+        "hanuman-bahuk/ghanakshari-29",
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-31",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-52",
+        "sundar-kaand/chaupai-26",
+        "sankat-mochan-hanumanashtak/pada-05",
+        "hanuman-bahuk/ghanakshari-22",
+        "bajrang-baan/chaupai-56",
+        "hanuman-chalisa/chaupai-24"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "8c80749775febc567763c4012f1ed96d2161c5887a670af17bf9a189c28af1b9",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 2269,
+            "completion_tokens": 201,
+            "total_tokens": 2470,
+            "prompt_tokens_details": {
+              "cached_tokens": 2112
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 1911
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "0f1b07246d2d4e9c81c6ddac02eebe38a175afd7c1e77e8af3bb722216be79a1",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1126,
+            "completion_tokens": 268,
+            "total_tokens": 1394,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 4250
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "hanuman-bahuk/ghanakshari-22",
+        "hanuman-chalisa/chaupai-22",
+        "hanuman-bahuk/ghanakshari-18",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-29",
+        "hanuman-stuti/shloka-04"
+      ],
+      "answer": {
+        "source_ids": [
+          "hanuman-stuti/shloka-04",
+          "hanuman-bahuk/ghanakshari-22"
+        ],
+        "reflection": "You have come seeking steadiness amid something that feels frightening. Hanumanji’s example shows a different kind of courage: not the absence of fear, but the choice to remember one’s deeper nature and to place trust beyond the self. When he examined the ghosts and spirits, he did not deny their presence; he faced them with the certainty that he was not alone.",
+        "practices": [
+          "Before the day begins, silently recall a moment when you felt safe in the care of someone who protects you. Let that memory be a small anchor, not a promise of certainty.",
+          "When a fearful thought arises, name it silently—‘this is fear’—and then gently redirect your attention to your breath or to a line from a prayer that comforts you. This is not about banishing the feeling, but about creating a pause.",
+          "At the end of the day, write one line about what you noticed without judgment. This practice mirrors Hanumanji’s habit of examining what arises, not to defeat it, but to keep his mind steady."
+        ],
+        "uncertainty": ""
+      },
+      "sources": [
+        {
+          "id": "hanuman-stuti/shloka-04",
+          "label": "Hanuman Stuti · Shloka 4",
+          "url": "/hanuman-stuti/shloka-04/",
+          "quote": "That person has no fear of any kind and would be victorious in battle. At the royal gate and in a cavern, there is never any fear for that person.",
+          "content_sha256": "dd95cdeeb37f860603fb8102daddcd5eeb9f0e0aa6da2c34017f96fd23fe8f24"
+        },
+        {
+          "id": "hanuman-bahuk/ghanakshari-22",
+          "label": "Hanuman Bahuk · Ghanakshari entry 22",
+          "url": "/hanuman-bahuk/ghanakshari-22/",
+          "quote": "Like a small child swinging from house to house, speaking with a throaty voice, nurtured and fed by the merciful and protective Lord. The brave son of Anjani remembers the essence of his divine nature, and does not forget his own self, placing his trust not in himself, but in the Lord. Today, examine all the ghosts and spirits, demonstrating your capability. King of monkeys, speak the truth to the three worlds, bringing satisfaction. Tolerate the mockery, viewing death as a child's play.",
+          "content_sha256": "50785885e932aef196f96787ab41cb8adad8f87f058fc625452c1aed67524396"
+        }
+      ]
+    },
+    {
+      "case": "fear-hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "language": "hi",
+      "candidate_ids": [
+        "sundar-kaand/chaupai-29",
+        "hanuman-kavacham/shloka-08",
+        "bajrang-baan/chaupai-48",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-54",
+        "bajrang-baan/chaupai-33",
+        "hanuman-bahuk/ghanakshari-23",
+        "bajrang-baan/chaupai-50",
+        "bajrang-baan/chaupai-44",
+        "bajrang-baan/chaupai-45",
+        "sundar-kaand/chaupai-33",
+        "sundar-kaand/chhanda-02",
+        "bajrang-baan/chaupai-24",
+        "hanuman-chalisa/chaupai-33",
+        "bajrang-baan/chaupai-03",
+        "sundar-kaand/chaupai-06",
+        "hanuman-kavacham/shloka-06",
+        "hanuman-kavacham/shloka-13",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chhanda-03"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "a070160810af1617c752d080305c45a9e1f88ed22a287986f91c349144d8aadc",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 2302,
+            "completion_tokens": 57,
+            "total_tokens": 2359,
+            "prompt_tokens_details": {
+              "cached_tokens": 2112
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 809
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "886626aded67808119db2611b8e4f3f96955b57d2f81d07c0d5a970e724bfb7d",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 795,
+            "completion_tokens": 318,
+            "total_tokens": 1113,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 4411
+        }
+      ],
+      "status": "failed",
+      "reranked_ids": [
+        "hanuman-kavacham/shloka-13",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-06"
+      ],
+      "validation_error": "invalid_json",
+      "error": "Invalid, unavailable or unverified model output; raw output omitted"
+    }
+  ]
+}

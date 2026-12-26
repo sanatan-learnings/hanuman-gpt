@@ -42,3 +42,27 @@ The review revision adds offline English/Hindi follow-up regressions and broader
 reference validation. These live reports retain their original prompt hashes;
 they do not evaluate the revised conversational prompt or establish live
 follow-up quality. No additional provider calls were made for that revision.
+
+## Reader-focused guidance pilot, December 26
+
+The subsequent prompt revision asks for a direct, compassionate answer inspired
+by Hanuman ji's example, followed by optional applications and verified sources.
+The UI calls it Guidance; the JSON field remains `reflection`.
+
+- [Lightning final check](guidance-style-lightning.json): English passed the
+  source contract but invented a habit of examining experiences to steady the
+  mind. Hindi failed JSON parsing. **This is not an editorial quality pass.**
+- [OpenAI recovery check](guidance-style-openai.json): English and Hindi passed
+  the source contract and offered practical steps connected to moving forward
+  and devotional trust. This is a small qualitative check, not broad approval;
+  the English answer exceeded the requested 150-word limit and applications
+  remain generated suggestions, not instructions quoted from scripture.
+- [Intermediate attempts](guidance-style-iterations.json) retain validation
+  failures, output-limit failures and prompt hashes rather than selecting only
+  successful runs. Some valid outputs still summarized prayers or invented
+  motives. A lower-temperature Lightning experiment also failed the answer
+  schema and was reverted. Invalid raw output was never retained.
+
+The default remains Lightning with its original settings. OpenAI is still a
+manual recovery choice; no automatic provider fallback was introduced. The
+default-model quality criterion remains unmet, so the PR is held as draft.

@@ -205,6 +205,7 @@ test('one visible Sources section uses canonical labels, exact quotes and langua
         const cited = [{ ...sampleSource, quote: '<b>Exact published translation</b>' }];
         b.context.addMessage('assistant', sampleAnswer, cited);
         const content = list.children[0].children[0];
+        assert.equal(content.children[0].textContent, lang === 'hi' ? 'मार्गदर्शन' : 'Guidance');
         const sections = content.children.filter(node => node.className === 'verse-citations');
         assert.equal(sections.length, 1);
         const section = sections[0];

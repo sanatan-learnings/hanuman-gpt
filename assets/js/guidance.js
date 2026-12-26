@@ -1007,7 +1007,7 @@ function addMessage(role, content, sources = null) {
     };
     if (role === 'assistant' && content && typeof content === 'object') {
         if (content.reflection) {
-            appendText('h3', hi ? 'चिंतन' : 'Reflection');
+            appendText('h3', hi ? 'मार्गदर्शन' : 'Guidance');
             appendText('p', content.reflection);
         }
         if (content.practices.length) {

@@ -66,7 +66,7 @@ to connect the answer to sources. Raw invalid model text is never rendered.
 Prose cannot contain canonical IDs or numbered references in any supported meter,
 including English/Hindi “entry” labels; citations remain application-owned.
 
-Readers see Reflection, optional practical suggestions, and **one visible Sources
+Readers see Guidance, optional practical suggestions, and **one visible Sources
 section containing only cited passages**. Each card links to the verse in the
 current language and quotes its published translation verbatim. There is no
 second model-written reference list or collapsed list of every candidate.
@@ -74,6 +74,21 @@ Canonical IDs, printed references and retrieval order are distinct: Kavacham
 `shloka-04` cannot become “Verse 5” because it was fifth in search results. Where
 printed numbering is unavailable outside the Chalisa, labels explicitly say
 “entry” rather than claiming a printed verse number.
+
+Guidance answers the person's concern through Hanuman ji's example and the
+devotional teachings supported by the passages. It connects a lesson to daily
+life rather than merely summarizing quotations. Suggested steps are applications,
+not invented words or commands from Hanuman ji. Narrative actions and devotees'
+prayers remain distinct. Reranking considers complementary lessons without a
+preferred citation count or a quota for a collection; it cannot recover useful
+passages missing from the candidate pool.
+The JSON field remains named `reflection` for compatibility; the reader sees
+“Guidance” / “मार्गदर्शन”. For a question such as “How do I overcome fear?”, review
+whether the answer addresses the reader, connects an actual lesson to a small
+optional action, and avoids both a quotation-by-quotation summary and generic
+exercises unrelated to the passages. A protection prayer cannot establish that
+Hanuman ji himself felt afraid or explain his motives. These are editorial
+acceptance criteria, not guarantees enforced by JSON validation.
 
 JSON validation establishes source identity and quotation fidelity, not semantic
 entailment. Prompt rules and guards against a few known unsupported fear claims

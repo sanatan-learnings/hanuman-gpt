@@ -89,6 +89,12 @@ async function main() {
             } catch (error) {
                 failed = true; row.status = 'failed';
                 if (['selection_schema', 'selection_limit', 'selection_duplicates', 'selection_unknown_id', 'invalid_json'].includes(error.code)) row.validation_error = error.code;
+                const validationCodes = {
+                    'Invalid grounded answer': 'answer_schema',
+                    'Unverified reference, markup or unsupported claim': 'answer_content',
+                    'The answer reached its output limit. Please retry with a shorter question.': 'output_limit'
+                };
+                if (Object.hasOwn(validationCodes, error.message)) row.validation_error = validationCodes[error.message];
                 row.error = /Provider HTTP [0-9]+/u.test(error.message) ? error.message : 'Invalid, unavailable or unverified model output; raw output omitted';
             }
             records.push(row);
@@ -98,6 +104,7 @@ async function main() {
         await output.writeFile(JSON.stringify({
             scope: 'Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.',
             generated_at: new Date().toISOString(), provider: selection.provider, model: selection.model,
+            model_parameters: { ...selection.profile.options, [selection.profile.token_parameter]: selection.profile.max_output_tokens },
             fixture_sha256: hash(fixtureBytes), config, records
         }, null, 2) + '\n');
     } finally { await output.close(); }

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+teaching_carousel: true
 ---
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
@@ -28,6 +29,8 @@ title: Home
         <a href="{{ '/quiz' | relative_url }}" class="btn-secondary">🧠 <span data-lang="en">Hanuman Quiz</span><span data-lang="hi">हनुमान प्रश्नोत्तरी</span></a>
     </div>
 </div>
+
+{% include home-teachings.html %}
 
 <section class="collections-section">
     <h2><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>

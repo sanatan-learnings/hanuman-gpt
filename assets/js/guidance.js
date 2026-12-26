@@ -2,7 +2,8 @@ import { normalizeRetrievalConfig, retrieveSemanticVerses, retrieveKeywordVerses
 import { createBrowserReporter } from './operational-client.mjs';
 import { elapsed } from './operational-events.mjs';
 import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
-import { buildSystemPrompt } from './chat-prompt.mjs';
+import { buildSystemPrompt, buildRerankPrompt } from './chat-prompt.mjs';
+import { sourceIdentity, loadVerifiedSources, parseSourceSelection, parseGroundedAnswer, unavailableAnswer } from './guidance-sources.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
 
 /**
@@ -22,10 +23,12 @@ let embeddingsData = null;
 let apiKey = null;
 let conversationHistory = [];
 let isProcessing = false;
+const sourceRecordCache = new Map();
 
 // Configuration
 const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
 const GUIDANCE_CONFIG = normalizeRetrievalConfig(window.GUIDANCE_CONFIG);
+const GUIDANCE_COLLECTIONS = window.GUIDANCE_COLLECTIONS || {};
 const EMBEDDINGS_CONFIG = (typeof window !== 'undefined' && window.EMBEDDINGS_CONFIG)
     ? window.EMBEDDINGS_CONFIG
     : {};
@@ -659,28 +662,20 @@ async function getQueryEmbedding(query) {
 
 /** Find keyword matches without padding empty searches with unrelated verses. */
 function findRelevantVersesByKeywords(query, lang) {
-    return retrieveKeywordVerses(embeddingsData.verses[lang] || [], query, GUIDANCE_CONFIG).selected;
+    return retrieveKeywordVerses(embeddingsData.verses[lang] || [], query, GUIDANCE_CONFIG);
 }
 
 /** Rank all verses, then select a bounded, relevance-first context. */
 function findRelevantVerses(queryEmbedding, lang) {
     if (!queryEmbedding) return findRelevantVersesByKeywords(embeddingsData.lastQuery || '', lang);
-    return retrieveSemanticVerses(embeddingsData.verses[lang] || [], queryEmbedding, GUIDANCE_CONFIG).selected;
+    return retrieveSemanticVerses(embeddingsData.verses[lang] || [], queryEmbedding, GUIDANCE_CONFIG);
 }
 
 /**
  * Get spiritual guidance from the configured chat provider
  */
-async function getGuidance(query, verses, lang) {
+async function requestGuidanceChat(messages) {
     try {
-        const systemPrompt = buildSystemPrompt(verses, lang);
-
-        const messages = [
-            { role: 'system', content: systemPrompt },
-            ...conversationHistory,
-            { role: 'user', content: query }
-        ];
-
         const selection = runtimeChatConfig;
         const requestBody = {
             model: selection.model,
@@ -698,7 +693,8 @@ async function getGuidance(query, verses, lang) {
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify(requestBody)
+                body: JSON.stringify(requestBody),
+                signal: AbortSignal.timeout(45000)
             });
         } else {
             if (runtimeChatConfig.provider !== 'openai') {
@@ -713,7 +709,8 @@ async function getGuidance(query, verses, lang) {
                     'Authorization': `Bearer ${apiKey}`,
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify(direct.body)
+                body: JSON.stringify(direct.body),
+                signal: AbortSignal.timeout(45000)
             });
         }
 
@@ -732,6 +729,44 @@ async function getGuidance(query, verses, lang) {
     } catch (error) {
         console.error('Guidance request failed.');
         throw error;
+    }
+}
+
+async function verifyGuidanceCandidates(verses, lang) {
+    return loadVerifiedSources(verses, GUIDANCE_COLLECTIONS, lang, async path => {
+        const response = await fetch(resolveAssetPath(path), { signal: AbortSignal.timeout(15000) });
+        if (!response.ok) throw Error('Published source unavailable');
+        return response.json();
+    }, sourceRecordCache);
+}
+
+async function rerankGuidanceSources(query, sources, lang) {
+    const content = await requestGuidanceChat([
+        { role: 'system', content: buildRerankPrompt(sources, lang, GUIDANCE_CONFIG.context_verse_limit) },
+        ...conversationHistory.filter(turn => turn.role === 'user').slice(-2),
+        { role: 'user', content: query }
+    ]);
+    try { return parseSourceSelection(content, sources, GUIDANCE_CONFIG.context_verse_limit); }
+    catch {
+        const error = Error('Could not verify source selection');
+        error.code = 'guidance_unverified_selection';
+        throw error;
+    }
+}
+
+async function getGuidance(query, sources, lang, diagnostics = null) {
+    const content = await requestGuidanceChat([
+        { role: 'system', content: buildSystemPrompt(sources, lang) },
+        ...conversationHistory,
+        { role: 'user', content: query }
+    ]);
+    try {
+        const answer = parseGroundedAnswer(content, sources);
+        if (diagnostics) diagnostics.answer_validation = 'accepted';
+        return answer;
+    } catch {
+        if (diagnostics) diagnostics.answer_validation = 'rejected';
+        return unavailableAnswer(lang);
     }
 }
 
@@ -817,41 +852,65 @@ async function handleSendQuery() {
             // Keep guidance available for non-Bedrock providers if live embedding lookup fails.
             console.warn('Query embedding failed; using keyword retrieval.');
         }
-        let relevantVerses;
+        let retrieval;
         if (queryEmbedding) {
             console.log('Finding relevant verses using semantic similarity...');
-            relevantVerses = findRelevantVerses(queryEmbedding, queryLang);
+            retrieval = findRelevantVerses(queryEmbedding, queryLang);
         } else {
             if (runtimeEmbeddingsConfig.provider === 'bedrock-cohere') {
                 throw new Error('Bedrock embeddings unavailable: query embedding is empty');
             }
             console.log('No query embedding available for active provider; using keyword fallback.');
-            relevantVerses = findRelevantVersesByKeywords(query, queryLang);
+            retrieval = findRelevantVersesByKeywords(query, queryLang);
         }
-        reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
+        const minimum = queryEmbedding ? GUIDANCE_CONFIG.min_semantic_similarity : GUIDANCE_CONFIG.keyword_min_coverage;
+        const candidates = GUIDANCE_CONFIG.rerank_enabled
+            ? retrieval.candidates.filter(verse => verse.similarity > 0 && verse.similarity >= minimum)
+            : retrieval.selected;
+        let diagnostics = null;
+        if (GUIDANCE_CONFIG.developer_diagnostics) {
+            const describe = verse => {
+                try { return { id: sourceIdentity(verse, GUIDANCE_COLLECTIONS).id, score: verse.similarity }; }
+                catch { return { id: 'invalid-source', score: verse.similarity }; }
+            };
+            diagnostics = { method: queryEmbedding ? 'semantic' : 'keyword',
+                candidates: retrieval.candidates.map(describe), dense_selected: retrieval.selected.map(describe),
+                rerank_enabled: GUIDANCE_CONFIG.rerank_enabled, reranked: [], cited: [] };
+            window.hanumanGuidanceDiagnostics = diagnostics;
+        } else delete window.hanumanGuidanceDiagnostics;
 
-        if (!relevantVerses.length) {
+        if (!candidates.length) {
+            reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
             hideLoading();
-            addMessage('assistant', queryLang === 'hi'
-                ? 'इस प्रश्न के लिए पर्याप्त प्रासंगिक पद नहीं मिले। हनुमानजी की कथाओं, भक्ति या दैनिक जीवन की किसी सीख के बारे में अधिक स्पष्ट प्रश्न पूछें।'
-                : 'I couldn’t find sufficiently relevant passages for this question. Try a more specific question about Hanumanji’s stories, devotion, or lessons for daily life.');
+            addMessage('assistant', unavailableAnswer(queryLang));
+            return;
+        }
+        const verified = await verifyGuidanceCandidates(candidates, queryLang);
+        if (diagnostics) diagnostics.unavailable_sources = verified.failed;
+        if (!verified.sources.length) {
+            const error = Error('No published sources could be verified');
+            error.code = 'guidance_source_unavailable';
+            throw error;
+        }
+        const sources = GUIDANCE_CONFIG.rerank_enabled
+            ? await rerankGuidanceSources(query, verified.sources, queryLang)
+            : verified.sources.slice(0, GUIDANCE_CONFIG.context_verse_limit);
+        if (diagnostics) diagnostics.reranked = sources.map(source => source.id);
+        reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
+        if (!sources.length) {
+            hideLoading();
+            addMessage('assistant', unavailableAnswer(queryLang));
             return;
         }
 
-        // Step 4: Get GPT guidance
-        console.log('Getting spiritual guidance...');
-        const guidance = await getGuidance(query, relevantVerses, queryLang);
-
-        // Hide loading indicator
+        const answer = await getGuidance(query, sources, queryLang, diagnostics);
+        const citedSources = answer.source_ids.map(id => sources.find(source => source.id === id));
+        if (diagnostics) diagnostics.cited = [...answer.source_ids];
         hideLoading();
-
-        // Step 5: Display response with citations
-        addMessage('assistant', guidance, relevantVerses);
-
-        // Step 6: Update conversation history
+        addMessage('assistant', answer, citedSources);
         conversationHistory.push(
             { role: 'user', content: query },
-            { role: 'assistant', content: guidance }
+            { role: 'assistant', content: JSON.stringify(answer) }
         );
 
         // Keep conversation history manageable (last 10 messages)
@@ -869,6 +928,12 @@ async function handleSendQuery() {
         let errorMsg = lang === 'hi'
             ? 'त्रुटि: कुछ गलत हो गया। कृपया पुनः प्रयास करें।'
             : 'Error: Something went wrong. Please try again.';
+
+        if (error.code === 'guidance_unverified_selection' || error.code === 'guidance_source_unavailable') {
+            errorMsg = lang === 'hi'
+                ? 'संबंधित स्रोतों की पुष्टि नहीं हो पाई। कृपया दोबारा प्रयास करें या किसी खास पद के बारे में पूछें।'
+                : 'I couldn’t verify the relevant sources. Please retry or ask about a specific verse.';
+        }
 
         const rateLimitMessage = getChatRateLimitMessage(error, lang);
         if (rateLimitMessage) {
@@ -899,86 +964,47 @@ async function handleSendQuery() {
     }
 }
 
-/**
- * Convert simple markdown to HTML
- */
-function markdownToHtml(text) {
-    return text
-        // Convert **bold** to <strong>
-        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-        // Convert numbered lists to proper HTML
-        .replace(/^(\d+)\.\s+\*\*(.*?)\*\*:/gm, '<br><strong>$1. $2:</strong>')
-        // Add line breaks for newlines
-        .replace(/\n/g, '<br>')
-        // Clean up multiple <br> tags
-        .replace(/(<br>\s*){3,}/g, '<br><br>');
-}
-
-/**
- * Add message to chat
- */
-function addMessage(role, content, verses = null) {
+/** Display plain text and one application-owned Sources section. */
+function addMessage(role, content, sources = null) {
     const messageList = document.getElementById('messageList');
-    const lang = getCurrentLanguage();
-
+    const hi = getCurrentLanguage() === 'hi';
     const messageDiv = document.createElement('div');
     messageDiv.className = `message ${role}`;
-
     const contentDiv = document.createElement('div');
     contentDiv.className = 'message-content';
-    // Convert markdown to HTML for better formatting
-    contentDiv.innerHTML = role === 'assistant' ? markdownToHtml(content) : content;
+    const appendText = (tag, text, parent = contentDiv) => {
+        const node = document.createElement(tag); node.textContent = text; parent.appendChild(node); return node;
+    };
+    if (role === 'assistant' && content && typeof content === 'object') {
+        if (content.reflection) {
+            appendText('h3', hi ? 'चिंतन' : 'Reflection');
+            appendText('p', content.reflection);
+        }
+        if (content.practices.length) {
+            appendText('h3', hi ? 'आज आज़माएँ' : 'Try today');
+            const list = document.createElement('ol');
+            for (const practice of content.practices) appendText('li', practice, list);
+            contentDiv.appendChild(list);
+        }
+        if (content.uncertainty) appendText('p', content.uncertainty).className = 'answer-reading-note';
+    } else appendText('p', String(content));
 
-    // Add verse citations if provided
-    if (verses && verses.length > 0) {
-        const citationsDiv = document.createElement('details');
-        citationsDiv.className = 'verse-citations';
-
-        const headerText = lang === 'hi' ? `देखे गए पद (${verses.length})` : `Retrieved passages (${verses.length})`;
-        const header = document.createElement('summary');
-        header.className = 'citation-header';
-        header.textContent = headerText;
-        citationsDiv.appendChild(header);
-
-        verses.forEach(verse => {
-            const card = document.createElement('div');
-            card.className = 'citation-card';
-
-            const titleContainer = document.createElement('div');
-            titleContainer.className = 'citation-title-container';
-
+    if (sources?.length) {
+        const section = document.createElement('section'); section.className = 'verse-citations';
+        appendText('h3', hi ? `स्रोत (${sources.length})` : `Sources (${sources.length})`, section);
+        appendText('p', hi ? 'प्रकाशित अर्थ' : 'Published translations', section);
+        for (const source of sources) {
+            const card = document.createElement('div'); card.className = 'citation-card';
             const link = document.createElement('a');
-            link.href = BASE_URL + verse.url + (verse.url.includes('?') ? '&' : '?') + 'lang=' + lang;
-            link.textContent = verse.title;
-            titleContainer.appendChild(link);
-
-            // Add collection badge if present
-            const collectionName = verse.metadata?.collection_name || verse.metadata?.collection_key || verse.collection;
-            if (collectionName) {
-                const badge = document.createElement('span');
-                badge.className = 'collection-badge';
-                badge.textContent = collectionName;
-                titleContainer.appendChild(badge);
-            }
-
-            card.appendChild(titleContainer);
-
-            if (verse.metadata.devanagari) {
-                const devanagari = document.createElement('div');
-                devanagari.className = 'citation-devanagari';
-                devanagari.textContent = verse.metadata.devanagari;
-                card.appendChild(devanagari);
-            }
-
-            citationsDiv.appendChild(card);
-        });
-
-        contentDiv.appendChild(citationsDiv);
+            link.href = BASE_URL + source.url + '?lang=' + (hi ? 'hi' : 'en');
+            link.textContent = source.label; card.appendChild(link);
+            appendText('blockquote', source.quote, card).className = 'source-translation';
+            section.appendChild(card);
+        }
+        contentDiv.appendChild(section);
     }
-
     messageDiv.appendChild(contentDiv);
     messageList.appendChild(messageDiv);
-
     scrollToBottom();
 }
 

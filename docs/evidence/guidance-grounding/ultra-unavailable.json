@@ -1,0 +1,57 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T07:54:16.243Z",
+  "provider": "nvidia-api",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-en",
+      "query": "How do I overcome fear?",
+      "language": "en",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-50",
+        "sundar-kaand/chaupai-29",
+        "hanuman-bahuk/ghanakshari-18",
+        "hanuman-stuti/shloka-04",
+        "hanuman-kavacham/shloka-04",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chaupai-15",
+        "hanuman-bahuk/ghanakshari-28",
+        "sankat-mochan-hanumanashtak/pada-02",
+        "bajrang-baan/chaupai-29",
+        "hanuman-bahuk/ghanakshari-29",
+        "hanuman-chalisa/chaupai-22",
+        "sundar-kaand/chaupai-31",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-52",
+        "sundar-kaand/chaupai-26",
+        "sankat-mochan-hanumanashtak/pada-05",
+        "hanuman-bahuk/ghanakshari-22",
+        "bajrang-baan/chaupai-56",
+        "hanuman-chalisa/chaupai-24"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "a134cf13d9c034d99628904c3e0b79c5a1c0776dd80b47f0c435365c42ca5971",
+          "status": "pending",
+          "http_status": 404,
+          "elapsed_ms": 174
+        }
+      ],
+      "status": "failed",
+      "error": "Provider HTTP 404; raw error omitted"
+    }
+  ]
+}

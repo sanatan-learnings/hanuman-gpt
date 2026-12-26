@@ -2,7 +2,8 @@
 const DEFAULTS = Object.freeze({
     candidate_pool_size: 20, context_verse_limit: 6,
     min_semantic_similarity: 0.2, relative_score_floor: 0.7,
-    collection_diversity_bonus: 0.015, keyword_min_coverage: 0.2
+    collection_diversity_bonus: 0.015, keyword_min_coverage: 0.2,
+    rerank_enabled: true, developer_diagnostics: false
 });
 
 export function normalizeRetrievalConfig(value = {}) {
@@ -20,7 +21,9 @@ export function normalizeRetrievalConfig(value = {}) {
         min_semantic_similarity: bounded('min_semantic_similarity', 0, 1),
         relative_score_floor: bounded('relative_score_floor', 0, 1),
         collection_diversity_bonus: bounded('collection_diversity_bonus', 0, 0.05),
-        keyword_min_coverage: bounded('keyword_min_coverage', 0, 1)
+        keyword_min_coverage: bounded('keyword_min_coverage', 0, 1),
+        rerank_enabled: typeof input.rerank_enabled === 'boolean' ? input.rerank_enabled : DEFAULTS.rerank_enabled,
+        developer_diagnostics: input.developer_diagnostics === true
     };
 }
 

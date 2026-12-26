@@ -7,11 +7,14 @@ into the shared [selection module](../../assets/js/guidance-retrieval.mjs).
 | Setting | Default | Meaning |
 | --- | ---: | --- |
 | `candidate_pool_size` | 20 | Consider up to twenty distinct passages after ranking all entries in the query's language. |
-| `context_verse_limit` | 6 | Supply up to six passages to the chat model. |
+| `context_verse_limit` | 6 | Maximum passages selected by the reranker for answer generation. |
 | `min_semantic_similarity` | 0.2 | Minimum cosine similarity for semantic matches. |
-| `relative_score_floor` | 0.7 | Also require at least 70% of the strongest candidate's score. |
+| `relative_score_floor` | 0.7 | Dense-only selection requires 70% of the strongest score; the reranker sees all candidates above the absolute floor. |
 | `collection_diversity_bonus` | 0.015 | Prefer a previously unrepresented collection only when scores are close. Set zero for pure relevance order. |
 | `keyword_min_coverage` | 0.2 | Minimum fraction of distinct non-stopword query tokens matched in keyword fallback. |
+
+| `rerank_enabled` | `true` | Use the selected chat model to rank candidate translations before answering. |
+| `developer_diagnostics` | `false` | Expose passage IDs and scores locally for debugging. |
 
 These are adjustable heuristics, not calibrated relevance probabilities. Limits
 are bounded to 100 candidates and 12 context passages. Invalid configuration
@@ -34,11 +37,48 @@ positive qualifying matches. It does not fill an empty result with default verse
 When selection is empty, Guidance explains that no sufficiently relevant passages
 were found and skips chat generation for that turn.
 
-The same selected passages are sent to chat and placed in a collapsed native
-`details` section labelled “Retrieved passages” / “देखे गए पद”, with a count and
-language-preserving reading links. They are passages supplied to the model, not
-a claim that every passage supports every generated statement. Identifying and
-validating the answer's actual citations remains separate grounding work.
+With reranking enabled, all twenty candidates above the absolute similarity floor
+are eligible, including candidates below the dense-only relative floor. The
+currently selected chat model reads their published translations and returns up
+to six canonical IDs in relevance order, or none. This adds one chat request per
+nonempty turn. There is no automatic model switch, retry or collection quota.
+Setting `rerank_enabled: false` uses the dense-only selection described above.
+
+Before either model step, the browser verifies source identity, collection,
+language and route against the existing `/content/v1/` verse records. It takes
+quotations from their published `literal_translation`, not model output or stale
+indexed summaries. Failed records are omitted; if none can be verified, no answer
+is generated. Successful records are cached for the page session.
+
+The answer model returns a strict JSON object with `source_ids`, `reflection`,
+`practices` and `uncertainty`. IDs must be a unique subset of the supplied passages.
+Invalid selection stops generation; an invalid answer shows a neutral inability
+to connect the answer to sources. Raw invalid model text is never rendered.
+
+Readers see Reflection, optional practical suggestions, and **one visible Sources
+section containing only cited passages**. Each card links to the verse in the
+current language and quotes its published translation verbatim. There is no
+second model-written reference list or collapsed list of every candidate.
+Canonical IDs, printed references and retrieval order are distinct: Kavacham
+`shloka-04` cannot become “Verse 5” because it was fifth in search results. Where
+printed numbering is unavailable outside the Chalisa, labels explicitly say
+“entry” rather than claiming a printed verse number.
+
+JSON validation establishes source identity and quotation fidelity, not semantic
+entailment. Prompt rules and guards against a few known unsupported fear claims
+reduce failures but cannot prove that every reflection or suggestion follows
+from a passage. Published translations also retain their existing editorial
+limitations. Human review remains necessary.
+
+## Developer diagnostics
+
+Only when `developer_diagnostics: true`, inspect
+`window.hanumanGuidanceDiagnostics` in the local browser console. It contains
+candidate IDs/scores, dense selections, reranked IDs, cited IDs and source-loading
+failures. It contains no question or answer text and is not sent as telemetry.
+Leave this disabled for normal publication. Diagnostics are separate from the
+reader's Sources section. Existing bounded operational telemetry remains in use;
+the retrieval duration now includes source verification and reranking.
 
 ## Compare before and after
 
@@ -75,3 +115,26 @@ both enabled embedding models. Existing indexes and model defaults are unchanged
 The normal bounded retrieval telemetry remains unchanged; candidate scores and
 public evaluation questions are recorded by this opt-in tool, not sent as visitor
 telemetry. An empty match is a completed retrieval, not a provider failure.
+
+## Check reranking and answer contracts
+
+Build the current site, load the existing API key into your shell environment,
+and explicitly opt into a public-fixture live check:
+
+```bash
+node scripts/evaluate-guidance-grounding.mjs --site _site \
+  --provider nvidia-api --case fear-en --output /private/tmp/guidance-grounding.json
+```
+
+The default model comes from the provider registry. Optional `--model` must be a
+registered model; OpenAI recovery uses `--provider openai`. The default cases are
+English/Hindi fear, English learning and an unrelated Hindi question. Each case
+makes one reranking request and, only for a nonempty selection, one answer request.
+The tool uses the saved public dense candidate report by default; `--candidates`
+can select another report with the same fixture hash. It records usage, timings,
+validated answers and quoted published sources, never secrets or invalid raw
+model output. Output files are exclusive and calls are not retried automatically.
+
+[Live results and limitations](../evidence/guidance-grounding/README.md) distinguish
+contract checks, provider failures and editorial observations. No model defaults
+or embedding indexes change as part of this work.

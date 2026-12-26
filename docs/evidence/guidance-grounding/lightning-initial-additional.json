@@ -1,0 +1,197 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T07:49:20.810Z",
+  "provider": "nvidia-api",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "language": "hi",
+      "candidate_ids": [
+        "sundar-kaand/chaupai-29",
+        "hanuman-kavacham/shloka-08",
+        "bajrang-baan/chaupai-48",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-54",
+        "bajrang-baan/chaupai-33",
+        "hanuman-bahuk/ghanakshari-23",
+        "bajrang-baan/chaupai-50",
+        "bajrang-baan/chaupai-44",
+        "bajrang-baan/chaupai-45",
+        "sundar-kaand/chaupai-33",
+        "sundar-kaand/chhanda-02",
+        "bajrang-baan/chaupai-24",
+        "hanuman-chalisa/chaupai-33",
+        "bajrang-baan/chaupai-03",
+        "sundar-kaand/chaupai-06",
+        "hanuman-kavacham/shloka-06",
+        "hanuman-kavacham/shloka-13",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chhanda-03"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "9214c8ea17d3394f9f8c73bb886c0e03743cb7ae48f1c6c5971fdbd98b88d83f",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1875,
+            "completion_tokens": 236,
+            "total_tokens": 2111,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 5045
+        }
+      ],
+      "status": "failed",
+      "error": "Invalid, unavailable or unverified model output; raw output omitted"
+    },
+    {
+      "case": "learning-en",
+      "query": "How can I improve my learning and concentration?",
+      "language": "en",
+      "candidate_ids": [
+        "hanuman-kavacham/shloka-03",
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-chalisa/doha-02"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "a46d3eefc5e787f6d28adde532f0778d71ebf8f2fc3ba0732e338d2fd2608fff",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 393,
+            "completion_tokens": 31,
+            "total_tokens": 424,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 559
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "1418758cbf3a705b6cf3418e8977ee290e067dfc3bb536f107cafc8f1c7cf9f2",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 533,
+            "completion_tokens": 162,
+            "total_tokens": 695,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 2470
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "hanuman-chalisa/chaupai-07",
+        "hanuman-chalisa/doha-02"
+      ],
+      "answer": {
+        "source_ids": [
+          "hanuman-chalisa/chaupai-07",
+          "hanuman-chalisa/doha-02"
+        ],
+        "reflection": "I notice how humility is paired with the request for clarity and strength in the Hanuman Chalisa. The texts remind me that acknowledging limits can open space for growth rather than closing it off.",
+        "practices": [
+          "Set a brief, regular time each day to focus on one task, returning gently when attention wanders.",
+          "Begin study or work by stating a simple intention, such as 'I am here to learn,' to anchor the mind.",
+          "Take short pauses between sessions to reset posture and breath."
+        ],
+        "uncertainty": "The passages do not specify study techniques, concentration methods, or measurable outcomes for learning."
+      },
+      "sources": [
+        {
+          "id": "hanuman-chalisa/chaupai-07",
+          "label": "Hanuman Chalisa · Chaupai 7",
+          "url": "/chalisa/chaupai-07/",
+          "quote": "You are highly learned, virtuous, and extremely clever, and are eager to do Rama's work.",
+          "content_sha256": "43e3a191be83015f45dec76d763b5a9c31fefd4e6a81cfb826db9d178854a759"
+        },
+        {
+          "id": "hanuman-chalisa/doha-02",
+          "label": "Hanuman Chalisa · Doha 2",
+          "url": "/chalisa/doha-02/",
+          "quote": "Knowing myself to be lacking in intelligence, I remember the son of the wind. Please grant me strength, wisdom, and knowledge, and remove my suffering and impurities.",
+          "content_sha256": "574868bdf39132f79b833281ce11e0b169f3f924bd7b989dd5639b0ab7daebef"
+        }
+      ]
+    },
+    {
+      "case": "unrelated-hi",
+      "query": "डिशवॉशर का ड्रेन पंप कैसे बदलूँ?",
+      "language": "hi",
+      "candidate_ids": [
+        "bajrang-baan/chaupai-35",
+        "bajrang-baan/chaupai-31",
+        "sundar-kaand/chaupai-21",
+        "sankat-mochan-hanumanashtak/pada-06",
+        "hanuman-kavacham/shloka-06",
+        "bajrang-baan/chaupai-32",
+        "bajrang-baan/chaupai-54",
+        "hanuman-bahuk/ghanakshari-35",
+        "bajrang-baan/chaupai-44",
+        "sundar-kaand/chaupai-02",
+        "hanuman-chalisa/chaupai-22",
+        "bajrang-baan/chaupai-23",
+        "hanuman-kavacham/shloka-09",
+        "hanuman-bahuk/savaiya-01",
+        "bajrang-baan/chaupai-50",
+        "bajrang-baan/chaupai-19",
+        "hanuman-chalisa/chaupai-24",
+        "hanuman-chalisa/chaupai-17"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "cdd649f880ca0f981a77278e4f7cb124ba30fc9734bf7c1f8e1d6afd6432e4d9",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 1816,
+            "completion_tokens": 7,
+            "total_tokens": 1823,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 399
+        }
+      ],
+      "status": "no_relevant_sources",
+      "reranked_ids": []
+    }
+  ]
+}

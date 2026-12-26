@@ -1,0 +1,118 @@
+{
+  "scope": "Real public-fixture reranking and grounded-answer contract check. Source IDs and exact quotations are validated; this does not prove semantic correctness of every generated reflection.",
+  "generated_at": "2026-12-26T07:51:12.306Z",
+  "provider": "nvidia-api",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "fixture_sha256": "d29dd2cf8ffcafe07d9d0bfe37c86f7b01964167930abb84c7c0ab1b3fab9515",
+  "config": {
+    "candidate_pool_size": 20,
+    "context_verse_limit": 6,
+    "min_semantic_similarity": 0.2,
+    "relative_score_floor": 0.7,
+    "collection_diversity_bonus": 0.015,
+    "keyword_min_coverage": 0.2,
+    "rerank_enabled": true,
+    "developer_diagnostics": false
+  },
+  "records": [
+    {
+      "case": "fear-hi",
+      "query": "मैं डर को कैसे दूर करूँ?",
+      "language": "hi",
+      "candidate_ids": [
+        "sundar-kaand/chaupai-29",
+        "hanuman-kavacham/shloka-08",
+        "bajrang-baan/chaupai-48",
+        "hanuman-chalisa/chaupai-18",
+        "bajrang-baan/chaupai-54",
+        "bajrang-baan/chaupai-33",
+        "hanuman-bahuk/ghanakshari-23",
+        "bajrang-baan/chaupai-50",
+        "bajrang-baan/chaupai-44",
+        "bajrang-baan/chaupai-45",
+        "sundar-kaand/chaupai-33",
+        "sundar-kaand/chhanda-02",
+        "bajrang-baan/chaupai-24",
+        "hanuman-chalisa/chaupai-33",
+        "bajrang-baan/chaupai-03",
+        "sundar-kaand/chaupai-06",
+        "hanuman-kavacham/shloka-06",
+        "hanuman-kavacham/shloka-13",
+        "bajrang-baan/chaupai-19",
+        "sundar-kaand/chhanda-03"
+      ],
+      "stages": [
+        {
+          "stage": "rerank",
+          "prompt_sha256": "da6068c1fe98be4458ee76b1ce77b924c2cc7b4ded2b651a625389afcdaa2141",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 2171,
+            "completion_tokens": 34,
+            "total_tokens": 2205,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 993
+        },
+        {
+          "stage": "answer",
+          "prompt_sha256": "ee029f55c554b7ef716af07a28d19499dcea14c639a300d0764ca69e2b41dbd9",
+          "status": "completed",
+          "http_status": 200,
+          "usage": {
+            "prompt_tokens": 549,
+            "completion_tokens": 271,
+            "total_tokens": 820,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "elapsed_ms": 4293
+        }
+      ],
+      "status": "valid_contract",
+      "reranked_ids": [
+        "sundar-kaand/chaupai-29",
+        "bajrang-baan/chaupai-19"
+      ],
+      "answer": {
+        "source_ids": [
+          "sundar-kaand/chaupai-29",
+          "bajrang-baan/chaupai-19"
+        ],
+        "reflection": "मैं रघुपति के भक्त के रूप में अपने हृदय में स्मरण करता हूँ कि राम-भक्ति ने हनुमान को विशाल पर्वत को बिना डरे चढ़ने और प्रकृति के सभी तत्वों के बीच सुरक्षित रहने की शक्ति दी। यह स्मरण मुझे अपने भीतर वही साहस खोजने के लिए प्रेरित करता है।",
+        "practices": [
+          "प्रातः स्मरण करते हुए हनुमान चालीसा या कोई भी आरती पढ़ना और अपने दिन की शुरूआत भगवती स्मरण से करना",
+          "दिन भर में छोटी-छोटी स्थितियों में 'जय श्री राम' जप कर अपने मन को केन्द्रित करना",
+          "रात्रि में अपने अनुभवों पर विचार करते हुए उनमें हनुमान जी की कृपा को पहचानना"
+        ],
+        "uncertainty": "मैं यह निश्चित रूप से नहीं कह सकता कि इन प्रथाओं से सभी डर दूर हो जाएंगे, क्योंकि प्रत्येक व्यक्ति की आध्यात्मिक यात्रा और परिस्थितियाँ भिन्न होती हैं।"
+      },
+      "sources": [
+        {
+          "id": "sundar-kaand/chaupai-29",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 29",
+          "url": "/sundar-kaand/chaupai-29/",
+          "quote": "उसने आगे एक विशाल पर्वत देखा, उसकी ओर दौड़ा और उस पर चढ़ गया, अपने डर को त्यागते हुए।",
+          "content_sha256": "c281fbef62ca67b785e9a304b205cd63309bea705c708acf460e7063e4a494d7"
+        },
+        {
+          "id": "bajrang-baan/chaupai-19",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 19",
+          "url": "/bajrang-baan/chaupai-19/",
+          "quote": "वन, उपवन, जल, थल और घर में, हम तुम्हारी शक्ति के कारण नहीं डरते।",
+          "content_sha256": "51dd0e6b8ae711dc6ad0f9cfe53026a8a11793a1f8600d0a8efb9689a2e10e5b"
+        }
+      ]
+    }
+  ]
+}

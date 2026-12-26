@@ -1,3 +1,4 @@
+import * as guidanceSources from '../assets/js/guidance-sources.mjs';
 import * as guidanceRetrieval from '../assets/js/guidance-retrieval.mjs';
 import { createBrowserReporter } from '../assets/js/operational-client.mjs';
 import { elapsed } from '../assets/js/operational-events.mjs';
@@ -10,7 +11,7 @@ import embeddingProviders from '../_data/embedding-providers.json' with { type: 
 import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
 import * as embeddingProtocol from '../assets/js/embedding-protocol.mjs';
 import * as chatProtocol from '../assets/js/chat-protocol.mjs';
-import { buildSystemPrompt } from '../assets/js/chat-prompt.mjs';
+import { buildSystemPrompt, buildRerankPrompt } from '../assets/js/chat-prompt.mjs';
 const source = fs.readFileSync(new URL('../assets/js/guidance.js', import.meta.url), 'utf8').replace(/^import .*?;\n/gm, '');
 function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     const providers = structuredClone(embeddingProviders), indexes = structuredClone(embeddingIndexes);
@@ -26,7 +27,7 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     }
     const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
-        createBrowserReporter, elapsed, ...guidanceRetrieval,
+        createBrowserReporter, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
         window: { GUIDANCE_CONFIG: options.guidance, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
@@ -254,9 +255,19 @@ test('index load telemetry records success and failure without retaining stale v
     assert.doesNotMatch(JSON.stringify(b.events), /private-index-error/);
 });
 
-test('real query pipeline reports one retrieval outcome across semantic, fallback and failure paths', async () => {
-    for (const scenario of ['semantic', 'embedding_error', 'empty_embedding', 'retrieval_error', 'chat_error']) {
+function verifiedFlow(b) {
+    b.context.verifyGuidanceCandidates = async verses => ({ sources: verses.map(verse => ({
+        id: `${verse.collection || 'hanuman-chalisa'}/${verse.url.split('/').filter(Boolean).at(-1)}`,
+        collection: verse.collection || 'hanuman-chalisa', url: verse.url,
+        label: 'Verified label', quote: 'Published translation'
+    })), failed: [] });
+    b.context.rerankGuidanceSources = async (_query, sources) => sources;
+}
+
+test('real query pipeline reports one bounded retrieval outcome across ranking and failure stages', async () => {
+    for (const scenario of ['semantic', 'embedding_error', 'empty_embedding', 'retrieval_error', 'rerank_error', 'source_error', 'chat_error']) {
         const b = telemetryBrowser();
+        verifiedFlow(b);
         b.elements.set('queryInput', { value: 'private-question-sentinel' });
         for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
         b.context.detectLanguage = () => 'en';
@@ -265,31 +276,35 @@ test('real query pipeline reports one retrieval outcome across semantic, fallbac
             if (scenario === 'embedding_error') throw Error('private-error-sentinel');
             return scenario === 'empty_embedding' ? null : [1, 2];
         };
+        const row = { url: '/chalisa/chaupai-26/', similarity: 1 };
         b.context.findRelevantVerses = () => {
             if (scenario === 'retrieval_error') throw Error('private-error-sentinel');
-            return [{ url: '/chalisa/chaupai-26/' }];
+            return { candidates: [row], selected: [row] };
         };
-        b.context.findRelevantVersesByKeywords = () => [{ url: '/chalisa/chaupai-26/' }];
-        b.context.getGuidance = async () => {
+        b.context.findRelevantVersesByKeywords = () => ({ candidates: [row], selected: [row] });
+        if (scenario === 'source_error') b.context.verifyGuidanceCandidates = async () => ({ sources: [], failed: ['hanuman-chalisa/chaupai-26'] });
+        if (scenario === 'rerank_error') b.context.rerankGuidanceSources = async () => { throw Error('private-error-sentinel'); };
+        b.context.getGuidance = async (_query, sources) => {
             if (scenario === 'chat_error') throw Error('private-error-sentinel');
-            return 'private-answer-sentinel';
+            return { source_ids: [sources[0].id], reflection: 'private-answer-sentinel', practices: [], uncertainty: '' };
         };
         b.run("embeddingsData = { verses: { en: [], hi: [] } }; apiKey = 'private-key-sentinel'");
         await b.context.handleSendQuery();
         await new Promise(resolve => setImmediate(resolve));
         assert.equal(b.events.length, 1, scenario);
-        const event = b.events[0];
+        const event = b.events[0], retrievalFailed = ['retrieval_error', 'rerank_error', 'source_error'].includes(scenario);
         assert.equal(event.event, 'retrieval');
-        assert.equal(event.outcome, scenario === 'retrieval_error' ? 'failure' : 'success');
-        assert.equal(event.method, ['embedding_error', 'empty_embedding'].includes(scenario) ? 'keyword' : scenario === 'retrieval_error' ? 'none' : 'semantic');
-        assert.equal(event.reason, scenario === 'embedding_error' ? 'query_embedding_failed' : scenario === 'empty_embedding' ? 'query_embedding_empty' : scenario === 'retrieval_error' ? 'retrieval_failed' : 'none');
+        assert.equal(event.outcome, retrievalFailed ? 'failure' : 'success');
+        assert.equal(event.method, retrievalFailed ? 'none' : ['embedding_error', 'empty_embedding'].includes(scenario) ? 'keyword' : 'semantic');
+        assert.equal(event.reason, retrievalFailed ? 'retrieval_failed' : scenario === 'embedding_error' ? 'query_embedding_failed' : scenario === 'empty_embedding' ? 'query_embedding_empty' : 'none');
         assert.equal(b.run('isProcessing'), false);
         assert.doesNotMatch(JSON.stringify(b.events), /private-/);
         if (scenario === 'semantic') assert.equal(b.run('conversationHistory.length'), 2);
+        assert.equal(b.context.window.hanumanGuidanceDiagnostics, undefined);
     }
 });
 
-test('no matching passages produce a bilingual message without a chat request or invented history', async () => {
+test('no candidates produce a bilingual message without a chat request or invented history', async () => {
     for (const lang of ['en', 'hi']) {
         const b = browser();
         const messages = [];
@@ -298,32 +313,64 @@ test('no matching passages produce a bilingual message without a chat request or
         b.context.addMessage = (...args) => messages.push(args);
         b.context.detectLanguage = () => lang;
         b.context.getQueryEmbedding = async () => [1, 0];
-        b.context.findRelevantVerses = () => [];
+        b.context.findRelevantVerses = () => ({ candidates: [], selected: [] });
         b.context.getGuidance = async () => { throw Error('Chat must not be called for empty context'); };
         b.run("embeddingsData = { verses: { en: [], hi: [] } }");
         await b.context.handleSendQuery();
         assert.equal(messages.length, 2);
         assert.equal(messages[1][0], 'assistant');
-        assert.match(messages[1][1], lang === 'hi' ? /पर्याप्त प्रासंगिक पद नहीं मिले/ : /couldn’t find sufficiently relevant/);
+        assert.match(messages[1][1].uncertainty, lang === 'hi' ? /विश्वसनीय/ : /couldn’t reliably/);
         assert.equal(b.run('conversationHistory.length'), 0);
         assert.equal(b.run('isProcessing'), false);
     }
 });
 
-test('runtime passage limits reach the model context through the real retrieval functions', async () => {
+test('configured dense-only limits reach the answer and only actual citations reach the UI', async () => {
     for (const limit of [2, 6]) {
-        const b = browser({}, false, false, { guidance: { context_verse_limit: limit } });
+        const b = browser({}, false, false, { guidance: { context_verse_limit: limit, rerank_enabled: false } });
+        verifiedFlow(b);
         b.elements.set('queryInput', { value: 'courage' });
-        for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        let displayed;
+        b.context.addMessage = (role, _answer, sources) => { if (role === 'assistant') displayed = sources; };
         b.context.getQueryEmbedding = async () => [1, 0];
         b.run(`embeddingsData = { verses: { en: Array.from({ length: 8 }, (_, i) => ({
-            collection: 'hanuman-chalisa', url: '/chalisa/v' + i + '/', embedding: [1, 0],
+            collection: 'hanuman-chalisa', url: '/chalisa/chaupai-0' + (i + 1) + '/', embedding: [1, 0],
             title: 'Passage ' + i, metadata: { literal_translation: 'Courage in service' }
         })), hi: [] } }`);
         let supplied;
-        b.context.getGuidance = async (_query, verses) => { supplied = verses; return 'Answer'; };
+        b.context.getGuidance = async (_query, sources) => {
+            supplied = sources;
+            return { source_ids: [sources[0].id], reflection: 'A small practical step.', practices: [], uncertainty: '' };
+        };
+        b.context.rerankGuidanceSources = async () => { throw Error('Reranking was disabled'); };
         await b.context.handleSendQuery();
         assert.equal(supplied.length, limit);
         assert.equal(new Set(supplied.map(v => v.collection)).size, 1);
+        assert.equal(displayed.length, 1);
+        assert.equal(displayed[0].id, supplied[0].id);
     }
+});
+
+test('reranking can select a directly relevant candidate outside the old relative cutoff', async () => {
+    const b = browser({}, false, false, { guidance: { developer_diagnostics: true } });
+    verifiedFlow(b);
+    b.elements.set('queryInput', { value: 'private-question-sentinel' });
+    for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+    b.context.getQueryEmbedding = async () => [1, 0];
+    b.run("embeddingsData = { verses: { en: [], hi: [] } }");
+    const first = { url: '/bajrang-baan/chaupai-50/', collection: 'bajrang-baan', similarity: 0.41 };
+    const later = { url: '/chalisa/chaupai-22/', collection: 'hanuman-chalisa', similarity: 0.268 };
+    b.context.findRelevantVerses = () => ({ candidates: [first, later], selected: [first] });
+    b.context.rerankGuidanceSources = async (_query, sources) => {
+        assert.equal(sources.length, 2);
+        return [sources[1]];
+    };
+    b.context.getGuidance = async (_query, sources) => ({ source_ids: [sources[0].id], reflection: 'A practical reflection.', practices: [], uncertainty: '' });
+    await b.context.handleSendQuery();
+    const report = b.context.window.hanumanGuidanceDiagnostics;
+    assert.equal(report.reranked[0], 'hanuman-chalisa/chaupai-22');
+    assert.equal(report.cited[0], 'hanuman-chalisa/chaupai-22');
+    assert.equal(report.candidates.length, 2);
+    assert.doesNotMatch(JSON.stringify(report), /private-question-sentinel|practical reflection|Published translation/);
 });

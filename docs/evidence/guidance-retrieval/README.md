@@ -40,3 +40,7 @@ This change fixes the three-slot restriction and hard collection rotation. It
 does not establish grounded answer quality or solve the remaining ranking/content
 issues. A dedicated reranker, broader relevance labels and model/language-specific
 threshold evaluation remain follow-up work. See [configuration and rerun instructions](../../guides/guidance-retrieval.md).
+
+These are dense-selection results from the first implementation stage. The
+subsequent [reranking and citation-contract checks](../guidance-grounding/README.md)
+address the English fear omission and unrelated Hindi control without a collection quota.

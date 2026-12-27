@@ -4,6 +4,7 @@ title: Home
 home: true
 teaching_carousel: true
 ---
+{% include continue-reading.html %}
 <div class="home-intro">
     <div class="home-intro-copy">
         <h2><span data-lang="en">Meet Hanuman Ji</span><span data-lang="hi">हनुमान जी से मिलिए</span></h2>
@@ -16,7 +17,7 @@ teaching_carousel: true
 </div>
 
 <section class="home-start" aria-labelledby="home-start-heading">
-    <h2 id="home-start-heading"><span data-lang="en">Where would you like to begin?</span><span data-lang="hi">आप कहां से शुरुआत करना चाहेंगे?</span></h2>
+    <h2 id="home-start-heading" tabindex="-1"><span data-lang="en">Where would you like to begin?</span><span data-lang="hi">आप कहां से शुरुआत करना चाहेंगे?</span></h2>
     <div class="home-paths">
         <a class="home-path" href="{{ '/learn/foundations/who-is-hanumanji/' | relative_url }}?lang=en" data-fixed-lang="en">
             <span class="home-path-icon" aria-hidden="true">🌱</span>
@@ -54,6 +55,7 @@ teaching_carousel: true
 
 <section class="collections-section" aria-labelledby="sacred-texts">
     <h2 id="sacred-texts" tabindex="-1"><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>
+    {% include collection-feature-legend.html %}
     {% include collections-grid.html %}
 </section>
 

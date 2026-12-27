@@ -224,3 +224,73 @@
         font-size: 0.88rem;
     }
 }
+
+/* Feature availability and local reading history. */
+.home-page [hidden] { display: none !important; }
+.home-resume {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    margin: 0 0 1.5rem;
+    border: 1px solid #d5b899;
+    border-radius: 10px;
+    background: #fff8ed;
+    color: #443429;
+}
+.home-resume h2 { margin: 0 0 .3rem; font-size: 1rem; }
+.home-resume a { color: #793915; font-weight: 600; text-underline-offset: 3px; }
+.home-resume p { margin: .25rem 0 0; font-size: .85rem; }
+.home-resume button {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: .5rem .75rem;
+    border: 1px solid #866347;
+    border-radius: 6px;
+    background: #fff;
+    color: #563b26;
+    cursor: pointer;
+    font: inherit;
+    font-size: .85rem;
+}
+.collection-legend {
+    margin-top: 1rem;
+    padding: .9rem 1rem;
+    border: 1px solid #d9cec0;
+    border-radius: 8px;
+    color: #4d4034;
+    background: #fffaf3;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+.collection-legend summary, .collection-coverage summary { cursor: pointer; min-height: 44px; padding: .25rem 0; font-weight: 600; }
+.collection-legend p { margin: .75rem 0; }
+.collection-legend ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+:is(.home-page, .library-page) .collections-grid { gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+:is(.home-page, .library-page) .collection-card-overlay { background: rgba(255,255,255,.96); flex: 1; padding: 1.25rem; }
+:is(.home-page, .library-page) .collection-card { min-width: 0; }
+.collection-card-main { display: flex; flex-direction: column; flex: 1; color: inherit; text-decoration: none; }
+:is(.home-page, .library-page) .collection-header { align-items: flex-start; gap: .7rem; }
+:is(.home-page, .library-page) .collection-icon { font-size: 1.7rem; }
+:is(.home-page, .library-page) .collection-title { min-width: 0; }
+:is(.home-page, .library-page) .collection-title h3 { font-size: 1.2rem; line-height: 1.35; overflow-wrap: anywhere; }
+:is(.home-page, .library-page) .collection-author { font-size: .8rem; font-weight: 400; }
+:is(.home-page, .library-page) .collection-description { font-weight: 400; font-size: .95rem; margin-bottom: .75rem; }
+:is(.home-page, .library-page) .collection-link { color: #863b17; font-size: .9rem; }
+.collection-publication { color: #514232; font-size: .82rem; margin-bottom: .65rem; }
+.collection-features { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; list-style: none; margin: 1rem 0 0; padding: .85rem 0; border-top: 1px solid #ddd3c7; }
+.collection-feature-label { display: block; color: #453b30; font-size: .85rem; font-weight: 600; }
+.collection-feature-status { color: #554a3f; font-size: .78rem; }
+.collection-coverage { border-top: 1px solid #ddd3c7; font-size: .82rem; color: #4b4035; }
+.collection-coverage p { margin: .5rem 0; }
+.collection-coverage dl { margin: .5rem 0; }
+.collection-coverage dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding: .25rem 0; }
+.collection-coverage dd { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
+.collection-support-gap { font-weight: 600; }
+:is(.home-page, .library-page) :is(.collection-card-main, .collection-legend summary, .collection-coverage summary, .home-resume a, .home-resume button):focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
+.home-daily-label { color: #624c39; font-size: .85rem; }
+@media (max-width: 480px) {
+    .home-resume { align-items: flex-start; flex-direction: column; }
+    :is(.home-page, .library-page) .collection-card-overlay { padding: 1rem; }
+}

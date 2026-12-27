@@ -5,7 +5,7 @@ function switchLanguage(lang) {
     currentUrl.searchParams.set('lang', lang);
 
     // Store preference
-    localStorage.setItem('preferredLanguage', lang);
+    try { localStorage.setItem('preferredLanguage', lang); } catch { /* URL language still works without storage. */ }
 
     // Reload page with new language parameter
     window.location.href = currentUrl.toString();
@@ -15,8 +15,8 @@ function switchLanguage(lang) {
 function getCurrentLanguage() {
     const urlParams = new URLSearchParams(window.location.search);
     const urlLang = urlParams.get('lang');
-    const storedLang = localStorage.getItem('preferredLanguage');
-    return urlLang || storedLang || 'en';
+    if (urlLang) return urlLang;
+    try { return localStorage.getItem('preferredLanguage') || 'en'; } catch { return 'en'; }
 }
 
 // Update all navigation links to preserve language parameter

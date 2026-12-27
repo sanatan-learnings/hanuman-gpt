@@ -1,0 +1,68 @@
+# Reading experiences are editorial; availability is generated from published content.
+experiences:
+  hanuman-chalisa:
+    en: Read the complete prayer, then explore each verse.
+    hi: पूरी प्रार्थना पढ़ें, फिर हर पद का अर्थ जानें।
+  sundar-kaand:
+    en: Follow Hanuman Ji’s journey to Lanka through the verses published so far.
+    hi: अब तक प्रकाशित पदों से हनुमान जी की लंका यात्रा जानें।
+  bajrang-baan:
+    en: Explore a prayer calling on Hanuman Ji for protection.
+    hi: हनुमान जी से रक्षा की प्रार्थना का पाठ और अर्थ जानें।
+  hanuman-bahuk:
+    en: Explore a personal prayer to Hanuman Ji in a time of illness.
+    hi: बीमारी के समय हनुमान जी से की गई व्यक्तिगत प्रार्थना जानें।
+  sankat-mochan-hanumanashtak:
+    en: Read eight verses remembering Hanuman Ji’s help in times of difficulty.
+    hi: कठिन समय में हनुमान जी की सहायता का स्मरण करते आठ पद पढ़ें।
+  hanuman-kavacham:
+    en: Read a Sanskrit prayer invoking Hanuman Ji’s protection.
+    hi: हनुमान जी से रक्षा की संस्कृत प्रार्थना पढ़ें।
+  hanuman-stuti:
+    en: Begin with four Sanskrit verses remembering Hanuman Ji’s twelve names.
+    hi: हनुमान जी के बारह नामों का स्मरण करते चार संस्कृत श्लोकों से शुरुआत करें।
+  hanumat-pancharatnam:
+    en: Reflect on Hanuman Ji through a short Sanskrit hymn.
+    hi: एक छोटे संस्कृत स्तोत्र से हनुमान जी का ध्यान करें।
+features:
+  - key: reading
+    icon: अ/A
+    en: Reading · EN/HI
+    hi: पाठ · EN/HI
+  - key: audio
+    icon: ♫
+    en: Audio
+    hi: ऑडियो
+  - key: meaning
+    icon: ≋
+    en: Meaning
+    hi: भावार्थ
+  - key: images
+    icon: ▧
+    en: Images
+    hi: चित्र
+details:
+  - key: original
+    en: Original Devanagari
+    hi: मूल देवनागरी पाठ
+  - key: roman
+    en: Roman transliteration
+    hi: रोमन लिप्यंतरण
+  - key: translation_en
+    en: English translation
+    hi: अंग्रेज़ी अनुवाद
+  - key: translation_hi
+    en: Hindi translation
+    hi: हिंदी अनुवाद
+  - key: meaning_en
+    en: English interpretive meaning
+    hi: अंग्रेज़ी भावार्थ
+  - key: meaning_hi
+    en: Hindi interpretive meaning
+    hi: हिंदी भावार्थ
+  - key: audio
+    en: Audio recitation
+    hi: ऑडियो पाठ
+  - key: images
+    en: Verse images
+    hi: पदों के चित्र

@@ -83,6 +83,35 @@
     outline-offset: 3px;
 }
 
+/* Put the verse link and carousel controls on one line when cards are wide enough. */
+@media (min-width: 1100px) {
+    .home-teachings {
+        position: relative;
+        padding-bottom: calc(1.15rem + 44px + 0.5rem);
+    }
+
+    .home-teaching-link {
+        position: absolute;
+        left: 1.15rem;
+        bottom: 1.15rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+        padding: 0;
+    }
+
+    .home-teachings-controls {
+        position: absolute;
+        right: 1.15rem;
+        bottom: 1.15rem;
+        width: 145px;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+}
+
 @media print {
     .home-teachings-controls {
         display: none;

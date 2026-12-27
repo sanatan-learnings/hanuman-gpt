@@ -69,9 +69,11 @@ calendar date. It is stable within a day and advances on adjacent dates, includi
 DST boundaries. Previous/Next and arrow-key navigation remain manual, with no
 timer. Without JavaScript, the first teaching remains readable.
 
-Reflection, Search and Quiz share a row of equal-width cards on desktop and stack
-on mobile. Reflection uses a short curated title and bilingual practice from
+All six homepage cards share one grid with equal widths and heights on desktop;
+they stack with natural content heights on mobile. Reflection, Search and Quiz
+form the second row. Reflection uses a short curated title and bilingual practice from
 `_data/home-teachings.yml`; full teachings remain on the linked verse pages.
+The collection feature legend sits below the cards on the homepage and Library.
 Cream, lavender and aqua backgrounds distinguish the cards with equal borders.
 
 ## Checks

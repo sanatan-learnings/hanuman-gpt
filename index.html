@@ -43,22 +43,19 @@ teaching_carousel: true
                 <span class="home-path-action"><span data-lang="en">Ask Hanuman Ji</span><span data-lang="hi">हनुमान जी से पूछें</span> <span aria-hidden="true">→</span></span>
             </div>
         </a>
+        {% include home-teachings.html %}
+        <a class="home-explore-card home-explore-search" href="{{ '/search/' | relative_url }}">
+            <h2><span aria-hidden="true">🔍</span> <span data-lang="en">Search for a verse</span><span data-lang="hi">कोई पद खोजें</span></h2>
+            <p><span data-lang="en">Search across the sacred texts by word or phrase.</span><span data-lang="hi">सभी पवित्र ग्रंथों में शब्द या वाक्यांश से पद खोजें।</span></p>
+            <span class="home-explore-action"><span data-lang="en">Search verses</span><span data-lang="hi">पद खोजें</span> <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="home-explore-card home-explore-quiz" href="{{ '/quiz/' | relative_url }}">
+            <h2><span aria-hidden="true">🧠</span> <span data-lang="en">Test your knowledge</span><span data-lang="hi">अपना ज्ञान परखें</span></h2>
+            <p><span data-lang="en">Try the Hanuman Ji quiz and discover something new along the way.</span><span data-lang="hi">हनुमान जी की प्रश्नोत्तरी आज़माएं और कुछ नया सीखें।</span></p>
+            <span class="home-explore-action"><span data-lang="en">Try the quiz</span><span data-lang="hi">प्रश्नोत्तरी आज़माएं</span> <span aria-hidden="true">→</span></span>
+        </a>
     </div>
 </section>
-
-<div class="home-explore">
-    {% include home-teachings.html %}
-    <a class="home-explore-card home-explore-search" href="{{ '/search/' | relative_url }}">
-        <h2><span aria-hidden="true">🔍</span> <span data-lang="en">Search for a verse</span><span data-lang="hi">कोई पद खोजें</span></h2>
-        <p><span data-lang="en">Find a verse by word, theme or phrase, and explore its meaning.</span><span data-lang="hi">शब्द, विषय या वाक्यांश से पद खोजें और उसका अर्थ जानें।</span></p>
-        <span class="home-explore-action"><span data-lang="en">Search verses</span><span data-lang="hi">पद खोजें</span> <span aria-hidden="true">→</span></span>
-    </a>
-    <a class="home-explore-card home-explore-quiz" href="{{ '/quiz/' | relative_url }}">
-        <h2><span aria-hidden="true">🧠</span> <span data-lang="en">Test your knowledge</span><span data-lang="hi">अपना ज्ञान परखें</span></h2>
-        <p><span data-lang="en">Try the Hanuman Ji quiz and discover something new along the way.</span><span data-lang="hi">हनुमान जी की प्रश्नोत्तरी आज़माएं और कुछ नया सीखें।</span></p>
-        <span class="home-explore-action"><span data-lang="en">Try the quiz</span><span data-lang="hi">प्रश्नोत्तरी आज़माएं</span> <span aria-hidden="true">→</span></span>
-    </a>
-</div>
 
 <section class="collections-section" aria-labelledby="sacred-texts">
     <h2 id="sacred-texts" tabindex="-1"><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>

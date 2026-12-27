@@ -95,7 +95,9 @@
 .home-paths {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 0.9rem;
+    margin-bottom: 2rem;
 }
 
 .home-path {
@@ -168,13 +170,6 @@
     scroll-margin-top: 1rem;
 }
 
-.home-explore {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.9rem;
-    margin: 1.25rem 0 2rem;
-}
-
 .home-explore-card {
     display: flex;
     flex-direction: column;
@@ -239,9 +234,9 @@
         font-size: 0.75rem;
     }
 
-    .home-paths,
-    .home-explore {
+    .home-paths {
         grid-template-columns: 1fr;
+        grid-auto-rows: auto;
         gap: 0.6rem;
     }
 

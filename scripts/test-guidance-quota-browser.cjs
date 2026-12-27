@@ -8,7 +8,14 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
 (async () => {
   const browser = await chromium.launch({ headless: true, ...(process.env.GUIDANCE_TEST_CHROMIUM ? { executablePath: process.env.GUIDANCE_TEST_CHROMIUM } : {}) });
   const context = await browser.newContext();
+  // Verification is a fixture here; backend tests validate actual verification responses.
+  await context.addInitScript(() => { window.turnstile = {
+    render(_, options) { window.fixtureVerify = options.callback; options.callback('fixture-token'); return 'fixture-widget'; },
+    reset() { window.fixtureVerify?.('fixture-token'); }
+  }; });
   let used = 4, limit = 5;
+  let requestStatus = 201;
+  const requests = [];
   const ids = new Set(), questionIds = [], errors = [];
   let html = fs.readFileSync(path.join(root, 'guidance.html'), 'utf8')
     .replace(/^---[\s\S]*?---/, '').replace(/<script>[\s\S]*?<\/script>/g, '')
@@ -25,10 +32,14 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     if (url.pathname === '/') return route.fulfill({ contentType: 'text/html; charset=utf-8', body: html });
     if (url.pathname.startsWith('/assets/js/')) return route.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(path.join(root, url.pathname)) });
     if (process.env.GUIDANCE_TEST_SITE && url.pathname.startsWith('/assets/css/')) return route.fulfill({ contentType: 'text/css', body: fs.readFileSync(path.join(process.env.GUIDANCE_TEST_SITE, url.pathname)) });
+    if (url.pathname === '/quota/requests') {
+      const body = request.postDataJSON(); requests.push(body);
+      return route.fulfill({ status: requestStatus, json: requestStatus === 201 ? { receipt: body.requestId } : { error: { type: 'request_rate_limited' } } });
+    }
     if (url.pathname === '/worker') {
       const body = request.postDataJSON();
       const quota = () => ({ used, limit, remaining: limit === null ? null : Math.max(0, limit - used), serverNow: Date.now(), resetAt: Date.now() + 3600000 });
-      if (body.type === 'guidance_quota') return route.fulfill({ json: { quota: quota(), supportId: 'a'.repeat(64) } });
+      if (body.type === 'guidance_quota') return route.fulfill({ json: { quota: quota(), requestForm: { enabled: true, siteKey: 'fixture-site-key' } } });
       questionIds.push(body.questionId);
       if (!ids.has(body.questionId)) { ids.add(body.questionId); used++; }
       const reply = body.type === 'embeddings' ? { data: [{ embedding: Array(1536).fill(0.1) }] }
@@ -52,9 +63,37 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     assert.equal(new Set(questionIds).size, 1);
     assert.equal(questionIds.length, 2);
     assert.match(await page.locator('#guidanceQuotaTimer').innerText(), /Try again in/);
+    assert.equal(await page.locator('#guidanceQuotaSupportId').count(), 0);
+    assert.doesNotMatch(await page.locator('body').innerText(), /Support ID for limit exceptions/);
+    const fillRequest = async target => {
+      await target.locator('#guidanceLimitRequest > summary').click();
+      await target.locator('#guidanceRequestLimit').selectOption('20');
+      await target.locator('#guidanceRequestDuration').selectOption('7');
+      await target.locator('#guidanceRequestReason').fill('I am studying the sacred texts each evening.');
+      await target.locator('#guidanceRequestEmail').fill('reader@example.com');
+      const countBeforeConsent = requests.length;
+      await target.locator('#guidanceLimitRequestForm button[type="submit"]').click();
+      assert.equal(requests.length, countBeforeConsent);
+      await target.locator('[name="consent"]').check();
+      await target.locator('#guidanceLimitRequestForm button[type="submit"]').click();
+    };
+    await fillRequest(page);
+    await page.waitForFunction(() => document.getElementById('guidanceLimitRequestStatus').textContent.includes('sent for review'));
+    assert.equal(requests.length, 1);
+    assert.equal(requests[0].limit, 20);
+    assert.equal(requests[0].durationDays, 7);
+    assert.equal(requests[0].email, 'reader@example.com');
+    assert.equal(requests[0].supportId, undefined);
+    assert.equal(requests[0].key, undefined);
+    assert.equal(await page.locator('#guidanceRequestEmail').inputValue(), '');
+    assert.doesNotMatch(await page.evaluate(() => JSON.stringify(localStorage)), /reader@example|sacred texts/);
     const tab = await context.newPage();
     await tab.goto('https://guidance.test/');
     await tab.waitForFunction(() => document.getElementById('guidanceQuotaStatus').textContent === 'Daily limit reached.');
+    requestStatus = 429;
+    await fillRequest(tab);
+    await tab.waitForFunction(() => document.getElementById('guidanceLimitRequestStatus').textContent.includes('already submitted'));
+    assert.equal(await tab.locator('#guidanceRequestEmail').inputValue(), 'reader@example.com');
     limit = 20;
     await page.locator('#guidanceQuotaRefresh').click();
     await page.waitForFunction(() => document.getElementById('guidanceQuotaStatus').textContent.includes('15 of 20'));
@@ -77,6 +116,6 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     assert.match(await page.locator('#guidanceQuotaTimer').innerText(), /\d\d:\d\d:\d\d/);
     assert.equal(await page.locator('#guidanceQuotaRefresh').isVisible(), true);
     await page.screenshot({ path: path.join(require('node:os').tmpdir(), 'hanuman-quota-browser-mobile.png'), fullPage: true });
-    console.log('Browser UI: fifth question, shared question ID, countdown, second tab, higher/unlimited exceptions, revocation and Hindi passed.');
+    console.log('Browser UI: quota/countdown, tabs, exceptions, hidden Support ID, request success/throttling/privacy, and mobile Hindi passed.');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

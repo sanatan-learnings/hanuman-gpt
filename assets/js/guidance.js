@@ -4,6 +4,7 @@ import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingRespons
 import { buildSystemPrompt } from './chat-prompt.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
 import { GuidanceQuotaClient } from './guidance-quota.mjs';
+import { initLimitRequestForm } from './guidance-request.mjs';
 
 /**
  * Hanuman Chalisa Spiritual Guidance - RAG System
@@ -25,6 +26,7 @@ let isProcessing = false;
 let guidanceQuota = null;
 let activeQuestionId = null;
 let activeQuestionDay = null;
+let limitRequestForm = null;
 
 function quotaClient() {
     if (!guidanceQuota) guidanceQuota = new GuidanceQuotaClient({ url: WORKER_URL, storage: localStorage,
@@ -44,8 +46,7 @@ function renderGuidanceQuota() {
         if (status.textContent !== text) status.textContent = text;
         if (timer) timer.textContent = exhausted ? guidanceQuota.message(lang).replace(text, '').trim() : '';
     }
-    const support = document.getElementById('guidanceQuotaSupportId');
-    if (support && guidanceQuota?.supportId) support.textContent = guidanceQuota.supportId;
+    limitRequestForm?.update();
     updateSendButton(!isProcessing);
 }
 
@@ -53,6 +54,7 @@ function initGuidanceQuota() {
     if (!WORKER_URL) return;
     document.getElementById('guidanceQuota').hidden = false;
     const client = quotaClient();
+    limitRequestForm = initLimitRequestForm({ workerUrl: WORKER_URL, client, language: getCurrentLanguage });
     void client.refresh();
     setInterval(() => { if (!document.hidden && !isProcessing) client.tick(); }, 1000);
     document.getElementById('guidanceQuotaRefresh').addEventListener('click', () => void client.refresh());

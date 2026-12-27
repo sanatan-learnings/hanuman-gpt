@@ -16,3 +16,9 @@ NVIDIA_API_KEY=
 GUIDANCE_QUOTA_SECRET=
 # Required only for admin exception commands; keep this out of the browser.
 GUIDANCE_QUOTA_ADMIN_TOKEN=
+
+# Optional private limit-request intake. Fine-grained GitHub token: only the
+# hanuman-gpt-support repository, Issues write + implicit Metadata read.
+GUIDANCE_REQUESTS_GITHUB_TOKEN=
+GUIDANCE_REQUESTS_TURNSTILE_SECRET=
+GUIDANCE_REQUESTS_TURNSTILE_SITE_KEY=

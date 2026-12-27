@@ -49,8 +49,8 @@ export class GuidanceQuotaClient {
                 const response = await this.fetch(this.url, { method: 'POST', headers: this.headers(),
                     body: JSON.stringify({ type: 'guidance_quota' }), signal: AbortSignal.timeout(10000) });
                 if (!response.ok) throw new Error('Quota status unavailable');
-                const { quota, supportId } = await response.json();
-                this.supportId = supportId;
+                const { quota, requestForm } = await response.json();
+                this.requestForm = requestForm;
                 this.accept(quota);
             } catch {
                 this.unavailable = true;

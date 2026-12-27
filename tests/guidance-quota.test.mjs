@@ -23,7 +23,7 @@ const mockUpstream = t => t.mock.method(globalThis, 'fetch', async url => String
 const admin = (env, body, token = 'test-admin-secret') => worker.fetch(new Request('https://worker.example/quota/admin', {
     method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify(body)
 }), env);
-const supportId = async v => (await (await v.send({ type: 'guidance_quota' })).json()).supportId;
+const supportId = v => quotaKey(v.browserId, v.ip, v.env.GUIDANCE_QUOTA_SECRET);
 
 test('five questions include embedding + chat once each; sixth and replays never call upstream', async t => {
     const upstream = mockUpstream(t), v = visitor();

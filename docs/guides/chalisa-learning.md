@@ -77,7 +77,7 @@ Reading-progress tracking, new chapter prose, Hindi chapter translation and per-
 
 The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
 
-Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins reviewed source revision `1891ae8c36238cc22d6f83998f6e3753b65654c7` from [guide PR #6](https://github.com/sanatan-learnings/hanuman-guide/pull/6), including the earlier chapter updates and the naming/reading-path convention. Merge that source PR before the companion website PR. This is an explicit pin/import update; source merges are not pulled automatically. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins reviewed source revision `b5842418394a54fc6ea14fde08119449383c4265` from [guide PR #6](https://github.com/sanatan-learnings/hanuman-guide/pull/6), including the earlier chapter updates and the naming/reading-path convention. Merge that source PR before the companion website PR. This is an explicit pin/import update; source merges are not pulled automatically. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
 
 For an existing source checkout, update its remote after the rename:
 

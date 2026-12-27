@@ -12,6 +12,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 | Build and validate changes | [Validation](guides/validation.md) |
 | Deploy the API Worker and manage hosting | [Deployment](guides/cloudflare-worker-setup.md) |
 | Access authenticated Cloudflare views | [Observability](guides/observability.md) |
+| Configure Guidance passage selection and compare retrieval | [Guidance retrieval](guides/guidance-retrieval.md) |
 | Configure embedding providers and matching indexes | [Embeddings](guides/embedding-provider-switching.md) |
 | Understand the site architecture | [Tech stack](reference/tech-stack.md) |
 
@@ -33,7 +34,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 
 ## Understand features and decisions
 
-- [Model decisions](reference/model-decisions.md) — current choices, rejected candidates and evaluation limits.
+- [Model decisions](reference/model-decisions.md) — the single record of choices, recommendations, rejected candidates and evaluation limits.
 - [Sundar Kaand model evaluation](guides/sundar-kaand-model-evaluation.md) — trials and preserved evidence.
 - [Spiritual guidance](reference/spiritual-guidance.md) — retrieval and answer generation.
 - [Book generation](reference/book-generation.md) — printable Hanuman Chalisa books.

@@ -12,13 +12,12 @@ not `_verses` entries or publishable verse pages.
 - [Readable before/after comparison](super-vl-editorial-changes.md): every changed
   field and the reason for the edit.
 - [Complete JSON diff](super-vl-editorial.diff).
-- [Completed OpenAI-hosted ten-entry comparison](openai-comparison/README.md):
-  unedited GPT-6.2 Sol outputs, structural checks, initial review, usage, and
-  recommendation for a further reviewed batch.
-- [Remaining nine Super VL pilot entries](super-vl-batch/README.md): generated
+- [Completed OpenAI-hosted ten-entry comparison](openai-comparison.md):
+  unedited GPT-6.2 Sol outputs, structural checks, initial review and usage.
+- [Remaining nine Super VL pilot entries](super-vl-batch.md): generated
   snapshots, request usage, structural checks, and editorial findings. All nine
   need corrections; the expanded sample does not support unattended generation.
-- [Evaluation decisions and limitations](../../guides/sundar-kaand-model-evaluation.md).
+- [Model decisions](../../reference/model-decisions.md) and [evaluation observations](../../guides/sundar-kaand-model-evaluation.md).
 
 The original generated snapshots are preserved separately from the corrected
 one. No AI-generated snapshot is treated as a translation authority.

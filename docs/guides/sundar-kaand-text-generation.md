@@ -38,7 +38,7 @@ Sundar Kaand is complete. Existing media remains available on older pages.
 
 ## Generation and review record
 
-The [OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+The [OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 preserves all ten **unedited** generated snapshots, request hashes, provider
 usage, initial review and comparison limitations. The
 [publication edit log](../evidence/sundar-kaand-model-evaluation/openai-comparison/publication-edits.json)
@@ -82,7 +82,7 @@ Bahuk pages. Both providers cover all five enabled collections: 199 English and
 199 Hindi entries each. Existing vectors and other existing collection files
 are preserved. No model defaults or query settings changed.
 
-The [coverage and retrieval audit](../evidence/issue-41/README.md) records actual
+The [coverage and retrieval audit](../evidence/embedding-coverage.md) records actual
 generation, counts, compatibility checks and targeted retrieval results. Run
 `./venv/bin/python scripts/check-embedding-coverage.py` to check complete source
 URL coverage without API calls. CI runs the same checks when pages, indexes or

@@ -51,7 +51,10 @@ async function handleChatRequest(body, env, metrics, admit) {
   Object.assign(metrics, { provider: selection.provider, model: selection.model });
   const key = env[selection.providerConfig.secret];
   if (!key) return chatError('The selected chat provider is not configured.', 503, 'configuration_error');
-  const rejection = await admit?.('chat');
+  if (body.chatStage !== undefined && !['rerank', 'answer'].includes(body.chatStage)) {
+    return chatError('Invalid chat stage.', 400, 'invalid_request_error');
+  }
+  const rejection = await admit?.(body.chatStage === 'rerank' ? 'rerank' : 'chat');
   if (rejection) return rejection;
 
   const upstream = buildChatRequest(selection, messages);

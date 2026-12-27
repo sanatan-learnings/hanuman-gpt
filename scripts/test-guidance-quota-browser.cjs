@@ -9,11 +9,15 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
   const browser = await chromium.launch({ headless: true, ...(process.env.GUIDANCE_TEST_CHROMIUM ? { executablePath: process.env.GUIDANCE_TEST_CHROMIUM } : {}) });
   const context = await browser.newContext();
   let used = 4, limit = 5;
+  const sourceId = 'hanuman-chalisa/chaupai-22';
+  const verse = { collection: 'hanuman-chalisa', url: '/chalisa/chaupai-22/', embedding: Array(1536).fill(0.1) };
+  const answer = { source_ids: [sourceId], reflection: 'Find courage through service.', practices: [], uncertainty: '' };
   const ids = new Set(), questionIds = [], errors = [];
   let html = fs.readFileSync(path.join(root, 'guidance.html'), 'utf8')
     .replace(/^---[\s\S]*?---/, '').replace(/<script>[\s\S]*?<\/script>/g, '')
     .replace(/{%[\s\S]*?%}/g, '').replace(/{{[\s\S]*?}}/g, '')
     .replace('<script type="module" src=""></script>', `<script>
+      window.GUIDANCE_COLLECTIONS = { 'hanuman-chalisa': { enabled: true, permalink_base: '/chalisa/', name_en: 'Hanuman Chalisa', name_hi: 'हनुमान चालीसा' } };
       window.EMBEDDINGS_CONFIG = ${JSON.stringify({ provider: 'openai', model: 'text-embedding-3-small', providers: json('embedding-providers'), indexes: json('embedding-indexes') })};
       window.CHAT_CONFIG = ${JSON.stringify({ provider: 'openai', model: 'gpt-5.4-mini', providers: json('chat-providers'), workerUrl: 'https://guidance.test/worker' })};
     </script><script type="module" src="/assets/js/guidance.js"></script>`);
@@ -32,11 +36,18 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
       questionIds.push(body.questionId);
       if (!ids.has(body.questionId)) { ids.add(body.questionId); used++; }
       const reply = body.type === 'embeddings' ? { data: [{ embedding: Array(1536).fill(0.1) }] }
-        : { choices: [{ message: { content: 'Find courage through service.' }, finish_reason: 'stop' }] };
+        : { choices: [{ message: { content: JSON.stringify(body.chatStage === 'rerank' ? { source_ids: [sourceId] } : answer) }, finish_reason: 'stop' }] };
       return route.fulfill({ json: reply, headers: { 'X-Guidance-Quota': JSON.stringify(quota()) } });
     }
     if (url.pathname.endsWith('index.json')) return route.fulfill({ json: { files: [{ path: '/fixture-vectors.json' }] } });
-    if (url.pathname === '/fixture-vectors.json') return route.fulfill({ json: { provider: 'openai', model: 'text-embedding-3-small', dimensions: 1536, verses: { en: [], hi: [] } } });
+    if (url.pathname === '/fixture-vectors.json') return route.fulfill({ json: { provider: 'openai', model: 'text-embedding-3-small', dimensions: 1536, verses: { en: [verse], hi: [verse] } } });
+    if (url.pathname === '/content/v1/en/verses/' + sourceId + '.json' || url.pathname === '/content/v1/hi/verses/' + sourceId + '.json') {
+      return route.fulfill({ json: { schema_version: '1.0', type: 'verse', id: sourceId,
+        collection: 'hanuman-chalisa', language: url.pathname.split('/')[3],
+        canonical_url: 'https://hanumanji.ai/chalisa/chaupai-22/',
+        source: { text: 'सब सुख लहै तुम्हारी सरना। तुम रक्षक काहू को डर ना॥', printed_reference: '22' },
+        content: { literal_translation: 'When you are the protector, there is no fear.' } } });
+    }
     return route.fulfill({ status: 404, body: 'Unknown fixture' });
   });
   try {
@@ -50,7 +61,7 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     await page.waitForFunction(() => document.getElementById('messageList').textContent.includes('Find courage through service'));
     assert.equal(await page.locator('#sendButton').isDisabled(), true);
     assert.equal(new Set(questionIds).size, 1);
-    assert.equal(questionIds.length, 2);
+    assert.equal(questionIds.length, 3);
     assert.match(await page.locator('#guidanceQuotaTimer').innerText(), /Try again in/);
     const tab = await context.newPage();
     await tab.goto('https://guidance.test/');

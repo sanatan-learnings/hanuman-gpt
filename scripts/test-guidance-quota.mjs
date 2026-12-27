@@ -23,8 +23,9 @@ const options = {
         compatibilityDate: '2026-01-29', stripCfConnectingIp: false,
         durableObjects: { GUIDANCE_QUOTA: { className: 'GuidanceQuota', useSQLite: true } },
         bindings: { GUIDANCE_QUOTA_SECRET: 'runtime-test-key', GUIDANCE_QUOTA_ADMIN_TOKEN: token, OPENAI_API_KEY: 'mock-provider-key' },
-        outboundService: () => {
+        outboundService: request => {
             upstreamCalls++;
+            if (new URL(request.url).pathname.endsWith('/embeddings')) return Response.json({ data: [{ embedding: Array(1536).fill(0.1) }] });
             return Response.json({ choices: [{ message: { content: 'Mock guidance.' }, finish_reason: 'stop' }] });
         } }]
 };
@@ -76,13 +77,23 @@ try {
     const inspection = await admin('inspect');
     assert.deepEqual(inspection.audit.map(entry => entry.action), ['set', 'set', 'revoke', 'set', 'expire']);
     assert.equal(upstreamCalls, 7);
+    const stagedHeaders = { 'CF-Connecting-IP': '192.0.2.98', 'X-Guidance-Browser': crypto.randomUUID() };
+    const stagedQuestion = { questionId: crypto.randomUUID(), messages: [{ role: 'user', content: 'Find courage?' }] };
+    assert.equal((await send({ type: 'embeddings', input: 'courage', questionId: stagedQuestion.questionId }, stagedHeaders)).status, 200);
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'rerank' }, stagedHeaders)).status, 200);
+    assert.equal((await status(stagedHeaders)).used, 1);
     await mf.dispose();
     mf = createRuntime();
     url = (await mf.ready).origin;
     assert.equal((await status()).used, 7);
     assert.equal((await question()).status, 429);
     assert.equal((await admin('inspect')).audit.length, 5);
-    console.log('PASS: SQLite concurrency, CLI inspect/grant/unlimited/revoke/expiry, browser/IP isolation, audit and restart persistence; 7 mocked upstream calls.');
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'rerank' }, stagedHeaders)).status, 409);
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'answer' }, stagedHeaders)).status, 200);
+    assert.equal((await send(stagedQuestion, stagedHeaders)).status, 409);
+    assert.equal((await status(stagedHeaders)).used, 1);
+    assert.equal(upstreamCalls, 10);
+    console.log('PASS: SQLite concurrency, CLI inspect/grant/unlimited/revoke/expiry, browser/IP isolation, audit, ranking/answer stages and restart persistence; 10 mocked upstream calls.');
 } finally {
     if (mf) await mf.dispose();
     await rm(directory, { recursive: true, force: true });

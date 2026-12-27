@@ -222,6 +222,7 @@ test('a question spanning midnight completes once without consuming a second dai
     assert.equal((await callQuota(object, { action: 'consume', phase: 'embedding', questionId, questionDay })).status, 200);
     now += 2000;
     await object.alarm();
+    assert.equal((await callQuota(object, { action: 'consume', phase: 'rerank', questionId, questionDay })).status, 200);
     const completion = await callQuota(object, { action: 'consume', phase: 'chat', questionId, questionDay });
     assert.equal(completion.status, 200);
     assert.equal((await completion.json()).quota.used, 0);
@@ -246,4 +247,37 @@ test('quota polling/admin actions do not inflate inference telemetry; daily reje
     assert.ok(!JSON.stringify(events).includes(key));
     assert.ok(!JSON.stringify(events).includes(v.browserId));
     assert.ok(!JSON.stringify(events).includes(v.ip));
+});
+
+
+test('embedding, ranking and answering share one slot, including the fifth question; stages cannot replay', async t => {
+    const upstream = mockUpstream(t), v = visitor();
+    let now = Date.now();
+    t.mock.method(Date, 'now', () => now);
+    for (let n = 1; n <= 5; n++) {
+        const body = chat();
+        assert.equal((await v.send({ type: 'embeddings', input: 'courage', questionId: body.questionId })).status, 200);
+        assert.equal((await v.send({ ...body, chatStage: 'rerank' })).status, 200);
+        const reply = await v.send({ ...body, chatStage: 'answer' });
+        assert.equal(reply.status, 200);
+        assert.equal(JSON.parse(reply.headers.get('X-Guidance-Quota')).used, n);
+        assert.equal((await v.send({ ...body, chatStage: 'rerank' })).status, 409);
+        assert.equal((await v.send({ ...body, chatStage: 'answer' })).status, 409);
+        assert.equal((await v.send(body)).status, 409); // Legacy answer cannot bypass replay protection.
+        now += 61000; // Keep the unchanged short-term limiter independent of the daily allowance.
+    }
+    assert.equal((await v.send({ ...chat(), chatStage: 'rerank' })).status, 429);
+    assert.equal(upstream.mock.callCount(), 15);
+});
+
+test('unknown ranking stages consume nothing; completed answers prohibit late ranking', async t => {
+    const upstream = mockUpstream(t), v = visitor(), body = chat();
+    for (const chatStage of ['other', null, {}, 1]) {
+        assert.equal((await v.send({ ...body, chatStage })).status, 400);
+    }
+    assert.equal((await (await v.send({ type: 'guidance_quota' })).json()).quota.used, 0);
+    assert.equal(upstream.mock.callCount(), 0);
+    assert.equal((await v.send(body)).status, 200);
+    assert.equal((await v.send({ ...body, chatStage: 'rerank' })).status, 409);
+    assert.equal(upstream.mock.callCount(), 1);
 });

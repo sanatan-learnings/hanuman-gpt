@@ -1,8 +1,12 @@
 # Sundar Kaand text-generation model evaluation
 
-## Latest recommendation: GPT-6.2 Sol for a further reviewed batch
+Workflow choices, rejections and recommendations are maintained only in
+[model decisions](../reference/model-decisions.md). This report preserves test
+observations and procedures; historical findings do not select a runtime model.
 
-The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+## OpenAI comparison findings
+
+The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 completed all ten passages after authentication was corrected. All ten preserve
 source text, populate the requested bilingual sections, and cover every source
 word in both phonetic and meaning lists. Initial assistant review found that
@@ -10,11 +14,10 @@ the seven substantive failure patterns in Super VL's expanded batch were not
 reproduced. Editorial issues remain, including a context reference, an uncertain
 word-level grammatical claim, and an unnecessary recitation aside.
 
-**Recommend `gpt-6.2-sol` for the next reviewed batch among the tested profiles.**
-This is not approval for unattended publication or a finding about all 598
-entries. The comparison used the same SDK prompt/parser via an isolated direct
+The comparison does not establish quality across all 598 entries. It used the
+same SDK prompt/parser via an isolated direct
 Responses adapter; a supported consumer integration still needs verification.
-The [report](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+The [report](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 preserves every unedited snapshot, usage, checks, and limitations. No new verse
 pages were published. The earlier HTTP 401 was an authentication issue, not a
 model-quality result.
@@ -22,15 +25,12 @@ model-quality result.
 The [full NVIDIA catalog review](sundar-kaand-nvidia-model-review.md) found no
 documented Awadhi-specific basis to select a current candidate.
 
-## Decision: Super VL not selected for Sundar Kaand enrichment
+## Super VL expanded-pilot findings
 
-On 2026-12-23, following review with the project owner, record
-`nvidia/nemotron-3.5-super-vl-120b-a12b` as **not selected for this workflow**.
-The earlier preference based on one target was premature. Seven of the next
+The one-target result was followed by expanded testing. Seven of the next
 nine entries had substantive meaning or narrative errors, requiring too much
 manual rewriting for the scalable text-generation goal. All nine needed
-editorial work. Do not use this profile for further coverage generation unless
-an explicit reevaluation is requested.
+editorial work. The workflow status is recorded in the linked decision record.
 
 This finding applies to the tested model/profile, SDK prompt, and Sundar Kaand
 enrichment task. It is not a universal judgment about the model's Hindi ability.
@@ -49,22 +49,20 @@ publication-ready.
 
 The one-target preference recorded below was provisional. The expanded sample
 does **not** support scaling this profile to unattended collection-wide
-generation. See the [nine-entry report, preserved outputs, and checks](../evidence/sundar-kaand-model-evaluation/super-vl-batch/README.md).
+generation. See the [nine-entry report, preserved outputs, and checks](../evidence/sundar-kaand-model-evaluation/super-vl-batch.md).
 These drafts remain outside `_verses`; no content was published. SDK PR #158
 still needs release for a supported consumer workflow, independently of the
 model-content corrections.
 
-## Next proposed candidate: GLM-5.3-Flash
+## GLM catalog-availability screen
 
 The subsequent [full NVIDIA catalog/language review](sundar-kaand-nvidia-model-review.md)
 qualifies this proposal: no current candidate has established Awadhi accuracy.
-It proposes a small Gemma 3 12B / GLM comparison, not a language-qualified
-selection, and records the status of NVIDIA's OpenAI gpt-oss endpoints.
+It records language-evidence gaps and the status of NVIDIA's OpenAI gpt-oss endpoints.
 
-As of 2026-12-23, recommend **testing**, not selecting,
-`z-ai/glm-5.3-flash` next through the existing NVIDIA OpenAI-compatible endpoint.
-A read-only authenticated `GET /v1/models` returned HTTP 200 and included this
-exact ID. No GLM generation request has been made and no consumer configuration
+On 2026-12-23, a read-only authenticated `GET /v1/models` returned HTTP 200 and included
+`z-ai/glm-5.3-flash` through the existing NVIDIA OpenAI-compatible endpoint.
+No GLM generation request was made and no consumer configuration
 has been changed. Catalog presence does not establish successful inference.
 
 Rationale: a different model family from the rejected candidates, an active
@@ -92,14 +90,12 @@ passes, evaluate the full ten-entry set before making a selection. Keep
 structural checks separate from linguistic review and record token usage;
 verify account pricing before projecting collection-wide cost.
 
-## Decision: Qwen rejected for the current pilot
+## Qwen pilot findings
 
-On 2026-12-23, the project owner requested that we stop using
-`qwen/qwen4-35b-a3b` for Sundar Kaand enrichment because the observed outputs did
-not meet the project's language, factual-grounding, and transliteration needs.
-Do not use it for the remaining batch or bulk generation without a new explicit
-reevaluation decision. This is a decision about this model and workflow, not a
-claim about every Qwen model or every Hindi task.
+The observed `qwen/qwen4-35b-a3b` outputs did not meet this pilot's language,
+factual-grounding and transliteration requirements. The model's workflow status
+is maintained in the decision record; these findings do not describe every Qwen
+model or every Hindi task.
 
 No generated pilot page was committed or published. The 35 existing verse pages
 and the definitive source remain unchanged.
@@ -142,14 +138,14 @@ The evaluation also exposed software defects: keyword-based heading detection
 could misfile language content, and Markdown divider lines could overwrite
 transliteration or leak into Hindi fields. Those are SDK parser failures,
 addressed by regression tests in PR #158, and are not sufficient evidence by
-themselves to judge a model's linguistic quality. The model rejection above
-rests on the separate translation, grounding, and language findings.
+themselves to judge a model's linguistic quality. The translation, grounding
+and language findings are recorded separately above.
 
-## Decision: Lightning not selected for offline verse enrichment
+## Lightning offline-enrichment findings
 
 The completed `nvidia/nemotron-3.5-lightning-30b-a3b` attempt on the same
 `chaupai-31` target did not meet the Sundar Kaand enrichment requirements. Its
-draft was rejected rather than repaired and published. This decision concerns
+draft was not repaired or published. These findings concern
 this offline content workflow; the app's chat evaluation is documented
 [separately](lightning-initial-results.md).
 
@@ -182,19 +178,14 @@ to reject Lightning's language ability. The substantive meaning, vocabulary,
 chronology, and source-spelling errors above are sufficient to reject this
 specific draft.
 
-**Decision:** do not select Lightning for the Sundar Kaand text-generation batch
-on the strength of this attempt. A future, explicitly requested reevaluation
-would need the fixed parser, controlled settings, canonical context, and the
-same content checks. This is a workflow-specific finding from one target,
-not a universal ranking of the model.
+Any requested reevaluation needs the fixed parser, controlled settings,
+canonical context and the same content checks. This is evidence from one target,
+not a universal model ranking; selection status is in the decision record.
 
-## Replacement selection
+## Comparison limits
 
-No replacement has been approved for bulk generation. Ultra is not being run
-because the project owner raised its cost. Review lower-cost candidates with
-documented Hindi support, verify endpoint availability and applicable account
-pricing, and evaluate the same canonical target before expanding to the
-10-entry pilot.
+For any approved comparison, verify endpoint availability and applicable account
+pricing, and evaluate the same canonical target before expanding to ten entries.
 
 A successful API call or a model's advertised Hindi support is not a Sundar
 Kaand quality pass: the source includes Awadhi, and transliteration, word
@@ -239,14 +230,12 @@ media references, and retains canonical source-line provenance. Its canonical eq
 presence, and complete source-word coverage were checked. Neither draft is
 published or committed as a verse page.
 
-**Decision:** Super VL is the preferred candidate for a small, reviewed pilot,
-not approved for unattended bulk publication. It performed better on this one
-verse, but this is not evidence of collection-wide quality or lower billed cost.
+Super VL performed better on this one verse, but this is not evidence of
+collection-wide quality or lower billed cost.
 The prompt, response length, SDK fixes, and server conditions differ across
 attempts, so elapsed times are observations rather than a reliable speed
 benchmark. Release the SDK fixes before consumer generation, and review the
-remaining verse types before selecting a bulk workflow. Qwen remains rejected
-for this pilot; no further Qwen requests were made.
+remaining verse types in any approved evaluation. No further Qwen requests were made.
 
 
 ## Exact Super VL editorial changes

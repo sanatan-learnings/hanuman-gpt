@@ -1,5 +1,11 @@
+export function dailyReflectionIndex(date, count) {
+    if (!Number.isInteger(count) || count < 1) return 0;
+    const day = Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+    return ((day % count) + count) % count;
+}
+
 // Manual navigation only: readers choose when to move to another teaching.
-document.addEventListener('DOMContentLoaded', () => {
+if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-teaching-carousel]').forEach(carousel => {
         const slides = [...carousel.querySelectorAll('.home-teaching')];
         const controls = carousel.querySelector('.home-teachings-controls');
@@ -22,6 +28,9 @@ document.addEventListener('DOMContentLoaded', () => {
             event.preventDefault();
             show(current + (event.key === 'ArrowRight' ? 1 : -1));
         });
+        show(dailyReflectionIndex(new Date(), slides.length));
+        const label = carousel.querySelector('[data-daily-reflection-label]');
+        if (label) label.hidden = false;
         controls.hidden = false;
     });
 });

@@ -50,6 +50,7 @@ model; keep procedures and test evidence in linked guides, not separate decision
 | Embedding models and indexes | [Embedding configuration](docs/guides/embedding-provider-switching.md) |
 | Decoded guide imports | [Chalisa learning](docs/guides/chalisa-learning.md) |
 | Machine-readable exports | [Agentic content](docs/guides/agentic-content.md) |
+| Homepage availability, reading history and daily reflection | [Homepage discovery](docs/guides/homepage-discovery.md) |
 | Tests and build checks | [Validation](docs/guides/validation.md) |
 
 Use configuration and the installed SDK's `--help` for current versions and

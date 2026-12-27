@@ -51,7 +51,7 @@ replace actual availability checks with an assumed collection-level media flag.
 
 `assets/js/reading-history.js` records the last published verse or guide chapter
 visited on this browser, using `hanuman-reading-history-v1` in localStorage.
-It stores only a path, language and optional section anchor. It does not require
+It stores only a path, language and optional section anchor, updating on page load and in-page fragment changes. It does not require
 an account or send reading history to a server. Selecting “Clear history” removes
 this entry; another reading visit can start a new history.
 

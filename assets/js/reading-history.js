@@ -24,11 +24,17 @@ export async function initReadingHistory(doc = document, win = window) {
     if (current) {
         try {
             const entry = JSON.parse(current.textContent);
-            const requested = new URL(win.location.href).searchParams.get('lang') || storage.getItem('preferredLanguage') || 'en';
-            // The Hindi guide notice is not an English chapter reading session.
-            if (entry.english_only && requested === 'hi') return;
-            storage.setItem(KEY, JSON.stringify({ path: entry.path, lang: requested === 'hi' ? 'hi' : 'en', hash: win.location.hash }));
-        } catch { /* Reading remains available when storage is blocked or full. */ }
+            const savePosition = () => {
+                try {
+                    const requested = new URL(win.location.href).searchParams.get('lang') || storage.getItem('preferredLanguage') || 'en';
+                    // The Hindi guide notice is not an English chapter reading session.
+                    if (entry.english_only && requested === 'hi') return;
+                    storage.setItem(KEY, JSON.stringify({ path: entry.path, lang: requested === 'hi' ? 'hi' : 'en', hash: win.location.hash }));
+                } catch { /* Reading remains available when storage is blocked or full. */ }
+            };
+            savePosition();
+            win.addEventListener('hashchange', savePosition);
+        } catch { /* Ignore malformed reading-page metadata. */ }
         return;
     }
     const container = doc.querySelector('[data-continue-reading]');

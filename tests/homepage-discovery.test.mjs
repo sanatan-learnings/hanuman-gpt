@@ -38,11 +38,37 @@ test('reading visits are recorded without titles; Hindi chapter notices do not r
     const saved = [];
     const doc = { querySelector: () => ({ textContent: JSON.stringify(entry) }) };
     const storage = { getItem: () => 'hi', setItem: (...args) => saved.push(args) };
-    await initReadingHistory(doc, { localStorage: storage, location: { href: 'https://example.test' + entry.path, hash: '#word-meanings' } });
+    await initReadingHistory(doc, { addEventListener() {}, localStorage: storage, location: { href: 'https://example.test' + entry.path, hash: '#word-meanings' } });
     assert.equal(saved.length, 1);
     assert.deepEqual(JSON.parse(saved[0][1]), { path: entry.path, lang: 'hi', hash: '#word-meanings' });
-    await initReadingHistory({ querySelector: () => ({ textContent: JSON.stringify({ ...entry, english_only: true }) }) }, { localStorage: storage, location: { href: 'https://example.test/learn/?lang=hi' } });
+    await initReadingHistory({ querySelector: () => ({ textContent: JSON.stringify({ ...entry, english_only: true }) }) }, { addEventListener() {}, localStorage: storage, location: { href: 'https://example.test/learn/?lang=hi' } });
     assert.equal(saved.length, 1);
+});
+
+test('in-page navigation saves the latest fragment and tolerates later storage failures', async () => {
+    const listeners = new Map();
+    let saved, blocked = false;
+    const win = {
+        location: { href: 'https://example.test' + entry.path + '?lang=hi', hash: '' },
+        localStorage: {
+            getItem: () => null,
+            setItem(key, value) { if (blocked) throw new Error('quota exceeded'); saved = value; }
+        },
+        addEventListener: (event, listener) => listeners.set(event, listener)
+    };
+    await initReadingHistory({ querySelector: () => ({ textContent: JSON.stringify(entry) }) }, win);
+    assert.equal(parseReadingHistory(saved).hash, '');
+    win.location.hash = '#word-meanings';
+    listeners.get('hashchange')();
+    assert.equal(resolveReading(parseReadingHistory(saved), manifest).href, entry.path + '?lang=hi#word-meanings');
+    blocked = true;
+    win.location.hash = '#interpretive-meaning';
+    assert.doesNotThrow(() => listeners.get('hashchange')());
+    assert.equal(parseReadingHistory(saved).hash, '#word-meanings');
+    blocked = false;
+    win.location.hash = '';
+    listeners.get('hashchange')();
+    assert.equal(parseReadingHistory(saved).hash, '');
 });
 
 test('a first-time homepage visit makes no reading-manifest request', async () => {

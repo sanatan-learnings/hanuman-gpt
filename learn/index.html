@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Learn
-description: Meet Hanumanji, explore the Ramayana, and understand the stories and traditions behind the sacred texts.
+description: Meet Hanuman Ji, explore the Ramayana, and understand the stories and traditions behind the sacred texts.
 learning: true
 learning_hub: true
 ---
@@ -11,16 +11,17 @@ learning_hub: true
     <a class="learning-back" href="{{ '/' | relative_url }}">← Home</a>
     <header class="learning-hero">
         <h1>Learn</h1>
-        <p class="learning-intro">Meet Hanumanji, explore the Ramayana, and understand the stories and traditions behind the texts.</p>
-        <p>Start with the shared foundations, or follow a guided path through a text. Make room for your own questions as you read.</p>
+        <p class="learning-intro">Meet Hanuman Ji, explore the Ramayana, and understand the stories and traditions behind the texts.</p>
+        <p>Begin with Hanuman Ji, then explore the Ramayana and Tulsidas before following a text. Make room for your own questions as you read.</p>
         <div class="learning-actions">
-            <a class="btn-primary" href="{{ '/learn/foundations/yugas-and-chronology/' | relative_url }}">Start with the foundations →</a>
+            <a class="btn-primary" href="{{ '/learn/foundations/who-is-hanumanji/' | relative_url }}">Start with Hanuman Ji →</a>
             <a class="learning-text-link" href="#text-paths">Explore a text</a>
         </div>
     </header>
-    <section aria-labelledby="foundations">
-        <h2 id="foundations">Foundations</h2>
-        <p class="learning-muted">People, stories and context that support your reading across the collections.</p>
+    <section aria-labelledby="start-here">
+        <span id="foundations" aria-hidden="true"></span>
+        <h2 id="start-here">Start here</h2>
+        <p class="learning-muted">Meet Hanuman Ji, discover the Ramayana tellings, and explore Tulsidas’s devotion to Hanuman Ji and Shri Ram.</p>
         <div class="learning-chapter-grid">
             {% assign foundations = guide.chapters | where: 'track', 'foundations' %}
             {% for chapter in foundations %}{% include learning-chapter-card.html chapter=chapter %}{% endfor %}
@@ -33,6 +34,14 @@ learning_hub: true
             <div><h3>Hanuman Chalisa</h3><p>Understand what you recite, then follow a guided journey through both opening dohas, all forty chaupais and the closing doha.</p></div>
             <span class="learning-card-arrow" aria-hidden="true">→</span>
         </a>
+    </section>
+    <section class="learning-paths-section" aria-labelledby="background">
+        <h2 id="background">Appendix</h2>
+        <p class="learning-muted">Explore yugas and Ramayana chronology whenever you would like more context.</p>
+        <div class="learning-chapter-grid">
+            {% assign background_chapters = guide.chapters | where: 'track', 'background' %}
+            {% for chapter in background_chapters %}{% include learning-chapter-card.html chapter=chapter %}{% endfor %}
+        </div>
     </section>
     {% include learning-attribution.html %}
 </div>

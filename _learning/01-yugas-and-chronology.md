@@ -2,18 +2,21 @@
 layout: learning
 learning: true
 lang: en
-title: "Setting the context: Yugas and Ramayana chronology"
+title: "The world of Hanuman Ji: yugas and chronology"
 description: "How long ago did Shri Ram live?"
 part: 1
+chapter_number: null
 permalink: /learn/foundations/yugas-and-chronology/
 source_file: "chapters/01-yugas-and-chronology.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
+*Appendix — optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/).*
+
 ## How long ago did Shri Ram live?
 
 You may have heard very different answers: “in Treta Yuga,” “about 7,000 years ago,” or “about 14,000 years ago.” Why do the answers vary so much?
 
-They come from different sources and ways of interpreting them. This chapter introduces **traditional Puranic chronology** and **modern astronomical dating proposals**, then explores the thinking behind each.
+Hanuman Ji’s service to Shri Ram belongs to the world of the Ramayana. Questions about when Shri Ram lived therefore also shape how readers understand the setting of Hanuman Ji’s story. The different answers come from different sources and ways of interpreting them. This chapter introduces **traditional Puranic chronology** and **modern astronomical dating proposals**, then explores the thinking behind each.
 
 You do not need to memorize the dates. The aim is to understand what each timeline means, where it comes from, and how it helps us enter the world of the Hanuman Chalisa.
 
@@ -23,9 +26,9 @@ If you have grown up hearing these stories, you may want to understand the tradi
 
 - **Explore your roots with curiosity.** Ask where a familiar story comes from and how different texts tell it. You can approach a sacred tradition with both reverence and questions.
 - **Look beyond a striking claim.** When a video gives an exact date, ask: Which event is being dated? What source supports it? What assumptions turn that source into a calendar year? You can use those questions with an article, a conversation or an AI answer.
-- **Connect learning with your choices.** Throughout this guide, we will return to Hanumanji’s knowledge, courage and devotion to Shri Ram. How might understanding his example shape the way you learn, respond to difficulty and serve others?
+- **Connect learning with your choices.** Throughout this guide, we will return to Hanuman Ji’s knowledge, courage and devotion to Shri Ram. How might understanding his example shape the way you learn, respond to difficulty and serve others?
 
-Chronology helps us understand the background. Ram bhakti—devotion to Shri Ram—gives Hanumanji’s actions their purpose.
+Chronology helps us understand the background. Ram bhakti—devotion to Shri Ram—gives Hanuman Ji’s actions their purpose.
 
 ## Two approaches to the timeline
 
@@ -115,17 +118,17 @@ The Valmiki Ramayana’s composition and transmission, and Tulsidas’s later co
 
 In life, you will encounter thoughtful people who disagree, evidence that leaves gaps, and questions without a clear answer. It is okay to say, **“I do not know yet.”** You can listen, examine the reasoning and stay open to learning without feeling pressured to choose a side immediately.
 
-The Ramayana timeline gives us a chance to practise that patience. We can acknowledge the unresolved dates and still ask a question that speaks directly to our lives: **What can Hanumanji teach me about how to live?**
+The Ramayana timeline gives us a chance to practise that patience. We can acknowledge the unresolved dates and still ask a question that speaks directly to our lives: **What can Hanuman Ji teach me about how to live?**
 
 His courage, humility, discernment, selfless service and devotion to Shri Ram give us something to reflect on and put into practice today. We do not have to settle every chronology question before beginning that exploration.
 
 ## Bringing it back to the Chalisa
 
-Chaupai 7 praises Hanumanji:
+Chaupai 7 praises Hanuman Ji:
 
 > विद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥
 
-In plain language: Hanumanji is learned, virtuous and discerning, and eager to carry out Shri Ram’s work. [Read the verse in context](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf#page=4).
+In plain language: Hanuman Ji is learned, virtuous and discerning, and eager to carry out Shri Ram’s work. [Read the verse in context](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf#page=4).
 
 Knowledge and devotion come together in this verse. As we explore the Chalisa, we can ask how what we learn changes what we do.
 
@@ -137,11 +140,11 @@ Choose one question to think about or discuss:
 
 1. What have you heard about the Ramayana’s timeline? Do you know where that explanation comes from?
 2. How do you respond when two people you respect give different answers? Can you leave the question open while continuing to learn?
-3. Even while the timeline remains unresolved, which part of Hanumanji’s example feels most relevant to you today: learning, courage, humility, seva (selfless service), or bhakti (devotion)? Why?
+3. Even while the timeline remains unresolved, which part of Hanuman Ji’s example feels most relevant to you today: learning, courage, humility, seva (selfless service), or bhakti (devotion)? Why?
 
 **A small step:** write down one timeline claim you have heard, the source offered for it and one question you still have. Practise leaving that question open while continuing to learn.
 
-[Part 2 — The Ramayana: Its Poets and Tellings](/learn/foundations/ramayana-poets-and-tellings/) introduces the texts behind these accounts and how their stories came to be told.
+Return to [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/) to begin the main reading path, or revisit [the Ramayana tellings](/learn/foundations/ramayana-poets-and-tellings/) for the texts behind these accounts.
 
 ## Sources and Further Reading
 

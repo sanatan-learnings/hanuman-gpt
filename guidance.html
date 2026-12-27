@@ -81,6 +81,17 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
     </div>
 
     <!-- Input Area -->
+    <div id="guidanceQuota" class="guidance-quota" hidden>
+        <p id="guidanceQuotaStatus" role="status" aria-live="polite"></p>
+        <p id="guidanceQuotaTimer" aria-live="off"></p>
+        <button id="guidanceQuotaRefresh" type="button" class="btn-clear">
+            <span data-lang="en">Check allowance</span><span data-lang="hi">दैनिक सीमा जाँचें</span>
+        </button>
+        <details>
+            <summary><span data-lang="en">Support ID for limit exceptions</span><span data-lang="hi">सीमा में छूट के लिए सहायता आईडी</span></summary>
+            <code id="guidanceQuotaSupportId" style="overflow-wrap: anywhere;"></code>
+        </details>
+    </div>
     <div class="input-area">
         <div class="input-wrapper">
             <textarea

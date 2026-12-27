@@ -27,12 +27,13 @@ import { elapsed } from '../assets/js/operational-events.mjs';
 
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
+import { UUID, quotaKey, quotaStub, callQuota } from './guidance-quota.js';
 
 function chatError(message, status, type) {
   return Response.json({ error: { message, type } }, { status, headers: CORS_HEADERS });
 }
 
-async function handleChatRequest(body, env, metrics) {
+async function handleChatRequest(body, env, metrics, admit) {
   let selection;
   try {
     const provider = body.type === 'chat_nvidia-api' ? 'nvidia-api' : 'openai';
@@ -50,6 +51,11 @@ async function handleChatRequest(body, env, metrics) {
   Object.assign(metrics, { provider: selection.provider, model: selection.model });
   const key = env[selection.providerConfig.secret];
   if (!key) return chatError('The selected chat provider is not configured.', 503, 'configuration_error');
+  if (body.chatStage !== undefined && !['rerank', 'answer'].includes(body.chatStage)) {
+    return chatError('Invalid chat stage.', 400, 'invalid_request_error');
+  }
+  const rejection = await admit?.(body.chatStage === 'rerank' ? 'rerank' : 'chat');
+  if (rejection) return rejection;
 
   const upstream = buildChatRequest(selection, messages);
   const controller = new AbortController();
@@ -90,7 +96,9 @@ async function handleChatRequest(body, env, metrics) {
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*', // Change to your domain for better security: 'https://sanatan-learnings.github.io'
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type',
+  'Access-Control-Allow-Headers': 'Content-Type, X-Guidance-Browser, Authorization',
+  'Access-Control-Expose-Headers': 'X-Guidance-Quota, Retry-After',
+  'Cache-Control': 'no-store',
 };
 
 // Rate limiting configuration (optional but recommended)
@@ -162,7 +170,7 @@ function getAmzDate() {
   };
 }
 
-async function handleEmbeddingRequest(body, env, metrics) {
+async function handleEmbeddingRequest(body, env, metrics, admit) {
   let selection, request;
   try {
     const provider = Object.keys(embeddingProviders).find(id => embeddingProviders[id].worker_type === body.type);
@@ -178,6 +186,8 @@ async function handleEmbeddingRequest(body, env, metrics) {
     metrics.outcome = 'configuration_error';
     return chatError('Embedding provider credentials are not configured', 500, 'configuration_error');
   }
+  const rejection = await admit?.('embedding');
+  if (rejection) return rejection;
   const controller = new AbortController();
   const configuredTimeout = Number(env.EMBEDDING_TIMEOUT_MS);
   const timeoutMs = configuredTimeout > 0 ? Math.min(configuredTimeout, 60000) : 45000;
@@ -300,38 +310,94 @@ async function handleRequest(request, env, metrics) {
   }
 
   try {
-    // Rate limiting (optional)
-    const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+    const body = await request.json();
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      return chatError('Provide a JSON object.', 400, 'invalid_request_error');
+    }
+    if (new URL(request.url).pathname === '/quota/admin' || body.type === 'guidance_quota') metrics.skip = true;
+    if (!env.GUIDANCE_QUOTA || !env.GUIDANCE_QUOTA_SECRET) {
+      return chatError('Guidance quota storage is not configured.', 503, 'configuration_error');
+    }
+    // Admin requests never trust a browser-supplied exemption flag or IP address.
+    if (new URL(request.url).pathname === '/quota/admin') {
+      if (!env.GUIDANCE_QUOTA_ADMIN_TOKEN || request.headers.get('Authorization') !== `Bearer ${env.GUIDANCE_QUOTA_ADMIN_TOKEN}`) {
+        return chatError('Unauthorized.', 401, 'authentication_error');
+      }
+      if (!/^[a-f0-9]{64}$/.test(body.key) || !['inspect', 'set', 'revoke'].includes(body.action) ||
+          (body.action !== 'inspect' && (typeof body.reason !== 'string' || !body.reason.trim() || body.reason.length > 300)) ||
+          (body.action === 'set' && ((body.limit !== null && (!Number.isSafeInteger(body.limit) || body.limit < 1 || body.limit > 100000)) ||
+            (body.expiresAt != null && (!Number.isSafeInteger(body.expiresAt) || body.expiresAt <= Date.now()))))) {
+        return chatError('Invalid exception action, quota key, limit, reason or expiry.', 400, 'invalid_request_error');
+      }
+      const reply = await callQuota(quotaStub(env, body.key), body);
+      return new Response(reply.body, { status: reply.status, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
+    }
+    const browserId = request.headers.get('X-Guidance-Browser');
+    const ip = request.headers.get('CF-Connecting-IP');
+    if (!UUID.test(browserId) || !ip) {
+      return chatError('A persistent browser identifier and trusted client IP are required. Reload Guidance.', 400, 'invalid_request_error');
+    }
+    const key = await quotaKey(browserId, ip, env.GUIDANCE_QUOTA_SECRET);
+    const stub = quotaStub(env, key);
+    if (body.type === 'guidance_quota') {
+      const reply = await callQuota(stub, { action: 'status' });
+      const { quota } = await reply.json();
+      return Response.json({ quota, supportId: key }, { headers: CORS_HEADERS });
+    }
+    if (!UUID.test(body.questionId)) {
+      return chatError('A question ID is required. Reload Guidance.', 400, 'invalid_request_error');
+    }
+    let quota;
+    const admit = async phase => {
+      const reply = await callQuota(stub, { action: 'consume', questionId: body.questionId, questionDay: body.questionDay, phase });
+      const result = await reply.json();
+      quota = result.quota;
+      if (reply.status === 429) {
+        metrics.outcome = 'rate_limited';
+        metrics.rate_limit_source = 'worker';
+      }
+      if (!reply.ok) return Response.json(result, { status: reply.status, headers: {
+        ...CORS_HEADERS, ...(reply.status === 429 ? { 'Retry-After': String(Math.max(1, Math.ceil((quota.resetAt - Date.now()) / 1000))) } : {})
+      } });
+      return null;
+    };
+    const withQuota = response => {
+      if (quota) response.headers.set('X-Guidance-Quota', JSON.stringify(quota));
+      return response;
+    };
+    // Retain the existing short-term per-IP abuse limit.
     if (!checkRateLimit(ip)) {
       metrics.outcome = 'rate_limited';
       metrics.rate_limit_source = 'worker';
+      // After five embedding+chat pairs, the next request may hit both limits.
+      // Report the daily lockout so its countdown remains useful to the visitor.
+      const state = await callQuota(stub, { action: 'status' });
+      quota = (await state.json()).quota;
+      if (quota.remaining === 0) return withQuota(Response.json({ quota, error: {
+        type: 'daily_quota_exceeded', message: 'Daily Guidance limit reached.'
+      } }, { status: 429, headers: { ...CORS_HEADERS,
+        'Retry-After': String(Math.max(1, Math.ceil((quota.resetAt - Date.now()) / 1000))) } }));
       return new Response(JSON.stringify({
         error: {
           message: 'Rate limit exceeded. Please try again later.',
-          type: 'rate_limit_error',
+          type: 'burst_rate_limit_exceeded',
         }
       }), {
         status: 429,
         headers: {
           ...CORS_HEADERS,
           'Content-Type': 'application/json',
+          'Retry-After': '60',
         },
       });
     }
 
-    // Get request body
-    let body;
-    try { body = await request.json(); } catch {
-      return chatError('Invalid JSON request', 400, 'invalid_request_error');
-    }
-    if (!body || typeof body !== 'object' || Array.isArray(body)) return chatError('Invalid request', 400, 'invalid_request_error');
-
     if (Object.values(embeddingProviders).some(config => config.worker_type === body.type)) {
       metrics.operation = 'query_embedding';
-      return await handleEmbeddingRequest(body, env, metrics);
+      return withQuota(await handleEmbeddingRequest(body, env, metrics, admit));
     } else if (!body.type || body.type === 'chat_openai' || body.type === 'chat_nvidia-api') {
       metrics.operation = 'chat';
-      return await handleChatRequest(body, env, metrics);
+      return withQuota(await handleChatRequest(body, env, metrics, admit));
     } else {
       return new Response(JSON.stringify({
         error: {
@@ -349,14 +415,14 @@ async function handleRequest(request, env, metrics) {
 
 
   } catch (error) {
-    metrics.outcome = 'internal_error';
+    metrics.outcome = error instanceof SyntaxError ? 'invalid_request' : 'internal_error';
     return new Response(JSON.stringify({
       error: {
-        message: 'Internal server error',
-        type: 'internal_error',
+        message: error instanceof SyntaxError ? 'Invalid JSON request.' : 'Guidance is temporarily unavailable.',
+        type: error instanceof SyntaxError ? 'invalid_request_error' : 'internal_error',
       }
     }), {
-      status: 500,
+      status: error instanceof SyntaxError ? 400 : 503,
       headers: {
         ...CORS_HEADERS,
         'Content-Type': 'application/json',
@@ -381,7 +447,7 @@ export default {
       const status = response?.status || 500;
       const outcome = metrics.outcome || (status < 400 ? 'success' :
         status === 503 ? 'configuration_error' : status < 500 ? 'invalid_request' : 'internal_error');
-      writeOperationalEvent({ ...metrics, outcome, http_status: status, duration_ms: elapsed(started) });
+      if (!metrics.skip) writeOperationalEvent({ ...metrics, outcome, http_status: status, duration_ms: elapsed(started) });
     }
   },
 };

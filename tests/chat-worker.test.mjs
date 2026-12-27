@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker from '../workers/cloudflare-worker.js';
+import { workerWithQuota as worker } from './helpers/quota-worker.mjs';
 
 let ip = 0;
 const request = body => new Request('https://worker.example', {

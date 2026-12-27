@@ -5,6 +5,7 @@ import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingRespons
 import { buildSystemPrompt, buildRerankPrompt } from './chat-prompt.mjs';
 import { sourceIdentity, loadVerifiedSources, parseSourceSelection, parseGroundedAnswer, unavailableAnswer } from './guidance-sources.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
+import { GuidanceQuotaClient } from './guidance-quota.mjs';
 
 /**
  * Hanuman Chalisa Spiritual Guidance - RAG System
@@ -24,6 +25,52 @@ let apiKey = null;
 let conversationHistory = [];
 let isProcessing = false;
 const sourceRecordCache = new Map();
+let guidanceQuota = null;
+let activeQuestionId = null;
+let activeQuestionDay = null;
+
+function quotaClient() {
+    if (!guidanceQuota) guidanceQuota = new GuidanceQuotaClient({ url: WORKER_URL, storage: localStorage,
+        crypto: globalThis.crypto, fetch: (...args) => fetch(...args), onChange: renderGuidanceQuota });
+    return guidanceQuota;
+}
+
+function renderGuidanceQuota() {
+    const status = document.getElementById('guidanceQuotaStatus');
+    const timer = document.getElementById('guidanceQuotaTimer');
+    if (status && guidanceQuota) {
+        const lang = getCurrentLanguage();
+        const exhausted = !guidanceQuota.unavailable && guidanceQuota.quota?.remaining === 0 &&
+            guidanceQuota.quota.resetAt > guidanceQuota.serverNow;
+        const text = exhausted ? (lang === 'hi' ? 'आज की सीमा पूरी हो गई।' : 'Daily limit reached.') : guidanceQuota.message(lang);
+        // Announce state changes, without announcing the timer every second.
+        if (status.textContent !== text) status.textContent = text;
+        if (timer) timer.textContent = exhausted ? guidanceQuota.message(lang).replace(text, '').trim() : '';
+    }
+    const support = document.getElementById('guidanceQuotaSupportId');
+    if (support && guidanceQuota?.supportId) support.textContent = guidanceQuota.supportId;
+    updateSendButton(!isProcessing);
+}
+
+function initGuidanceQuota() {
+    if (!WORKER_URL) return;
+    document.getElementById('guidanceQuota').hidden = false;
+    const client = quotaClient();
+    void client.refresh();
+    setInterval(() => { if (!document.hidden && !isProcessing) client.tick(); }, 1000);
+    document.getElementById('guidanceQuotaRefresh').addEventListener('click', () => void client.refresh());
+    window.addEventListener('focus', () => void client.refresh());
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) void client.refresh(); });
+    window.addEventListener('storage', event => {
+        if (event.key === 'guidance-browser-id') { client.quota = null; void client.refresh(); }
+        if (event.key === 'guidance-quota-updated') void client.refresh();
+    });
+}
+
+function readGuidanceQuota(response) {
+    quotaClient().readResponse(response);
+    try { localStorage.setItem('guidance-quota-updated', globalThis.crypto.randomUUID()); } catch { /* Status polling still works. */ }
+}
 
 // Configuration
 const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
@@ -154,6 +201,13 @@ function updateRuntimeBadge() {
 }
 
 function getChatRateLimitMessage(error, lang) {
+    if (error.type === 'daily_quota_exceeded') return quotaClient().message(lang);
+    if (error.type === 'burst_rate_limit_exceeded') return lang === 'hi'
+        ? 'बहुत जल्दी कई अनुरोध भेजे गए। कृपया एक मिनट बाद फिर प्रयास करें।'
+        : 'Too many requests in a short time. Please wait a minute and try again.';
+    if (error.type === 'duplicate_question') return lang === 'hi'
+        ? 'यह प्रश्न पहले ही भेजा जा चुका है। फिर प्रयास करने के लिए नया प्रश्न भेजें।'
+        : 'This question was already submitted. Send a new question to retry.';
     if (error.type !== 'rate_limit_error' && error.status !== 429) return null;
     return lang === 'hi'
         ? 'सेवा अभी व्यस्त है या उसकी उपयोग सीमा पूरी हो गई है। कृपया थोड़ी देर बाद पुनः प्रयास करें।'
@@ -332,6 +386,7 @@ function initGuidanceSystem() {
 
     // Set up event listeners
     setupEventListeners();
+    initGuidanceQuota();
     initRuntimeConfigPanel();
 
     // Update placeholders based on language
@@ -642,7 +697,8 @@ async function getQueryEmbedding(query) {
     let url, headers = { 'Content-Type': 'application/json' }, body;
     if (WORKER_URL) {
         url = WORKER_URL;
-        body = { type: config.worker_type, model: selection.model, input: query };
+        headers = quotaClient().headers();
+        body = { type: config.worker_type, model: selection.model, input: query, questionId: activeQuestionId, questionDay: activeQuestionDay };
     } else {
         if (config.api === 'bedrock_cohere') throw new Error('Bedrock embeddings require the configured Worker');
         const request = buildEmbeddingRequest(selection, query);
@@ -653,7 +709,14 @@ async function getQueryEmbedding(query) {
         if (key) headers.Authorization = 'Bearer ' + key;
     }
     const response = await fetch(url, { method: 'POST', headers, body: JSON.stringify(body) });
-    if (!response.ok) throw new Error('Embedding request failed (HTTP ' + response.status + ')');
+    if (WORKER_URL) readGuidanceQuota(response);
+    if (!response.ok) {
+        const data = await response.json();
+        const error = new Error('Embedding request failed (HTTP ' + response.status + ')');
+        error.type = data.error?.type;
+        error.status = response.status;
+        throw error;
+    }
     const payload = await response.json();
     // Preserve the established Bedrock Worker response shape.
     const data = config.api === 'bedrock_cohere' && WORKER_URL ? { embeddings: [payload.embedding] } : payload;
@@ -674,7 +737,7 @@ function findRelevantVerses(queryEmbedding, lang) {
 /**
  * Get spiritual guidance from the configured chat provider
  */
-async function requestGuidanceChat(messages) {
+async function requestGuidanceChat(messages, chatStage = 'answer') {
     try {
         const selection = runtimeChatConfig;
         const requestBody = {
@@ -690,12 +753,11 @@ async function requestGuidanceChat(messages) {
             console.log('Calling Cloudflare Worker:', WORKER_URL);
             response = await fetch(WORKER_URL, {
                 method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(requestBody),
+                headers: quotaClient().headers(),
+                body: JSON.stringify({ ...requestBody, questionId: activeQuestionId, questionDay: activeQuestionDay, chatStage }),
                 signal: AbortSignal.timeout(45000)
             });
+            readGuidanceQuota(response);
         } else {
             if (runtimeChatConfig.provider !== 'openai') {
                 throw new Error(`Direct mode supports only OpenAI chat provider, got: ${runtimeChatConfig.provider}`);
@@ -745,7 +807,7 @@ async function rerankGuidanceSources(query, sources, lang) {
         { role: 'system', content: buildRerankPrompt(sources, lang, GUIDANCE_CONFIG.context_verse_limit) },
         ...conversationHistory.slice(-4),
         { role: 'user', content: query }
-    ]);
+    ], 'rerank');
     try { return parseSourceSelection(content, sources, GUIDANCE_CONFIG.context_verse_limit); }
     catch {
         const error = Error('Could not verify source selection');
@@ -825,6 +887,11 @@ async function handleSendQuery() {
         return;
     }
 
+    if (WORKER_URL && quotaClient().blocked) {
+        await quotaClient().refresh();
+        return;
+    }
+
     isProcessing = true;
     const retrievalStarted = Date.now();
     const retrievalSelection = runtimeEmbeddingsConfig;
@@ -835,6 +902,8 @@ async function handleSendQuery() {
             outcome, method, reason, mode: WORKER_URL ? 'worker' : 'direct' });
         retrievalReported = true;
     };
+    activeQuestionId = WORKER_URL ? globalThis.crypto.randomUUID() : null;
+    activeQuestionDay = WORKER_URL ? new Date(quotaClient().serverNow).toISOString().slice(0, 10) : null;
 
     // Clear input and disable send button
     queryInput.value = '';
@@ -865,6 +934,7 @@ async function handleSendQuery() {
             queryEmbedding = await getQueryEmbedding(query);
         } catch (embeddingError) {
             fallbackReason = 'query_embedding_failed';
+            if (['daily_quota_exceeded', 'burst_rate_limit_exceeded', 'duplicate_question'].includes(embeddingError.type)) throw embeddingError;
             const mustUseEmbeddings = runtimeEmbeddingsConfig.provider === 'bedrock-cohere';
             if (mustUseEmbeddings) {
                 throw new Error(`Bedrock embeddings unavailable: ${embeddingError.message}`);
@@ -990,6 +1060,9 @@ async function handleSendQuery() {
         showError(errorMsg);
     } finally {
         isProcessing = false;
+        activeQuestionId = null;
+        activeQuestionDay = null;
+        if (WORKER_URL) void quotaClient().refresh();
         updateSendButton(true);
     }
 }
@@ -1082,7 +1155,7 @@ function scrollToBottom() {
  */
 function updateSendButton(enabled) {
     const sendButton = document.getElementById('sendButton');
-    sendButton.disabled = !enabled;
+    if (sendButton) sendButton.disabled = !enabled || (WORKER_URL && (!guidanceQuota || guidanceQuota.blocked));
 }
 
 /**

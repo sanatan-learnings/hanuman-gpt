@@ -6,6 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { GuidanceQuotaClient } from '../assets/js/guidance-quota.mjs';
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import embeddingProviders from '../_data/embedding-providers.json' with { type: 'json' };
 import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
@@ -31,12 +32,13 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
         window: { GUIDANCE_CONFIG: options.guidance, GUIDANCE_COLLECTIONS: options.collections || {}, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
-        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
+        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, GuidanceQuotaClient, crypto, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
         fetch: async () => { throw Error('Unexpected network request'); }
     });
     vm.runInContext(source, context);
     const run = code => vm.runInContext(code, context);
     context.showError = () => {};
+    run('quotaClient().accept({ limit: 5, used: 0, remaining: 5, serverNow: Date.now(), resetAt: Date.now() + 86400000 })');
     context.fetch = async url => {
         const file = String(url);
         if (file === '/test-index.json') return Response.json({ files: [{ path: '/test-data.json' }] });
@@ -268,6 +270,7 @@ test('real query pipeline reports one bounded retrieval outcome across ranking a
     for (const scenario of ['semantic', 'embedding_error', 'empty_embedding', 'retrieval_error', 'rerank_error', 'source_error', 'chat_error']) {
         const b = telemetryBrowser();
         verifiedFlow(b);
+        b.run('quotaClient().accept({ limit: 5, used: 0, remaining: 5, serverNow: Date.now(), resetAt: Date.now() + 86400000 })');
         b.elements.set('queryInput', { value: 'private-question-sentinel' });
         for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
         b.context.detectLanguage = () => 'en';
@@ -390,7 +393,10 @@ function followupBrowser(lang = 'en', options = {}) {
         { role: 'assistant', content: JSON.stringify({ source_ids: [id], reflection: 'Earlier reflection, not evidence.',
             practices: ['Pause.', 'Ask a friend.'], uncertainty: '' }) }];
     b.run('conversationHistory = previousTurns; embeddingsData = { verses: { en: [], hi: [] } }');
-    b.context.fetch = async url => {
+    b.context.fetch = async (url, fetchOptions) => {
+        if (fetchOptions?.body && JSON.parse(fetchOptions.body).type === 'guidance_quota') {
+            return Response.json({ quota: { limit: 5, used: 1, remaining: 4, serverNow: Date.now(), resetAt: Date.now() + 86400000 } });
+        }
         records.push(url);
         assert.equal(url, `/content/v1/${lang}/verses/${id}.json`);
         if (options.unavailable) return new Response('', { status: 404 });

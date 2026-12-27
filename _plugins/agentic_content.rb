@@ -225,7 +225,11 @@ module HanumanContent
     def decoded
       guide = @site.data.fetch('chalisa-learning')
       published = guide.fetch('chapters').select { |chapter| chapter['status'] == 'published' }
+      reading = published.reject { |chapter| chapter['track'] == 'background' }
       entries = published.map do |chapter|
+        index = reading.index(chapter)
+        previous_chapter = index && index.positive? ? reading[index - 1] : nil
+        next_chapter = index ? reading[index + 1] : nil
         doc = @site.collections.fetch('learning').docs.find { |d| d.data['part'] == chapter['number'] && d.data['published'] != false && d.data['draft'] != true && d.date <= @site.time }
         raise "Published Decoded chapter missing: #{chapter['slug']}" unless doc
         base = "/content/v1/en/decoded/#{chapter['slug']}"
@@ -242,12 +246,12 @@ module HanumanContent
         record = { 'schema_version' => VERSION, 'type' => 'chapter', 'id' => "decoded/#{chapter['slug']}",
                    'language' => 'en', 'title' => doc.data['title'], 'canonical_url' => canonical,
                    'reading_url' => canonical + '?lang=en', 'collection' => 'decoded',
-                   'position' => chapter['number'], 'learning_question' => chapter['question'],
+                   'position' => chapter.fetch('display_number', chapter['number']), 'learning_question' => chapter['question'],
                    'content' => { 'markdown' => body }, 'references' => references,
                    'related_verses' => related,
                    'sections' => html.css('h2[id], h3[id]').to_h { |h| [h['id'], canonical + '#' + h['id']] },
-                   'navigation' => { 'previous' => chapter_link(published.select { |c| c['track'] == chapter['track'] }, chapter['number'] - 1),
-                                     'next' => chapter_link(published.select { |c| c['track'] == chapter['track'] }, chapter['number'] + 1) },
+                   'navigation' => { 'previous' => chapter_link(previous_chapter),
+                                     'next' => chapter_link(next_chapter) },
                    'provenance' => prov, 'exports' => exports }
         emit(base + '.json', record)
         emit(base + '.md', "# #{record['title']}\n\nCanonical page: #{canonical}\nLanguage: en\n\n#{body}\n\n## Export provenance\n\n#{readable(prov)}\n")
@@ -284,8 +288,7 @@ module HanumanContent
       emit('/_redirects', rules.join("\n") + "\n")
     end
 
-    def chapter_link(chapters, number)
-      chapter = chapters.find { |c| c['number'] == number }
+    def chapter_link(chapter)
       chapter ? url(chapter['route'] || '/chalisa/learn/' + chapter['slug'] + '/') : nil
     end
 

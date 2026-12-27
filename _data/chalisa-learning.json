@@ -1,21 +1,21 @@
 {
   "repository": "sanatan-learnings/hanuman-guide",
-  "revision": "c57a79fb63bd5bacaee502932cd1557a69262d19",
+  "revision": "1891ae8c36238cc22d6f83998f6e3753b65654c7",
   "title": "Hanuman Guide",
   "credit": "Hanuman Guide — Sanatan Learnings and contributors (originally Hanuman Chalisa Decoded)",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "chapters": [
     {
-      "number": 1,
-      "slug": "yugas-and-chronology",
-      "source": "01-yugas-and-chronology.md",
-      "title": "Yugas and chronology",
-      "question": "How long ago did Shri Ram live?",
-      "group": "Background and context",
+      "number": 3,
+      "slug": "who-is-hanumanji",
+      "source": "03-who-is-hanumanji.md",
+      "title": "Who is Hanuman Ji?",
+      "question": "Discover his origins, learning and devotion to Shri Ram.",
+      "group": "Hanuman Ji and Tulsidas",
       "status": "published",
       "track": "foundations",
-      "route": "/learn/foundations/yugas-and-chronology/"
+      "route": "/learn/foundations/who-is-hanumanji/"
     },
     {
       "number": 2,
@@ -27,17 +27,6 @@
       "status": "published",
       "track": "foundations",
       "route": "/learn/foundations/ramayana-poets-and-tellings/"
-    },
-    {
-      "number": 3,
-      "slug": "who-is-hanumanji",
-      "source": "03-who-is-hanumanji.md",
-      "title": "Who is Hanumanji?",
-      "question": "Discover his origins, learning and devotion to Shri Ram.",
-      "group": "Hanumanji and Tulsidas",
-      "status": "published",
-      "track": "foundations",
-      "route": "/learn/foundations/who-is-hanumanji/"
     },
     {
       "number": 4,
@@ -82,6 +71,17 @@
       "status": "in-development",
       "track": "hanuman-chalisa",
       "route": "/learn/hanuman-chalisa/living-the-chalisa/"
+    },
+    {
+      "number": 1,
+      "slug": "yugas-and-chronology",
+      "source": "01-yugas-and-chronology.md",
+      "title": "Yugas and chronology",
+      "question": "How long ago did Shri Ram live?",
+      "group": "Optional background",
+      "status": "published",
+      "track": "background",
+      "route": "/learn/foundations/yugas-and-chronology/"
     }
   ]
 }

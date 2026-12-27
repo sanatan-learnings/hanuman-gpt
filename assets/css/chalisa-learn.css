@@ -45,7 +45,7 @@
 .learning-sidebar { position: sticky; top: 20px; }
 .learning-toc { border-bottom: 1px solid #e8e0d6; padding-bottom: 12px; }
 .learning-toc > summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: #514639; }
-.learning-toc ol { list-style: none; margin: 12px 0 0; padding: 0; }
+.learning-toc ol, .learning-toc ul { list-style: none; margin: 12px 0 0; padding: 0; }
 .learning-toc li { margin: 3px 0; }
 .learning-toc a { display: flex; gap: 9px; padding: 9px 8px; border-radius: 6px; text-decoration: none; color: #62574b; font-size: .85rem; line-height: 1.5; }
 .learning-toc a[aria-current="page"] { background: #fff0dc; color: #854818; font-weight: 600; }

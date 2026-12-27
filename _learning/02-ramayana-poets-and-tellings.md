@@ -15,13 +15,13 @@ Perhaps you have heard an episode from family, watched it on screen, or encounte
 
 ## How does this connect with me?
 
-A story you hear at home may differ from one you see on screen or read in a text. Knowing its source helps you understand those differences and explore your tradition with curiosity. It also deepens the stories behind the Chalisa’s words and Hanumanji’s devotion to Shri Ram.
+A story you hear at home may differ from one you see on screen or read in a text. Knowing its source helps you understand those differences and explore your tradition with curiosity. It also deepens the stories behind the Chalisa’s words and Hanuman Ji’s devotion to Shri Ram.
 
 ## Two tellings at the heart of this guide
 
 Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Understanding who composed them, what each emphasizes and how their stories were passed on helps us recognize the sources behind the Chalisa’s references.
 
-[![Two tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanumanji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace. The Hanuman Chalisa is a separate hymn traditionally attributed to Tulsidas.](/assets/chalisa-learn/images/ramayana-two-tellings.png)](/assets/chalisa-learn/images/ramayana-two-tellings.png)
+[![Two tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace. The Hanuman Chalisa is a separate hymn traditionally attributed to Tulsidas.](/assets/chalisa-learn/images/ramayana-two-tellings.png)](/assets/chalisa-learn/images/ramayana-two-tellings.png)
 
 There are many other Ramayana tellings across languages and traditions. This guide focuses on these two because they help us understand the stories, characters and Ram bhakti behind the Hanuman Chalisa. Knowing which work an account comes from also helps explain why familiar episodes sometimes differ.
 
@@ -35,7 +35,7 @@ With that context, we begin with Valmiki and the epic’s own account of how Shr
 
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
-His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven **Kandas (major sections)** and traditionally 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanumanji’s service.
+His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven **Kandas (major sections)** and traditionally 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanuman Ji’s service.
 
 ### How the Ramayana came to be told
 
@@ -74,7 +74,7 @@ Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They 
 
 Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the background of the devotional works associated with him, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/learn/foundations/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
+For the fuller story of his life, Ratnavali’s influence, Hanuman Ji’s guidance and the background of the devotional works associated with him, see [Part 4 — Goswami Tulsidas: life and spiritual journey](/learn/foundations/goswami-tulsidas/). The **Hanuman Chalisa** is also traditionally attributed to him.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
@@ -90,9 +90,9 @@ The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Ch
 
 Both Valmiki Ramayana and Ramcharitmanas follow a **seven-Kanda structure**, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
 
-[![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](/assets/chalisa-learn/images/ramayana-seven-kandas-rows-v2.png)](/assets/chalisa-learn/images/ramayana-seven-kandas-rows-v2.png)
+[![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanuman Ji and Sugriv and the search for Sita; Sundara Hanuman Ji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](/assets/chalisa-learn/images/ramayana-seven-kandas-rows-v2.png)](/assets/chalisa-learn/images/ramayana-seven-kandas-rows-v2.png)
 
-The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
+The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanuman Ji’s courage, discernment and service to Shri Ram come into focus.
 
 **A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
 
@@ -105,9 +105,9 @@ Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s dea
 
 Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
 
-Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanumanji and Sugriv, and the search for Sita.
+Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman Ji and Sugriv, and the search for Sita.
 
-Sundara Kanda (सुन्दर काण्ड): Hanumanji’s journey to Lanka, meeting Sita and returning with news.
+Sundara Kanda (सुन्दर काण्ड): Hanuman Ji’s journey to Lanka, meeting Sita and returning with news.
 
 Yuddha Kanda / Lanka Kanda (युद्ध / लंका काण्ड): battle with Ravan and Sita’s rescue.
 
@@ -125,7 +125,7 @@ Choose one question to reflect on privately or discuss:
 
 1. **Stories that shape me:** Which story has influenced how you understand courage, duty or love? What about it has stayed with you?
 2. **Compassion becoming action:** Valmiki’s compassion finds expression in poetry. When has someone else’s suffering moved you to create, speak up or help?
-3. **Passing the story on:** What would you want someone younger than you to understand about Hanumanji—and how would you share it?
+3. **Passing the story on:** What would you want someone younger than you to understand about Hanuman Ji—and how would you share it?
 
 **A small step:** choose a familiar Ramayana episode and identify which text or devotional tradition tells it. Share one detail you learned about its source.
 
@@ -139,7 +139,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Part 3 — Who is Hanumanji?](/learn/foundations/who-is-hanumanji/) to follow his origins, childhood and entry into Shri Ram’s service.
+Continue to [Goswami Tulsidas](/learn/foundations/goswami-tulsidas/) to meet the poet whose devotion gave expression to the Hanuman Chalisa.
 
 ## Sources and Further Reading
 

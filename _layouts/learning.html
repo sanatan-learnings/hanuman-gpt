@@ -3,9 +3,14 @@ layout: default
 ---
 {% assign guide = site.data.chalisa-learning %}
 {% assign current_chapter = guide.chapters | where: 'number', page.part | first %}
-{% assign track_chapters = guide.chapters | where: 'track', current_chapter.track %}
-{% assign published_chapters = track_chapters | where: 'status', 'published' %}
-{% if current_chapter.track == 'foundations' %}{% assign track_title = 'Foundations' %}{% assign track_url = '/learn/?lang=en#foundations' %}{% else %}{% assign track_title = 'Hanuman Chalisa' %}{% assign track_url = '/learn/hanuman-chalisa/' %}{% endif %}
+{% assign reading_chapters = guide.chapters | where_exp: 'chapter', 'chapter.track != "background"' | where: 'status', 'published' %}
+{% if current_chapter.track == 'foundations' %}
+    {% assign track_title = 'Start here' %}{% assign track_url = '/learn/?lang=en#start-here' %}
+{% elsif current_chapter.track == 'background' %}
+    {% assign track_title = 'Optional background' %}{% assign track_url = '/learn/?lang=en#background' %}
+{% else %}
+    {% assign track_title = 'Hanuman Chalisa' %}{% assign track_url = '/learn/hanuman-chalisa/' %}
+{% endif %}
 {% include learning-hindi-notice.html %}
 <div class="learning-page" data-lang="en" lang="en">
     <div class="learning-breadcrumb"><a href="{{ '/learn/' | relative_url }}">Learn</a><span aria-hidden="true">/</span><a href="{{ track_url | relative_url }}">{{ track_title }}</a></div>
@@ -14,10 +19,10 @@ layout: default
             <details class="learning-toc" open>
                 <summary>Explore Learn</summary>
                 <nav aria-label="Learning chapters">
-                    <h2>Foundations</h2>
+                    <h2>Start here</h2>
                     <ol>
-                        {% assign foundations = guide.chapters | where: 'track', 'foundations' %}
-                        {% for chapter in foundations %}
+                        {% assign introductions = guide.chapters | where: 'track', 'foundations' %}
+                        {% for chapter in introductions %}
                         <li><a href="{{ chapter.route | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}>{{ chapter.title }}</a></li>
                         {% endfor %}
                     </ol>
@@ -28,6 +33,13 @@ layout: default
                         <li><a href="{{ chapter.route | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}><span>{{ chapter.title }}{% if chapter.status != 'published' %}<small>In development</small>{% endif %}</span></a></li>
                         {% endfor %}
                     </ol>
+                    <h2>Optional background</h2>
+                    <ul>
+                        {% assign background_chapters = guide.chapters | where: 'track', 'background' %}
+                        {% for chapter in background_chapters %}
+                        <li><a href="{{ chapter.route | relative_url }}"{% if page.part == chapter.number %} aria-current="page"{% endif %}>{{ chapter.title }}</a></li>
+                        {% endfor %}
+                    </ul>
                 </nav>
             </details>
         </aside>
@@ -37,18 +49,23 @@ layout: default
                 <h1>{{ page.title }}</h1>
             </header>
             <div class="learning-content">{{ content | replace: '<img ', '<img loading="lazy" ' }}</div>
-            {% for chapter in published_chapters %}
-                {% if chapter.number == page.part %}
-                    {% assign previous_index = forloop.index0 | minus: 1 %}
-                    {% assign next_index = forloop.index0 | plus: 1 %}
-                    <nav class="learning-pagination" aria-label="Chapter navigation">
-                        {% if forloop.first %}<a href="{{ track_url | relative_url }}"><small>← Back</small>{{ track_title }}</a>{% else %}{% assign previous = published_chapters[previous_index] %}<a href="{{ previous.route | relative_url }}"><small>← Previous</small>{{ previous.title }}</a>{% endif %}
-                        {% if forloop.last %}
-                            {% if current_chapter.track == 'foundations' %}<a href="{{ '/learn/' | relative_url }}?lang=en#text-paths"><small>Continue exploring →</small>Explore the texts</a>{% else %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% endif %}
-                        {% else %}{% assign next = published_chapters[next_index] %}<a href="{{ next.route | relative_url }}"><small>Next →</small>{{ next.title }}</a>{% endif %}
-                    </nav>
-                {% endif %}
-            {% endfor %}
+            {% if current_chapter.track == 'background' %}
+                <nav class="learning-pagination" aria-label="Chapter navigation">
+                    <a href="{{ '/learn/' | relative_url }}?lang=en#background"><small>← Back</small>Optional background</a>
+                    <a href="{{ reading_chapters.first.route | relative_url }}"><small>Start here →</small>{{ reading_chapters.first.title }}</a>
+                </nav>
+            {% else %}
+                {% for chapter in reading_chapters %}
+                    {% if chapter.number == page.part %}
+                        {% assign previous_index = forloop.index0 | minus: 1 %}
+                        {% assign next_index = forloop.index0 | plus: 1 %}
+                        <nav class="learning-pagination" aria-label="Chapter navigation">
+                            {% if forloop.first %}<a href="{{ '/learn/' | relative_url }}?lang=en#start-here"><small>← Back</small>Start here</a>{% else %}{% assign previous = reading_chapters[previous_index] %}<a href="{{ previous.route | relative_url }}"><small>← Previous</small>{{ previous.title }}</a>{% endif %}
+                            {% if forloop.last %}<a href="{{ '/chalisa/' | relative_url }}"><small>Continue exploring →</small>Read and recite the Chalisa</a>{% else %}{% assign next = reading_chapters[next_index] %}<a href="{{ next.route | relative_url }}"><small>Next →</small>{{ next.title }}</a>{% endif %}
+                        </nav>
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
             {% include learning-attribution.html %}
         </article>
     </div>

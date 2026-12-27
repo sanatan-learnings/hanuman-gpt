@@ -2,14 +2,14 @@
 
 🚩 **Jai Hanuman · Jai Shri Ram**
 
-Discover Hanumanji’s wisdom, courage and devotion to Shri Ram. Learn about his
+Discover Hanuman Ji’s wisdom, courage and devotion to Shri Ram. Learn about his
 life, explore sacred scriptures through their verses, meanings and stories,
 and find guidance for everyday life.
 
 **[Visit Hanumanji.ai](https://hanumanji.ai/)** ·
-[Learn about Hanumanji](https://hanumanji.ai/learn/) ·
+[Learn about Hanuman Ji](https://hanumanji.ai/learn/) ·
 [Search verses](https://hanumanji.ai/search/) ·
-[Ask Hanuman](https://hanumanji.ai/guidance/)
+[Ask Hanuman Ji](https://hanumanji.ai/guidance/)
 
 [![Observability](https://img.shields.io/badge/Observability-Dashboard-F38020)](https://dash.cloudflare.com/?to=/:account/workers-and-pages/observability)
 
@@ -18,13 +18,13 @@ See [monitoring access and current instrumentation](docs/guides/observability.md
 
 ## Explore
 
-- **Learn:** Shared foundations on Hanumanji, the Ramayana and Tulsidas, plus a
+- **Learn:** Shared foundations on Hanuman Ji, the Ramayana and Tulsidas, plus a
   [Hanuman Chalisa reading path](https://hanumanji.ai/learn/hanuman-chalisa/).
   This material, imported from [*Hanuman Guide*](https://github.com/sanatan-learnings/hanuman-guide), is currently English-only.
 - **Read and understand:** Original Devanagari, transliteration, English/Hindi
   translations, explanations and stories on published verse pages. Depth and
   available sections vary by entry; artwork and recitations are available on some pages.
-- **Find guidance:** Ask Hanuman uses retrieved passages to inform AI-generated
+- **Find guidance:** Ask Hanuman Ji uses retrieved passages to inform AI-generated
   answers. Answers can be mistaken; follow the cited verses and their context.
 
 ## Scripture coverage
@@ -58,7 +58,7 @@ bundle exec jekyll serve --host 127.0.0.1 --port 4000
 ```
 
 Open <http://127.0.0.1:4000/>. See [local development](docs/guides/local-development.md)
-for prerequisites and troubleshooting. Local Ask Hanuman testing also needs the
+for prerequisites and troubleshooting. Local Ask Hanuman Ji testing also needs the
 [development Worker and credentials](docs/guides/chat-provider-switching.md#local-dev-server).
 
 ## Develop and contribute

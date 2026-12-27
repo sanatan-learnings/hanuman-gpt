@@ -13,6 +13,12 @@ multimedia verse pages, the Decoded guide and retrieval-based chat.
 - Keep API keys in ignored local environment files or Worker secrets; never commit them.
 - Run checks appropriate to the change and report what was verified and any limits.
 
+## Reader-facing names and learning paths
+
+- Refer to the deity as **Hanuman Ji** (हनुमान जी) in authored prose, headings and UI labels. Preserve scripture, exact quotations, published work titles, attribution, domains, URLs, filenames and code identifiers.
+- The first-time Learn path is Hanuman Ji → Ramayana tellings → Tulsidas → understanding the Chalisa → guided exploration → Living the Chalisa when published. Use **Start here** for the introductory group and **Optional background** for chronology. Keep the menu, hub, chapter transitions and Previous/Next links aligned; do not put optional or in-development chapters in the required published sequence.
+- Edit guide prose and source navigation in `sanatan-learnings/hanuman-guide` first, following its [editorial guide](https://github.com/sanatan-learnings/hanuman-guide/blob/main/docs/editorial-guide.md#reader-entry-and-naming). Update the pinned revision and import snapshots together with website registry/navigation changes; merging the guide alone does not update the site. Preserve existing routes and export IDs. See [Learn import instructions](docs/guides/chalisa-learning.md).
+
 ## Source Fidelity and Naming
 
 - Follow `data/sources/` → `data/verses/` → published pages, media and indexes.

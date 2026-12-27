@@ -35,7 +35,7 @@ labels:
 
 home:
   title: "Hanuman Ji"
-  tagline: "Hanuman Ji’s wisdom, for your everyday life"
+  tagline: "Stories of devotion, lessons for life"
   subtitle: "ॐ Shri Hanumate Namah"
   welcome: "Welcome to Hanuman Ji"
   blessing: "May Hanuman Ji's blessings be with all who study and recite these sacred verses."
@@ -117,6 +117,10 @@ guidance:
 footer:
   blessing: "May Hanuman Ji's blessings be with all who study and recite these sacred verses."
   jai_shri_ram: "Jai Shri Ram"
-  view_github: "View on GitHub"
-  usage_guide: "Usage Guide"
   contribute: "Contribute"
+  learn: "Learn"
+  sacred_texts: "Sacred Texts"
+  guidance: "Guidance"
+  search: "Search"
+  quiz: "Quiz"
+  reading_guide: "Reading guide"

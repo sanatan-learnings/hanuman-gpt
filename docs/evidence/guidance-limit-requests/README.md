@@ -11,3 +11,7 @@ Checks:
 - All GitHub, Turnstile verification and model calls in these tests are fixtures. No paid model API requests were made.
 
 Activation requires the repository-scoped GitHub Issues credential and Turnstile settings described in [the setup guide](../../guides/guidance-limit-requests.md). This implementation is not yet deployed. Missing intake credentials disable only the request form, leaving Guidance and daily quotas available.
+
+## Release integration
+
+Integrated main at `f173d73`, preserving the new candidate retrieval, source verification and separate ranking/answer quota stages. All **130 JavaScript tests** pass. The Jekyll build, Wrangler dry run, SQLite integration (10 mocked model calls and one mocked support issue), and built-page desktop/mobile browser regression pass. The supplied repository-scoped token was verified by creating and immediately closing private support issue #1, containing no visitor details or credentials.

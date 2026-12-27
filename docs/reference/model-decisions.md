@@ -1,51 +1,50 @@
 # Model decisions
 
-Last reviewed: 2026-12-26.
-
-Model choices apply to a specific workflow. A successful chatbot deployment does
-not establish accuracy for translating Awadhi or generating verse explanations.
-A model selected for reviewed content generation is not automatically a chat
-model or a replacement for query embeddings.
+Reviewed: 2026-12-26. This is the single record for model choices and status changes.
+Decisions are workflow-specific; procedures and detailed results belong in linked guides.
 
 ## Current choices
 
-| Workflow | Model | Decision and limits |
+| Workflow | Model | Decision |
 | --- | --- | --- |
-| Ask Hanuman chatbot default | NVIDIA API Catalog (build.nvidia.com): `nvidia/nemotron-3.5-lightning-30b-a3b` | Configured default after owner browser testing and PR #52. Known Hindi/Hinglish and grounding weaknesses remain; this is not a general quality pass. |
-| Chat alternative | NVIDIA API Catalog: `nvidia/nemotron-3-ultra-550b-a55b` | Selectable alternative. Its grounding also needs improvement; it is not an automatic fallback. |
-| Chat manual recovery | OpenAI: `gpt-5.4-mini` | Selectable recovery option and the model used by direct browser-key mode. No automatic cross-provider fallback. |
-| Reviewed verse text | OpenAI: `gpt-6.2-sol` | Ten reviewed Sundar Kaand entries, four Stuti shlokas, seventeen Kavacham shlokas and six Pancharatnam verses. Further generation requires review; this is not approval for unattended bulk generation or a site chat model change. |
-| Default query and passage embeddings | OpenAI: `text-embedding-3-small` | Remains the configured embedding model. Changing the chat model does not change embeddings or indexes. |
+| Chat default and direct-key mode | OpenAI `gpt-5.4-mini` | Owner-selected in PR #92 after the English/Hindi pilot; effective after publication. |
+| Experimental chat | NVIDIA `nvidia/nemotron-3.5-lightning-30b-a3b` | Replaced as default after unsupported claims and a Hindi JSON failure. |
+| Chat alternative | NVIDIA `nvidia/nemotron-3-ultra-550b-a55b` | Selectable, but availability-blocked; no latest quality comparison. |
+| Reviewed verse text | OpenAI `gpt-6.2-sol` | Used for Sundar Kaand, Stuti, Kavacham and Pancharatnam. Review remains required; no unattended bulk approval. |
+| Default embeddings | OpenAI `text-embedding-3-small` | Retain the matching model/index. |
+| Alternative embeddings | Hugging Face `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | Selectable; coverage does not establish retrieval parity. |
+| Deferred embeddings | Bedrock `cohere.embed-multilingual-v3` | Disabled pending coverage and live retrieval validation under #41. |
+| Guidance reranking | Selected chat model | PR #92 reuses its profile; no dedicated reranker selected. |
 
-Runtime defaults live in [`_data/chat.yml`](../../_data/chat.yml) and
-[`_data/embeddings.yml`](../../_data/embeddings.yml). Chat API profiles live in
-[`_data/chat-providers.json`](../../_data/chat-providers.json); embedding models
-and matching indexes live in
-[`_data/embedding-providers.json`](../../_data/embedding-providers.json) and
-[`_data/embedding-indexes.json`](../../_data/embedding-indexes.json).
-These files determine actual behavior; this document records the decisions and
-their limits. Valid saved browser preferences can override site defaults.
+The [OpenAI pilot](../evidence/guidance-grounding.md#reader-focused-guidance-pilot-december-26)
+was closer to the intended guidance style, not a comprehensive quality pass.
+Grounding, Hinglish, follow-ups and answer length remain under #53. Valid saved
+browser preferences override the site default.
 
-## Models not selected for Sundar Kaand text generation
+**Ultra, 2026-12-26:** listed by the API, but inference returned 404 and the signed-in
+playground reported high-demand unavailability. This is an availability blocker,
+not a quality failure. [Summary](../evidence/guidance-grounding.md#ultra-availability).
 
-These findings concern offline verse enrichment, not a separate decision to
-remove a model from the chatbot.
+Public chat uses public OpenAI/NVIDIA accounts; internal Inference Hub is excluded.
+No automatic cross-provider fallback. Changing chat models does not change embeddings.
 
-| Tested model | Decision |
+## Other evaluations
+
+| Sundar Kaand enrichment candidate | Decision |
 | --- | --- |
-| `nvidia/nemotron-3.5-lightning-30b-a3b` | Rejected draft: substantive Awadhi meaning, chronology and source-word errors. Retaining it as the chat default does not reverse this finding. |
-| `nvidia/nemotron-3.5-super-vl-120b-a12b` | Initially promising on one passage, then not selected after seven of nine additional entries had substantive meaning or narrative errors. Do not treat the earlier provisional preference as the final decision. |
-| `qwen/qwen4-35b-a3b` | Rejected for the pilot following language, grounding and transliteration problems. |
+| Lightning | Rejected for meaning, chronology and source-word errors. |
+| `nvidia/nemotron-3.5-super-vl-120b-a12b` | Not selected: substantive errors in seven of nine additional entries superseded the initial preference. |
+| `qwen/qwen4-35b-a3b` | Rejected for language, grounding and transliteration errors. |
+| Ultra | Excluded from offline enrichment under the owner’s cost preference. |
 
-Other catalog candidates, including GLM, were proposals for testing, not approved
-replacements. Do not resume generation with a rejected profile without the
-explicit reevaluation called for in the detailed decision record.
+The `google/gemma-3-12b-it` / `z-ai/glm-5.3-flash` comparison remains untested.
+`nvidia/nemotron-3.5-embed-1b` (#48) and `nvidia/nemotron-3.5-rerank-1b` (#49)
+remain evaluation proposals. None is approved as a replacement. Reusing a rejected
+profile requires an explicit reevaluation decision here.
 
-## References
+## Configuration and evidence
 
-- Chat: [configuration](../guides/chat-provider-switching.md) and [evaluation results](../guides/lightning-initial-results.md).
-- Content generation: [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand workflow](../guides/sundar-kaand-text-generation.md), [Stuti workflow](../guides/hanuman-stuti-text.md) and [Kavacham workflow](../guides/hanuman-kavacham-text.md) and [Pancharatnam workflow](../guides/hanumat-pancharatnam-text.md).
-- Embeddings: [configuration](../guides/embedding-provider-switching.md).
-
-Update this summary when a model decision changes; keep detailed evidence and
-operating instructions in the linked guides.
+- Runtime: [chat defaults](../../_data/chat.yml), [chat profiles](../../_data/chat-providers.json), [embedding defaults](../../_data/embeddings.yml), [embedding profiles](../../_data/embedding-providers.json), [indexes](../../_data/embedding-indexes.json).
+- Chat: [setup](../guides/chat-provider-switching.md), [initial comparison](../guides/lightning-initial-results.md), [Guidance results](../evidence/guidance-grounding.md).
+- Content: [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand](../guides/sundar-kaand-text-generation.md), [Stuti](../guides/hanuman-stuti-text.md), [Kavacham](../guides/hanuman-kavacham-text.md), [Pancharatnam](../guides/hanumat-pancharatnam-text.md).
+- Embeddings: [configuration and validation](../guides/embedding-provider-switching.md).

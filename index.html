@@ -4,9 +4,10 @@ title: Home
 home: true
 teaching_carousel: true
 ---
+{% include continue-reading.html %}
 <div class="home-intro">
     <div class="home-intro-copy">
-        <h2><span data-lang="en">Meet Hanuman Ji</span><span data-lang="hi">हनुमान जी से मिलिए</span></h2>
+        <h2><span data-lang="en">Who is Hanuman Ji?</span><span data-lang="hi">हनुमान जी कौन हैं?</span></h2>
         <p><span data-lang="en">Beloved in Hindu tradition, Hanuman Ji is known for his courage, strength, and devotion to Shri Ram. Explore his story, read sacred texts, and find inspiration for everyday life.</span><span data-lang="hi">हिंदू परंपरा में पूजनीय हनुमान जी अपने साहस, बल और श्रीराम के प्रति भक्ति के लिए जाने जाते हैं। उनकी कथा जानें, पवित्र ग्रंथ पढ़ें और दैनिक जीवन के लिए प्रेरणा पाएं।</span></p>
     </div>
     <figure class="home-intro-portrait">
@@ -16,9 +17,9 @@ teaching_carousel: true
 </div>
 
 <section class="home-start" aria-labelledby="home-start-heading">
-    <h2 id="home-start-heading"><span data-lang="en">Where would you like to begin?</span><span data-lang="hi">आप कहां से शुरुआत करना चाहेंगे?</span></h2>
+    <h2 id="home-start-heading" tabindex="-1"><span data-lang="en">Where would you like to begin?</span><span data-lang="hi">आप कहां से शुरुआत करना चाहेंगे?</span></h2>
     <div class="home-paths">
-        <a class="home-path" href="{{ '/learn/foundations/who-is-hanumanji/' | relative_url }}?lang=en" data-fixed-lang="en">
+        <a class="home-path home-path-learn" href="{{ '/learn/foundations/who-is-hanumanji/' | relative_url }}?lang=en" data-fixed-lang="en">
             <span class="home-path-icon" aria-hidden="true">🌱</span>
             <div class="home-path-copy">
                 <h3><span data-lang="en">I’m new to Hanuman Ji</span><span data-lang="hi">हनुमान जी को जानना है</span></h3>
@@ -26,7 +27,7 @@ teaching_carousel: true
                 <span class="home-path-action"><span data-lang="en">Start learning</span><span data-lang="hi">जानना शुरू करें</span> <span aria-hidden="true">→</span></span>
             </div>
         </a>
-        <a class="home-path" href="#sacred-texts">
+        <a class="home-path home-path-read" href="#sacred-texts">
             <span class="home-path-icon" aria-hidden="true">📖</span>
             <div class="home-path-copy">
                 <h3><span data-lang="en">I want to read or recite</span><span data-lang="hi">पढ़ना या पाठ करना है</span></h3>
@@ -42,19 +43,24 @@ teaching_carousel: true
                 <span class="home-path-action"><span data-lang="en">Ask Hanuman Ji</span><span data-lang="hi">हनुमान जी से पूछें</span> <span aria-hidden="true">→</span></span>
             </div>
         </a>
+        {% include home-teachings.html %}
+        <a class="home-explore-card home-explore-search" href="{{ '/search/' | relative_url }}">
+            <h2><span aria-hidden="true">🔍</span> <span data-lang="en">Search for a verse</span><span data-lang="hi">कोई पद खोजें</span></h2>
+            <p><span data-lang="en">Search across the sacred texts by word or phrase.</span><span data-lang="hi">सभी पवित्र ग्रंथों में शब्द या वाक्यांश से पद खोजें।</span></p>
+            <span class="home-explore-action"><span data-lang="en">Search verses</span><span data-lang="hi">पद खोजें</span> <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="home-explore-card home-explore-quiz" href="{{ '/quiz/' | relative_url }}">
+            <h2><span aria-hidden="true">🧠</span> <span data-lang="en">Test your knowledge</span><span data-lang="hi">अपना ज्ञान परखें</span></h2>
+            <p><span data-lang="en">Try the Hanuman Ji quiz and discover something new along the way.</span><span data-lang="hi">हनुमान जी की प्रश्नोत्तरी आज़माएं और कुछ नया सीखें।</span></p>
+            <span class="home-explore-action"><span data-lang="en">Try the quiz</span><span data-lang="hi">प्रश्नोत्तरी आज़माएं</span> <span aria-hidden="true">→</span></span>
+        </a>
     </div>
 </section>
-
-<nav class="home-tools" aria-label="More ways to explore">
-    <a href="{{ '/search/' | relative_url }}"><span data-lang="en">Search for a verse</span><span data-lang="hi">कोई पद खोजें</span> <span aria-hidden="true">→</span></a>
-    <a href="{{ '/quiz/' | relative_url }}"><span data-lang="en">Try the Hanuman Ji quiz</span><span data-lang="hi">हनुमान जी प्रश्नोत्तरी आज़माएं</span> <span aria-hidden="true">→</span></a>
-</nav>
-
-{% include home-teachings.html %}
 
 <section class="collections-section" aria-labelledby="sacred-texts">
     <h2 id="sacred-texts" tabindex="-1"><span data-lang="en">Sacred Texts</span><span data-lang="hi">पवित्र ग्रंथ</span></h2>
     {% include collections-grid.html %}
+    {% include collection-feature-legend.html %}
 </section>
 
 {% include coming-soon.html %}

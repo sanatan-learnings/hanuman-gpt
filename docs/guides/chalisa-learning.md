@@ -75,7 +75,7 @@ node scripts/check-chalisa-learning-links.mjs
 
 The dedicated CI workflow checks unit behavior, imports the pinned source in verification mode, builds Jekyll and validates guide links. Existing PR previews use the committed snapshots. Publishing these pages follows the site's normal merge/deployment flow; this integration does not deploy or modify the Worker.
 
-Reading-progress tracking, new chapter prose, Hindi chapter translation and per-verse reflections (#37) remain separate work.
+The homepage can resume the last visited published chapter or verse using local browser history; see [homepage discovery](homepage-discovery.md). Chapter completion tracking, new chapter prose, Hindi chapter translation and per-verse reflections (#37) remain separate work.
 
 ## Source identity migration
 

@@ -42,7 +42,7 @@ export class GuidanceQuota {
         resetAt, serverNow: now, exceptionExpiresAt: exception?.expiresAt || null });
       if (body.action !== 'consume') return { quota: quota(), exception, ...(body.action === 'inspect' ? { audit, intake: await storage.get('intake') } : {}) };
       const questionDay = body.questionDay ?? day;
-      if (!UUID.test(body.questionId) || !['embedding', 'chat'].includes(body.phase) ||
+      if (!UUID.test(body.questionId) || !['embedding', 'rerank', 'chat'].includes(body.phase) ||
           ![day, dayAt(now - DAY)].includes(questionDay)) {
         return { status: 400, error: { type: 'invalid_request_error', message: 'Invalid question ID or phase.' }, quota: quota() };
       }
@@ -51,10 +51,10 @@ export class GuidanceQuota {
       if (!question && questionDay !== day) {
         return { status: 409, error: { type: 'duplicate_question', message: 'This question has expired. Start a new question to retry.' }, quota: quota() };
       }
-      if (question?.[body.phase]) {
+      if (question?.[body.phase] || (body.phase === 'rerank' && question?.chat)) {
         return { status: 409, error: { type: 'duplicate_question', message: 'This question stage was already submitted. Start a new question to retry.' }, quota: quota() };
       }
-      // The fifth question can still complete its chat stage after embedding admission.
+      // Admitted questions may finish ranking and answering even at the daily limit.
       if (!question && limit !== null && used >= limit) {
         return { status: 429, error: { type: 'daily_quota_exceeded', message: 'Daily Guidance limit reached.' }, quota: quota() };
       }

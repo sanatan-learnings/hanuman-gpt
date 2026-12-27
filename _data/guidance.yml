@@ -1,0 +1,9 @@
+# Passage selection for all enabled collections; independent of chat/embedding models.
+candidate_pool_size: 20
+context_verse_limit: 6
+min_semantic_similarity: 0.2
+relative_score_floor: 0.7
+collection_diversity_bonus: 0.015
+keyword_min_coverage: 0.2
+rerank_enabled: true
+developer_diagnostics: false

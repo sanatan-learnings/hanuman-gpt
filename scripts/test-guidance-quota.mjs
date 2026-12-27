@@ -35,6 +35,7 @@ const options = {
                 return Response.json({ number: supportIssues.length }, { status: 201 });
             }
             upstreamCalls++;
+            if (new URL(request.url).pathname.endsWith('/embeddings')) return Response.json({ data: [{ embedding: Array(1536).fill(0.1) }] });
             return Response.json({ choices: [{ message: { content: 'Mock guidance.' }, finish_reason: 'stop' }] });
         } }]
 };
@@ -97,6 +98,11 @@ try {
     assert.equal((await status()).used, 7);
     assert.equal((await send(intake, { Origin: 'https://hanumanji.ai' })).status, 200);
     assert.equal(supportIssues.length, 1);
+    const stagedHeaders = { 'CF-Connecting-IP': '192.0.2.98', 'X-Guidance-Browser': crypto.randomUUID() };
+    const stagedQuestion = { questionId: crypto.randomUUID(), messages: [{ role: 'user', content: 'Find courage?' }] };
+    assert.equal((await send({ type: 'embeddings', input: 'courage', questionId: stagedQuestion.questionId }, stagedHeaders)).status, 200);
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'rerank' }, stagedHeaders)).status, 200);
+    assert.equal((await status(stagedHeaders)).used, 1);
     await mf.dispose();
     mf = createRuntime();
     url = (await mf.ready).origin;
@@ -105,7 +111,12 @@ try {
     assert.equal((await admin('inspect')).audit.length, 5);
     assert.equal((await send(intake, { Origin: 'https://hanumanji.ai' })).status, 200);
     assert.equal(supportIssues.length, 1);
-    console.log('PASS: SQLite quota/admin persistence and private issue intake/deduplication across restart; 7 mocked model calls and 1 mocked support issue.');
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'rerank' }, stagedHeaders)).status, 409);
+    assert.equal((await send({ ...stagedQuestion, chatStage: 'answer' }, stagedHeaders)).status, 200);
+    assert.equal((await send(stagedQuestion, stagedHeaders)).status, 409);
+    assert.equal((await status(stagedHeaders)).used, 1);
+    assert.equal(upstreamCalls, 10);
+    console.log('PASS: SQLite quota/admin and ranking stages, private issue intake/deduplication across restart; 10 mocked model calls and 1 mocked support issue.');
 } finally {
     if (mf) await mf.dispose();
     await rm(directory, { recursive: true, force: true });

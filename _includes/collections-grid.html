@@ -3,39 +3,43 @@
         {% assign coll_key = collection_data[0] %}
         {% assign coll = collection_data[1] %}
         {% if coll.enabled %}
-            {% assign coll_verses = site.verses | where: "collection_key", coll_key %}
-            {% assign verse_count = coll_verses | size %}
-            <a href="{{ coll.permalink_base | relative_url }}" class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
-                <div class="collection-card-overlay">
+        {% assign coverage = site.data.homepage_coverage[coll_key] %}
+        {% assign experience = site.data.homepage.experiences[coll_key] %}
+        <article class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
+            <div class="collection-card-overlay">
+                <a href="{{ coll.permalink_base | relative_url }}" class="collection-card-main">
                     <div class="collection-header">
-                        <span class="collection-icon">{{ coll.icon }}</span>
+                        <span class="collection-icon" aria-hidden="true">{{ coll.icon }}</span>
                         <div class="collection-title">
-                            <h3>
-                                <span data-lang="en">{{ coll.name_en }}</span>
-                                <span data-lang="hi">{{ coll.name_hi }}</span>
-                            </h3>
-                            <p class="collection-author">
-                                <span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span>
-                                <span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span>
-                            </p>
+                            <h3><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h3>
+                            <p class="collection-author"><span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span></p>
                         </div>
                     </div>
-                    <p class="collection-description">
-                        <span data-lang="en">{{ coll.description_en }}</span>
-                        <span data-lang="hi">{{ coll.description_hi }}</span>
+                    <p class="collection-description"><span data-lang="en">{{ experience.en | default: coll.description_en }}</span><span data-lang="hi">{{ experience.hi | default: coll.description_hi }}</span></p>
+                    <p class="collection-publication">
+                        {% if coverage.canonical %}
+                        <span data-lang="en">{{ coverage.published }} of {{ coverage.canonical }} verse pages published{% if coverage.complete %} · Complete{% else %} · In progress{% endif %}</span>
+                        <span data-lang="hi">{{ coverage.canonical }} में से {{ coverage.published }} पदों के पृष्ठ प्रकाशित{% if coverage.complete %} · पूर्ण{% else %} · प्रकाशन जारी{% endif %}</span>
+                        {% else %}
+                        <span data-lang="en">{{ coverage.published }} verse pages published · Total not recorded</span><span data-lang="hi">{{ coverage.published }} पदों के पृष्ठ प्रकाशित · कुल संख्या दर्ज नहीं</span>
+                        {% endif %}
                     </p>
-                    <div class="collection-footer">
-                        <span class="verse-count">
-                            <span data-lang="en">{{ verse_count }} verses</span>
-                            <span data-lang="hi">{{ verse_count }} {{ coll.verse_label_hi | default: 'चौपाई' }}</span>
-                        </span>
-                        <span class="collection-link">
-                            <span data-lang="en">Explore →</span>
-                            <span data-lang="hi">देखें →</span>
-                        </span>
-                    </div>
-                </div>
-            </a>
+                    <span class="collection-link"><span data-lang="en">Explore the text →</span><span data-lang="hi">ग्रंथ पढ़ें →</span></span>
+                </a>
+                <ul class="collection-features" aria-label="Features / सुविधाएं">
+                    {% for feature in site.data.homepage.features %}
+                    <li>
+                        {% assign en_key = feature.key %}{% assign hi_key = feature.key %}
+                        {% if feature.key == 'meaning' %}{% assign en_key = 'meaning_en' %}{% assign hi_key = 'meaning_hi' %}{% endif %}
+                        {% assign en_count = coverage.counts[en_key] %}{% assign hi_count = coverage.counts[hi_key] %}
+                        {% include collection-feature-badge.html count=en_count total=coverage.published label=feature.en icon=feature.icon lang='en' %}
+                        {% include collection-feature-badge.html count=hi_count total=coverage.published label=feature.hi icon=feature.icon lang='hi' %}
+                    </li>
+                    {% endfor %}
+                </ul>
+
+            </div>
+        </article>
         {% endif %}
     {% endfor %}
 </div>

@@ -41,6 +41,9 @@ PURANIC_EMBEDDINGS_BASE_URL = "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.d
 # Secrets (set via `wrangler secret put`, not in this file):
 # GUIDANCE_QUOTA_SECRET -> Stable random secret for opaque browser/IP keys (required)
 # GUIDANCE_QUOTA_ADMIN_TOKEN -> Random token for /quota/admin (admin use only)
+# GUIDANCE_REQUESTS_GITHUB_TOKEN -> Fine-grained token for private support Issues write only
+# GUIDANCE_REQUESTS_TURNSTILE_SECRET -> Server-side verification secret for the request form
+# GUIDANCE_REQUESTS_TURNSTILE_SITE_KEY -> Public widget key (may also be set as a runtime var)
 # OPENAI_API_KEY      -> OpenAI chat + OpenAI embeddings
 # NVIDIA_API_KEY -> NVIDIA API Catalog chat (optional for integration trials)
 # CHAT_TIMEOUT_MS    -> Optional chat timeout in milliseconds (default 45000, max 60000)

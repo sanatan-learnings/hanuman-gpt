@@ -87,9 +87,27 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
         <button id="guidanceQuotaRefresh" type="button" class="btn-clear">
             <span data-lang="en">Check allowance</span><span data-lang="hi">दैनिक सीमा जाँचें</span>
         </button>
-        <details>
-            <summary><span data-lang="en">Support ID for limit exceptions</span><span data-lang="hi">सीमा में छूट के लिए सहायता आईडी</span></summary>
-            <code id="guidanceQuotaSupportId" style="overflow-wrap: anywhere;"></code>
+        <details id="guidanceLimitRequest" class="guidance-limit-request">
+            <summary><span data-lang="en">Request a higher daily limit</span><span data-lang="hi">दैनिक सीमा बढ़ाने का अनुरोध करें</span></summary>
+            <p><span data-lang="en">No GitHub account is needed. Your request goes to our private support queue for manual review. This applies to your current browser and network.</span><span data-lang="hi">GitHub खाते की ज़रूरत नहीं है। आपका अनुरोध मैन्युअल समीक्षा के लिए हमारी निजी सहायता सूची में जाएगा। यह आपके वर्तमान ब्राउज़र और नेटवर्क पर लागू होगा।</span></p>
+            <form id="guidanceLimitRequestForm">
+                <fieldset disabled>
+                    <legend><span data-lang="en">Request details</span><span data-lang="hi">अनुरोध का विवरण</span></legend>
+                    <label for="guidanceRequestLimit"><span data-lang="en">Questions per day</span><span data-lang="hi">प्रति दिन प्रश्न</span></label>
+                    <select id="guidanceRequestLimit" name="limit" required><option value="10">10</option><option value="20">20</option><option value="50">50</option></select>
+                    <label for="guidanceRequestDuration"><span data-lang="en">Duration</span><span data-lang="hi">अवधि</span></label>
+                    <select id="guidanceRequestDuration" name="durationDays" required><option value="1">1 day / दिन</option><option value="7">7 days / दिन</option><option value="30">30 days / दिन</option></select>
+                    <label for="guidanceRequestReason"><span data-lang="en">Why do you need a higher limit?</span><span data-lang="hi">आपको अधिक सीमा की आवश्यकता क्यों है?</span></label>
+                    <textarea id="guidanceRequestReason" name="reason" minlength="10" maxlength="500" rows="3" required></textarea>
+                    <label for="guidanceRequestEmail"><span data-lang="en">Email for a reply (optional)</span><span data-lang="hi">उत्तर के लिए ईमेल (वैकल्पिक)</span></label>
+                    <input id="guidanceRequestEmail" name="email" type="email" maxlength="254" autocomplete="email">
+                    <label class="guidance-request-consent"><input name="consent" type="checkbox" required><span data-lang="en">I agree to send these details to the site administrators through their private GitHub support repository. I have not included personal spiritual questions, passwords or other sensitive details.</span><span data-lang="hi">मैं ये विवरण साइट प्रशासकों को उनके निजी GitHub सहायता रिपॉज़िटरी के माध्यम से भेजने के लिए सहमत हूँ। मैंने व्यक्तिगत आध्यात्मिक प्रश्न, पासवर्ड या अन्य संवेदनशील विवरण शामिल नहीं किए हैं।</span></label>
+                    <div hidden aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+                    <div id="guidanceLimitRequestVerification"></div>
+                    <button type="submit" class="btn-clear" disabled><span data-lang="en">Send request</span><span data-lang="hi">अनुरोध भेजें</span></button>
+                </fieldset>
+                <p id="guidanceLimitRequestStatus" role="status" aria-live="polite"></p>
+            </form>
         </details>
     </div>
     <div class="input-area">
@@ -190,6 +208,14 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
 </div>
 
 <style>
+.guidance-limit-request { margin: 10px 0; }
+.guidance-limit-request summary { cursor: pointer; }
+.guidance-limit-request fieldset { display: grid; gap: 8px; margin: 10px 0; padding: 12px; min-width: 0; border: 1px solid #ddd; border-radius: 8px; }
+.guidance-limit-request fieldset[hidden] { display: none; }
+.guidance-container:has(#guidanceLimitRequest[open]) .input-area { position: static; }
+.guidance-limit-request input:not([type="checkbox"]), .guidance-limit-request select, .guidance-limit-request textarea { box-sizing: border-box; width: 100%; padding: 8px; font: inherit; border: 1px solid #ccc; border-radius: 6px; }
+.guidance-request-consent { display: flex; align-items: flex-start; gap: 8px; font-size: 0.9em; }
+.guidance-request-consent input { margin-top: 5px; }
 .guidance-container {
     max-width: 900px;
     margin: 0 auto;

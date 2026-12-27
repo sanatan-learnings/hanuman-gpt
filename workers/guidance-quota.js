@@ -8,6 +8,7 @@ export class GuidanceQuota {
 
   async fetch(request) {
     const body = await request.json();
+    if (body.action?.startsWith('request-')) return this.handleIntake(body);
     const now = Date.now();
     const day = dayAt(now);
     const resetAt = (Math.floor(now / DAY) + 1) * DAY;
@@ -39,7 +40,7 @@ export class GuidanceQuota {
       const limit = exception ? exception.limit : 5; // null means unlimited
       const quota = () => ({ limit, used, remaining: limit === null ? null : Math.max(0, limit - used),
         resetAt, serverNow: now, exceptionExpiresAt: exception?.expiresAt || null });
-      if (body.action !== 'consume') return { quota: quota(), exception, ...(body.action === 'inspect' ? { audit } : {}) };
+      if (body.action !== 'consume') return { quota: quota(), exception, ...(body.action === 'inspect' ? { audit, intake: await storage.get('intake') } : {}) };
       const questionDay = body.questionDay ?? day;
       if (!UUID.test(body.questionId) || !['embedding', 'rerank', 'chat'].includes(body.phase) ||
           ![day, dayAt(now - DAY)].includes(questionDay)) {
@@ -69,6 +70,33 @@ export class GuidanceQuota {
     return Response.json(result, { status: result.status || 200 });
   }
 
+  async handleIntake(body) {
+    const now = Date.now();
+    const result = await this.storage.transaction(async storage => {
+      let record = await storage.get('intake');
+      if (record?.expiresAt <= now) { await storage.delete('intake'); record = null; }
+      if (body.action === 'request-reserve') {
+        if (!UUID.test(body.id)) return { status: 400, error: { type: 'invalid_request_error', message: 'Invalid request ID.' } };
+        if (record?.state === 'complete' && record.id === body.id) return { receipt: record.id };
+        if (record && (record.state !== 'failed' || record.retryAt > now || record.attempts >= 3)) return {
+          status: 429, retryAt: record.state === 'failed' && record.attempts < 3 ? record.retryAt : record.expiresAt,
+          error: { type: 'request_rate_limited', message: 'A limit request was already submitted recently. Please wait before sending another.' }
+        };
+        record = { id: body.id, state: 'pending', attempts: (record?.attempts || 0) + 1, expiresAt: record?.expiresAt || now + DAY };
+        await storage.put('intake', record);
+        await storage.setAlarm(Math.min((await storage.getAlarm()) || Infinity, record.expiresAt));
+        return { reserved: true };
+      }
+      if (record?.id !== body.id || record.state !== 'pending') return { status: 409 };
+      if (body.action === 'request-complete') record.state = 'complete';
+      else if (body.action === 'request-fail') { record.state = 'failed'; record.retryAt = now + 300000; }
+      else return { status: 400 };
+      await storage.put('intake', record);
+      return { receipt: record.state === 'complete' ? record.id : null };
+    });
+    return Response.json(result, { status: result.status || 200 });
+  }
+
   async alarm() {
     const now = Date.now(), day = dayAt(now);
     await this.storage.transaction(async storage => {
@@ -88,9 +116,12 @@ export class GuidanceQuota {
       }
       if (audit.length) await storage.put('audit', audit.slice(-100));
       else await storage.delete('audit');
+      const intake = await storage.get('intake');
+      if (intake?.expiresAt <= now) await storage.delete('intake');
       const next = Math.min(await storage.get(`d:${day}`) ? (Math.floor(now / DAY) + 1) * DAY : Infinity,
         (await storage.list({ prefix: 'q:', limit: 1 })).size ? (Math.floor(now / DAY) + 1) * DAY : Infinity,
         exception?.expiresAt > now ? exception.expiresAt : Infinity,
+        intake?.expiresAt > now ? intake.expiresAt : Infinity,
         ...audit.map(entry => entry.at + 30 * DAY));
       if (Number.isFinite(next)) await storage.setAlarm(next);
     });

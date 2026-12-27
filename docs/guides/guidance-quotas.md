@@ -21,7 +21,7 @@ Keep `GUIDANCE_QUOTA_SECRET` stable: changing it produces new quota keys, resett
 
 ## Admin exceptions
 
-The visitor expands **Support ID for limit exceptions** in Guidance and supplies that opaque ID to an administrator. It identifies the current browser/IP combination; moving networks changes it. It cannot itself authorize an exception.
+The visitor uses **Request a higher daily limit** in Guidance. The server attaches the opaque browser/IP Support ID to an issue in the private support repository; it is not shown on the page or returned by the public status endpoint. An administrator reads the Support ID from that issue and uses it with the commands below. Moving networks changes the browser/IP combination. A request never grants an exception automatically. See [private request intake](guidance-limit-requests.md) for setup and review.
 
 Set `GUIDANCE_QUOTA_ADMIN_TOKEN` in the administrator's shell environment using your secret manager. Never add it to frontend configuration. Use the helper to inspect current allowance/exception/audit history, grant a daily allowance, grant unlimited daily access, or revoke an exception:
 
@@ -42,7 +42,7 @@ The frontend generates one random question ID per submission and sends it on emb
 
 Once admitted, a question consumes a slot even if an upstream call fails or the visitor closes the tab. A duplicate stage returns HTTP 409 and never calls a model again; submit a new question to retry. Embedding failures may still use the existing keyword-retrieval fallback followed by the question's ranking and answer calls. The browser sends the same UTC `questionDay` on all stages. An admitted question spanning midnight can finish during the next UTC day without consuming another slot. New submissions cannot claim yesterday's allowance.
 
-Public model responses expose `X-Guidance-Quota` with `limit`, `used`, `remaining`, `resetAt`, `serverNow` and optional exception expiry. `limit`/`remaining` are null for unlimited access. A status request (`POST` with `{"type":"guidance_quota"}` and `X-Guidance-Browser`) returns the same metadata and the opaque support ID without consuming allowance. A daily rejection returns HTTP 429, `daily_quota_exceeded` and `Retry-After`. Burst throttling uses `burst_rate_limit_exceeded`; upstream throttling keeps `rate_limit_error`.
+Public model responses expose `X-Guidance-Quota` with `limit`, `used`, `remaining`, `resetAt`, `serverNow` and optional exception expiry. `limit`/`remaining` are null for unlimited access. A status request (`POST` with `{"type":"guidance_quota"}` and `X-Guidance-Browser`) returns the same metadata and public form configuration without consuming allowance; the Support ID stays server-side. A daily rejection returns HTTP 429, `daily_quota_exceeded` and `Retry-After`. Burst throttling uses `burst_rate_limit_exceeded`; upstream throttling keeps `rate_limit_error`.
 
 The server uses the trusted Cloudflare client IP and a random first-party browser ID to derive an HMAC key. It stores only that opaque key, daily counts, random question IDs/stage flags and exception metadata. Daily counters expire at midnight; question IDs/stage flags expire at the following midnight (up to 48 hours after admission) so overnight questions can finish once. Prompts, answers, raw browser IDs and raw IPs are not stored in the quota object. The browser keeps its ID in local storage; clearing storage, private browsing or another profile creates a new identity. This is a browser/IP allowance, not a verified per-person limit.
 

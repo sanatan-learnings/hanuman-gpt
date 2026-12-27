@@ -28,6 +28,7 @@ import { elapsed } from '../assets/js/operational-events.mjs';
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 import { UUID, quotaKey, quotaStub, callQuota } from './guidance-quota.js';
+import { handleLimitRequest, readLimitRequest, requestConfiguration } from './guidance-requests.js';
 
 function chatError(message, status, type) {
   return Response.json({ error: { message, type } }, { status, headers: CORS_HEADERS });
@@ -310,11 +311,13 @@ async function handleRequest(request, env, metrics) {
   }
 
   try {
-    const body = await request.json();
+    const intakeRoute = new URL(request.url).pathname === '/quota/requests';
+    if (intakeRoute) metrics.skip = true;
+    const body = intakeRoute ? await readLimitRequest(request) : await request.json();
     if (!body || typeof body !== 'object' || Array.isArray(body)) {
       return chatError('Provide a JSON object.', 400, 'invalid_request_error');
     }
-    if (new URL(request.url).pathname === '/quota/admin' || body.type === 'guidance_quota') metrics.skip = true;
+    if (new URL(request.url).pathname === '/quota/admin' || ['guidance_quota', 'guidance_limit_request'].includes(body.type)) metrics.skip = true;
     if (!env.GUIDANCE_QUOTA || !env.GUIDANCE_QUOTA_SECRET) {
       return chatError('Guidance quota storage is not configured.', 503, 'configuration_error');
     }
@@ -339,10 +342,16 @@ async function handleRequest(request, env, metrics) {
     }
     const key = await quotaKey(browserId, ip, env.GUIDANCE_QUOTA_SECRET);
     const stub = quotaStub(env, key);
+    if (body.type === 'guidance_limit_request') {
+      if (!intakeRoute) return chatError('Use the limit-request form.', 400, 'invalid_request_error');
+      const response = await handleLimitRequest(request, body, env, key, stub);
+      return new Response(response.body, { status: response.status, headers: { ...Object.fromEntries(response.headers), ...CORS_HEADERS } });
+    }
+    if (intakeRoute) return chatError('Invalid request type.', 400, 'invalid_request_error');
     if (body.type === 'guidance_quota') {
       const reply = await callQuota(stub, { action: 'status' });
       const { quota } = await reply.json();
-      return Response.json({ quota, supportId: key }, { headers: CORS_HEADERS });
+      return Response.json({ quota, requestForm: requestConfiguration(env) }, { headers: CORS_HEADERS });
     }
     if (!UUID.test(body.questionId)) {
       return chatError('A question ID is required. Reload Guidance.', 400, 'invalid_request_error');
@@ -415,14 +424,15 @@ async function handleRequest(request, env, metrics) {
 
 
   } catch (error) {
-    metrics.outcome = error instanceof SyntaxError ? 'invalid_request' : 'internal_error';
+    const invalid = error instanceof SyntaxError || error.status === 413;
+    metrics.outcome = invalid ? 'invalid_request' : 'internal_error';
     return new Response(JSON.stringify({
       error: {
-        message: error instanceof SyntaxError ? 'Invalid JSON request.' : 'Guidance is temporarily unavailable.',
-        type: error instanceof SyntaxError ? 'invalid_request_error' : 'internal_error',
+        message: error.status === 413 ? 'Request too large.' : invalid ? 'Invalid JSON request.' : 'Guidance is temporarily unavailable.',
+        type: invalid ? 'invalid_request_error' : 'internal_error',
       }
     }), {
-      status: error instanceof SyntaxError ? 400 : 503,
+      status: error.status === 413 ? 413 : invalid ? 400 : 503,
       headers: {
         ...CORS_HEADERS,
         'Content-Type': 'application/json',

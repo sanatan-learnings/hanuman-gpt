@@ -14,7 +14,7 @@ function visitor() {
             'X-Guidance-Browser': browser, ...headers }, body: JSON.stringify(body) }), env) };
 }
 const request = extra => ({ type: 'guidance_limit_request', requestId: crypto.randomUUID(), limit: 20, durationDays: 7,
-    reason: 'I am studying the texts each evening.', email: 'reader@example.com', consent: true, turnstileToken: 'verified-token', website: '', ...extra });
+    reason: 'I am studying the texts each evening.', consent: true, turnstileToken: 'verified-token', website: '', ...extra });
 function upstream(t, options = {}) {
     const issues = [];
     const mock = t.mock.method(globalThis, 'fetch', async (url, init) => {
@@ -38,7 +38,7 @@ test('a private issue gets the server-derived Support ID; no identifier, email o
     assert.equal(issues.length, 1);
     const key = await quotaKey(v.browser, '192.0.2.18', v.env.GUIDANCE_QUOTA_SECRET);
     assert.ok(issues[0].body.includes(key));
-    assert.match(issues[0].body, /reader@example.com/);
+    assert.doesNotMatch(issues[0].body, /contact email|reader@example\.com/i);
     assert.match(issues[0].body, /＠everyone &lt;script&gt;/);
     assert.doesNotMatch(issues[0].body, /github-secret|turnstile-secret|192\.0\.2\.18/);
     const stored = JSON.stringify([...v.env.stores.get(key).data]);
@@ -63,7 +63,7 @@ test('invalid input, forged identifiers/destinations, missing consent and honeyp
     const v = visitor();
     const calls = t.mock.method(globalThis, 'fetch', () => { throw Error('No call expected'); });
     for (const extra of [{ limit: null }, { limit: 1000000 }, { durationDays: 999 }, { reason: 'short' }, { reason: 'x'.repeat(501) },
-        { email: 'bad\nemail@example.com' }, { email: 'bad' }, { consent: false }, { website: 'spam' }, { requestId: 'bad' },
+        { email: 'reader@example.com' }, { consent: false }, { website: 'spam' }, { requestId: 'bad' },
         { supportId: 'forged' }, { key: 'forged' }, { repo: 'other/private' }, { title: 'arbitrary' }, { turnstileToken: '' }]) {
         assert.equal((await v.send(request(extra))).status, 400);
     }

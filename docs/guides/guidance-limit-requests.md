@@ -1,6 +1,6 @@
 # Private Guidance limit requests
 
-Guidance has a **Request a higher daily limit** form. Visitors do not need a GitHub account. The form collects a daily allowance (10, 20 or 50), duration (1, 7 or 30 days), a short reason, optional reply email and consent. The server derives the opaque browser/IP Support ID and includes it only in the issue in **sanatan-learnings/hanuman-gpt-support**. It is not displayed in the page or returned by the public allowance endpoint. Requests never grant access automatically.
+Guidance has a **Request a higher daily limit** form. Visitors do not need a GitHub account. The form collects a daily allowance (10, 20 or 50), duration (1, 7 or 30 days), a short reason and consent. The server derives the opaque browser/IP Support ID and includes it only in the issue in **sanatan-learnings/hanuman-gpt-support**. It is not displayed in the page or returned by the public allowance endpoint. Requests never grant access automatically.
 
 ## Credentials and activation
 
@@ -31,12 +31,12 @@ The backend validates Turnstile with Cloudflare's Siteverify service, including 
 
 ## Review and approval
 
-1. Review the request issue in the private support repository. It contains the requested allowance, duration, reason, optional email, request ID and internal Support ID.
+1. Review the request issue in the private support repository. It contains the requested allowance, duration, reason, request ID and internal Support ID.
 2. Decide whether to grant it. Use the existing [admin exception CLI](guidance-quotas.md#admin-exceptions) with the internal Support ID, your approved limit, reason and expiry.
-3. Close the support issue with the decision. If an email was supplied, you may reply manually through your usual contact process; the app does not send email.
+3. Close the support issue with the decision. The app does not collect email addresses or send email responses.
 4. The visitor can click **Check allowance** to see the effective limit. Their browser and network must still match the request. No private issue URL or internal identifier is shown to them.
 
-Keep request details in the private repository and restrict its collaborators. Closing an issue does not delete its optional email or reason; handle retention according to the support repository's policy. Never paste these details into a public issue.
+Keep request details in the private repository and restrict its collaborators. Closing an issue does not delete its reason; handle retention according to the support repository's policy. Never paste these details into a public issue.
 
 ## Abuse controls, retries and storage
 
@@ -44,7 +44,7 @@ The endpoint is `POST /quota/requests`. It accepts at most 8 KiB of JSON and bou
 
 The existing SQLite Durable Object admits at most one confirmed or unconfirmed request per browser/IP in 24 hours. Reservations are atomic, so concurrent submissions cannot create multiple issues. A retry of a confirmed request ID returns its existing confirmation without another issue. Explicit GitHub 4xx rejections allow at most three attempts in 24 hours, separated by five minutes. A network failure or ambiguous GitHub failure retains the reservation rather than risking a duplicate issue; an administrator can locate the request ID in the support queue. A successful HTTP 201 is required before the form reports success.
 
-Request IDs, state, retry timestamps and attempt counts are retained in the quota object for up to 24 hours and cleaned up by its alarm. Reasons and email addresses are only sent to GitHub: they are not saved to local storage, quota records, inference telemetry or application logs. Support requests consume no Guidance questions. GitHub and verification errors are normalized and never relay provider responses or credentials to the visitor.
+Request IDs, state, retry timestamps and attempt counts are retained in the quota object for up to 24 hours and cleaned up by its alarm. Request reasons are only sent to GitHub: they are not saved to local storage, quota records, inference telemetry or application logs. Support requests consume no Guidance questions. GitHub and verification errors are normalized and never relay provider responses or credentials to the visitor.
 
 ## Validation
 

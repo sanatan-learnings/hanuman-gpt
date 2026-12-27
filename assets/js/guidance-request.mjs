@@ -57,7 +57,7 @@ export function initLimitRequestForm({ workerUrl, client, language }) {
             const response = await fetch(new URL('/quota/requests', workerUrl), { method: 'POST', headers: client.headers(), signal: AbortSignal.timeout(30000),
                 body: JSON.stringify({ type: 'guidance_limit_request', requestId,
                     limit: Number(values.get('limit')), durationDays: Number(values.get('durationDays')),
-                    reason: values.get('reason'), email: values.get('email'), consent: values.get('consent') === 'on',
+                    reason: values.get('reason'), consent: values.get('consent') === 'on',
                     website: values.get('website'), turnstileToken: token }) });
             const result = await response.json();
             if (!response.ok) {

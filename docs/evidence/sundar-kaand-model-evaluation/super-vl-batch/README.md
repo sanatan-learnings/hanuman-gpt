@@ -56,18 +56,17 @@ No images or audio were requested. Raw API final answers and execution logs
 remain in temporary local evaluation storage; credentials and provider reasoning
 traces are not included here.
 
-## Decision after expanding the sample
+## Findings after expanding the sample
 
-**Super VL is not selected for the Sundar Kaand enrichment workflow.** This
-decision was recorded following review with the project owner on 2026-12-23.
-The initial preference based on one target was premature; do not generate
-further coverage with this profile without an explicit reevaluation request.
+The resulting workflow decision is recorded in
+[model decisions](../../../reference/model-decisions.md); this report preserves
+the expanded sample and its review findings.
 
 The first target's promising result did **not** generalize across these nine
 entries. Super VL can supply drafts, but this profile is not ready for unattended
 Sundar Kaand enrichment. All nine need editorial work, including substantial
-corrections in seven. Do not scale this profile across the remaining collection
-on the basis of successful API calls or structural checks.
+corrections in seven. Successful API calls or structural checks do not establish
+accuracy across the remaining collection.
 
 Before further generation, improve the grounding for Awadhi vocabulary and
 narrative speakers, then reevaluate these failing cases. Keep deterministic

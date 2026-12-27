@@ -1,6 +1,8 @@
 # Evaluate Lightning against Ultra
 
-Nemotron 3.5 Lightning is the configured chat default under #50, following the initial comparison and local browser testing in English and Hindi. Ultra remains selectable as an alternative. OpenAI embeddings and source indexes are unchanged.
+This guide describes the comparison procedure. See
+[model decisions](../reference/model-decisions.md) for selections, availability
+and pending recommendations; the procedure does not approve a default change.
 
 ## Model configuration
 
@@ -34,6 +36,12 @@ Review each answer and record a verdict with rationale for:
 
 Compare errors, latency distributions and token usage; do not claim a speed or cost advantage from model size alone. Extend the fixture set with representative real retrieval results when reviewing future default changes. Test the browser in both interfaces and confirm saved model selections, citations and manual recovery.
 
-`_data/chat.yml` and the NVIDIA provider's `default_model` both select Lightning; Ultra remains in `models`. After merge, deploy the Worker before the site, then verify fresh-browser defaults, production follow-ups and manual recovery. Existing valid saved model selections remain respected. Revert both default settings to Ultra if rollback is needed. A successful HTTP request or a Devanagari character check is not a quality pass.
+For an approved default change, update the runtime configuration consistently,
+deploy the Worker before the site, and verify fresh-browser defaults, follow-ups
+and manual recovery. Saved model selections remain respected. Rollback restores
+the last validated configuration after checking provider availability; it must
+not assume that an older model is callable. A successful HTTP request or a
+Devanagari character check is not a quality pass.
 
-PR #51 is already merged. Source grounding improvements continue in #53; the initial comparison findings remain in [the results report](lightning-initial-results.md).
+Source grounding findings continue in #53; the initial comparison observations
+remain in [the results report](lightning-initial-results.md).

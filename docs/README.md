@@ -33,7 +33,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 
 ## Understand features and decisions
 
-- [Model decisions](reference/model-decisions.md) — current choices, rejected candidates and evaluation limits.
+- [Model decisions](reference/model-decisions.md) — the single record of choices, recommendations, rejected candidates and evaluation limits.
 - [Sundar Kaand model evaluation](guides/sundar-kaand-model-evaluation.md) — trials and preserved evidence.
 - [Spiritual guidance](reference/spiritual-guidance.md) — retrieval and answer generation.
 - [Book generation](reference/book-generation.md) — printable Hanuman Chalisa books.

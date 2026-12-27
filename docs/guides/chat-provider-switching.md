@@ -1,8 +1,10 @@
 # Chat providers and models
 
-**Nemotron 3.5 Lightning through NVIDIA API Catalog (build.nvidia.com) is the chat default.** OpenAI GPT-5.4 mini is a manual recovery option. Chat selection does not change OpenAI query embeddings or collection indexes.
+See [model decisions](../reference/model-decisions.md) for current choices,
+recommendations and availability limits. This guide covers configuration and
+operation. Chat selection does not change query embeddings or collection indexes.
 
-## Provider decision
+## Runtime configuration
 
 This personal project uses public provider accounts. Internal NVIDIA Inference Hub is no longer configured, and its production Worker secret has been removed. Hub keys and public NVIDIA keys are not interchangeable. Old `chat_inference-hub` requests are rejected; saved browser Hub preferences recover to the configured Lightning default.
 
@@ -11,7 +13,7 @@ This personal project uses public provider accounts. Internal NVIDIA Inference H
 | OpenAI | `https://api.openai.com/v1` | `OPENAI_API_KEY` | `gpt-5.4-mini` |
 | NVIDIA API Catalog | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` | `nvidia/nemotron-3.5-lightning-30b-a3b` |
 
-Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b`) remains selectable as an alternative. See the [Lightning comparison and rollout checks](lightning-evaluation.md). This does not change retrieval or embeddings.
+The registry also contains Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b`). See the [comparison procedure](lightning-evaluation.md) for evaluation commands and the decision record for its availability status.
 
 `_data/chat.yml` selects the default. `_data/chat-providers.json` is the shared browser/Worker registry. Client-supplied endpoints, token budgets and sampling options are ignored. Direct browser key mode supports OpenAI only.
 

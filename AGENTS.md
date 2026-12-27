@@ -29,7 +29,9 @@ multimedia verse pages, the Decoded guide and retrieval-based chat.
 - Review generated explanations against the source. Structural validation alone
   does not establish translation or narrative accuracy.
 
-Before selecting or changing a model, read [model decisions](docs/reference/model-decisions.md).
+Record every model choice, rejection, recommendation and status change in
+[model decisions](docs/reference/model-decisions.md). Read it before changing a
+model; keep procedures and test evidence in linked guides, not separate decisions.
 
 ## Read for Your Task
 

@@ -1,5 +1,9 @@
 # Embedding providers, models and indexes
 
+Model choices, deferred providers and promotion status are maintained in
+[model decisions](../reference/model-decisions.md). The settings below describe
+the runtime configuration, not a separate selection decision.
+
 Config has separate **Embeddings provider** and **Embeddings model** selectors, matching the chat selectors. Each model is bound to a registered index; switching models loads that index automatically. There is no independent index picker that could pair unrelated vectors. Chat selection and conversation history are preserved.
 
 ## Configuration
@@ -26,7 +30,8 @@ The existing Hugging Face files contained 768-value vectors but incorrectly labe
 ## Provider availability
 
 Bedrock remains visible as a disabled, greyed-out option until its published-page
-coverage and live retrieval checks under #41 are complete. Its selection
+coverage and live retrieval checks under #41 are complete, as recorded in the
+decision record. Its selection
 readiness is configured in `embedding-providers.json`:
 
 ```json

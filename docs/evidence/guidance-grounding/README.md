@@ -63,9 +63,9 @@ The UI calls it Guidance; the JSON field remains `reflection`.
   motives. A lower-temperature Lightning experiment also failed the answer
   schema and was reverted. Invalid raw output was never retained.
 
-The default remains Lightning with its original settings. OpenAI is still a
-manual recovery choice; no automatic provider fallback was introduced. The
-default-model quality criterion remains unmet, so the PR is held as draft.
+See [model decisions](../../reference/model-decisions.md) for current choices,
+the proposed default change and release status. This report records evidence;
+it does not select a model.
 
 [Ultra availability follow-up, December 26](ultra-availability.json): the public
 model list still advertised Ultra, inference returned HTTP 404, and the owner's

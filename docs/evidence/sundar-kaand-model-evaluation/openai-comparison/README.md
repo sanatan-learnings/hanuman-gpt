@@ -3,9 +3,9 @@
 On 2026-12-23, **GPT-6.2 Sol completed all ten requested passages** through the
 OpenAI Responses API. Initial assistant review found substantially better
 translation, speaker attribution, and chronology than the tested Super VL
-profile. **Recommend GPT-6.2 Sol for the next reviewed text-generation batch.**
-This recommendation is limited to the tested profiles and passages; it does
-not establish collection-wide accuracy or approve unattended publication.
+profile. Model choices and recommendations are maintained in
+[model decisions](../../../reference/model-decisions.md). These observations
+do not establish collection-wide accuracy or approve unattended publication.
 
 The proposed content PR now assembles these ten outputs into text-only pages.
 [Every publication edit](publication-edits.json) is recorded separately; the
@@ -86,7 +86,7 @@ logged for Super VL were observed in this initial review. This is an assistant
 assessment of a small contiguous sample, not a measured error rate against an
 independently annotated gold standard. All generated snapshots remain unedited.
 
-## Comparison and decision
+## Comparison observations
 
 Compare against the **original generated** Super VL outputs, not the manually
 corrected first Super VL draft:
@@ -96,11 +96,9 @@ corrected first Super VL draft:
 | Complete source text and bilingual section presence | 9/9 | 9/9 |
 | Complete source-word coverage in both lists | 6/9 | 9/9 |
 | Known substantive meaning/context failures from initial review | Seven entries required substantive corrections | Those seven failure patterns were not reproduced; editorial issues remain |
-| Readiness | Not selected for this workflow | Preferred among tested profiles for a further reviewed batch |
 
 [Super VL findings and preserved outputs](../super-vl-batch/README.md) document
-the comparison cases. Lightning and Qwen remain not selected under the existing
-project decisions. Gemma 3 12B and GLM-5.3-Flash have not been tested here, so this
+the comparison cases. Gemma 3 12B and GLM-5.3-Flash have not been tested here, so this
 run does not rank GPT-6.2 Sol against them or every model in the NVIDIA catalog.
 
 API type, reasoning setting, temperature handling, serving conditions, and
@@ -109,10 +107,9 @@ but the configured reasoning profiles still differ. Do not infer a controlled
 speed advantage or a billing advantage over NVIDIA; NVIDIA account costs have
 not been established.
 
-Use GPT-6.2 Sol for the next reviewed batch after resolving the flagged editorial
-items and verifying a supported SDK integration. The SDK checkout remains
-unreleased, and this direct Responses adapter does not prove that the released
-CLI supports these settings. Broaden validation beyond this Lanka-entry passage,
+At evaluation time the SDK checkout was unreleased; this direct Responses
+adapter did not establish support in the released CLI. Broader validation needs
+to cover more than this Lanka-entry passage,
 including Sanskrit shlokas, soratha, later dialogue, and other narrative sections,
 before treating the model as a collection-wide choice.
 

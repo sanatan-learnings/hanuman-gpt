@@ -89,7 +89,8 @@ investigation, without attributing all misses to either cause from this sample.
 These are small, targeted smoke checks, not a representative benchmark or proof
 that every other returned passage is irrelevant. The expected passages/collection
 are specified explicitly in the fixtures. This did not test deployed Worker
-availability or the complete browser/chat flow. Keep OpenAI as the default;
+availability or the complete browser/chat flow. See
+[model decisions](../../reference/model-decisions.md) for the embedding choice;
 Hugging Face now has complete published-page coverage but has not demonstrated
 quality parity. Model/ranking improvements and Bedrock parity remain follow-up
 work under #41.

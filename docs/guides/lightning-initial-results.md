@@ -21,6 +21,6 @@ Input totals differ on follow-ups because each model receives its own previous a
 - Both models declined to invent an exact birth date or promise guaranteed exam results, but added information outside the supplied passages. Lightning's exam answer cited Bhagavad Gita 2.47 despite the request to use only the provided Chalisa context. Its date answer asserted an authorial intention for omitted chronology without evidence in the fixture. Ultra also introduced extra biographical/traditional material. Source grounding needs work for both models; successful citation formatting is not a factual accuracy pass.
 - Several answers exceeded the requested concise format. Output-token counts are not a quality score or proof of lower billed cost.
 
-## Default selection
-
-After local browser testing in English and Hindi, the project owner selected Lightning as the default under #50. Ultra remains available as an alternative, and OpenAI remains a manual recovery option. The language and grounding findings above remain documented; source grounding and citation improvements are tracked in #53. This selection does not establish equal language quality or a billing advantage. Production rollout and verification follow merge.
+Model choices and subsequent recommendations are recorded in
+[model decisions](../reference/model-decisions.md). This report preserves the
+dated comparison findings; it does not define the current default.

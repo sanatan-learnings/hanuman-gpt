@@ -1,36 +1,58 @@
-# Select existing verses across collections; guidance comes from their frontmatter.
+# Curated homepage titles and short practices, adapted from the linked verses.
+# Full teachings and practical applications remain on the verse pages.
 - collection-key: hanuman-chalisa
   verse-id: chaupai-07
   title:
     en: Put your abilities into service
     hi: अपनी योग्यताओं को सेवा में लगाएं
+  practice:
+    en: Choose one small way to help someone today, without seeking recognition.
+    hi: आज बिना प्रशंसा की अपेक्षा किसी की छोटी-सी सहायता करें।
 - collection-key: sundar-kaand
   verse-id: chaupai-33
   title:
     en: Choose a thoughtful approach
     hi: सोच-समझकर उपाय चुनें
+  practice:
+    en: Before a difficult task, pause and choose an approach that fits the situation.
+    hi: कठिन काम से पहले रुकें और परिस्थिति के अनुकूल उपाय चुनें।
 - collection-key: bajrang-baan
   verse-id: chaupai-18
   title:
     en: Approach devotion with sincerity
     hi: सच्चे मन से भक्ति करें
+  practice:
+    en: Offer a simple, sincere prayer in your own words.
+    hi: अपने शब्दों में सरल और सच्चे मन से प्रार्थना करें।
 - collection-key: hanuman-bahuk
   verse-id: ghanakshari-30
   title:
     en: Find comfort in difficult moments
     hi: कठिन समय में भक्ति से संबल पाएं
+  practice:
+    en: In a difficult moment, pause for prayer or quiet remembrance.
+    hi: कठिन समय में प्रार्थना या शांत स्मरण के लिए कुछ क्षण निकालें।
 - collection-key: sankat-mochan-hanumanashtak
   verse-id: pada-06
   title:
     en: Bring your everyday worries to Hanuman Ji
     hi: अपनी रोजमर्रा की चिंताएं हनुमान जी के सामने रखें
+  practice:
+    en: Bring one everyday worry into your prayer, however small it seems.
+    hi: अपनी प्रार्थना में रोजमर्रा की एक चिंता रखें, चाहे वह छोटी ही लगे।
 - collection-key: hanuman-stuti
   verse-id: shloka-03
   title:
     en: Make remembrance part of your routine
     hi: स्मरण को अपनी दिनचर्या का हिस्सा बनाएं
+  practice:
+    en: Set aside a moment for remembrance when waking, resting or starting a journey.
+    hi: जागते, विश्राम करते या यात्रा शुरू करते समय स्मरण के लिए एक क्षण निकालें।
 - collection-key: hanuman-kavacham
   verse-id: shloka-02
   title:
     en: Act with care and good judgment
     hi: संवेदना और विवेक से काम करें
+  practice:
+    en: Before a responsibility, consider how to act with both care and good judgment.
+    hi: किसी दायित्व से पहले सोचें कि संवेदना और विवेक से कैसे काम करें।

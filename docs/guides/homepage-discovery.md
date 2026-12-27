@@ -66,10 +66,13 @@ homepage available. Preview base paths are included in generated destinations.
 
 `assets/js/home-teachings.js` selects an existing curated teaching using the local
 calendar date. It is stable within a day and advances on adjacent dates, including
-DST boundaries. The label identifies it as a selection from the texts; no new
-publication is implied. Previous/Next and arrow-key navigation remain manual,
-with no timer. Without JavaScript, the first teaching remains readable without
-a daily-selection label.
+DST boundaries. Previous/Next and arrow-key navigation remain manual, with no
+timer. Without JavaScript, the first teaching remains readable.
+
+Reflection, Search and Quiz share a row of equal-width cards on desktop and stack
+on mobile. Reflection uses a short curated title and bilingual practice from
+`_data/home-teachings.yml`; full teachings remain on the linked verse pages.
+Cream, lavender and aqua backgrounds distinguish the cards with equal borders.
 
 ## Checks
 

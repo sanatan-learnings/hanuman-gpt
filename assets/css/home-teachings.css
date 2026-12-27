@@ -1,49 +1,45 @@
 .home-teachings {
-    margin: 2rem 0 3rem;
-    padding: clamp(1rem, 3vw, 2rem);
-    background: #fff8f2;
-    border: 1px solid #ebcdb9;
-    border-radius: 16px;
+    margin: 0;
+    background: #fff8ed;
 }
 
 .home-teachings [hidden] {
     display: none !important;
 }
 
-.home-teachings h2 {
-    margin: 0 0 1.25rem;
-    font-size: clamp(1.2rem, 3vw, 1.5rem);
-    color: #713516;
+.home-teachings-track,
+.home-teaching {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
 }
 
 .home-teaching-source {
+    margin: 0 0 0.35rem;
     color: #715340;
-    font-size: 0.9rem;
+    font-size: 0.75rem;
 }
 
 .home-teaching h3 {
-    margin: 0.35rem 0 0.75rem;
-    font-size: clamp(1.25rem, 4vw, 1.7rem);
-    line-height: 1.35;
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    line-height: 1.4;
     color: #392113;
 }
 
-.home-teaching-insight {
-    margin-bottom: 1rem;
-}
-
 .home-teaching-practice {
-    padding: 1rem;
-    background: #fff;
-    border-left: 3px solid #b44a17;
-    border-radius: 0 8px 8px 0;
+    margin: 0 0 0.5rem;
+    color: #5c5049;
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
 .home-teaching-link {
-    display: inline-block;
-    margin-top: 0.75rem;
+    align-self: flex-start;
+    margin-top: auto;
     padding: 0.5rem 0;
     color: #913b16;
+    font-size: 0.9rem;
     font-weight: 600;
     text-underline-offset: 3px;
 }
@@ -53,15 +49,16 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
-    margin-top: 1rem;
-    padding-top: 1rem;
-    border-top: 1px solid #ebcdb9;
+    margin-top: 0.35rem;
+    padding-top: 0.35rem;
+    border-top: 1px solid #e4cbb9;
 }
 
 .home-teachings-controls button {
+    min-width: 44px;
     min-height: 44px;
-    padding: 0.5rem 0.75rem;
-    border: 1px solid #b44a17;
+    padding: 0.35rem;
+    border: 1px solid #b6845d;
     border-radius: 8px;
     background: #fff;
     color: #913b16;
@@ -75,8 +72,9 @@
 }
 
 .home-teachings-position {
+    margin: 0;
     color: #715340;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     text-align: center;
 }
 

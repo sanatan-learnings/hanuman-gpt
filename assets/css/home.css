@@ -157,23 +157,8 @@
     font-size: 0.94rem;
 }
 
-.home-tools {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 1.5rem;
-    margin-top: 0.6rem;
-}
-
-.home-tools a {
-    display: inline-block;
-    padding: 0.65rem 0;
-    color: #713516;
-    font-size: 0.9rem;
-    text-underline-offset: 3px;
-}
-
 .home-start a:focus-visible,
-.home-tools a:focus-visible,
+.home-explore-card:focus-visible,
 #sacred-texts:focus-visible {
     outline: 3px solid #713516;
     outline-offset: 4px;
@@ -183,8 +168,50 @@
     scroll-margin-top: 1rem;
 }
 
-.home-page .home-teachings {
+.home-explore {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
     margin: 1.25rem 0 2rem;
+}
+
+.home-explore-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1.15rem;
+    border: 1px solid #e4cbb9;
+    border-radius: 12px;
+    color: #392113;
+    text-decoration: none;
+}
+
+.home-explore-card h2 {
+    margin: 0 0 0.75rem;
+    color: #392113;
+    font-size: 1.1rem;
+    line-height: 1.35;
+}
+
+.home-explore-card > p {
+    color: #5c5049;
+    font-size: 0.94rem;
+}
+
+.home-explore-search { background: #f5f1fa; }
+.home-explore-quiz { background: #eef8f7; }
+
+.home-explore-action {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    color: #913b16;
+    font-weight: 600;
+    font-size: 0.94rem;
+}
+
+:is(.home-explore-search, .home-explore-quiz):hover {
+    border-color: #913b16;
+    box-shadow: 0 3px 12px #71351614;
 }
 
 @media (max-width: 700px) {
@@ -212,12 +239,14 @@
         font-size: 0.75rem;
     }
 
-    .home-paths {
+    .home-paths,
+    .home-explore {
         grid-template-columns: 1fr;
         gap: 0.6rem;
     }
 
-    .home-path {
+    .home-path,
+    .home-explore-card {
         padding: 0.8rem;
     }
 
@@ -295,7 +324,6 @@
 .feature-guide dl > div { display: flex; justify-content: space-between; gap: 1rem; margin: .3rem 0; }
 .feature-guide dd { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
 :is(.home-page, .library-page) :is(.collection-card-main, .collection-legend summary, .home-resume a, .home-resume button):focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
-.home-daily-label { color: #624c39; font-size: .85rem; }
 @media (max-width: 480px) {
     .home-resume { align-items: flex-start; flex-direction: column; }
     :is(.home-page, .library-page) .collection-card-overlay { padding: 1rem; }

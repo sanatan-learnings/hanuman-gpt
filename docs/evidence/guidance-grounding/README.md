@@ -66,3 +66,8 @@ The UI calls it Guidance; the JSON field remains `reflection`.
 The default remains Lightning with its original settings. OpenAI is still a
 manual recovery choice; no automatic provider fallback was introduced. The
 default-model quality criterion remains unmet, so the PR is held as draft.
+
+[Ultra availability follow-up, December 26](ultra-availability.json): the public
+model list still advertised Ultra, inference returned HTTP 404, and the owner's
+signed-in playground reported unavailability due to high demand. This remains an
+availability blocker; it provides no new answer-quality result.

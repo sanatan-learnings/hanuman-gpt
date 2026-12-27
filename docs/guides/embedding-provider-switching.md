@@ -127,6 +127,6 @@ under #41. Run the offline audit after any verse/index update:
 The audit checks both language URL sets against actual published frontmatter,
 not README counts, and rejects missing collections, duplicates, stale URLs,
 wrong model metadata, counts and checksum mismatches. CI runs it through the
-Python regression suite. [Generation evidence and retrieval limits](../evidence/issue-41/README.md)
+Python regression suite. [Generation evidence and retrieval limits](../evidence/embedding-coverage/README.md)
 are recorded separately: complete coverage does not establish retrieval parity.
 OpenAI remains the default.

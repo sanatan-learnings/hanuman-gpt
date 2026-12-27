@@ -89,7 +89,8 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
       await target.locator('#guidanceLimitRequestForm button[type="submit"]').click();
     };
     await fillRequest(page);
-    await page.waitForFunction(() => document.getElementById('guidanceLimitRequestStatus').textContent.includes('sent for review'));
+    await page.waitForFunction(() => document.getElementById('guidanceLimitRequestStatus').textContent === 'Request sent. Check your allowance later.');
+    assert.equal(await page.locator('#guidanceLimitRequest > p').isVisible(), false);
     assert.equal(requests.length, 1);
     assert.equal(requests[0].limit, 20);
     assert.equal(requests[0].durationDays, 7);

@@ -70,7 +70,8 @@ export function initLimitRequestForm({ workerUrl, client, language }) {
             completed = true;
             form.reset();
             fieldset.hidden = true;
-            say('Your request was sent for review. Approval is manual. Use “Check allowance” later to see any change.', 'आपका अनुरोध समीक्षा के लिए भेज दिया गया है। स्वीकृति मैन्युअल है। बदलाव देखने के लिए बाद में “दैनिक सीमा जाँचें” दबाएँ।');
+            details.querySelector(':scope > p')?.setAttribute('hidden', '');
+            say('Request sent. Check your allowance later.', 'अनुरोध भेज दिया गया है। बाद में अपनी दैनिक सीमा जाँचें।');
         } catch { say('We could not confirm receipt. Please wait before submitting again.', 'अनुरोध की पुष्टि नहीं हो सकी। दोबारा भेजने से पहले प्रतीक्षा करें।'); }
         finally {
             pending = false;

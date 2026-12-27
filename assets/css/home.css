@@ -110,9 +110,16 @@
     text-decoration: none;
 }
 
+.home-path-learn {
+    background: #f2f8ef;
+}
+
+.home-path-read {
+    background: #eff6fc;
+}
+
 .home-path-guidance {
-    background: #fff6ec;
-    border-color: #ca7438;
+    background: #fff4eb;
 }
 
 .home-path:hover {

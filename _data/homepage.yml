@@ -34,11 +34,11 @@ features:
     en: Audio
     hi: ऑडियो
   - key: meaning
-    icon: ≋
+    icon: 💡
     en: Meaning
     hi: भावार्थ
   - key: images
-    icon: ▧
+    icon: 🖼️
     en: Images
     hi: चित्र
 details:

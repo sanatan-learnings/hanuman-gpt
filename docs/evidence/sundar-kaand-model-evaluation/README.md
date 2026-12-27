@@ -12,9 +12,9 @@ not `_verses` entries or publishable verse pages.
 - [Readable before/after comparison](super-vl-editorial-changes.md): every changed
   field and the reason for the edit.
 - [Complete JSON diff](super-vl-editorial.diff).
-- [Completed OpenAI-hosted ten-entry comparison](openai-comparison/README.md):
+- [Completed OpenAI-hosted ten-entry comparison](openai-comparison.md):
   unedited GPT-6.2 Sol outputs, structural checks, initial review and usage.
-- [Remaining nine Super VL pilot entries](super-vl-batch/README.md): generated
+- [Remaining nine Super VL pilot entries](super-vl-batch.md): generated
   snapshots, request usage, structural checks, and editorial findings. All nine
   need corrections; the expanded sample does not support unattended generation.
 - [Model decisions](../../reference/model-decisions.md) and [evaluation observations](../../guides/sundar-kaand-model-evaluation.md).

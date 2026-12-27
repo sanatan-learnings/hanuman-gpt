@@ -38,7 +38,7 @@ Sundar Kaand is complete. Existing media remains available on older pages.
 
 ## Generation and review record
 
-The [OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+The [OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 preserves all ten **unedited** generated snapshots, request hashes, provider
 usage, initial review and comparison limitations. The
 [publication edit log](../evidence/sundar-kaand-model-evaluation/openai-comparison/publication-edits.json)

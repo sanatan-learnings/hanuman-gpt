@@ -4,12 +4,12 @@ On 2026-12-23, **GPT-6.2 Sol completed all ten requested passages** through the
 OpenAI Responses API. Initial assistant review found substantially better
 translation, speaker attribution, and chronology than the tested Super VL
 profile. Model choices and recommendations are maintained in
-[model decisions](../../../reference/model-decisions.md). These observations
+[model decisions](../../reference/model-decisions.md). These observations
 do not establish collection-wide accuracy or approve unattended publication.
 
 The proposed content PR now assembles these ten outputs into text-only pages.
-[Every publication edit](publication-edits.json) is recorded separately; the
-generated snapshots below remain unchanged. The [pilot guide](../../../guides/sundar-kaand-text-generation.md)
+[Every publication edit](openai-comparison/publication-edits.json) is recorded separately; the
+generated snapshots below remain unchanged. The [pilot guide](../../guides/sundar-kaand-text-generation.md)
 describes coverage and publication checks.
 
 The earlier HTTP 401 authentication blocker is resolved. All ten generation
@@ -38,8 +38,8 @@ credential. Credentials are not included in the evidence.
   pricing, applies no cache-read discount, and is not an invoice or verified
   account rate. [OpenAI model/pricing documentation](https://developers.openai.com/api/docs/models/gpt-6.2-sol).
 
-[Plan and prompt hashes](plan.json), [per-request metadata and usage](evaluation.json),
-and [structural checks](structural-review.json) are preserved separately. The
+[Plan and prompt hashes](openai-comparison/plan.json), [per-request metadata and usage](openai-comparison/evaluation.json),
+and [structural checks](openai-comparison/structural-review.json) are preserved separately. The
 snapshots below are unedited SDK-parsed content dictionaries, not published
 verse pages. Final API answer text and the prepared requests remain in the local
 run directory; provider reasoning traces were not preserved.
@@ -70,16 +70,16 @@ still need editorial review.
 
 | Position / unedited snapshot | Observation | Follow-up |
 | --- | --- | --- |
-| 36 / [chaupai-31](chaupai-31.generated.json) | Captures the mountain viewpoint and the extraordinary fortress beyond description; source-faithful `dekhī` and `biseṣī`; no foreign word in Hindi. | Review pronunciation conventions and devotional wording before publication. |
-| 37 / [chaupai-32](chaupai-32.generated.json) | Correctly glosses `उतंग` as high/lofty and `कर` as a possessive marker. Both literal translations describe the city and rampart, without inventing a new ocean-crossing action. | Interpretation says the “preceding verse” emphasizes the Lord's power; that is the earlier context at position 35, not the immediate predecessor at 36. Correct the reference in both languages. |
-| 38 / [chhanda-01](chhanda-01.generated.json) | Preserves all 33 source-word entries, including `बिधि` and `बहुरूप`; no corrupted `ga�nai`. Explains `को गनै` as “who could count them?” and military groups in context. | Standardize pronunciation notation and stress guidance. |
-| 39 / [chhanda-02](chhanda-02.generated.json) | Identifies `माल` as wrestlers and `भिरहिं` as grappling; correctly groups the maidens' description. Keeps the city-entry decision in the following context and has no `coexist` in Hindi. | Review specialized glosses and pronunciation conventions. |
-| 40 / [chhanda-03](chhanda-03.generated.json) | Correctly describes guarding, the demons as agents of devouring, and Rama's arrows as a sacred ford. Preserves source `तीरथ` and `मानषु` rather than silently normalizing them. | Any question about the source spelling `मानषु` belongs to a separate source-editorial review; canonical text was not changed. |
-| 41 / [doha-03](doha-03.generated.json) | `पइसार` is entry, not destruction. Explicitly distinguishes Hanuman's decision from the entry itself. | Normal editorial review. |
-| 42 / [chaupai-33](chaupai-33.generated.json) | Tiny form, remembrance, and movement toward Lanka are correctly sequenced; `kapi`, `laṃkahi`, and `caleu` preserve source vowel lengths. | Standardize the relationship between graphemic transliteration and pronunciation notation. |
-| 43 / [chaupai-34](chaupai-34.generated.json) | Lankini challenges Hanuman for disregarding her; no “sleepy one” invention. | The breakdown emphatically reads `कह` as “where,” excluding “says.” Flag that word-level grammatical claim for reference/expert review; the sentence-level challenge is coherent. Do not treat the model's exclusive claim as established. |
-| 44 / [chaupai-35](chaupai-35.generated.json) | Correctly assigns the speech to Lankini, identifies thieves as her food, and keeps the confrontation before supplication. No invented Hanuman/Sita food allegory. | Normal editorial review. |
-| 45 / [chaupai-36](chaupai-36.generated.json) | Correctly identifies the Lankini blow and her vomiting blood and falling; does not place the scene after meeting Sita. | Remove the unnecessary Hindi recitation aside “इसका दोहा नहीं, चौपाई के रूप में” before publication. Review pronunciation guidance. |
+| 36 / [chaupai-31](openai-comparison/chaupai-31.generated.json) | Captures the mountain viewpoint and the extraordinary fortress beyond description; source-faithful `dekhī` and `biseṣī`; no foreign word in Hindi. | Review pronunciation conventions and devotional wording before publication. |
+| 37 / [chaupai-32](openai-comparison/chaupai-32.generated.json) | Correctly glosses `उतंग` as high/lofty and `कर` as a possessive marker. Both literal translations describe the city and rampart, without inventing a new ocean-crossing action. | Interpretation says the “preceding verse” emphasizes the Lord's power; that is the earlier context at position 35, not the immediate predecessor at 36. Correct the reference in both languages. |
+| 38 / [chhanda-01](openai-comparison/chhanda-01.generated.json) | Preserves all 33 source-word entries, including `बिधि` and `बहुरूप`; no corrupted `ga�nai`. Explains `को गनै` as “who could count them?” and military groups in context. | Standardize pronunciation notation and stress guidance. |
+| 39 / [chhanda-02](openai-comparison/chhanda-02.generated.json) | Identifies `माल` as wrestlers and `भिरहिं` as grappling; correctly groups the maidens' description. Keeps the city-entry decision in the following context and has no `coexist` in Hindi. | Review specialized glosses and pronunciation conventions. |
+| 40 / [chhanda-03](openai-comparison/chhanda-03.generated.json) | Correctly describes guarding, the demons as agents of devouring, and Rama's arrows as a sacred ford. Preserves source `तीरथ` and `मानषु` rather than silently normalizing them. | Any question about the source spelling `मानषु` belongs to a separate source-editorial review; canonical text was not changed. |
+| 41 / [doha-03](openai-comparison/doha-03.generated.json) | `पइसार` is entry, not destruction. Explicitly distinguishes Hanuman's decision from the entry itself. | Normal editorial review. |
+| 42 / [chaupai-33](openai-comparison/chaupai-33.generated.json) | Tiny form, remembrance, and movement toward Lanka are correctly sequenced; `kapi`, `laṃkahi`, and `caleu` preserve source vowel lengths. | Standardize the relationship between graphemic transliteration and pronunciation notation. |
+| 43 / [chaupai-34](openai-comparison/chaupai-34.generated.json) | Lankini challenges Hanuman for disregarding her; no “sleepy one” invention. | The breakdown emphatically reads `कह` as “where,” excluding “says.” Flag that word-level grammatical claim for reference/expert review; the sentence-level challenge is coherent. Do not treat the model's exclusive claim as established. |
+| 44 / [chaupai-35](openai-comparison/chaupai-35.generated.json) | Correctly assigns the speech to Lankini, identifies thieves as her food, and keeps the confrontation before supplication. No invented Hanuman/Sita food allegory. | Normal editorial review. |
+| 45 / [chaupai-36](openai-comparison/chaupai-36.generated.json) | Correctly identifies the Lankini blow and her vomiting blood and falling; does not place the scene after meeting Sita. | Remove the unnecessary Hindi recitation aside “इसका दोहा नहीं, चौपाई के रूप में” before publication. Review pronunciation guidance. |
 
 No major sentence-level translation or narrative failures comparable to those
 logged for Super VL were observed in this initial review. This is an assistant
@@ -97,7 +97,7 @@ corrected first Super VL draft:
 | Complete source-word coverage in both lists | 6/9 | 9/9 |
 | Known substantive meaning/context failures from initial review | Seven entries required substantive corrections | Those seven failure patterns were not reproduced; editorial issues remain |
 
-[Super VL findings and preserved outputs](../super-vl-batch/README.md) document
+[Super VL findings and preserved outputs](super-vl-batch.md) document
 the comparison cases. Gemma 3 12B and GLM-5.3-Flash have not been tested here, so this
 run does not rank GPT-6.2 Sol against them or every model in the NVIDIA catalog.
 

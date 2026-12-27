@@ -6,7 +6,7 @@ observations and procedures; historical findings do not select a runtime model.
 
 ## OpenAI comparison findings
 
-The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+The requested [OpenAI-hosted comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 completed all ten passages after authentication was corrected. All ten preserve
 source text, populate the requested bilingual sections, and cover every source
 word in both phonetic and meaning lists. Initial assistant review found that
@@ -17,7 +17,7 @@ word-level grammatical claim, and an unnecessary recitation aside.
 The comparison does not establish quality across all 598 entries. It used the
 same SDK prompt/parser via an isolated direct
 Responses adapter; a supported consumer integration still needs verification.
-The [report](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+The [report](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 preserves every unedited snapshot, usage, checks, and limitations. No new verse
 pages were published. The earlier HTTP 401 was an authentication issue, not a
 model-quality result.
@@ -49,7 +49,7 @@ publication-ready.
 
 The one-target preference recorded below was provisional. The expanded sample
 does **not** support scaling this profile to unattended collection-wide
-generation. See the [nine-entry report, preserved outputs, and checks](../evidence/sundar-kaand-model-evaluation/super-vl-batch/README.md).
+generation. See the [nine-entry report, preserved outputs, and checks](../evidence/sundar-kaand-model-evaluation/super-vl-batch.md).
 These drafts remain outside `_verses`; no content was published. SDK PR #158
 still needs release for a supported consumer workflow, independently of the
 model-content corrections.

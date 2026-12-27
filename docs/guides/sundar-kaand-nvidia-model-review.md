@@ -3,7 +3,7 @@
 Model choices, recommendations and exclusions are maintained in
 [model decisions](../reference/model-decisions.md). This is a dated catalog and
 language-evidence review, not a selection record. The subsequent
-[OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison/README.md)
+[OpenAI comparison](../evidence/sundar-kaand-model-evaluation/openai-comparison.md)
 records additional test observations.
 
 Checked on **2026-12-23** using an authenticated, read-only `GET /v1/models` at

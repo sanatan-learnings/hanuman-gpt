@@ -1,0 +1,306 @@
+{
+  "note": "Edits from unmodified SDK-parsed drafts to published text. Navigation, provenance and media metadata assembled separately.",
+  "changes": [
+    {
+      "verse_id": "shloka-01",
+      "field": "transliteration",
+      "before": "vītākhilaviṣayecchaṃ jātānandāśru-pulakamatyaccham । sītāpatidūtādyaṃ vātātmajamadya bhāvaye hṛdyam ॥ १॥",
+      "after": "vītākhilaviṣayēcchaṁ jātānandāśru-pulakamatyaccham । sītāpatidūtādyaṁ vātātmajamadya bhāvayē hr̥dyam ॥ 1॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.0.roman",
+      "before": "vītākhilaviṣayecchaṃ",
+      "after": "vītākhilaviṣayēcchaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.2.roman",
+      "before": "sītāpatidūtādyaṃ",
+      "after": "sītāpatidūtādyaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.4.roman",
+      "before": "bhāvaye",
+      "after": "bhāvayē",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.5.roman",
+      "before": "hṛdyam",
+      "after": "hr̥dyam",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.en",
+      "before": "This is the opening verse of the *Hanumat Pancharatnam*, a hymn of five principal verses followed by a sixth verse stating the fruit of recitation. The colophon traditionally attributes the hymn to Adi Shankaracharya. The opening is an act of contemplation rather than a narrated episode: “son of the Wind” identifies Hanuman by his parentage, and “foremost among the messengers of Sita’s husband” identifies his role in Rama’s service.",
+      "after": "The hymn opens with the speaker contemplating Hanumanji. His freedom from desire is placed alongside tears of joy and a thrill of devotion. “Sita’s husband” names Shri Ram; “the Wind’s son” and “foremost among the messengers” identify Hanumanji through his parentage and service. The verse gives a contemplative portrait rather than the setting of a particular episode.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.hi",
+      "before": "यह *हनुमत्पञ्चरत्नम्* का पहला श्लोक है। स्तोत्र में पाँच मुख्य श्लोक हैं और छठे श्लोक में पाठ का फल बताया गया है। ग्रंथ की समाप्ति-सूचना में इसकी रचना परंपरागत रूप से आदि शंकराचार्य की मानी गई है। इस आरंभिक श्लोक में किसी घटना का वर्णन नहीं, बल्कि हनुमान का ध्यान है। ‘पवनपुत्र’ उनके जन्म-संबंध का परिचय देता है, और ‘सीता के पति के दूतों में अग्रणी’ श्रीराम की सेवा में उनकी भूमिका बताता है।",
+      "after": "स्तुति की शुरुआत वक्ता के हनुमानजी का ध्यान करने से होती है। विषयों की इच्छा से मुक्त होने के साथ आनंद के आँसू और रोमांच का वर्णन है। “सीता के पति” श्रीराम हैं; “पवनपुत्र” और “दूतों में अग्रणी” हनुमानजी के जन्म-संबंध और सेवा का परिचय देते हैं। यह ध्यान का चित्र है, किसी विशेष घटना का स्थान या समय नहीं।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "transliteration",
+      "before": "taruṇāruṇamukhakamalaṃ karuṇārasapūrapūritāpāṅgam । sañjīvanamāśāse mañjulamahimānamañjanābhāgyam ॥ २॥",
+      "after": "taruṇāruṇamukhakamalaṁ karuṇārasapūrapūritāpāṅgam । sañjīvanamāśāsē mañjulamahimānamañjanābhāgyam ॥ 2॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.0.roman",
+      "before": "taruṇāruṇamukhakamalaṃ",
+      "after": "taruṇāruṇamukhakamalaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.2.roman",
+      "before": "sañjīvanamāśāse",
+      "after": "sañjīvanamāśāsē",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.en",
+      "before": "This is the second of the five principal verses of the *Hanumat Pancharatnam*, which closes with a sixth verse stating the fruits of recitation. The colophon traditionally attributes the hymn to Adi Shankaracharya. The opening verse identifies Hanuman as the Wind’s son and the messenger of Sita’s lord; this verse shifts from meditation to a direct expression of longing. Calling him “Añjanā’s good fortune” identifies him through his mother, while “life-giving” is an epithet here: the verse does not narrate the Sanjivani mountain episode.",
+      "after": "The contemplation turns toward Hanumanji’s compassionate glance and his relation to his mother, Anjana. The speaker longs for the one described as life-giving and of lovely glory. “Life-giving” is an epithet here; the verse itself does not recount the Sanjivani episode. The lotus, redness and overflowing compassion belong to the hymn’s poetic portrait.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.hi",
+      "before": "यह *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में दूसरा है। अंत में छठा श्लोक पाठ का फल बताता है। ग्रंथ की समाप्ति-सूचना में इसकी रचना परंपरागत रूप से आदि शंकराचार्य से जोड़ी गई है। पहले श्लोक में हनुमान का स्मरण पवनपुत्र और सीता के स्वामी के दूत के रूप में होता है; दूसरे श्लोक में भक्त उनके प्रति अपनी लालसा सीधे व्यक्त करता है। ‘अञ्जना का सौभाग्य’ कहकर उन्हें उनकी माता से जोड़ा गया है। ‘जीवनदायी’ यहाँ उनका विशेषण है; इस श्लोक में संजीवनी पर्वत की कथा नहीं कही गई है।",
+      "after": "यहाँ ध्यान हनुमानजी की करुणामयी चितवन और उनकी माता अंजना से उनके संबंध की ओर जाता है। वक्ता जीवनदायी और मनोहर महिमा वाले हनुमानजी की कामना करता है। “जीवनदायी” यहाँ विशेषण है; श्लोक स्वयं संजीवनी का प्रसंग नहीं सुनाता। कमल, लालिमा और उमड़ती करुणा स्तोत्र के काव्यात्मक चित्र का हिस्सा हैं।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "transliteration",
+      "before": "śambaravairiśarātigamambujadalavipulalocanodāram । kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambē ॥ ३॥",
+      "after": "śambaravairiśarātigamambujadalavipulalōcanōdāram । kambugalamaniladiṣṭaṁ bimbajvalitōṣṭhamēkamavalambē ॥ 3॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.0.roman",
+      "before": "śambaravairiśarātigamambujadalavipulalocanodāram",
+      "after": "śambaravairiśarātigamambujadalavipulalōcanōdāram",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.1.roman",
+      "before": "kambugalamaniladiṣṭaṃ",
+      "after": "kambugalamaniladiṣṭaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.2.roman",
+      "before": "bimbajvalitoṣṭhamekamavalambē",
+      "after": "bimbajvalitōṣṭhamēkamavalambē",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.en",
+      "before": "This is the third of the five principal verses of the *Hanumat Pancharatnam* beginning *vītākhilaviṣayeccham*. The hymn has a sixth, concluding *phalaśruti*, and its colophon traditionally attributes it to Ādi Śaṅkarācārya. The opening verses present Hanuman as the Wind’s son and Śrī Rāma’s messenger, and portray him as compassionate; verse 3 gives the devotee a form to contemplate and ends in an explicit declaration of refuge. The next verse recalls his service to Sītā and Rāma. The concluding verse names worldly enjoyments and devotion to Śrī Rāma as the stated fruits of recitation.",
+      "after": "This verse joins several descriptions into long printed groups and ends with the speaker taking refuge in Hanumanji. The opening compound evokes going beyond the arrows of Kama, the god of desire; it can also be read as surpassing their swiftness. The reflective reading of mastery over desire is an interpretation of this image. Aniladishtam is read here as the Wind’s good fortune, pairing with the preceding verse’s description of Hanumanji as Anjana’s good fortune. No encounter with Shambara is narrated.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.hi",
+      "before": "यह *वीताखिलविषयेच्छं* से आरंभ होने वाले *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में तीसरा है। छठा श्लोक फलश्रुति है, और ग्रंथ के अंत में रचना का श्रेय परंपरागत रूप से आदि शंकराचार्य को दिया जाता है। आरंभिक श्लोक हनुमान का परिचय पवनपुत्र और श्रीराम के दूत के रूप में देते हैं तथा उनकी करुणा का चित्र खींचते हैं। तीसरा श्लोक ध्यान के लिए उनके रूप का वर्णन करता है और उनके आश्रय की घोषणा पर समाप्त होता है। अगला श्लोक सीता और राम के लिए किए गए उनके कार्यों का स्मरण कराता है। फलश्रुति पाठ के फल के रूप में सांसारिक भोगों और श्रीराम की भक्ति का उल्लेख करती है।",
+      "after": "इस श्लोक के लंबे मुद्रित पदों में कई विशेषण जुड़े हैं और अंत में वक्ता हनुमानजी का आश्रय लेता है। आरंभ का समास कामदेव के बाणों से आगे होने का बिंब देता है; इसे उनके बाणों से अधिक वेग वाला भी पढ़ा जा सकता है। इच्छाओं पर संयम का चिंतन इस बिंब की व्याख्या है। यहाँ अनिलदिष्टम् को पवन का सौभाग्य समझा गया है, जो पिछले श्लोक में अंजना के सौभाग्य के वर्णन से जुड़ता है। शम्बर से किसी युद्ध की कथा यहाँ नहीं है।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.1.meaning.en",
+      "before": "having a conch-shaped throat; bestowed by the Wind",
+      "after": "having a conch-like neck; the good fortune of Vayu, the Wind",
+      "reason": "Read anila-dishtam as the Wind’s good fortune, parallel to Anjana’s good fortune in verse 2; preserve the printed Sanskrit."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.1.meaning.hi",
+      "before": "शंख के समान कंठ वाले; पवन द्वारा प्रदत्त",
+      "after": "शंख के समान कंठ वाले; वायुदेव का सौभाग्य",
+      "reason": "Read anila-dishtam as the Wind’s good fortune, parallel to Anjana’s good fortune in verse 2; preserve the printed Sanskrit."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "literal_translation.en",
+      "before": "I take refuge in him alone: he who is beyond the arrows of Śambara’s enemy, noble in appearance with eyes broad as lotus petals, conch-throated, bestowed by the Wind, and with lips gleaming like bimba fruit.",
+      "after": "I rely on him alone, who goes beyond the arrows of Shambara’s enemy, whose splendid eyes are broad as lotus petals, whose neck is like a conch, who is the Wind’s good fortune, and whose lips glow like the bimba fruit.",
+      "reason": "Read anila-dishtam as the Wind’s good fortune, parallel to Anjana’s good fortune in verse 2; preserve the printed Sanskrit."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "literal_translation.hi",
+      "before": "शम्बर के शत्रु कामदेव के बाणों से परे, कमल की पंखुड़ियों जैसे विशाल नेत्रों से शोभित, शंख के समान कंठ वाले, पवन द्वारा प्रदत्त और बिंबफल की तरह दमकते ओठों वाले हनुमान का ही मैं आश्रय लेता हूँ।",
+      "after": "मैं उन्हीं हनुमान का आश्रय लेता हूँ, जो शम्बर के शत्रु के बाणों से आगे हैं, जिनके सुंदर नेत्र कमलदल जैसे विशाल हैं, जिनका कंठ शंख जैसा है, जो पवन का सौभाग्य हैं और जिनके ओठ बिंबफल जैसे दमकते हैं।",
+      "reason": "Read anila-dishtam as the Wind’s good fortune, parallel to Anjana’s good fortune in verse 2; preserve the printed Sanskrit."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "meaning",
+      "before": "The first printed form joins two descriptions. *Śambara-vairi* means “Śambara’s enemy,” an epithet of Kāma, the god of desire. *Śara* means “arrow,” and *atiga* means “going beyond.” The image is of Hanuman being beyond the reach of Kāma’s arrows, not of Hanuman fighting Śambara. In the second description, *ambuja* is a lotus, *dala* a petal, *vipula* broad, *locana* an eye, and *udāra* noble or splendid. Together they describe Hanuman’s noble appearance and broad, lotus-petal eyes. In the second printed form, *kambu* is a conch and *gala* the throat or neck. *Anila* is the Wind, and *diṣṭa* here means “assigned” or “bestowed.” Thus *aniladiṣṭaṃ* presents Hanuman as bestowed by the Wind, in keeping with the hymn’s identification of him as the Wind’s son. In the final printed form, *bimba* is the red bimba fruit, *jvalita* means “gleaming,” and *oṣṭha* means “lip.” *Ekam* singles out Hanuman as the one refuge, and *avalambe* is the first-person verb: “I take refuge in” or “I rely on.”",
+      "after": "The first printed group joins descriptions: Shambara-vairi is conventionally understood as Kama, the god of desire; shara means arrow and atiga means going beyond or surpassing. The phrase can evoke going beyond his arrows or exceeding their speed; mastery over desire is a reflective interpretation. Ambuja-dala means lotus petal, vipula broad, locana eye and udara noble or splendid. In the second group, kambu-gala describes a conch-like neck; anila is the Wind and dishta is read here as good fortune. The last group combines lips bright like the red bimba fruit with ekam, him alone, and avalambe, I rely upon or take refuge in. The printed words remain unchanged.",
+      "reason": "Read anila-dishtam as the Wind’s good fortune, parallel to Anjana’s good fortune in verse 2; preserve the printed Sanskrit."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "translation.en",
+      "before": "I take refuge in him alone: he who is beyond the arrows of Śambara’s enemy, noble in appearance with eyes broad as lotus petals, conch-throated, bestowed by the Wind, and with lips gleaming like bimba fruit.",
+      "after": "I rely on him alone, who goes beyond the arrows of Shambara’s enemy, whose splendid eyes are broad as lotus petals, whose neck is like a conch, who is the Wind’s good fortune, and whose lips glow like the bimba fruit.",
+      "reason": "Align the compatibility translation with the reviewed literal translation."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "transliteration",
+      "before": "dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ । dāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ ॥ ४॥",
+      "after": "dūrīkr̥tasītārtiḥ prakaṭīkr̥tarāmavaibhavasphūrtiḥ । dāritadaśamukhakīrtiḥ puratō mama bhātu hanumatō mūrtiḥ ॥ 4॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.0.roman",
+      "before": "dūrīkṛtasītārtiḥ",
+      "after": "dūrīkr̥tasītārtiḥ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.1.roman",
+      "before": "prakaṭīkṛtarāmavaibhavasphūrtiḥ",
+      "after": "prakaṭīkr̥tarāmavaibhavasphūrtiḥ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.3.roman",
+      "before": "purato",
+      "after": "puratō",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.6.roman",
+      "before": "hanumato",
+      "after": "hanumatō",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.en",
+      "before": "This is the fourth of the five principal verses of the *Hanumat Pancharatnam*, followed by a sixth verse giving the fruit of recitation. The hymn’s colophon traditionally attributes it to Adi Shankaracharya. Here the praise of Hanuman centers on three effects of his deeds: Sita’s distress is relieved, Rama’s glory is revealed, and Ravana’s renown is shattered. The verse gathers these into a prayer for Hanuman’s form to shine before the devotee without narrating the episodes behind them.",
+      "after": "Three descriptions recall Hanumanji’s service: relieving Sita’s distress, making Shri Ram’s glory manifest, and breaking the renown of Dashamukha, the ten-faced Ravan. These are gathered into the wish that Hanumanji’s form shine before the speaker. The verse recalls the effects of his deeds without narrating their individual episodes.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.hi",
+      "before": "यह *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में चौथा है। इनके बाद छठा श्लोक फलश्रुति के रूप में पाठ का फल बताता है। ग्रंथ की पारंपरिक समाप्ति-सूचना में इसकी रचना आदि शंकराचार्य के नाम से जुड़ी है। इस श्लोक में हनुमान के कार्यों के तीन फल सामने आते हैं: सीता की पीड़ा दूर होती है, राम की महिमा प्रकट होती है और रावण की कीर्ति टूटती है। श्लोक इन प्रसंगों का विस्तार नहीं करता, बल्कि इनके स्मरण के साथ हनुमान के स्वरूप को अपने सामने दीप्त देखने की प्रार्थना करता है।",
+      "after": "तीन विशेषण हनुमानजी की सेवा का स्मरण कराते हैं: सीता की पीड़ा दूर करना, श्रीराम का वैभव प्रकट करना और दशमुख रावण की कीर्ति भंग करना। इनके साथ वक्ता कामना करता है कि हनुमानजी का स्वरूप उसके सामने दीप्त हो। श्लोक उनके कार्यों के प्रभाव याद करता है, हर घटना का विस्तार नहीं सुनाता।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "transliteration",
+      "before": "vānaranikarādhyakṣaṃ dānavakulakumudaravikarasadṛkṣam । dīnajanāvanadīkṣaṃ pavanatapaḥ pākapuñjamadrākṣam ॥ ५॥",
+      "after": "vānaranikarādhyakṣaṁ dānavakulakumudaravikarasadr̥kṣam । dīnajanāvanadīkṣaṁ pavanatapaḥ pākapuñjamadrākṣam ॥ 5॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.0.roman",
+      "before": "vānaranikarādhyakṣaṃ",
+      "after": "vānaranikarādhyakṣaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.1.roman",
+      "before": "dānavakulakumudaravikarasadṛkṣam",
+      "after": "dānavakulakumudaravikarasadr̥kṣam",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.2.roman",
+      "before": "dīnajanāvanadīkṣaṃ",
+      "after": "dīnajanāvanadīkṣaṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.en",
+      "before": "This is the fifth and last of the five principal verses of the *Hanumat Pancharatnam*, the hymn beginning *vītākhilaviṣayecchaṃ* and traditionally attributed in its colophon to Adi Shankaracharya. The preceding verse asks that Hanuman’s form shine before the speaker; this verse answers that wish poetically with “I saw,” without naming a place or recounting a separate episode. The sixth verse is the concluding *phalashruti*: it calls Hanuman the Wind’s son and states that one who recites the hymn enjoys worldly pleasures here for a long time and comes to share in devotion to Shri Ram.",
+      "after": "The speaker now says “I saw,” following the previous verse’s wish to behold Hanumanji. The sunbeam and night-blooming lily form a poetic comparison, while protection of distressed people is named directly. The printed words pavanatapah and pakapunjamadraksham are read together: Hanumanji is praised as the full fruition of the Wind’s austerity. This does not supply a place, date or separate narrative of that austerity.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.hi",
+      "before": "यह ‘वीताखिलविषयेच्छं’ से आरंभ होने वाले *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में अंतिम है। ग्रंथ की पुष्पिका में इस स्तोत्र का कर्तृत्व परंपरागत रूप से आदि शंकराचार्य को दिया गया है। पिछले श्लोक में वक्ता कामना करता है कि हनुमान की मूर्ति उसके सामने प्रकाशित हो; यहाँ “मैंने देखा” उस कामना को काव्यात्मक रूप से पूरा करता है, बिना किसी स्थान या अलग घटना का वर्णन किए। छठा श्लोक समापन की फलश्रुति है: उसमें हनुमान को पवनपुत्र कहा गया है और पाठ करने वाले के लिए यहाँ दीर्घकाल तक सांसारिक भोगों का आनंद तथा श्रीराम की भक्ति प्राप्त होना बताया गया है।",
+      "after": "पिछले श्लोक में हनुमानजी को देखने की कामना के बाद यहाँ वक्ता कहता है, “मैंने देखा।” सूर्यकिरण और कुमुद का बिंब काव्यात्मक उपमा है, जबकि दीन-दुखियों की रक्षा सीधे कही गई है। मुद्रित पवनतपः और पाकपुञ्जमद्राक्षम् को साथ पढ़ने पर हनुमानजी पवन की तपस्या के पूर्ण फल के रूप में स्तुत होते हैं। इससे उस तपस्या का कोई स्थान, तिथि या अलग कथा स्थापित नहीं होती।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "transliteration",
+      "before": "etatpavanasutasya stotraṃ yaḥ paṭhati pañcaratnākhyam । ciramiha nikhilān bhogān bhuṅktvā śrīrāmabhaktibhāgbhavati ॥ ६॥",
+      "after": "ētatpavanasutasya stōtraṁ yaḥ paṭhati pañcaratnākhyam । ciramiha nikhilān bhōgān bhuṅktvā śrīrāmabhaktibhāgbhavati ॥ 6॥",
+      "reason": "Derive ISO 15919 from the unchanged source, retaining its printed words and numbering."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.0.roman",
+      "before": "etatpavanasutasya",
+      "after": "ētatpavanasutasya",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.1.roman",
+      "before": "stotraṃ",
+      "after": "stōtraṁ",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.7.roman",
+      "before": "bhogān",
+      "after": "bhōgān",
+      "reason": "Derive the Roman form from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.en",
+      "before": "This is the sixth and concluding verse of the *Hanumat Pancharatnam*, which opens with वीताखिलविषयेच्छं. The title refers to the five principal verses; the sixth is a *phalaśruti*, a closing statement of the fruit of recitation. The colophon traditionally attributes the hymn to Adi Shankaracharya. The preceding verses dwell on Hanuman’s form and praise him as one who relieves distress and protects those in need. The conclusion shifts attention from Hanuman to the person who recites his praise: it names worldly enjoyments and ends with devotion to Shri Rama as the stated fruit. It does not narrate a new episode.",
+      "after": "This sixth numbered verse is the phalashruti, the concluding statement of the fruit of recitation. “Five Gems” names the five principal verses preceding it. The subject now changes from Hanumanji’s qualities to the person who recites his praise. Worldly enjoyments are acknowledged, and the hymn ends with the reciter sharing in devotion to Shri Ram. The separate unnumbered colophon follows this verse.",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.hi",
+      "before": "वीताखिलविषयेच्छं से आरंभ होने वाले ‘हनुमत्पञ्चरत्नम्’ का यह छठा और अंतिम पद है। ‘पञ्चरत्न’ नाम पाँच मुख्य पदों के लिए है; छठा पद फलश्रुति है, अर्थात् वह बताता है कि स्तोत्र के पाठ का क्या फल कहा गया है। ग्रंथ की समाप्ति-सूचना में इसकी रचना परंपरागत रूप से आदि शंकराचार्य को समर्पित मानी गई है। इससे पहले के पदों में हनुमान के स्वरूप का ध्यान है और दुःख दूर करने तथा दीन जनों की रक्षा करने वाले के रूप में उनकी स्तुति है। अंतिम पद का ध्यान स्तुति करने वाले साधक पर है: इसमें सांसारिक सुखों का उल्लेख है और अंत में श्रीराम की भक्ति को पाठ का फल बताया गया है। यहाँ कोई नई कथा नहीं कही गई है।",
+      "after": "छठा क्रमांकित श्लोक फलश्रुति है, अर्थात् पाठ के फल का समापन-कथन। “पाँच रत्न” इससे पहले के पाँच मुख्य श्लोकों का नाम है। अब विषय हनुमानजी के गुणों से बदलकर उनकी स्तुति करने वाले व्यक्ति पर आता है। सांसारिक सुखों का उल्लेख है और अंत में साधक का श्रीराम की भक्ति का भागी होना कहा गया है। इसके बाद बिना क्रमांक की पुष्पिका है।",
+      "reason": "Provide concise textual context; avoid repeated attribution and distinguish poetic imagery, compound readings and source evidence."
+    }
+  ]
+}

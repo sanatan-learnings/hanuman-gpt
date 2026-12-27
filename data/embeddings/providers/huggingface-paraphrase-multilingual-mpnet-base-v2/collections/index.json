@@ -88,6 +88,18 @@
         "hi": 17
       },
       "checksum": "55e4ad3c964a69bae70a751ce44dcfd068880ec71a32a7ed39e07cb2641bca05"
+    },
+    {
+      "collection": "hanumat-pancharatnam",
+      "path": "hanumat-pancharatnam.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 6,
+        "hi": 6
+      },
+      "checksum": "ca74f85d7bbea5b7a4f5a9c4eaf094b8175faa54310b2ffa6cb728694966f6fc"
     }
   ]
 }

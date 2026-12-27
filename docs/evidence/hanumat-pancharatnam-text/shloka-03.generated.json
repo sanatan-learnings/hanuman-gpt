@@ -1,0 +1,75 @@
+{
+  "devanagari": "शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम् ।\nकम्बुगलमनिलदिष्टं बिम्बज्वलितोष्ठमेकमवलम्बे ॥ ३॥",
+  "transliteration": "śambaravairiśarātigamambujadalavipulalocanodāram । kambugalamaniladiṣṭaṃ bimbajvalitoṣṭhamekamavalambē ॥ ३॥",
+  "title_en": "Hanuman, My Sole Refuge",
+  "title_hi": "मेरे एकमात्र आश्रय हनुमान",
+  "phonetic_notes": [
+    {
+      "word": "शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम्",
+      "phonetic": "śam-ba-ra-vai-ri-śa-rā-ti-ga-mam-bu-ja-da-la-vi-pu-la-lo-ca-no-dā-ram",
+      "emphasis": "sustain rā, lo, no, and dā"
+    },
+    {
+      "word": "कम्बुगलमनिलदिष्टं",
+      "phonetic": "kam-bu-ga-la-ma-ni-la-diṣ-ṭaṃ",
+      "emphasis": "no fixed stress; articulate diṣ-ṭaṃ clearly"
+    },
+    {
+      "word": "बिम्बज्वलितोष्ठमेकमवलम्बे",
+      "phonetic": "bim-ba-jva-li-toṣ-ṭha-me-ka-ma-va-lam-be",
+      "emphasis": "sustain toṣ, me, and final be"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम्",
+      "roman": "śambaravairiśarātigamambujadalavipulalocanodāram",
+      "meaning": {
+        "en": "beyond the arrows of Śambara’s enemy, Kāma; noble in appearance, with eyes broad as lotus petals",
+        "hi": "शम्बर के शत्रु कामदेव के बाणों से परे; कमल की पंखुड़ियों जैसे विशाल नेत्रों से शोभित"
+      }
+    },
+    {
+      "word": "कम्बुगलमनिलदिष्टं",
+      "roman": "kambugalamaniladiṣṭaṃ",
+      "meaning": {
+        "en": "having a conch-shaped throat; bestowed by the Wind",
+        "hi": "शंख के समान कंठ वाले; पवन द्वारा प्रदत्त"
+      }
+    },
+    {
+      "word": "बिम्बज्वलितोष्ठमेकमवलम्बे",
+      "roman": "bimbajvalitoṣṭhamekamavalambē",
+      "meaning": {
+        "en": "with lips gleaming like bimba fruit; him alone I take as my refuge",
+        "hi": "बिंबफल के समान दमकते ओठों वाले; मैं उन्हीं का आश्रय लेता हूँ"
+      }
+    }
+  ],
+  "meaning": "The first printed form joins two descriptions. *Śambara-vairi* means “Śambara’s enemy,” an epithet of Kāma, the god of desire. *Śara* means “arrow,” and *atiga* means “going beyond.” The image is of Hanuman being beyond the reach of Kāma’s arrows, not of Hanuman fighting Śambara. In the second description, *ambuja* is a lotus, *dala* a petal, *vipula* broad, *locana* an eye, and *udāra* noble or splendid. Together they describe Hanuman’s noble appearance and broad, lotus-petal eyes. In the second printed form, *kambu* is a conch and *gala* the throat or neck. *Anila* is the Wind, and *diṣṭa* here means “assigned” or “bestowed.” Thus *aniladiṣṭaṃ* presents Hanuman as bestowed by the Wind, in keeping with the hymn’s identification of him as the Wind’s son. In the final printed form, *bimba* is the red bimba fruit, *jvalita* means “gleaming,” and *oṣṭha* means “lip.” *Ekam* singles out Hanuman as the one refuge, and *avalambe* is the first-person verb: “I take refuge in” or “I rely on.”",
+  "literal_translation": {
+    "en": "I take refuge in him alone: he who is beyond the arrows of Śambara’s enemy, noble in appearance with eyes broad as lotus petals, conch-throated, bestowed by the Wind, and with lips gleaming like bimba fruit.",
+    "hi": "शम्बर के शत्रु कामदेव के बाणों से परे, कमल की पंखुड़ियों जैसे विशाल नेत्रों से शोभित, शंख के समान कंठ वाले, पवन द्वारा प्रदत्त और बिंबफल की तरह दमकते ओठों वाले हनुमान का ही मैं आश्रय लेता हूँ।"
+  },
+  "interpretive_meaning": {
+    "en": "Kāma’s arrows evoke the pull of desire, while Hanuman’s vivid, graceful form gives the mind a focus for devotion. Taking refuge in him alone expresses a wish to meet the pull of desire with steadiness rather than letting it govern one’s actions.",
+    "hi": "कामदेव के बाण इच्छाओं के खिंचाव का संकेत देते हैं, जबकि हनुमान का मनोहर रूप ध्यान को टिकने का आधार देता है। उन्हीं का आश्रय लेने में यह भाव है कि इच्छाएँ उठने पर भी मन स्थिर रहे और कर्म उनके वश में न हों।"
+  },
+  "story": {
+    "en": "This is the third of the five principal verses of the *Hanumat Pancharatnam* beginning *vītākhilaviṣayeccham*. The hymn has a sixth, concluding *phalaśruti*, and its colophon traditionally attributes it to Ādi Śaṅkarācārya. The opening verses present Hanuman as the Wind’s son and Śrī Rāma’s messenger, and portray him as compassionate; verse 3 gives the devotee a form to contemplate and ends in an explicit declaration of refuge. The next verse recalls his service to Sītā and Rāma. The concluding verse names worldly enjoyments and devotion to Śrī Rāma as the stated fruits of recitation.",
+    "hi": "यह *वीताखिलविषयेच्छं* से आरंभ होने वाले *हनुमत्पञ्चरत्नम्* के पाँच मुख्य श्लोकों में तीसरा है। छठा श्लोक फलश्रुति है, और ग्रंथ के अंत में रचना का श्रेय परंपरागत रूप से आदि शंकराचार्य को दिया जाता है। आरंभिक श्लोक हनुमान का परिचय पवनपुत्र और श्रीराम के दूत के रूप में देते हैं तथा उनकी करुणा का चित्र खींचते हैं। तीसरा श्लोक ध्यान के लिए उनके रूप का वर्णन करता है और उनके आश्रय की घोषणा पर समाप्त होता है। अगला श्लोक सीता और राम के लिए किए गए उनके कार्यों का स्मरण कराता है। फलश्रुति पाठ के फल के रूप में सांसारिक भोगों और श्रीराम की भक्ति का उल्लेख करती है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "A strong desire need not decide your next action. Use the verse’s image of Hanuman to steady your attention, then choose deliberately.",
+      "hi": "इच्छा प्रबल हो, तब भी उसके अनुसार तुरंत चलना आवश्यक नहीं है। हनुमान के रूप का स्मरण करके मन को स्थिर करें और फिर सोच-समझकर निर्णय लें।"
+    },
+    "when_to_use": {
+      "en": "Recite it during daily worship or when you feel an urge to make an impulsive purchase. Pause afterward and ask whether the purchase serves a real need.",
+      "hi": "इसे दैनिक पूजा में पढ़ें या तब स्मरण करें जब आवेग में कुछ खरीदने का मन हो। पाठ के बाद एक क्षण रुककर पूछें कि क्या उस वस्तु की सचमुच आवश्यकता है।"
+    }
+  },
+  "translation": {
+    "en": "I take refuge in him alone: he who is beyond the arrows of Śambara’s enemy, noble in appearance with eyes broad as lotus petals, conch-throated, bestowed by the Wind, and with lips gleaming like bimba fruit."
+  }
+}

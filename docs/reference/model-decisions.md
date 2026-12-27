@@ -19,7 +19,7 @@ model or a replacement for query embeddings.
 | Ask Hanuman chatbot default | NVIDIA API Catalog (build.nvidia.com): `nvidia/nemotron-3.5-lightning-30b-a3b` | Still configured after PR #52. Latest Guidance pilot produced unsupported claims and a Hindi JSON failure; the proposed replacement is below. |
 | Chat alternative | NVIDIA API Catalog: `nvidia/nemotron-3-ultra-550b-a55b` | Selectable alternative; latest availability check below. Its grounding also needs improvement; it is not an automatic fallback. |
 | Chat manual recovery | OpenAI: `gpt-5.4-mini` | Selectable recovery option and the model used by direct browser-key mode. No automatic cross-provider fallback. |
-| Reviewed verse text | OpenAI: `gpt-6.2-sol` | Ten reviewed Sundar Kaand entries, four Stuti shlokas and seventeen Kavacham shlokas. Further generation requires review; this is not approval for unattended bulk generation or a site chat model change. |
+| Reviewed verse text | OpenAI: `gpt-6.2-sol` | Ten reviewed Sundar Kaand entries, four Stuti shlokas, seventeen Kavacham shlokas and six Pancharatnam verses. Further generation requires review; this is not approval for unattended bulk generation or a site chat model change. |
 | Default query and passage embeddings | OpenAI: `text-embedding-3-small` | Remains the configured embedding model. Changing the chat model does not change embeddings or indexes. |
 | Alternative embeddings | Hugging Face: `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | Selectable with its matching index. No default change; complete coverage alone does not establish retrieval quality. |
 | Deferred embeddings | Amazon Bedrock: `cohere.embed-multilingual-v3` | Disabled until published-page coverage and live retrieval validation under #41 are complete. |
@@ -79,8 +79,13 @@ rejected profile requires an explicit reevaluation decision recorded here.
 
 ## References
 
+<<<<<<< HEAD
 - Chat: [configuration](../guides/chat-provider-switching.md), [initial comparison](../guides/lightning-initial-results.md) and [latest Guidance evidence](../evidence/guidance-grounding/README.md).
 - Content generation: [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand workflow](../guides/sundar-kaand-text-generation.md), [Stuti workflow](../guides/hanuman-stuti-text.md) and [Kavacham workflow](../guides/hanuman-kavacham-text.md).
+=======
+- Chat: [configuration](../guides/chat-provider-switching.md) and [evaluation results](../guides/lightning-initial-results.md).
+- Content generation: [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand workflow](../guides/sundar-kaand-text-generation.md), [Stuti workflow](../guides/hanuman-stuti-text.md) and [Kavacham workflow](../guides/hanuman-kavacham-text.md) and [Pancharatnam workflow](../guides/hanumat-pancharatnam-text.md).
+>>>>>>> origin/main
 - Embeddings: [configuration](../guides/embedding-provider-switching.md).
 
 Update this record when a model decision changes; keep detailed evidence and

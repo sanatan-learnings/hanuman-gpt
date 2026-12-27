@@ -1,0 +1,53 @@
+---
+layout: default
+title: Hanumat Pancharatnam
+description: Five Sanskrit verses contemplating Hanumanji and a concluding verse on devotion to Shri Ram, with English and Hindi explanations.
+permalink: /hanumat-pancharatnam/
+source_nonverse:
+- kind: title
+  text: श्रीहनुमत् पञ्चरत्नम्
+  source_lines:
+  - 13
+  - 13
+- kind: colophon
+  text: इति श्रीमच्छङ्करभगवतः कृतौ हनुमत्पञ्चरत्नं सम्पूर्णम् ॥
+  source_lines:
+  - 35
+  - 35
+---
+{% assign coll = site.data.collections.hanumat-pancharatnam %}
+{% assign verses = site.verses | where: "collection_key", "hanumat-pancharatnam" | sort: "verse_number" %}
+
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">Five gems of contemplation on Hanumanji</span><span data-lang="hi">हनुमानजी के ध्यान के पाँच रत्न</span></p>
+    </div>
+    <p class="site-description"><span data-lang="en">What qualities come to mind when you remember Hanumanji? This Sanskrit hymn contemplates his joyful devotion, compassion, strength and care for those in distress. Pancharatnam means “five gems”: five principal verses are followed by a sixth verse describing the fruit of recitation, culminating in devotion to Shri Ram.</span><span data-lang="hi">हनुमानजी का स्मरण करते समय कौन-से गुण मन में आते हैं? यह संस्कृत स्तोत्र उनकी आनंदमयी भक्ति, करुणा, शक्ति और दुखियों की रक्षा का ध्यान कराता है। पञ्चरत्नम् का अर्थ है “पाँच रत्न”: पाँच मुख्य श्लोकों के बाद छठा श्लोक पाठ का फल बताता है, जिसका अंतिम भाव श्रीराम की भक्ति है।</span></p>
+    <p><span data-lang="en">All six numbered verses have English and Hindi explanations. The unnumbered colophon is kept separately below.</span><span data-lang="hi">सभी छह क्रमांकित श्लोक अंग्रेज़ी और हिंदी अर्थ सहित हैं। बिना क्रमांक की समापन-पंक्ति नीचे अलग रखी गई है।</span></p>
+    <div class="quick-actions"><a href="{{ '/hanumat-pancharatnam/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Start with the first shloka →</span><span data-lang="hi">पहले श्लोक से पढ़ें →</span></a></div>
+</div>
+
+<section class="verse-navigation">
+    <h2><span data-lang="en">Five principal verses and the concluding verse</span><span data-lang="hi">पाँच मुख्य श्लोक और समापन श्लोक</span></h2>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}{% if verse.source_section == 'phalashruti' %} · Concluding verse{% endif %}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}{% if verse.source_section == 'phalashruti' %} · फलश्रुति{% endif %}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p lang="sa">{{ verse.devanagari | newline_to_br }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">Source and reading context</span><span data-lang="hi">स्रोत और पाठ-संदर्भ</span></h2>
+    <p><span data-lang="en">This is the hymn beginning <span lang="sa">वीताखिलविषयेच्छं</span>, as given in our <a href="https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html">selected Sanskrit Documents reference</a>. Its colophon attributes it to Shankara Bhagavat, traditionally identified as Adi Shankaracharya. This records the traditional attribution rather than establishing historical authorship or a composition date. The text is distinct from other similarly named Pancharatna hymns.</span><span data-lang="hi">यह <span lang="sa">वीताखिलविषयेच्छं</span> से शुरू होने वाला स्तोत्र है, जिसका पाठ हमारे <a href="https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html">चुने हुए संस्कृत डॉक्यूमेंट्स स्रोत</a> के अनुसार है। इसकी समापन-पंक्ति इसे शंकर भगवत् से संबद्ध बताती है, जिन्हें परंपरा में आदि शंकराचार्य माना जाता है। यह पारंपरिक संबद्धता का उल्लेख है; ऐतिहासिक लेखक या रचना-तिथि का स्वतंत्र प्रमाण नहीं। यह समान नाम वाले अन्य पञ्चरत्न स्तोत्रों से अलग है।</span></p>
+    <p><span data-lang="en">The wording, punctuation and printed numbering are preserved. The explanations distinguish poetic imagery, devotional assurances and contemporary reflections. The sixth verse is a phalashruti, a statement of the fruit of recitation, and belongs to the numbered reading sequence.</span><span data-lang="hi">शब्द, विराम-चिह्न और मुद्रित क्रमांक यथावत् हैं। व्याख्याओं में काव्यात्मक बिंब, भक्तिपरक आश्वासन और आज के जीवन के चिंतन को अलग रखा गया है। छठा श्लोक फलश्रुति है, अर्थात् पाठ के फल का कथन, और क्रमांकित पाठ-क्रम का हिस्सा है।</span></p>
+    <p><span data-lang="en">Sanskrit encoding and proofreading credited to Raman Anantaraman. English and Hindi explanations here are original reading aids; the reference page's modern English translation is not reproduced.</span><span data-lang="hi">संस्कृत के टंकण और पाठ-जाँच का श्रेय रामन अनंतरामन को है। यहाँ दिए गए अंग्रेज़ी और हिंदी अर्थ स्वतंत्र पाठ-सहायक व्याख्याएं हैं; स्रोत-पृष्ठ का आधुनिक अंग्रेज़ी अनुवाद पुनर्प्रकाशित नहीं किया गया है।</span></p>
+    <p><span data-lang="en">The source closes with:</span><span data-lang="hi">स्रोत की समापन-पंक्ति है:</span> <span lang="sa">{{ page.source_nonverse[1].text }}</span></p>
+</section>

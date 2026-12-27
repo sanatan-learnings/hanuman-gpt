@@ -45,9 +45,11 @@
                     </p>
                 </div>
                 <div class="header-controls">
+                    {% unless page.home %}
                     <nav class="header-learning-nav" aria-label="Learning">
                         <a href="{{ '/learn/' | relative_url }}?lang={{ lang }}"{% if page.learning %} aria-current="true"{% endif %}><span data-lang="en">Learn</span><span data-lang="hi">सीखें</span></a>
                     </nav>
+                    {% endunless %}
                     <div class="language-switcher">
                         <label for="languageSelect" class="sr-only">Language</label>
                         <select id="languageSelect" onchange="switchLanguage(this.value)">

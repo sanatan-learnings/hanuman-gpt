@@ -98,3 +98,21 @@ hanuman-stuti:
   icon: "✨"
   subdirectory: "hanuman-stuti"
   enabled: true
+
+hanumat-pancharatnam:
+  key: "hanumat-pancharatnam"
+  canonical_entries: 6
+  source_language: sa
+  transliteration_scheme: iso15919
+  text_only: true
+  verse_label_hi: "श्लोक"
+  name_en: "Hanumat Pancharatnam"
+  name_hi: "हनुमत् पञ्चरत्नम्"
+  author_en: "Adi Shankaracharya (traditional attribution)"
+  author_hi: "आदि शंकराचार्य (पारंपरिक संबद्धता)"
+  description_en: "Five Sanskrit verses contemplating Hanumanji, followed by a concluding verse on devotion to Shri Ram"
+  description_hi: "हनुमानजी का ध्यान कराने वाले पाँच संस्कृत श्लोक और श्रीराम की भक्ति पर एक समापन श्लोक"
+  permalink_base: "/hanumat-pancharatnam/"
+  icon: "💎"
+  subdirectory: "hanumat-pancharatnam"
+  enabled: true

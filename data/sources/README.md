@@ -70,6 +70,15 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Extraction**: Sanskrit only, preserving the source title, wording and numbering, including `तस्य सर्व भयं`. Metadata is inside the marked block; English translations and commentary are excluded.
 - **Publication**: `scripts/parse-hanuman-stuti.py` preserves all four numbered verses and records the title/closing formula separately in canonical metadata. The four text-only English/Hindi verse pages and OpenAI/Hugging Face retrieval entries are available. Images and audio remain deferred; see [publication notes](../../docs/guides/hanuman-stuti-text.md).
 
+### Hanumat Pancharatnam reference
+
+- **File**: [hanumat-pancharatnam.txt](hanumat-pancharatnam.txt).
+- **Source**: [Sanskrit Documents: श्रीहनुमत् पञ्चरत्नम्](https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html), accessed 2026-12-25; selected by issue #88. Sanskrit encoding and proofreading credited to Raman Anantaraman.
+- **Structure**: Five principal verses, a numbered sixth concluding verse (phalashruti), and an unnumbered colophon. The colophon traditionally attributes the hymn to Shankara Bhagavat / Adi Shankaracharya; this does not independently establish historical authorship.
+- **Extraction**: Traditional Sanskrit only, transcribed from the first Sanskrit block; the repeated text, modern English translation and web-page furniture are excluded. Preserve the selected wording, spaces, punctuation, hyphen and Devanagari numbers, including `अनिलदिष्टं` and `पवनतपः पाकपुञ्जमद्राक्षम्`.
+- **Scope**: The hymn beginning `वीताखिलविषयेच्छं`, distinct from other similarly named Pancharatna hymns. The parser uses the shared source reader and records the title and colophon separately from all six numbered entries.
+- **Publication**: Text-only English/Hindi pages and matching OpenAI/Hugging Face retrieval entries; images and audio deferred. See [publication notes](../../docs/guides/hanumat-pancharatnam-text.md).
+
 ## Marking metadata in definitive texts
 
 Use one explicit metadata block at the beginning of any new source text:

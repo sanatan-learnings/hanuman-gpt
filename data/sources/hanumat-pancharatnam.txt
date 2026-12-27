@@ -1,0 +1,35 @@
+--- BEGIN SOURCE METADATA ---
+Title: Shri Hanumat Pancharatnam (श्रीहनुमत् पञ्चरत्नम्)
+Source: https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html
+Accessed: 2026-12-25
+Project authority: Issue #88 selects this reference as the definitive input for this collection.
+Source attribution: Traditionally attributed to Adi Shankaracharya; the source colophon names Shankara Bhagavat. This is not an independently established historical authorship claim.
+Encoding/proofreading credit: Raman Anantaraman. Source text published November 23, 2001; updated April 17, 2025.
+Structure: Five principal numbered verses, a four-line concluding verse numbered 6, and an unnumbered colophon.
+Extraction: Traditional Sanskrit text only, transcribed from the first Sanskrit block; the repeated Sanskrit block, modern English translation by A. Narayanaswami, commentary and website material are excluded.
+Editorial notes: Preserve wording, punctuation, hyphenation, spacing and Devanagari numbering as selected, including शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम्, अनिलदिष्टं and पवनतपः पाकपुञ्जमद्राक्षम्. Keep the title and colophon separate from the six numbered verses. This is the Hanumat Pancharatnam beginning वीताखिलविषयेच्छं, not another similarly named Pancharatna hymn.
+--- END SOURCE METADATA ---
+
+श्रीहनुमत् पञ्चरत्नम्
+
+वीताखिलविषयेच्छं जातानन्दाश्रु-पुलकमत्यच्छम् ।
+सीतापतिदूताद्यं वातात्मजमद्य भावये हृद्यम् ॥ १॥
+
+तरुणारुणमुखकमलं करुणारसपूरपूरितापाङ्गम् ।
+सञ्जीवनमाशासे मञ्जुलमहिमानमञ्जनाभाग्यम् ॥ २॥
+
+शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम् ।
+कम्बुगलमनिलदिष्टं बिम्बज्वलितोष्ठमेकमवलम्बे ॥ ३॥
+
+दूरीकृतसीतार्तिः प्रकटीकृतरामवैभवस्फूर्तिः ।
+दारितदशमुखकीर्तिः पुरतो मम भातु हनुमतो मूर्तिः ॥ ४॥
+
+वानरनिकराध्यक्षं दानवकुलकुमुदरविकरसदृक्षम् ।
+दीनजनावनदीक्षं पवनतपः पाकपुञ्जमद्राक्षम् ॥ ५॥
+
+एतत्पवनसुतस्य स्तोत्रं
+यः पठति पञ्चरत्नाख्यम् ।
+चिरमिह निखिलान् भोगान् भुङ्क्त्वा
+श्रीरामभक्तिभाग्भवति ॥ ६॥
+
+इति श्रीमच्छङ्करभगवतः कृतौ हनुमत्पञ्चरत्नं सम्पूर्णम् ॥

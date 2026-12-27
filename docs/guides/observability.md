@@ -1,11 +1,10 @@
 # Operational observability
 
 Issue [#55](https://github.com/sanatan-learnings/hanuman-gpt/issues/55) uses the
-existing Cloudflare dashboard, structured Worker events and best-effort browser
-reports. The repository supplies instrumentation and log configuration. Deployment,
-saved account queries, alert delivery and production verification are tracked
-separately. The account views have now been created; merging the code alone does
-not complete #55. See the account setup record below.
+existing Cloudflare views, structured Worker events, best-effort browser reports
+and an enabled failure monitor. Production deployment and automatic notification
+dispatch are verified. See the [verification record](../evidence/issue-55/README.md)
+for the evidence, test scope and completion status.
 
 ## Open Cloudflare
 
@@ -98,88 +97,121 @@ as the denominator: that includes capability checks, telemetry and preflights.
 
 ## Alert configuration
 
-Start with one operational alert: **at least three bad API outcomes within
-15 minutes**, where bad means `provider_error`, `timeout`, `configuration_error`,
-`internal_error` or `rate_limited`. This minimum count avoids alerting on one
-isolated failure. Exclude invalid requests and browser reports. Start with a
-one-hour repeat interval and tune the count/window to actual traffic.
+The production monitor is **Custom SQL · Threshold monitor**, policy ID
+`b227a6cc3c7e41dbabe1a0ca74cab598`. In this account, open **Observability →
+Monitors**, then select that name. Cloudflare's documentation also calls this
+**Alerts → Monitors**; this is separate from the Worker log viewer. Account login
+is required. Keep recipient addresses and credentials out of this repository.
 
-In **Alerts → Monitors**, check whether this account exposes Workers Logs. Create
-a threshold monitor using the above Worker/event/outcome filters and `COUNT`,
-with threshold `> 2`, a 15-minute evaluation window and a dataset-supported
-execution interval no longer than that window. Choose an authorized email or
-webhook destination. Preview against known test events, then verify delivery and
-recovery. [Cloudflare's application-event example](https://developers.cloudflare.com/workers/observability/logs/workers-logs/#alert-on-warning-queries-with-monitors)
-and [Monitors reference](https://developers.cloudflare.com/notifications/monitors/)
-describe dataset availability, supported intervals and destinations.
+| Setting | Verified production value |
+| --- | --- |
+| Dataset | `logs.workersLogs` |
+| SQL time range | Automatic; no timestamp predicate |
+| Trigger | Query result `>= 3` |
+| Average over | `1m` |
+| Run every | Automatic, resolved by Cloudflare to `1m` |
+| Repeat notification after | `1h` |
+| Delivery | Operator's configured email destination |
+| Enabled | Yes |
 
-A saved Query Builder view is not an alert. If Workers Logs is unavailable to
-Monitors in this account, record the limitation and leave the alert portion of
-#55 open until a supported monitored data source or scheduled evaluator is
-configured and verified. Do not claim a default Worker exception notification
-covers handled provider HTTP errors.
+Paste the complete query into **Custom SQL**:
 
-When notified, open API failures and throttling for the alert window. Check
-provider/model and outcome, then distinguish provider throttling, our inference
-limiter, missing credentials and timeouts. Check provider status/quota or Worker
-configuration as appropriate, without copying secrets into logs. Confirm the
-error count returns below the threshold and the monitor recovers.
+```sql
+SELECT COUNT(*) AS value
+FROM logs.workersLogs
+WHERE accountTag = 'af86ad0762a15106eea3a63829d709eb'
+  AND scriptName = 'hanumanji-api'
+  AND attributes['schema_version'] = 1
+  AND attributes['source'] = 'worker'
+  AND attributes['event'] = 'api_request'
+  AND (attributes['outcome'] = 'provider_error'
+    OR attributes['outcome'] = 'timeout'
+    OR attributes['outcome'] = 'configuration_error'
+    OR attributes['outcome'] = 'internal_error'
+    OR attributes['outcome'] = 'rate_limited')
+```
+
+The query excludes invalid requests and browser reports. Direct comparisons are
+intentional: this account rejected `IN` applied to a JSON attribute.
+
+In Automatic mode, Cloudflare supplies a data window spanning the execution
+interval. Do not add `timestamp >= ...` to this query: combining it with the
+supplied time range produced HTTP 422. **Average over** smooths query results;
+it does not independently turn a one-minute count into a 15-minute total. The
+current rule detects a burst of at least three bad outcomes in a one-minute
+window. A wider window is a tuning choice, not a requirement of #55; change it
+explicitly and verify its semantics before describing it as a longer total.
+See [Monitors](https://developers.cloudflare.com/notifications/monitors/).
+
+A saved query is not an alert. The public notification-policy API supports this
+monitor as `alert_type: custom_analytics`, with `source: ["sql_api"]`, the SQL in
+`selectors`, and threshold/execution settings in `filters`. Inspect the existing
+policy before updating it. Listing policies, notification history or saved views
+does not require changing production settings. See the
+[policy API](https://developers.cloudflare.com/api/alerting/policies/methods/create/).
+
+### Respond and verify
+
+1. Open **Hanumanji — API outcomes** and **Hanumanji — Throttling** for the alert
+   period. Check provider/model and outcome; distinguish upstream throttling from
+   the Worker's inference limiter, configuration errors and timeouts.
+2. Check provider status/quota or Worker configuration as appropriate. Do not copy
+   credentials, questions, answers or raw upstream exceptions into an issue.
+3. Re-run the failure query over the current window. Confirm its count falls below
+   three after the failure stops. A zero count verifies the query window has
+   cleared; it does not prove a recovery email was sent.
+
+For deliberate alert tests, use a temporary Worker and a copied monitor scoped to
+that Worker. Keep the production predicates and threshold unchanged. First emit
+success events and confirm they are stored but excluded, then emit controlled
+failure events until an automatic notification is recorded. Stop emission and
+confirm the count returns to zero. Remove both temporary resources and verify
+production settings are unchanged. Never intentionally throttle production users
+or add a test switch to the production Worker.
+
+Allow for processing delay: the verified test took about six minutes from monitor
+creation to email dispatch, including about three minutes between the recorded
+condition and dispatch. These observations are not a delivery-time guarantee.
+A short preview or a two-minute wait cannot establish that scheduling failed.
+Use a fixed test deadline, ensure cleanup has network access, and confirm deletion
+explicitly. A manual **Test** email proves delivery only: Cloudflare's fixture
+reported `4 > 3.5`, independently of the actual configured `>= 3` threshold.
+
+Notification history uses dashed policy IDs while the policy API returns IDs
+without dashes. Normalize them before matching records. Record the query result,
+configured threshold and dispatch timestamp; keep recipient addresses and full
+email bodies private.
 
 ## Sampling, retention and rollout
 
-`wrangler.toml` enables stored Workers Logs with sampling `1` (all invocations)
-and disables automatic invocation logs, leaving structured application events.
-Query strings are redacted from Cloudflare platform telemetry.
-Cloudflare still supplies platform metadata such as deployment/request identifiers;
-this is distinct from application fields. Do not add request bodies to logs.
-Cloudflare currently documents a maximum seven-day retention period; verify the
-actual account settings and usage limits at deployment. No external log export or
-longer-lived store is introduced. See [Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/).
+`wrangler.toml` enables stored Workers Logs with sampling `1` (all invocations),
+disables automatic invocation logs, and redacts query strings. Production settings
+were checked after deployment. Cloudflare still supplies platform metadata;
+this is distinct from the application fields. Do not add request bodies to logs.
+
+The account's plan, current ingestion limit and effective sampling status are
+recorded in the [verification record](../evidence/issue-55/README.md). Cloudflare's
+[Observability pricing](https://developers.cloudflare.com/observability/pricing/)
+documents seven-day default retention. On Free, new ingestion stops at the daily
+limit and resumes at 00:00 UTC; existing stored data remains available until it
+expires. There is no external export or longer-lived store in this implementation.
+Check **Observability → Usage / Plans** after plan changes and use the
+[usage-limit API](https://developers.cloudflare.com/api/observability/usage-limit/methods/get/)
+to inspect the account's effective limit and sampling. A configured Worker sample
+rate of `1` does not override account-level ingestion limits.
 
 Deploy the Worker before publishing the browser update when possible. The
-capability check also protects either release order. If rolling back the Worker,
-reload the guidance page to clear its cached capability result. Set
+capability check protects either release order. If rolling back the Worker,
+reload guidance to clear its cached capability result. Set
 `operational_telemetry_enabled: false` and rebuild the site to stop browser
 reports; Worker API events remain independent of that switch.
 
-## Verification and completion checklist
+## Saved account views
 
-Offline checks require no provider calls or production changes:
-
-```bash
-node --test tests/*.test.mjs
-npx wrangler@4 deploy --dry-run --outdir /tmp/hanumanji-worker-check
-bundle exec jekyll build
-git diff --check
-```
-
-Tests mock upstream responses and exercise chat/embedding success, malformed
-responses, provider errors, timeouts, provider/Worker throttling, invalid telemetry,
-independent quotas, index failures, semantic/keyword retrieval, capability checks
-and reporting failure isolation. They do not establish production delivery.
-For local browser reporting, follow the [local chat setup](chat-provider-switching.md#local-dev-server)
-and explicitly enable `operational_telemetry_enabled` in a temporary local config.
-Use mocked provider responses for deliberate failure tests; never publish a test
-switch or intentionally throttle production users.
-
-Before closing #55, fill in this deployment record:
-
-- [ ] Deployed Worker version/date and browser deployment verified.
-- [ ] Sampling, actual account retention and usage limits recorded.
-- [ ] API and browser events visible; representative log inspected for excluded fields.
-- [ ] Saved-view URLs for API volume, latency, failures, throttling, index and retrieval health recorded.
-- [ ] Success, provider failure, timeout, provider throttling, Worker throttling, index failure and keyword fallback verified in a controlled deployed environment.
-- [ ] Alert monitor URL, threshold/window, repeat interval and authorized destination recorded.
-- [ ] Alert delivery and recovery verified; response steps checked.
-
-## Account setup record — 2026-12-24
-
-The supplied observability token was verified as active, with access to saved
-queries and notification configuration. Credentials and the alert email remain
-in the ignored local environment file; neither is recorded here.
-
-Six production-scoped views now exist. Open **Observability → Queries** in the
-Hanumanji.ai Cloudflare account and select their names:
+Open **Observability → Queries** in the Hanumanji.ai account and select these
+names. IDs identify the existing saved queries; login and account access are
+required. The README's Observability Dashboard link opens the authenticated
+Cloudflare dashboard.
 
 | Saved query | ID |
 | --- | --- |
@@ -191,48 +223,25 @@ Hanumanji.ai Cloudflare account and select their names:
 | Hanumanji — Retrieval health | `ck9sf6dch9f3hklxv0ohhmph` |
 
 All filter to `$metadata.service = hanumanji-api` and `schema_version = 1`.
-API outcomes includes successes and failures for consistent denominators. These
-views can remain empty until the production Worker and browser are updated.
+API outcomes includes successes and failures for consistent denominators.
 
-Definitions were run successfully against stored events from an isolated PR82
-Worker with no provider credentials or production bindings. Browser-originated
-index and keyword-fallback reports and API invalid/configuration errors reached
-Workers Logs; the synthetic question was absent from stored records. Latency
-query syntax was validated, but no successful live-provider latency was measured.
-Effective staging settings confirmed sampling `1`, persistence enabled and
-automatic invocation logs disabled. The temporary test Worker is removed after
-validation. This does not establish production deployment or alert delivery.
+## Verification and completion
 
-The account exposes `logs.workersLogs` through SQL introspection. The following
-monitor query was validated against the staging service (one expected
-configuration failure), then scoped below to production. Direct comparisons are
-intentional: this account rejected `IN` applied to a JSON attribute.
+Run the focused offline instrumentation checks without provider calls:
 
-```sql
-SELECT COUNT(*) AS value
-FROM logs.workersLogs
-WHERE accountTag = 'af86ad0762a15106eea3a63829d709eb'
-  AND scriptName = 'hanumanji-api'
-  AND timestamp >= NOW() - INTERVAL '15' MINUTE
-  AND attributes['schema_version'] = 1
-  AND attributes['source'] = 'worker'
-  AND attributes['event'] = 'api_request'
-  AND (attributes['outcome'] = 'provider_error'
-    OR attributes['outcome'] = 'timeout'
-    OR attributes['outcome'] = 'configuration_error'
-    OR attributes['outcome'] = 'internal_error'
-    OR attributes['outcome'] = 'rate_limited')
+```bash
+node --test tests/operational-worker.test.mjs tests/operational-client.test.mjs
 ```
 
-Create **Hanumanji API failures** under **Alerts → Monitors**, using this SQL in
-Manual time-range mode, threshold `> 2`, a 15-minute window and a one-hour repeat
-interval. Select a supported execution interval no longer than 15 minutes and
-the authorized destination from the local configuration. Preview, verify an alert
-and recovery, and record its URL. The public API/CLI catalog inspected during
-setup exposed notification policies but no monitor-creation operation; creating
-a notification subscription alone would not configure the threshold evaluator.
-No monitor or test notification has been created or sent yet.
+These cover safe event fields, timeout/error attribution, separate inference and
+telemetry quotas, capability checks, report validation and reporting isolation.
+For broader code changes, use the [validation guide](validation.md). Offline mocks
+do not establish that events were stored or notifications dispatched; use the
+[deployed verification record](../evidence/issue-55/README.md) for those checks.
 
-Production deployment, live view population, actual account retention/limits,
-monitor creation and verified alert delivery/recovery remain open under #55.
+The verified production version is `3705d0db-32b1-4f15-ac56-7c6670ae8952`, deployed
+from commit `db45ceca3345e0674195f664266b57cb1ae79617` and checked on 2026-12-25
+UTC. The browser was checked against that Worker on the live guidance page.
+Recheck this record when deploying a different version.
+
 Reranking instrumentation remains conditional on adding that feature under #49.

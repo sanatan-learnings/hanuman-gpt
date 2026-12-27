@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { GuidanceQuotaClient } from '../assets/js/guidance-quota.mjs';
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import embeddingProviders from '../_data/embedding-providers.json' with { type: 'json' };
 import embeddingIndexes from '../_data/embedding-indexes.json' with { type: 'json' };
@@ -29,7 +30,7 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
         window: { OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
-        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
+        ...embeddingProtocol, ...chatProtocol, buildSystemPrompt, GuidanceQuotaClient, crypto, URLSearchParams, setTimeout() {}, clearTimeout() {}, console,
         fetch: async () => { throw Error('Unexpected network request'); }
     });
     vm.runInContext(source, context);
@@ -256,6 +257,7 @@ test('index load telemetry records success and failure without retaining stale v
 test('real query pipeline reports one retrieval outcome across semantic, fallback and failure paths', async () => {
     for (const scenario of ['semantic', 'embedding_error', 'empty_embedding', 'retrieval_error', 'chat_error']) {
         const b = telemetryBrowser();
+        b.run('quotaClient().accept({ limit: 5, used: 0, remaining: 5, serverNow: Date.now(), resetAt: Date.now() + 86400000 })');
         b.elements.set('queryInput', { value: 'private-question-sentinel' });
         for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
         b.context.detectLanguage = () => 'en';

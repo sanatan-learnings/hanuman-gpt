@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker from '../workers/cloudflare-worker.js';
+import { workerWithQuota as worker } from './helpers/quota-worker.mjs';
 
 let sequence = 0;
 const env = { OPENAI_API_KEY: 'secret-key-sentinel', NVIDIA_API_KEY: 'secret-key-sentinel', HF_TOKEN: 'secret-key-sentinel' };

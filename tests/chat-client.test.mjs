@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { GuidanceQuotaClient } from '../assets/js/guidance-quota.mjs';
 import providers from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 
@@ -33,7 +34,7 @@ function browser(saved = {}, direct = false) {
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
-        setTimeout() { return 1; }, clearTimeout() {}, console,
+        setTimeout() { return 1; }, clearTimeout() {}, console, crypto, GuidanceQuotaClient,
         resolveChatModel, buildChatRequest, normalizeChatResponse, buildSystemPrompt,
         resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector,
         fetch: async () => { throw new Error('Unexpected network call'); }

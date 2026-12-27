@@ -2,10 +2,10 @@ name: Homepage discovery tests
 
 on:
   pull_request:
-    paths: ['index.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
+    paths: ['index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
   push:
     branches: [main]
-    paths: ['index.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
+    paths: ['index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
 
 permissions:
   contents: read

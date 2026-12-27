@@ -22,8 +22,7 @@ editorial review or availability of every feature.
 The four compact indicators describe **published verse pages**:
 
 - **Reading:** original Devanagari, Roman transliteration and English/Hindi literal
-  translations are all present on a verse page. Expanded details give separate
-  counts for each. The legend distinguishes script, transliteration and translation;
+  translations are all present on a verse page. The [reader guide](../user-guide.html#features) gives separate counts for each. The legend distinguishes script, transliteration and translation;
   the existing pronunciation notes are English, not a separate Hindi guide.
 - **Audio:** a nonempty local normal-speed or slow MP3 exists for a supported
   audio collection, and `audio_available` is not false. This checks file presence
@@ -34,7 +33,7 @@ The four compact indicators describe **published verse pages**:
 
 Zero coverage is “Not yet available”; some coverage is “Partial”; all published
 pages is “Available”. A collection with no published pages never gets an
-“Available” indicator. The expanded counts make language differences visible.
+“Available” indicator. The guide’s counts make language differences visible. Cards use a single bottom row of symbols, about 10–15% of card height, with full screen-reader labels; they have no per-card disclosure. The compact shared key links to the reader guide.
 
 Build output `/assets/data/homepage-discovery.json` includes per-collection counts
 and `basic_support_gaps`, listing verse IDs missing original text, transliteration
@@ -83,4 +82,4 @@ bundle exec jekyll build
 The fixture build verifies publication filtering, per-language gaps, nonempty
 media and opt-outs, canonical coverage and base paths. Browser review should
 include first visits, reading/resume/clear, Hindi guide fallback, unavailable
-storage, expanded feature details, keyboard controls and mobile overflow.
+storage, the reader guide’s feature details, keyboard controls and mobile overflow.

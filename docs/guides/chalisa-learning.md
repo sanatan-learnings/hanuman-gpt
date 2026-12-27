@@ -1,16 +1,29 @@
 # Learn: foundations and text paths
 
 `/learn/` is the top-level learning hub, reachable from the desktop header,
-mobile navigation and home page. It separates shared **Foundations** (chronology,
-Ramayana tellings, Hanumanji and Tulsidas) from the **Hanuman Chalisa** reading path.
-The shared learning material is surfaced through Learn; collection pages link to the shared material through global Learn navigation. The Chalisa reading path is available at `/learn/hanuman-chalisa/`.
+mobile navigation and home page. The **Start here** introduction follows
+**Meet Hanuman Ji → Hanuman Ji in the Ramayana → Tulsidas and Hanuman Ji**,
+then the **Hanuman Chalisa** path continues with understanding and guided
+exploration. **Learning from Hanuman Ji in everyday life** remains in development.
+**The world of Hanuman Ji: yugas and chronology** appears under **Appendix**,
+outside the published main sequence.
 
-The first four chapters have canonical routes under `/learn/foundations/`.
-Published Chalisa-specific chapters and the explicit in-development placeholder
-for Living the Chalisa use `/learn/hanuman-chalisa/`. Chapter prose still comes
-from the pinned **Hanuman Guide** source, originally published as Hanuman Chalisa
-Decoded. Its shared background supports multiple texts; the existing chapters
-retain their Chalisa examples and do not claim complete coverage of other texts.
+`_data/chalisa-learning.json` owns the website ordering and titles. Its chapter
+array follows the recommended path, followed by optional background; the existing
+chapter `number` values remain stable internal IDs. Reader-facing `display_number`
+values follow the story from 1 to 6; chronology has `null` and appears as an
+unnumbered appendix. Source headings, cards, sidebar and exports use that same
+visible numbering. `track: foundations` contains legacy IDs 3, 2 and 4;
+legacy ID 1 uses `track: background`. Existing routes, including the chronology
+route `/learn/foundations/yugas-and-chronology/`, and machine-readable IDs remain
+unchanged. The hub retains `#foundations` as an alias while new introductory
+links use `#start-here`; optional material uses `#background`.
+
+The sidebar, hub cards, source transitions and Previous/Next links follow the
+same main sequence, including the transition from Tulsidas to understanding the
+Chalisa. The appendix has a return to the introduction, rather than being
+inserted into that sequence. In-development chapters are not the next published
+lesson. See the [guide's editorial convention](https://github.com/sanatan-learnings/hanuman-guide/blob/main/docs/editorial-guide.md#reader-entry-and-naming).
 
 All eight old `/chalisa/learn/` URLs remain supported. Cloudflare `_redirects`
 provides permanent redirects to the new routes; generated fallback pages support
@@ -52,7 +65,7 @@ node --test tests/chalisa-learning.test.mjs
 bundle exec jekyll serve --config _config.yml,_config.dev.yml --force_polling
 ```
 
-Open `/learn/?lang=en` for foundations and paths, or `/learn/hanuman-chalisa/?lang=en` for the Chalisa path. Verify Hindi with `?lang=hi`. The guide needs no model credentials or Worker requests.
+Open `/learn/?lang=en` for the introduction and paths, or `/learn/hanuman-chalisa/?lang=en` for the Chalisa path. Verify Hindi with `?lang=hi`. The guide needs no model credentials or Worker requests.
 
 After a build, validate internal destinations and anchors:
 
@@ -68,7 +81,7 @@ Reading-progress tracking, new chapter prose, Hindi chapter translation and per-
 
 The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
 
-Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins `c57a79fb63bd5bacaee502932cd1557a69262d19`, the merged revision of [Part 4 expansion PR #4](https://github.com/sanatan-learnings/hanuman-guide/pull/4), which includes the identity changes and the broader Tulsidas chapter. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins reviewed source revision `aacc4b56735710ae5cd9387f826d8adf32d969cb` from [guide PR #6](https://github.com/sanatan-learnings/hanuman-guide/pull/6), including the earlier chapter updates and the naming/reading-path convention. Merge that source PR before the companion website PR. This is an explicit pin/import update; source merges are not pulled automatically. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
 
 For an existing source checkout, update its remote after the rename:
 

@@ -30,6 +30,10 @@ export function rewriteLearningLink(href, chapter, settings = config) {
 export function adaptChapter(text, chapter, settings = config) {
     const heading = text.match(/^# (.+)\r?\n/);
     if (!heading) throw new Error('Missing chapter title: ' + chapter.source);
+    if (Object.hasOwn(chapter, 'display_number')) {
+        const expected = chapter.display_number === null ? 'Appendix — ' : 'Part ' + chapter.display_number + ' — ';
+        if (!heading[1].startsWith(expected)) throw new Error('Chapter heading does not match reading order: ' + chapter.source);
+    }
     let body = text.slice(heading[0].length).trim();
     // Site navigation replaces the guide's equivalent GitHub footer links.
     body = body.replace(/\n---\s*\n\[Start here\][^\n]*\s*$/, '').trim();
@@ -40,11 +44,11 @@ export function adaptChapter(text, chapter, settings = config) {
     body = body.replace(/<details>/g, '<details markdown="1">');
     // Preserve the source's intentional poetic line breaks without trailing whitespace.
     body = body.replace(/ {2,}$/gm, '<br>');
-    const title = heading[1].replace(/^Part \d+\s*[—–-]\s*/, '');
+    const title = heading[1].replace(/^(?:Part \d+|Appendix)\s*[—–-]\s*/, '');
     const frontMatter = [
         '---', 'layout: learning', 'learning: true', 'lang: en',
         'title: ' + JSON.stringify(title), 'description: ' + JSON.stringify(chapter.question),
-        'part: ' + chapter.number, 'permalink: ' + learningRoute(chapter),
+        'part: ' + chapter.number, 'chapter_number: ' + (Object.hasOwn(chapter, 'display_number') ? chapter.display_number : chapter.number), 'permalink: ' + learningRoute(chapter),
         'source_file: ' + JSON.stringify('chapters/' + chapter.source), '---',
         '<!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->', ''
     ].join('\n');

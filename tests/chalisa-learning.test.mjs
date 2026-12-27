@@ -28,7 +28,7 @@ test('adaptation preserves the opening question, source attribution, image alt t
     assert.match(output, /<details markdown="1">/);
     assert.match(output, /https:\/\/example.com\/source/);
     assert.ok(!output.includes('[Start here]'));
-    assert.match(output, /source_file: "chapters\/01-yugas-and-chronology.md"/);
+    assert.ok(output.includes('source_file: ' + JSON.stringify('chapters/' + chapter.source)));
 });
 
 test('pinned imports handle checkout paths with spaces and reject source/output drift', async t => {
@@ -87,9 +87,9 @@ test('Hindi view hides English chapters and the Read in English link preserves i
 
 test('learning routes separate shared foundations from the Chalisa path and canonicalize old links', () => {
     for (const entry of config.chapters) {
-        const track = entry.number <= 4 ? 'foundations' : 'hanuman-chalisa';
+        const track = entry.number === 1 ? 'background' : entry.number <= 4 ? 'foundations' : 'hanuman-chalisa';
         assert.equal(entry.track, track);
-        assert.equal(entry.route, '/learn/' + track + '/' + entry.slug + '/');
+        assert.equal(entry.route, '/learn/' + (entry.number <= 4 ? 'foundations' : 'hanuman-chalisa') + '/' + entry.slug + '/');
         assert.equal(rewriteLearningLink('https://hanumanji.ai/chalisa/learn/' + entry.slug + '/?lang=en#section', chapter), entry.route + '?lang=en#section');
     }
     assert.equal(config.repository, 'sanatan-learnings/hanuman-guide');
@@ -101,7 +101,7 @@ test('learning routes separate shared foundations from the Chalisa path and cano
 
 test('English learning section links override a saved Hindi preference and preserve fragments', async () => {
     const languageSource = await fs.readFile(new URL('../assets/js/language.js', import.meta.url), 'utf8');
-    for (const hash of ['foundations', 'text-paths']) {
+    for (const hash of ['foundations', 'start-here', 'text-paths', 'background']) {
         const attributes = { href: '/learn/?lang=en#' + hash };
         const link = { getAttribute: key => attributes[key] ?? null, setAttribute: (key, value) => { attributes[key] = value; } };
         const context = vm.createContext({
@@ -114,5 +114,26 @@ test('English learning section links override a saved Hindi preference and prese
         assert.equal(destination.searchParams.get('lang'), 'en');
         assert.equal(destination.hash, '#' + hash);
         assert.equal(context.getCurrentLanguage(), 'en');
+    }
+});
+
+
+test('first-time reading order begins with Hanuman Ji and leaves chronology optional', () => {
+    assert.deepEqual(config.chapters.filter(chapter => chapter.track === 'foundations').map(chapter => chapter.number), [3, 2, 4]);
+    assert.deepEqual(config.chapters.filter(chapter => chapter.track !== 'background' && chapter.status === 'published').map(chapter => chapter.number), [3, 2, 4, 5, 6]);
+    assert.deepEqual(config.chapters.filter(chapter => chapter.track === 'background').map(chapter => chapter.number), [1]);
+    assert.equal(config.chapters.find(chapter => chapter.number === 3).title, 'Meet Hanuman Ji');
+    assert.equal(config.chapters.find(chapter => chapter.number === 7).status, 'in-development');
+});
+
+
+test('display numbers follow the story while IDs and appendix remain stable', () => {
+    assert.deepEqual(config.chapters.map(chapter => chapter.display_number), [1, 2, 3, 4, 5, 6, null]);
+    for (const entry of config.chapters) {
+        const prefix = entry.display_number === null ? 'Appendix — ' : 'Part ' + entry.display_number + ' — ';
+        const output = adaptChapter('# ' + prefix + entry.title + '\n\nBody\n', entry);
+        assert.ok(output.includes('title: ' + JSON.stringify(entry.title)));
+        assert.ok(output.includes('part: ' + entry.number + '\n'));
+        assert.throws(() => adaptChapter('# Part 9 — Wrong number\n\nBody\n', entry), /reading order/);
     }
 });

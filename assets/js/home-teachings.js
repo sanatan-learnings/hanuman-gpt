@@ -29,8 +29,6 @@ if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded
             show(current + (event.key === 'ArrowRight' ? 1 : -1));
         });
         show(dailyReflectionIndex(new Date(), slides.length));
-        const label = carousel.querySelector('[data-daily-reflection-label]');
-        if (label) label.hidden = false;
         controls.hidden = false;
     });
 });

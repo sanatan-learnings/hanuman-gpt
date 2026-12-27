@@ -871,49 +871,46 @@ footer {
 }
 
 footer .footer-links {
-    margin-top: 1rem;
+    margin-top: 0.75rem;
     font-size: 0.9rem;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 0;
+    gap: 0 0.75rem;
 }
 
 footer .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-height: 44px;
     color: #495057;
     text-decoration: none;
-    padding: 0 0.5rem;
+    padding: 0.35rem 0.5rem;
     transition: color 0.2s;
 }
 
-footer .footer-links a + a::before {
-    content: "|";
-    margin-right: 0.5rem;
-    color: #aaa;
-    pointer-events: none;
-}
-
 footer .footer-links a:hover {
-    color: #ff6b35;
+    color: #913b16;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
-@media (max-width: 768px) {
-    footer .footer-links {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 0;
-        justify-content: center;
-    }
+footer a:focus-visible {
+    outline: 3px solid #713516;
+    outline-offset: 3px;
+}
 
-    footer .footer-links a {
-        padding: 8px 10px;
-        min-height: auto;
-    }
+footer .footer-project-links {
+    margin-top: 0;
+    font-size: 0.85rem;
+}
 
-    footer .footer-links a + a::before {
-        display: none;
-    }
+.footer-github-icon {
+    display: block;
+    flex-shrink: 0;
 }
 
 /* Audio Player Styles */

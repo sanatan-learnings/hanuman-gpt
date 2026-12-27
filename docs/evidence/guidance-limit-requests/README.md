@@ -15,3 +15,7 @@ Activation requires the repository-scoped GitHub Issues credential and Turnstile
 ## Release integration
 
 Integrated main at `f173d73`, preserving the new candidate retrieval, source verification and separate ranking/answer quota stages. All **130 JavaScript tests** pass. The Jekyll build, Wrangler dry run, SQLite integration (10 mocked model calls and one mocked support issue), and built-page desktop/mobile browser regression pass. The supplied repository-scoped token was verified by creating and immediately closing private support issue #1, containing no visitor details or credentials.
+
+## Email removal
+
+Email collection was subsequently removed from the English/Hindi form, submission payload and private issue body. The backend rejects the removed field. The updated 130-test suite, Jekyll build, Worker dry run, SQLite intake integration and built-page browser regression pass, including checks that there is no email input or submitted email property and that private issues omit the contact-email section.

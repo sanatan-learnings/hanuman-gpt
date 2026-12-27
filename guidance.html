@@ -89,7 +89,7 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
         </button>
         <details id="guidanceLimitRequest" class="guidance-limit-request">
             <summary><span data-lang="en">Request a higher daily limit</span><span data-lang="hi">दैनिक सीमा बढ़ाने का अनुरोध करें</span></summary>
-            <p><span data-lang="en">No GitHub account is needed. Your request goes to our private support queue for manual review. This applies to your current browser and network.</span><span data-lang="hi">GitHub खाते की ज़रूरत नहीं है। आपका अनुरोध मैन्युअल समीक्षा के लिए हमारी निजी सहायता सूची में जाएगा। यह आपके वर्तमान ब्राउज़र और नेटवर्क पर लागू होगा।</span></p>
+            <p><span data-lang="en">We’ll review your request privately. Any approved increase applies to your current browser and network.</span><span data-lang="hi">हम आपके अनुरोध की निजी तौर पर समीक्षा करेंगे। स्वीकृत बढ़ी हुई सीमा आपके वर्तमान ब्राउज़र और नेटवर्क पर लागू होगी।</span></p>
             <form id="guidanceLimitRequestForm">
                 <fieldset disabled>
                     <legend><span data-lang="en">Request details</span><span data-lang="hi">अनुरोध का विवरण</span></legend>
@@ -99,8 +99,6 @@ description: "Ask questions and receive spiritual guidance based on Hanuman Chal
                     <select id="guidanceRequestDuration" name="durationDays" required><option value="1">1 day / दिन</option><option value="7">7 days / दिन</option><option value="30">30 days / दिन</option></select>
                     <label for="guidanceRequestReason"><span data-lang="en">Why do you need a higher limit?</span><span data-lang="hi">आपको अधिक सीमा की आवश्यकता क्यों है?</span></label>
                     <textarea id="guidanceRequestReason" name="reason" minlength="10" maxlength="500" rows="3" required></textarea>
-                    <label for="guidanceRequestEmail"><span data-lang="en">Email for a reply (optional)</span><span data-lang="hi">उत्तर के लिए ईमेल (वैकल्पिक)</span></label>
-                    <input id="guidanceRequestEmail" name="email" type="email" maxlength="254" autocomplete="email">
                     <label class="guidance-request-consent"><input name="consent" type="checkbox" required><span data-lang="en">I agree to send these details to the site administrators through their private GitHub support repository. I have not included personal spiritual questions, passwords or other sensitive details.</span><span data-lang="hi">मैं ये विवरण साइट प्रशासकों को उनके निजी GitHub सहायता रिपॉज़िटरी के माध्यम से भेजने के लिए सहमत हूँ। मैंने व्यक्तिगत आध्यात्मिक प्रश्न, पासवर्ड या अन्य संवेदनशील विवरण शामिल नहीं किए हैं।</span></label>
                     <div hidden aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
                     <div id="guidanceLimitRequestVerification"></div>

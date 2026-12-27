@@ -89,12 +89,13 @@ try {
     assert.deepEqual(inspection.audit.map(entry => entry.action), ['set', 'set', 'revoke', 'set', 'expire']);
     assert.equal(upstreamCalls, 7);
     const intake = { type: 'guidance_limit_request', requestId: crypto.randomUUID(), limit: 20, durationDays: 7,
-        reason: 'Studying the texts in the evenings.', email: 'test@example.com', consent: true, turnstileToken: 'mock-token', website: '' };
+        reason: 'Studying the texts in the evenings.', consent: true, turnstileToken: 'mock-token', website: '' };
     const submitted = await send(intake, { Origin: 'https://hanumanji.ai' });
     assert.equal(submitted.status, 201);
     assert.deepEqual(await submitted.json(), { receipt: intake.requestId });
     assert.equal(supportIssues.length, 1);
     assert.ok(supportIssues[0].body.includes(initial.supportId));
+    assert.doesNotMatch(supportIssues[0].body, /contact email/i);
     assert.equal((await status()).used, 7);
     assert.equal((await send(intake, { Origin: 'https://hanumanji.ai' })).status, 200);
     assert.equal(supportIssues.length, 1);

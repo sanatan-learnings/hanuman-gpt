@@ -81,7 +81,7 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
       await target.locator('#guidanceRequestLimit').selectOption('20');
       await target.locator('#guidanceRequestDuration').selectOption('7');
       await target.locator('#guidanceRequestReason').fill('I am studying the sacred texts each evening.');
-      await target.locator('#guidanceRequestEmail').fill('reader@example.com');
+      assert.equal(await target.locator('#guidanceRequestEmail, input[type="email"]').count(), 0);
       const countBeforeConsent = requests.length;
       await target.locator('#guidanceLimitRequestForm button[type="submit"]').click();
       assert.equal(requests.length, countBeforeConsent);
@@ -93,10 +93,10 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     assert.equal(requests.length, 1);
     assert.equal(requests[0].limit, 20);
     assert.equal(requests[0].durationDays, 7);
-    assert.equal(requests[0].email, 'reader@example.com');
+    assert.equal(requests[0].email, undefined);
     assert.equal(requests[0].supportId, undefined);
     assert.equal(requests[0].key, undefined);
-    assert.equal(await page.locator('#guidanceRequestEmail').inputValue(), '');
+    assert.equal(await page.locator('#guidanceRequestReason').inputValue(), '');
     assert.doesNotMatch(await page.evaluate(() => JSON.stringify(localStorage)), /reader@example|sacred texts/);
     const tab = await context.newPage();
     await tab.goto('https://guidance.test/');
@@ -104,7 +104,7 @@ const json = name => JSON.parse(fs.readFileSync(path.join(root, '_data', name + 
     requestStatus = 429;
     await fillRequest(tab);
     await tab.waitForFunction(() => document.getElementById('guidanceLimitRequestStatus').textContent.includes('already submitted'));
-    assert.equal(await tab.locator('#guidanceRequestEmail').inputValue(), 'reader@example.com');
+    assert.equal(await tab.locator('#guidanceRequestReason').inputValue(), 'I am studying the sacred texts each evening.');
     limit = 20;
     await page.locator('#guidanceQuotaRefresh').click();
     await page.waitForFunction(() => document.getElementById('guidanceQuotaStatus').textContent.includes('15 of 20'));

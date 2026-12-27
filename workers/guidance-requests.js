@@ -38,17 +38,16 @@ function allowedOrigin(value) {
 }
 
 // Keep untrusted prose literal, including @mentions, rather than issue-body instructions.
-const literal = (value, mentions = true) => '<pre>' + value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/@/g, mentions ? '＠' : '@') + '</pre>';
+const literal = value => '<pre>' + value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/@/g, '＠') + '</pre>';
 
 export async function handleLimitRequest(request, body, env, key, stub) {
   const origin = request.headers.get('Origin');
   if (!allowedOrigin(origin)) return error('Submit this request from the Guidance page.', 403, 'invalid_origin');
   if (!requestConfiguration(env).enabled) return error('Limit requests are temporarily unavailable.', 503, 'configuration_error');
-  const fields = ['type', 'requestId', 'limit', 'durationDays', 'reason', 'email', 'consent', 'turnstileToken', 'website'];
+  const fields = ['type', 'requestId', 'limit', 'durationDays', 'reason', 'consent', 'turnstileToken', 'website'];
   if (Object.keys(body).some(field => !fields.includes(field)) || !UUID.test(body.requestId) ||
       ![10, 20, 50].includes(body.limit) || ![1, 7, 30].includes(body.durationDays) || body.consent !== true ||
       typeof body.reason !== 'string' || body.reason.trim().length < 10 || body.reason.length > 500 || /[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(body.reason) ||
-      (body.email != null && (typeof body.email !== 'string' || body.email.length > 254 || (body.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email)))) ||
       typeof body.turnstileToken !== 'string' || !body.turnstileToken || body.turnstileToken.length > 2048 || body.website) {
     return error('Check the requested limit, duration, reason and verification.', 400);
   }
@@ -66,7 +65,7 @@ export async function handleLimitRequest(request, body, env, key, stub) {
   }
 
   const headers = githubHeaders(env);
-  // Check visibility on every submission: private contact information must never be posted publicly.
+  // Check visibility on every submission: request details must never be posted publicly.
   try {
     const response = await fetch(`https://api.github.com/repos/${REPOSITORY}`, { headers, signal: AbortSignal.timeout(10000) });
     if (!response.ok || (await response.json()).private !== true) return error('The private support queue is unavailable.', 503, 'configuration_error');
@@ -79,7 +78,7 @@ export async function handleLimitRequest(request, body, env, key, stub) {
   if (state.receipt) return Response.json({ receipt: state.receipt, duplicate: true });
   const issue = {
     title: `Guidance daily-limit request: ${body.limit}/day for ${body.durationDays} days`,
-    body: `## Guidance limit request\n\nRequest ID: \`${body.requestId}\`\n\nSupport ID: \`${key}\`\n\nRequested daily limit: **${body.limit}**\n\nRequested duration: **${body.durationDays} days**\n\n### Reason\n${literal(body.reason.trim())}\n\n### Optional contact email\n${body.email ? literal(body.email, false) : 'Not provided.'}\n\nSubmitted through the Guidance form. Review and approve manually; this request grants no access. Never publish these details or copy the contact email into a public issue.`
+    body: `## Guidance limit request\n\nRequest ID: \`${body.requestId}\`\n\nSupport ID: \`${key}\`\n\nRequested daily limit: **${body.limit}**\n\nRequested duration: **${body.durationDays} days**\n\n### Reason\n${literal(body.reason.trim())}\n\nSubmitted through the Guidance form. Review and approve manually; this request grants no access. Keep these request details in the private support repository.`
   };
   let response;
   try {

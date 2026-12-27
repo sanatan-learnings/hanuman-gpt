@@ -37,7 +37,7 @@
 .learning-chapter-card:hover { border-color: #d8763b; background: #fffbf5; box-shadow: 0 3px 12px #5134160a; }
 .learning-chapter-card h3, .learning-chapter-card h4 { margin: 0 0 7px; font-size: 1rem; line-height: 1.4; color: #35302a; }
 .learning-chapter-card p { margin: 0; font-size: .9rem; line-height: 1.6; color: #696055; }
-.learning-card-number { color: #a76833; font-size: .8rem; padding-top: 3px; }
+.learning-card-number { color: inherit; font-size: .8rem; padding-top: 3px; }
 .learning-card-arrow { margin-left: auto; color: #a76833; }
 .learning-chapter-pending { background: #faf9f6; }
 .learning-chapter-pending small { display: inline-block; font-size: .75rem; margin-top: 8px; color: #756552; }
@@ -51,7 +51,7 @@
 .learning-toc a[aria-current="page"] { background: #fff0dc; color: #854818; font-weight: 600; }
 .learning-toc a:hover { background: #faf4eb; }
 .learning-toc small { display: block; font-size: .7rem; font-weight: 400; color: #7b7268; }
-.learning-nav-number { min-width: 12px; color: #9d7a56; }
+.learning-nav-number { min-width: 12px; color: inherit; }
 .learning-article { min-width: 0; max-width: 790px; }
 .learning-chapter-header { margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid #e8e0d6; }
 .learning-chapter-header h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 0; }

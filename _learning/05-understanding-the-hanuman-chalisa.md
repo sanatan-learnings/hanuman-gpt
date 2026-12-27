@@ -5,6 +5,7 @@ lang: en
 title: "Understanding the Hanuman Chalisa"
 description: "What am I actually saying when I recite it?"
 part: 5
+chapter_number: 4
 permalink: /learn/hanuman-chalisa/understanding-the-hanuman-chalisa/
 source_file: "chapters/05-understanding-the-hanuman-chalisa.md"
 ---
@@ -27,7 +28,7 @@ Give yourself time to understand the words before deciding what they mean for yo
 
 The Hanuman Chalisa is a devotional prayer to Hanuman Ji, traditionally attributed to Goswami Tulsidas and composed in Awadhi, a North Indian language. Its name refers to its forty chaupais.
 
-Praise, references to Hanuman Ji's deeds and requests for grace come together in the prayer. [Part 4 — Goswami Tulsidas](/learn/foundations/goswami-tulsidas/) provides the poet's background and the devotional traditions about its composition.
+Praise, references to Hanuman Ji's deeds and requests for grace come together in the prayer. [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](/learn/foundations/goswami-tulsidas/) provides the poet's background and the devotional traditions about its composition.
 
 ## 2. How is the prayer structured?
 
@@ -61,7 +62,7 @@ Open a verse from the [index](/chalisa/?lang=en). This graphic shows how to use 
 
 </details>
 
-A literal translation explains the wording; interpretation and application explore its significance. The practical suggestions are contemporary reflections inspired by the verses. They invite us to notice how devotion might shape our conduct without prescribing how every reader should feel. [Part 6](/learn/hanuman-chalisa/interactive-exploration/#3-check-the-source) provides a practical way to check the sources behind an explanation.
+A literal translation explains the wording; interpretation and application explore its significance. The practical suggestions are contemporary reflections inspired by the verses. They invite us to notice how devotion might shape our conduct without prescribing how every reader should feel. [Part 5](/learn/hanuman-chalisa/interactive-exploration/#3-check-the-source) provides a practical way to check the sources behind an explanation.
 
 For example, chaupai 7 connects Hanuman Ji's learning and discernment with his readiness for Shri Ram's work. Its Practical Application explores how abilities can become useful service. Read the explanation alongside the verse so that a personal connection grows from its devotional meaning.
 
@@ -87,7 +88,7 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 
 As you follow the route, the opening dohas introduce humility and the request for strength, discernment and learning. Hanuman Ji's deeds show these qualities at work in service to Shri Ram. The verses about refuge give voice to trust amid difficulty; the concluding appeals return to devotion and the wish for Hanuman Ji's presence in the heart. Personal applications can grow from these connections while leaving room for the prayer's praise, stories and assurances in their own terms.
 
-Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](/learn/foundations/who-is-hanumanji/) supplies the background to Hanuman Ji's origins and childhood.
+Use the website's **Previous**, **Next** or **All Verses** links to continue. [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/) supplies the background to Hanuman Ji's origins and childhood.
 
 ## Reflection and Connection
 
@@ -101,7 +102,7 @@ Return to the complete prayer after exploring individual verses. Choose one ques
 
 **A small step:** revisit one verse during the week and read its Practical Application on Hanumanji.ai. Choose one suggestion that fits your circumstances, try it, and notice how its connection to the verse affects your understanding. If it fits your practice, include the verse in a complete recitation.
 
-Continue to [Part 6 — A guided journey through the Hanuman Chalisa](/learn/hanuman-chalisa/interactive-exploration/) for a facilitated walkthrough of the whole prayer. [Part 7 — Living the Chalisa](/learn/hanuman-chalisa/living-the-chalisa/) is in development.
+Continue to [Part 5 — A guided journey through the Hanuman Chalisa](/learn/hanuman-chalisa/interactive-exploration/) for a facilitated walkthrough of the whole prayer. [Part 6 — Learning from Hanuman Ji in everyday life](/learn/hanuman-chalisa/living-the-chalisa/) is in development.
 
 ## Sources and Further Reading
 

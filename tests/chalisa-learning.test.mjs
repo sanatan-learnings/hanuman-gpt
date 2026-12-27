@@ -122,6 +122,18 @@ test('first-time reading order begins with Hanuman Ji and leaves chronology opti
     assert.deepEqual(config.chapters.filter(chapter => chapter.track === 'foundations').map(chapter => chapter.number), [3, 2, 4]);
     assert.deepEqual(config.chapters.filter(chapter => chapter.track !== 'background' && chapter.status === 'published').map(chapter => chapter.number), [3, 2, 4, 5, 6]);
     assert.deepEqual(config.chapters.filter(chapter => chapter.track === 'background').map(chapter => chapter.number), [1]);
-    assert.equal(config.chapters.find(chapter => chapter.number === 3).title, 'Who is Hanuman Ji?');
+    assert.equal(config.chapters.find(chapter => chapter.number === 3).title, 'Meet Hanuman Ji');
     assert.equal(config.chapters.find(chapter => chapter.number === 7).status, 'in-development');
+});
+
+
+test('display numbers follow the story while IDs and appendix remain stable', () => {
+    assert.deepEqual(config.chapters.map(chapter => chapter.display_number), [1, 2, 3, 4, 5, 6, null]);
+    for (const entry of config.chapters) {
+        const prefix = entry.display_number === null ? 'Appendix — ' : 'Part ' + entry.display_number + ' — ';
+        const output = adaptChapter('# ' + prefix + entry.title + '\n\nBody\n', entry);
+        assert.ok(output.includes('title: ' + JSON.stringify(entry.title)));
+        assert.ok(output.includes('part: ' + entry.number + '\n'));
+        assert.throws(() => adaptChapter('# Part 9 — Wrong number\n\nBody\n', entry), /reading order/);
+    }
 });

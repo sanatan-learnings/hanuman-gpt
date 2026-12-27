@@ -2,20 +2,21 @@
 layout: learning
 learning: true
 lang: en
-title: "Setting the context: Yugas and Ramayana chronology"
+title: "The world of Hanuman Ji: yugas and chronology"
 description: "How long ago did Shri Ram live?"
 part: 1
+chapter_number: null
 permalink: /learn/foundations/yugas-and-chronology/
 source_file: "chapters/01-yugas-and-chronology.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
-*Optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Who is Hanuman Ji?](/learn/foundations/who-is-hanumanji/).*
+*Appendix — optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/).*
 
 ## How long ago did Shri Ram live?
 
 You may have heard very different answers: “in Treta Yuga,” “about 7,000 years ago,” or “about 14,000 years ago.” Why do the answers vary so much?
 
-They come from different sources and ways of interpreting them. This chapter introduces **traditional Puranic chronology** and **modern astronomical dating proposals**, then explores the thinking behind each.
+Hanuman Ji’s service to Shri Ram belongs to the world of the Ramayana. Questions about when Shri Ram lived therefore also shape how readers understand the setting of Hanuman Ji’s story. The different answers come from different sources and ways of interpreting them. This chapter introduces **traditional Puranic chronology** and **modern astronomical dating proposals**, then explores the thinking behind each.
 
 You do not need to memorize the dates. The aim is to understand what each timeline means, where it comes from, and how it helps us enter the world of the Hanuman Chalisa.
 
@@ -143,7 +144,7 @@ Choose one question to think about or discuss:
 
 **A small step:** write down one timeline claim you have heard, the source offered for it and one question you still have. Practise leaving that question open while continuing to learn.
 
-Return to [Who is Hanuman Ji?](/learn/foundations/who-is-hanumanji/) to begin the main reading path, or revisit [the Ramayana tellings](/learn/foundations/ramayana-poets-and-tellings/) for the texts behind these accounts.
+Return to [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/) to begin the main reading path, or revisit [the Ramayana tellings](/learn/foundations/ramayana-poets-and-tellings/) for the texts behind these accounts.
 
 ## Sources and Further Reading
 

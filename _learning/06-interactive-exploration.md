@@ -5,6 +5,7 @@ lang: en
 title: "A guided journey through the Hanuman Chalisa"
 description: "Walk through both opening dohas, all forty chaupais and the closing doha."
 part: 6
+chapter_number: 5
 permalink: /learn/hanuman-chalisa/interactive-exploration/
 source_file: "chapters/06-interactive-exploration.md"
 ---
@@ -13,7 +14,7 @@ source_file: "chapters/06-interactive-exploration.md"
 
 This chapter guides the facilitator and attendees through **both opening dohas, all forty chaupais in order, and the closing doha**, using the [English Chalisa pages on Hanumanji.ai](/chalisa/?lang=en).
 
-[Part 5](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) introduces the prayer and the website's verse explanations. Here, we follow the complete sequence together, connecting its words, stories and devotional meaning.
+[Understanding the Hanuman Chalisa](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) introduces the prayer and the website's verse explanations. Here, we follow the complete sequence together, connecting its words, stories and devotional meaning.
 
 ## How does this connect with me?
 
@@ -27,12 +28,12 @@ Open the [Chalisa index](/chalisa/?lang=en) and begin with the first doha. For *
 
 1. **Read or listen:** hear the words together; use transliteration and pronunciation support as needed.
 2. **Understand:** explain the important words and translation from its Hanumanji.ai page.
-3. **Connect:** explore the devotional meaning and any associated story, drawing on Parts 1–4 when useful.
+3. **Connect:** explore the devotional meaning and any associated story, drawing on the introductory chapters and optional background when useful.
 4. **Pause:** offer the prompt below for brief reflection, then continue to the next verse.
 
 Read and explain every verse. The prompts are invitations; everyone need not answer each one aloud. Pause for a longer conversation after each group of ten chaupais.
 
-The groups below organize the session, following Part 5's reading route. They are suggested stopping points for this guide. If the walkthrough spans several sessions, resume at the next verse.
+The groups below organize the session, following Part 4's reading route. They are suggested stopping points for this guide. If the walkthrough spans several sessions, resume at the next verse.
 
 ## 2. Walk through the complete prayer
 
@@ -41,7 +42,7 @@ The groups below organize the session, following Part 5's reading route. They ar
 - [Opening doha 1 — Invocation to the Guru](/chalisa/doha-01/?lang=en): explore the image of preparing the mind and heart. **Ask:** What helps you become ready to listen and learn?
 - [Opening doha 2 — Prayer to Hanuman Ji](/chalisa/doha-02/?lang=en): consider the request for strength, discernment and learning. **Ask:** What would you like help understanding today?
 
-[Part 4](/learn/foundations/goswami-tulsidas/) connects this humility with Tulsidas's devotional journey.
+[Tulsidas and Hanuman Ji: a relationship of devotion](/learn/foundations/goswami-tulsidas/) connects this humility with Tulsidas's devotional journey.
 
 ### Chaupais 1–10 · Meeting Hanuman Ji
 
@@ -64,7 +65,7 @@ Follow each link in order. Introduce his qualities and relationships, then notic
 
 ### Chaupais 11–20 · Stories, service and grace
 
-Continue through the deeds and relationships recalled in the prayer. Use [Part 3](/learn/foundations/who-is-hanumanji/) for the childhood and Sugriv background.
+Continue through the deeds and relationships recalled in the prayer. Use [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/) for the childhood and Sugriv background.
 
 | Verse | Focus | Prompt for the pause |
 |---|---|---|
@@ -95,7 +96,7 @@ Read the devotional assurances in their own terms before inviting personal conne
 | [26](/chalisa/chaupai-26/?lang=en) | Thought, action and speech | What does remembering through all three involve? |
 | [27](/chalisa/chaupai-27/?lang=en) | Service to Shri Ram | How does this verse return our attention to Shri Ram? |
 | [28](/chalisa/chaupai-28/?lang=en) | Desire and fulfilment | What hopes might a devotee bring to prayer? |
-| [29](/chalisa/chaupai-29/?lang=en) | Across the four yugas | How does this connect with the framework in Part 1? |
+| [29](/chalisa/chaupai-29/?lang=en) | Across the four yugas | How does this connect with the framework in the optional background chapter? |
 | [30](/chalisa/chaupai-30/?lang=en) | Protection and devotion | How do protection and service come together here? |
 
 **Group pause:** What questions about trust or refuge would you like to explore further?
@@ -139,7 +140,7 @@ For a story or scriptural claim, open the cited passage and ask:
 - **Where is it?** Check the Kanda, sarga and verse where applicable, or the relevant passage in another text.
 - **What does it say?** Read the surrounding context and compare it with the explanation.
 
-[Part 2](/learn/foundations/ramayana-poets-and-tellings/) introduces the texts and their divisions. If a citation cannot be located, record it as **unverified**. Keep a list of questions for follow-up so the group can complete the prayer's sequence.
+[Hanuman Ji in the Ramayana: the story and its tellings](/learn/foundations/ramayana-poets-and-tellings/) introduces the texts and their divisions. If a citation cannot be located, record it as **unverified**. Keep a list of questions for follow-up so the group can complete the prayer's sequence.
 
 ## Reflection and Connection
 
@@ -165,7 +166,7 @@ During a group pause or after the session, try a question in your own words. Con
 
 **A small step:** choose one act of service inspired by the walkthrough. If you meet again, share what you learned from trying it.
 
-[Part 7 — Living the Chalisa](/learn/hanuman-chalisa/living-the-chalisa/) is in development. For now, return to the [complete Chalisa](/chalisa/full-chalisa/?lang=en) and carry your chosen act of service into the week.
+[Part 6 — Learning from Hanuman Ji in everyday life](/learn/hanuman-chalisa/living-the-chalisa/) is in development. For now, return to the [complete Chalisa](/chalisa/full-chalisa/?lang=en) and carry your chosen act of service into the week.
 
 ## Sources and Further Reading
 
@@ -175,8 +176,8 @@ During a group pause or after the session, try a question in your own words. Con
 - [Hanumanji.ai: English Hanuman Chalisa](/chalisa/?lang=en) is the reading reference for this walkthrough. The links above lead to every doha and chaupai in order.
 - [Complete Chalisa on Hanumanji.ai](/chalisa/full-chalisa/?lang=en) brings the prayer together for continuous reading.
 - [Ask Hanuman Ji — spiritual guidance](/guidance/?lang=en) offers AI conversations for questions and advice inspired by Hanuman Ji's teachings; check the sources attached to its answers.
-- [Part 5 — Understanding the Hanuman Chalisa](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) explains the verse-page sections and reading route.
-- [Part 3 — Who is Hanuman Ji?](/learn/foundations/who-is-hanumanji/) supplies background to his origins, learning and service.
+- [Part 4 — Understanding the Hanuman Chalisa](/learn/hanuman-chalisa/understanding-the-hanuman-chalisa/) explains the verse-page sections and reading route.
+- [Part 1 — Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/) supplies background to his origins, learning and service.
 - The focus labels and discussion prompts are this guide's facilitation suggestions. They accompany the linked explanations and are not translations of the verses or features claimed to exist on the website.
 - Invite different interpretations, allow attendees to pass, and distinguish the verse's devotional meaning from contemporary applications. A verse need not recall a specific story; some express praise or prayer.
 - When discussing verses about suffering and protection, allow different experiences without asking attendees to disclose personal difficulties.

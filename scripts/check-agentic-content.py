@@ -159,6 +159,8 @@ def check(root, destination):
     published = [c for c in guide['chapters'] if c['status'] == 'published']
     assert catalog['decoded']['published_chapters'] == len(published)
     assert len(catalog['decoded']['entries']) == len(published)
+    reading = [c for c in published if c.get('track') != 'background']
+    chapter_urls = {entry['id']: entry['canonical_url'] for entry in catalog['decoded']['entries']}
     for entry in catalog['decoded']['entries']:
         assert set(entry['languages']) == {'en'}
         record = json.loads(local(entry['languages']['en']['json']).read_text())
@@ -166,6 +168,14 @@ def check(root, destination):
         assert record['content']['markdown'] == re.sub(r'<!-- Generated from.*?-->\s*', '', raw_chapter, count=1, flags=re.DOTALL).lstrip('\n')
         chapter_info = next(c for c in published if 'decoded/' + c['slug'] == record['id'])
         assert record['learning_question'] == chapter_info['question']
+        assert record['position'] == chapter_info.get('display_number', chapter_info['number'])
+        index = reading.index(chapter_info) if chapter_info in reading else None
+        previous = reading[index - 1] if index is not None and index > 0 else None
+        following = reading[index + 1] if index is not None and index + 1 < len(reading) else None
+        assert record['navigation'] == {
+            'previous': chapter_urls['decoded/' + previous['slug']] if previous else None,
+            'next': chapter_urls['decoded/' + following['slug']] if following else None,
+        }
         assert record['provenance']['source_repository'] == guide['repository']
         assert record['provenance']['source_revision'] == guide['revision']
         assert record['provenance']['content_license'] == guide['license']

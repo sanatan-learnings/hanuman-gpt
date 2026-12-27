@@ -2,22 +2,26 @@
 
 `/learn/` is the top-level learning hub, reachable from the desktop header,
 mobile navigation and home page. The **Start here** introduction follows
-**Who is Hanuman Ji? → The Ramayana: its poets and tellings → Goswami Tulsidas**,
+**Meet Hanuman Ji → Hanuman Ji in the Ramayana → Tulsidas and Hanuman Ji**,
 then the **Hanuman Chalisa** path continues with understanding and guided
-exploration. Living the Chalisa remains explicitly in development. **Yugas and
-chronology** is **Optional background**, outside the published main sequence.
+exploration. **Learning from Hanuman Ji in everyday life** remains in development.
+**The world of Hanuman Ji: yugas and chronology** appears under **Appendix**,
+outside the published main sequence.
 
 `_data/chalisa-learning.json` owns the website ordering and titles. Its chapter
 array follows the recommended path, followed by optional background; the existing
-chapter numbers remain stable IDs. `track: foundations` now contains chapters
-3, 2 and 4; chapter 1 uses `track: background`. Existing routes, including chapter
-1's `/learn/foundations/yugas-and-chronology/`, and machine-readable IDs remain
+chapter `number` values remain stable internal IDs. Reader-facing `display_number`
+values follow the story from 1 to 6; chronology has `null` and appears as an
+unnumbered appendix. Source headings, cards, sidebar and exports use that same
+visible numbering. `track: foundations` contains legacy IDs 3, 2 and 4;
+legacy ID 1 uses `track: background`. Existing routes, including the chronology
+route `/learn/foundations/yugas-and-chronology/`, and machine-readable IDs remain
 unchanged. The hub retains `#foundations` as an alias while new introductory
 links use `#start-here`; optional material uses `#background`.
 
 The sidebar, hub cards, source transitions and Previous/Next links follow the
 same main sequence, including the transition from Tulsidas to understanding the
-Chalisa. Optional background has a return to the introduction, rather than being
+Chalisa. The appendix has a return to the introduction, rather than being
 inserted into that sequence. In-development chapters are not the next published
 lesson. See the [guide's editorial convention](https://github.com/sanatan-learnings/hanuman-guide/blob/main/docs/editorial-guide.md#reader-entry-and-naming).
 
@@ -77,7 +81,7 @@ Reading-progress tracking, new chapter prose, Hindi chapter translation and per-
 
 The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
 
-Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins reviewed source revision `b5842418394a54fc6ea14fde08119449383c4265` from [guide PR #6](https://github.com/sanatan-learnings/hanuman-guide/pull/6), including the earlier chapter updates and the naming/reading-path convention. Merge that source PR before the companion website PR. This is an explicit pin/import update; source merges are not pulled automatically. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The consumer pins reviewed source revision `aacc4b56735710ae5cd9387f826d8adf32d969cb` from [guide PR #6](https://github.com/sanatan-learnings/hanuman-guide/pull/6), including the earlier chapter updates and the naming/reading-path convention. Merge that source PR before the companion website PR. This is an explicit pin/import update; source merges are not pulled automatically. The old GitHub repository URL returns a permanent redirect to the new location. Future source updates follow the pinned import procedure above.
 
 For an existing source checkout, update its remote after the rename:
 

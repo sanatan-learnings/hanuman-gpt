@@ -50,10 +50,10 @@ function browser(saved = {}, direct = false) {
     return { context, elements, storage, run };
 }
 
-test('new visitors use Lightning while direct-key mode uses the supported OpenAI recovery model', () => {
+test('new visitors and direct-key mode use the configured OpenAI model', () => {
     const fresh = browser();
-    assert.equal(fresh.run('runtimeChatConfig.provider'), 'nvidia-api');
-    assert.equal(fresh.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
+    assert.equal(fresh.run('runtimeChatConfig.provider'), 'openai');
+    assert.equal(fresh.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
     const direct = browser({}, true);
     assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
     assert.equal(direct.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
@@ -90,7 +90,7 @@ test('provider/model selectors are independent, remembered per provider, and do 
 test('stale provider/model preferences and malformed local storage recover to valid defaults', () => {
     for (const value of ['invalid JSON', 'null', '7', '[]', '{"openai":"removed-model"}']) {
         const b = browser({ hc_chat_provider_override: 'inference-hub', hc_chat_model_overrides: value });
-        assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
+        assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
         assert.equal(b.run('runtimeChatConfig.model'), defaultModel);
     }
 });
@@ -98,16 +98,41 @@ test('stale provider/model preferences and malformed local storage recover to va
 test('switching during an answer is blocked; direct browser mode cannot select NVIDIA API', () => {
     const b = browser();
     b.run('isProcessing = true');
-    b.elements.get('runtimeChatProviderSelect').value = 'openai';
+    b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
-    assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
-    assert.equal(b.elements.get('runtimeChatProviderSelect').value, 'nvidia-api');
+    assert.equal(b.run('runtimeChatConfig.provider'), 'openai');
+    assert.equal(b.elements.get('runtimeChatProviderSelect').value, 'openai');
     const direct = browser({}, true);
     direct.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     direct.context.applyRuntimeChatProviderSelection();
     assert.equal(direct.run('runtimeChatConfig.provider'), 'openai');
     const cachedNvidia = browser({ hc_chat_provider_override: 'nvidia-api' }, true);
     assert.equal(cachedNvidia.run('runtimeChatConfig.provider'), 'openai');
+});
+
+test('saved NVIDIA choices remain explicit overrides of the OpenAI site default', () => {
+    for (const model of Object.keys(providers['nvidia-api'].models)) {
+        const b = browser({ hc_chat_provider_override: 'nvidia-api',
+            hc_chat_model_overrides: JSON.stringify({ 'nvidia-api': model }) });
+        assert.equal(b.run('runtimeChatConfig.provider'), 'nvidia-api');
+        assert.equal(b.run('runtimeChatConfig.model'), model);
+    }
+});
+
+test('fresh-default reranking and guidance both use the OpenAI Worker route', async () => {
+    const b = browser(), calls = [];
+    b.context.fetch = async (url, options) => {
+        assert.equal(url, 'http://127.0.0.1:8787');
+        const body = JSON.parse(options.body);
+        assert.equal(body.type, 'chat_openai');
+        assert.equal(body.model, 'gpt-5.4-mini');
+        calls.push(body);
+        const answer = calls.length === 1 ? { source_ids: [sampleSource.id] } : sampleAnswer;
+        return Response.json({ choices: [{ message: { content: JSON.stringify(answer) }, finish_reason: 'stop' }] });
+    };
+    const selected = await b.context.rerankGuidanceSources('How do I overcome fear?', [sampleSource], 'en');
+    assert.deepEqual(await b.context.getGuidance('How do I overcome fear?', selected, 'en'), sampleAnswer);
+    assert.equal(calls.length, 2);
 });
 
 test('browser sends RAG context and follow-up history to the selected Worker route', async () => {

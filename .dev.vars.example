@@ -11,3 +11,8 @@ OPENAI_API_KEY=
 # Required only when NVIDIA API Catalog is selected as the chat provider.
 # Generate a public API key at build.nvidia.com, not internal Inference Hub.
 NVIDIA_API_KEY=
+
+# Required for daily Guidance quotas. Use a stable random secret in each environment.
+GUIDANCE_QUOTA_SECRET=
+# Required only for admin exception commands; keep this out of the browser.
+GUIDANCE_QUOTA_ADMIN_TOKEN=

@@ -3,7 +3,7 @@
 # Your Jekyll site stays on GitHub Pages.
 
 name = "hanumanji-api"
-main = "workers/cloudflare-worker.js"
+main = "workers/entry.js"
 compatibility_date = "2026-01-29"
 
 # Workers configuration
@@ -18,6 +18,14 @@ head_sampling_rate = 1
 [observability.logs]
 invocation_logs = false
 
+[[durable_objects.bindings]]
+name = "GUIDANCE_QUOTA"
+class_name = "GuidanceQuota"
+
+[[migrations]]
+tag = "guidance-quota-v1"
+new_sqlite_classes = ["GuidanceQuota"]
+
 # R2 bucket binding for large embedding files (Puranic sources)
 # Public URL: https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.dev
 [[r2_buckets]]
@@ -31,6 +39,8 @@ BEDROCK_EMBEDDING_MODEL = "cohere.embed-multilingual-v3"
 PURANIC_EMBEDDINGS_BASE_URL = "https://pub-7a286ab192d84d218d1bcca8bbd68361.r2.dev"
 
 # Secrets (set via `wrangler secret put`, not in this file):
+# GUIDANCE_QUOTA_SECRET -> Stable random secret for opaque browser/IP keys (required)
+# GUIDANCE_QUOTA_ADMIN_TOKEN -> Random token for /quota/admin (admin use only)
 # OPENAI_API_KEY      -> OpenAI chat + OpenAI embeddings
 # NVIDIA_API_KEY -> NVIDIA API Catalog chat (optional for integration trials)
 # CHAT_TIMEOUT_MS    -> Optional chat timeout in milliseconds (default 45000, max 60000)

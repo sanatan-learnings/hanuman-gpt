@@ -16,7 +16,8 @@ Verse retrieval → Existing configured embedding provider (unchanged)
 - ✅ Users don't need their own OpenAI API key
 - ✅ Frictionless experience (no signup required)
 - ✅ API key securely stored as Cloudflare secret
-- ✅ Rate limiting built-in (10 req/min per IP)
+- ✅ Daily allowance: 5 questions per browser/IP, with a reset countdown and admin exceptions
+- ✅ Burst limiting: 10 model calls/minute per IP
 - ✅ Free Cloudflare tier (100k requests/day)
 - ✅ Works with GitHub Pages hosting
 
@@ -43,9 +44,10 @@ guidance_worker_url: "https://hanumanji-api.arungupta.workers.dev"
 ## Security
 
 - API key stored as Cloudflare Worker secret (never exposed to users)
-- Rate limiting prevents abuse (10 requests/min per IP address)
+- Daily quotas and exceptions are enforced in durable server storage; see [Guidance quotas](../guides/guidance-quotas.md) for deployment, counting policy and admin commands.
+- Burst limiting allows 10 model calls/minute per IP address.
 - CORS configured to accept requests from any origin (can be restricted to your domain)
-- No sensitive user data stored
+- Quota storage contains opaque identifiers, counts and exception metadata; no questions, answers or raw IPs are stored in the quota object.
 
 ## Alternative: User-Provided API Key
 

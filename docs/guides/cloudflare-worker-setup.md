@@ -39,6 +39,8 @@ See [setup guide](setup.md) for detailed local development instructions.
 
 Deploy a serverless proxy for configurable chat (OpenAI or NVIDIA API Catalog) and pluggable embeddings providers (OpenAI, Bedrock Cohere, Hugging Face) so users never need to provide keys. See [chat provider/model setup](chat-provider-switching.md) for NVIDIA API Catalog secrets, deployment order and integration checks.
 
+Guidance also requires the Durable Object binding and quota secrets described in [Guidance daily allowance and exceptions](guidance-quotas.md). Deploy using the repository's Wrangler configuration, whose entry point is `workers/entry.js`.
+
 ### Benefits
 
 - ✅ Keep GitHub Pages static hosting
@@ -96,6 +98,8 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 2. **Add Worker Secrets:**
    ```bash
    wrangler secret put OPENAI_API_KEY
+   wrangler secret put GUIDANCE_QUOTA_SECRET
+   wrangler secret put GUIDANCE_QUOTA_ADMIN_TOKEN
    # Optional: public build.nvidia.com provider; never use an internal Hub key
    wrangler secret put NVIDIA_API_KEY
    wrangler secret put HF_TOKEN
@@ -124,14 +128,16 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
    ```bash
    curl -X POST "https://your-worker-url.workers.dev" \
      -H "Content-Type: application/json" \
-     -d '{"model":"gpt-4o","messages":[{"role":"user","content":"Hello"}]}'
+     -H "X-Guidance-Browser: $(uuidgen | tr '[:upper:]' '[:lower:]')" \
+     -d "{\"questionId\":\"$(uuidgen | tr '[:upper:]' '[:lower:]')\",\"model\":\"gpt-5.4-mini\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello\"}]}"
    ```
 
 7. **Test Embeddings Path (Bedrock):**
    ```bash
    curl -X POST "https://your-worker-url.workers.dev" \
      -H "Content-Type: application/json" \
-     -d '{"type":"bedrock_embeddings","model":"cohere.embed-multilingual-v3","input":"How do I overcome fear?"}'
+     -H "X-Guidance-Browser: $(uuidgen | tr '[:upper:]' '[:lower:]')" \
+     -d "{\"questionId\":\"$(uuidgen | tr '[:upper:]' '[:lower:]')\",\"type\":\"bedrock_embeddings\",\"model\":\"cohere.embed-multilingual-v3\",\"input\":\"How do I overcome fear?\"}"
    ```
 
 8. **Deploy to GitHub:**
@@ -156,7 +162,7 @@ Use `wrangler secret put ...` for multi-provider secrets (`HF_TOKEN`, `AWS_ACCES
 
 ### Worker Configuration
 
-Worker code is in `workers/cloudflare-worker.js`.
+The Worker entry point is `workers/entry.js`; proxy routing is in `workers/cloudflare-worker.js` and daily quota storage is in `workers/guidance-quota.js`.
 
 Key features:
 - CORS handling for GitHub Pages

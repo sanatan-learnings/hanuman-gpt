@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker from '../workers/cloudflare-worker.js';
+import { workerWithQuota as worker } from './helpers/quota-worker.mjs';
 let count = 0;
 const request = body => new Request('https://worker.example', { method: 'POST', headers: { 'Content-Type': 'application/json', 'CF-Connecting-IP': 'emb-test-' + ++count }, body: JSON.stringify(body) });
 const env = { OPENAI_API_KEY: 'openai-test', HF_TOKEN: 'hf-test', AWS_ACCESS_KEY_ID: 'aws-test', AWS_SECRET_ACCESS_KEY: 'aws-secret' };

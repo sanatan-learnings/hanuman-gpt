@@ -11,16 +11,19 @@ import { verifiedSource, parseSourceSelection, parseGroundedAnswer } from '../as
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const { values } = parseArgs({ options: {
-    site: { type: 'string', default: '_site' }, candidates: { type: 'string', default: 'docs/evidence/guidance-retrieval/openai.json' },
-    provider: { type: 'string', default: 'nvidia-api' }, model: { type: 'string' },
+    site: { type: 'string', default: '_site' }, candidates: { type: 'string' },
+    provider: { type: 'string' }, model: { type: 'string' },
     case: { type: 'string', multiple: true, default: [] }, output: { type: 'string' }
 } });
 const hash = data => createHash('sha256').update(data).digest('hex');
 let failed = false;
 
 async function main() {
-    if (!values.output) throw Error('Provide --output FILE. Optional: --site, --provider, --model, --case ID.');
-    const selection = resolveChatModel(providers, values.provider, values.model);
+    if (!values.output || !values.candidates) throw Error('Provide --candidates REPORT.json and --output FILE. Optional: --site, --provider, --model, --case ID.');
+    const defaults = await readFile(path.join(ROOT, '_data/chat.yml'), 'utf8');
+    const provider = values.provider || defaults.match(/^active_provider:\s*(\S+)/m)?.[1];
+    const model = values.model || (values.provider ? undefined : defaults.match(/^active_model:\s*(\S+)/m)?.[1]);
+    const selection = resolveChatModel(providers, provider, model);
     const key = process.env[selection.providerConfig.secret];
     if (!key) throw Error(`Set ${selection.providerConfig.secret}; no requests sent.`);
     const fixtureBytes = await readFile(path.join(ROOT, 'tests/fixtures/guidance-retrieval.json'));

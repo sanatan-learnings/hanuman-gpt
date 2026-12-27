@@ -12,7 +12,6 @@ into the shared [selection module](../../assets/js/guidance-retrieval.mjs).
 | `relative_score_floor` | 0.7 | Dense-only selection requires 70% of the strongest score; the reranker sees all candidates above the absolute floor. |
 | `collection_diversity_bonus` | 0.015 | Prefer a previously unrepresented collection only when scores are close. Set zero for pure relevance order. |
 | `keyword_min_coverage` | 0.2 | Minimum fraction of distinct non-stopword query tokens matched in keyword fallback. |
-
 | `rerank_enabled` | `true` | Use the selected chat model to rank candidate translations before answering. |
 | `developer_diagnostics` | `false` | Expose passage IDs and scores locally for debugging. |
 
@@ -137,7 +136,7 @@ fixture hash, dimensions, index metadata and available checksums before selectio
 Do not substitute vectors from a different model or change fixture questions
 without regenerating their vectors.
 
-Initial [results and limitations](../evidence/guidance-retrieval/README.md) cover
+Initial [results and limitations](../evidence/guidance-grounding/README.md#retrieval-findings) cover
 both enabled embedding models. Existing indexes and model defaults are unchanged.
 The normal bounded retrieval telemetry remains unchanged; candidate scores and
 public evaluation questions are recorded by this opt-in tool, not sent as visitor
@@ -150,17 +149,20 @@ and explicitly opt into a public-fixture live check:
 
 ```bash
 node scripts/evaluate-guidance-grounding.mjs --site _site \
-  --provider nvidia-api --case fear-en --output /private/tmp/guidance-grounding.json
+  --candidates /private/tmp/guidance-openai.json \
+  --case fear-en --output /private/tmp/guidance-grounding.json
 ```
 
-The default model comes from the provider registry. Optional `--model` must be a
-registered model; OpenAI recovery uses `--provider openai`. The default cases are
+The provider/model default comes from `_data/chat.yml`. Optional `--provider`
+and `--model` select registered alternatives. The default cases are
 English/Hindi fear, English learning and an unrelated Hindi question. Each case
 makes one reranking request and, only for a nonempty selection, one answer request.
-The tool uses the saved public dense candidate report by default; `--candidates`
-can select another report with the same fixture hash. It records usage, timings,
+The required `--candidates` report comes from the retrieval command above and
+must match the public fixture hash. There is no checked-in report dependency.
+The tool records usage, timings,
 validated answers and quoted published sources, never secrets or invalid raw
-model output. Output files are exclusive and calls are not retried automatically.
+model output. Keep generated reports outside the repository. Output files are
+exclusive and calls are not retried automatically.
 
 [Live results and limitations](../evidence/guidance-grounding/README.md) distinguish
 contract checks, provider failures and editorial observations. No model defaults

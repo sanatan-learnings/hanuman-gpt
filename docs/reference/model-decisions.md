@@ -23,7 +23,7 @@ browser preferences override the site default.
 
 **Ultra, 2026-12-26:** listed by the API, but inference returned 404 and the signed-in
 playground reported high-demand unavailability. This is an availability blocker,
-not a quality failure. [Evidence](../evidence/guidance-grounding/ultra-availability.json).
+not a quality failure. [Summary](../evidence/guidance-grounding/README.md#ultra-availability).
 
 Public chat uses public OpenAI/NVIDIA accounts; internal Inference Hub is excluded.
 No automatic cross-provider fallback. Changing chat models does not change embeddings.

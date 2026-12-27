@@ -1,73 +1,50 @@
-# Guidance source-contract checks
+# Guidance evaluation summary
 
-Live checks on 2026-12-25 (UTC reports cross into December 26), using public
-questions, the existing OpenAI dense candidate report and published verse exports.
-These are small contract checks, not a model-quality benchmark.
+Public English/Hindi checks, December 25–26, 2026. These were small pilots,
+not a comprehensive quality benchmark. Machine-readable experiment reports are
+kept outside the repository; this summary retains successes and failures.
 
-| Evidence | Result |
-| --- | --- |
-| [Lightning English fear](lightning-english.json) | Ranked Chalisa chaupai 22 first; the answer cited it and Sundar Kaand entry 29. |
-| [Lightning initial additional cases](lightning-initial-additional.json) | English learning passed; unrelated Hindi returned no sources; Hindi fear failed selection validation. Raw invalid output was not retained, so its exact failure category is unknown. |
-| [Lightning Hindi retest](lightning-hindi.json) | After adding an explicit canonical-ID allowlist to the ranking prompt, Hindi fear passed the source contract. It selected Sundar Kaand and Bajrang Baan; no Chalisa slot was forced. |
-| [OpenAI recovery, English fear](openai-english.json) | Passed the source contract with the final allowlist prompt and included Chalisa chaupai 22. |
-| [Ultra availability check](ultra-unavailable.json) | Configured endpoint returned HTTP 404 during ranking. No answer generated; compatibility is unverified. The saved stage says pending because it predates the evaluator's failure-status fix. |
+## Retrieval findings
 
-Each valid response cites only supplied canonical IDs. Source labels and exact
-quotations come from published records; generated prose cannot replace them.
-The app shows only cited passages in one visible Sources section. No credentials,
-private conversations or invalid raw model responses are saved here.
+The initial comparison used 220 published passages per language and matching
+OpenAI/Hugging Face query vectors. Hugging Face inference ran locally; its hosted
+endpoint was not tested.
 
-Lightning's successful fear ranking took about one second; answer generation
-added approximately three to four seconds. OpenAI's two calls together took about
-three seconds. These are individual observations, not latency guarantees. Every
-nonempty supported turn now normally makes two chat calls instead of one.
-
-Editorial limits remain. The Hindi retest includes devotional suggestions not
-established by its two source translations, and the reflection adopts a first
-person devotional voice. Passing JSON/ID validation does not establish semantic
-entailment or publication-quality advice. Prompt rules and known-claim guards
-cannot replace broader human review. The earlier Hindi failure is retained rather
-than erased by a successful retest. Existing translation errors also remain a
-separate content-review concern.
-
-Local browser checks used real indexes, cached real query vectors and published
-exports with mocked inference: desktop English, mobile Hindi, invalid selection,
-invalid answer and empty retrieval. They confirmed one visible Sources section,
-only cited cards, exact quotations, language-preserving links, disabled developer
-diagnostics and no horizontal overflow. They do not establish live answer quality.
-
-See the [guide](../../guides/guidance-retrieval.md) for configuration and reruns.
-
-The review revision adds offline English/Hindi follow-up regressions and broader
-reference validation. These live reports retain their original prompt hashes;
-they do not evaluate the revised conversational prompt or establish live
-follow-up quality. No additional provider calls were made for that revision.
+- With OpenAI embeddings, Chalisa chaupai 22 ranked twelfth for English fear
+  (about 0.268), below the initial dense-only relative cutoff. Reranking the
+  candidate pool subsequently selected it without a reserved collection slot.
+- Hugging Face's English fear selection included Chalisa chaupai 22. Hindi
+  topical ranking remained uneven; coverage does not establish relevance.
+- Dense thresholds missed an unrelated Hindi control with OpenAI. A subsequent
+  Lightning reranking check rejected that question without generating an answer.
 
 ## Reader-focused guidance pilot, December 26
 
-The subsequent prompt revision asks for a direct, compassionate answer inspired
-by Hanuman ji's example, followed by optional applications and verified sources.
-The UI calls it Guidance; the JSON field remains `reflection`.
+| Model | Observations |
+| --- | --- |
+| OpenAI GPT-5.4 mini | English/Hindi fear answers passed source-ID and format validation and offered practical guidance tied to the passages. The English answer exceeded the requested length; broader grounding and language review remain necessary. |
+| Nemotron 3.5 Lightning | Some answers passed the source contract, but included unsupported devotional advice, first-person narration or invented habits and motives. The final Hindi check failed JSON parsing. |
 
-- [Lightning final check](guidance-style-lightning.json): English passed the
-  source contract but invented a habit of examining experiences to steady the
-  mind. Hindi failed JSON parsing. **This is not an editorial quality pass.**
-- [OpenAI recovery check](guidance-style-openai.json): English and Hindi passed
-  the source contract and offered practical steps connected to moving forward
-  and devotional trust. This is a small qualitative check, not broad approval;
-  the English answer exceeded the requested 150-word limit and applications
-  remain generated suggestions, not instructions quoted from scripture.
-- [Intermediate attempts](guidance-style-iterations.json) retain validation
-  failures, output-limit failures and prompt hashes rather than selecting only
-  successful runs. Some valid outputs still summarized prayers or invented
-  motives. A lower-temperature Lightning experiment also failed the answer
-  schema and was reverted. Invalid raw output was never retained.
+Intermediate prompt attempts also failed JSON/schema validation or hit the
+output limit. A lower-temperature Lightning experiment failed validation and
+was reverted. Passing the source contract did not establish semantic accuracy.
 
-See [model decisions](../../reference/model-decisions.md) for current choices,
-the proposed default change and release status. This report records evidence;
-it does not select a model.
+## Ultra availability
 
-[Ultra availability follow-up, December 26](ultra-availability.json): the public
-model list still advertised Ultra, inference returned HTTP 404, and the owner's
-signed-in playground reported unavailability due to high demand. This remains an
-availability blocker; it provides no new answer-quality result.
+On December 26, the public model-list API returned HTTP 200 and included
+`nvidia/nemotron-3-ultra-550b-a55b`. A minimal inference request returned HTTP
+404; the owner's signed-in playground reported unavailability due to high
+demand. No latest Ultra answer-quality comparison was possible.
+
+## Application checks and reproduction
+
+Desktop English/mobile Hindi browser checks used real indexes and published
+exports with mocked inference. They verified one visible Sources section, only
+cited cards, exact quotations, language-preserving links, rejected invalid
+references and no horizontal overflow. Automated regressions cover follow-ups;
+these checks do not certify live answer quality.
+
+Use the [public fixtures](../../../tests/fixtures/guidance-retrieval.json) and
+[evaluation commands](../../guides/guidance-retrieval.md) to generate fresh
+reports outside the repository. Model selections and their limits live only in
+[model decisions](../../reference/model-decisions.md).

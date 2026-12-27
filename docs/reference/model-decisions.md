@@ -16,14 +16,14 @@ Decisions are workflow-specific; procedures and detailed results belong in linke
 | Deferred embeddings | Bedrock `cohere.embed-multilingual-v3` | Disabled pending coverage and live retrieval validation under #41. |
 | Guidance reranking | Selected chat model | PR #92 reuses its profile; no dedicated reranker selected. |
 
-The [OpenAI pilot](../evidence/guidance-grounding/README.md#reader-focused-guidance-pilot-december-26)
+The [OpenAI pilot](../evidence/guidance-grounding.md#reader-focused-guidance-pilot-december-26)
 was closer to the intended guidance style, not a comprehensive quality pass.
 Grounding, Hinglish, follow-ups and answer length remain under #53. Valid saved
 browser preferences override the site default.
 
 **Ultra, 2026-12-26:** listed by the API, but inference returned 404 and the signed-in
 playground reported high-demand unavailability. This is an availability blocker,
-not a quality failure. [Summary](../evidence/guidance-grounding/README.md#ultra-availability).
+not a quality failure. [Summary](../evidence/guidance-grounding.md#ultra-availability).
 
 Public chat uses public OpenAI/NVIDIA accounts; internal Inference Hub is excluded.
 No automatic cross-provider fallback. Changing chat models does not change embeddings.
@@ -45,6 +45,6 @@ profile requires an explicit reevaluation decision here.
 ## Configuration and evidence
 
 - Runtime: [chat defaults](../../_data/chat.yml), [chat profiles](../../_data/chat-providers.json), [embedding defaults](../../_data/embeddings.yml), [embedding profiles](../../_data/embedding-providers.json), [indexes](../../_data/embedding-indexes.json).
-- Chat: [setup](../guides/chat-provider-switching.md), [initial comparison](../guides/lightning-initial-results.md), [Guidance results](../evidence/guidance-grounding/README.md).
+- Chat: [setup](../guides/chat-provider-switching.md), [initial comparison](../guides/lightning-initial-results.md), [Guidance results](../evidence/guidance-grounding.md).
 - Content: [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand](../guides/sundar-kaand-text-generation.md), [Stuti](../guides/hanuman-stuti-text.md), [Kavacham](../guides/hanuman-kavacham-text.md), [Pancharatnam](../guides/hanumat-pancharatnam-text.md).
 - Embeddings: [configuration and validation](../guides/embedding-provider-switching.md).

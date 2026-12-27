@@ -82,7 +82,7 @@ Bahuk pages. Both providers cover all five enabled collections: 199 English and
 199 Hindi entries each. Existing vectors and other existing collection files
 are preserved. No model defaults or query settings changed.
 
-The [coverage and retrieval audit](../evidence/embedding-coverage/README.md) records actual
+The [coverage and retrieval audit](../evidence/embedding-coverage.md) records actual
 generation, counts, compatibility checks and targeted retrieval results. Run
 `./venv/bin/python scripts/check-embedding-coverage.py` to check complete source
 URL coverage without API calls. CI runs the same checks when pages, indexes or

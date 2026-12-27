@@ -136,7 +136,7 @@ fixture hash, dimensions, index metadata and available checksums before selectio
 Do not substitute vectors from a different model or change fixture questions
 without regenerating their vectors.
 
-Initial [results and limitations](../evidence/guidance-grounding/README.md#retrieval-findings) cover
+Initial [results and limitations](../evidence/guidance-grounding.md#retrieval-findings) cover
 both enabled embedding models. Existing indexes and model defaults are unchanged.
 The normal bounded retrieval telemetry remains unchanged; candidate scores and
 public evaluation questions are recorded by this opt-in tool, not sent as visitor
@@ -164,6 +164,6 @@ validated answers and quoted published sources, never secrets or invalid raw
 model output. Keep generated reports outside the repository. Output files are
 exclusive and calls are not retried automatically.
 
-[Live results and limitations](../evidence/guidance-grounding/README.md) distinguish
+[Live results and limitations](../evidence/guidance-grounding.md) distinguish
 contract checks, provider failures and editorial observations. No model defaults
 or embedding indexes change as part of this work.

@@ -33,9 +33,9 @@ the hosted service works.
 
 `scripts/check-embedding-coverage.py` and its regression tests compare indexes
 with published verse pages, rejecting omitted collections, missing/stale URLs,
-duplicates and invalid metadata. Run the [embedding validation procedure](../../guides/embedding-provider-switching.md#published-page-coverage-checks)
+duplicates and invalid metadata. Run the [embedding validation procedure](../guides/embedding-provider-switching.md#published-page-coverage-checks)
 for current results. Actual vectors remain under `data/embeddings/`.
 
 Generated reports and the unused sample dataset are kept outside the repository.
 Model choices and outstanding validation requirements belong in
-[model decisions](../../reference/model-decisions.md).
+[model decisions](../reference/model-decisions.md).

@@ -44,7 +44,7 @@ cited cards, exact quotations, language-preserving links, rejected invalid
 references and no horizontal overflow. Automated regressions cover follow-ups;
 these checks do not certify live answer quality.
 
-Use the [public fixtures](../../../tests/fixtures/guidance-retrieval.json) and
-[evaluation commands](../../guides/guidance-retrieval.md) to generate fresh
+Use the [public fixtures](../../tests/fixtures/guidance-retrieval.json) and
+[evaluation commands](../guides/guidance-retrieval.md) to generate fresh
 reports outside the repository. Model selections and their limits live only in
-[model decisions](../../reference/model-decisions.md).
+[model decisions](../reference/model-decisions.md).

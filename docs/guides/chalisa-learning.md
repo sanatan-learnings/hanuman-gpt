@@ -63,7 +63,7 @@ Original source text and graphics retain **CC BY-SA 4.0** licensing and creator 
 The Ramayana chapter keeps grouped, three-column Markdown tables in the source
 so GitHub readers can scan the tellings side by side. On the website,
 `assets/js/learning-comparisons.js` enhances matching tables within
-**How do the two tellings differ?** into paired copper and teal cards. The work
+**How do the two main tellings differ?** into paired copper and teal cards. The work
 names remain visible, the text stays selectable, and the panels stack on narrow
 screens. Without JavaScript, the original tables remain available.
 

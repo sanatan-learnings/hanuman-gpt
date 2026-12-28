@@ -1,6 +1,8 @@
 /* Present sourced Markdown comparison tables as paired, selectable cards. */
 (() => {
-    const heading = document.querySelector('.learning-content #how-do-the-two-tellings-differ');
+    const heading = document.querySelector(
+        '.learning-content #how-do-the-two-main-tellings-differ, .learning-content #how-do-the-two-tellings-differ'
+    );
     if (!heading) return;
     const works = ['Valmiki Ramayana', 'Ramcharitmanas'];
     let node = heading.nextElementSibling;

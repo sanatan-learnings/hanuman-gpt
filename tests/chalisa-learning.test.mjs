@@ -10,17 +10,17 @@ import { rewriteLearningLink, adaptChapter, importLearning } from '../scripts/im
 const chapter = config.chapters[0];
 
 test('chapter, image, fragment and existing verse links retain their destinations on the website', () => {
-    assert.equal(rewriteLearningLink('02-ramayana-poets-and-tellings.md#seven-kandas', chapter), '/learn/foundations/ramayana-poets-and-tellings/#seven-kandas');
+    assert.equal(rewriteLearningLink('02-hanuman-ji-in-the-ramayana.md#seven-kandas', chapter), '/learn/foundations/ramayana-poets-and-tellings/#seven-kandas');
     assert.equal(rewriteLearningLink('../assets/images/yuga-durations.png', chapter), '/assets/chalisa-learn/images/yuga-durations.png');
     assert.equal(rewriteLearningLink('../README.md', chapter), '/learn/');
     assert.equal(rewriteLearningLink('https://hanumanji.ai/chalisa/doha-01/?lang=en', chapter), '/chalisa/doha-01/?lang=en');
-    assert.equal(rewriteLearningLink('07-living-the-chalisa.md', chapter), '/learn/hanuman-chalisa/living-the-chalisa/');
+    assert.equal(rewriteLearningLink('06-learning-from-hanuman-ji.md', chapter), '/learn/hanuman-chalisa/living-the-chalisa/');
     assert.equal(rewriteLearningLink('https://example.com/reference#p1', chapter), 'https://example.com/reference#p1');
     assert.equal(rewriteLearningLink('#local-section', chapter), '#local-section');
 });
 
 test('adaptation preserves the opening question, source attribution, image alt text and expandable notes', () => {
-    const input = '# Part 1 — My chapter\n\n## What is this?\n\n![Useful alt text](../assets/images/example.png)\n\n<details>\n<summary>Sources</summary>\n\n- [Original reference](https://example.com/source)\n\n</details>\n\n---\n\n[Start here](../README.md) · [Next chapter](02-ramayana-poets-and-tellings.md)\n';
+    const input = '# Part 1 — My chapter\n\n## What is this?\n\n![Useful alt text](../assets/images/example.png)\n\n<details>\n<summary>Sources</summary>\n\n- [Original reference](https://example.com/source)\n\n</details>\n\n---\n\n[Start here](../README.md) · [Next chapter](02-hanuman-ji-in-the-ramayana.md)\n';
     const output = adaptChapter(input, chapter);
     assert.match(output, /title: "My chapter"/);
     assert.match(output, /## What is this\?/);

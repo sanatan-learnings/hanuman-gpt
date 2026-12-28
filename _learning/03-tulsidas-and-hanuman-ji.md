@@ -7,7 +7,7 @@ description: "Explore Tulsidas’s devotion to Hanuman Ji and Shri Ram."
 part: 4
 chapter_number: 3
 permalink: /learn/foundations/goswami-tulsidas/
-source_file: "chapters/04-goswami-tulsidas.md"
+source_file: "chapters/03-tulsidas-and-hanuman-ji.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
 <a id="who-was-the-poet-behind-the-hanuman-chalisa-and-what-inspired-his-prayer"></a>

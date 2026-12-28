@@ -7,7 +7,7 @@ description: "Walk through both opening dohas, all forty chaupais and the closin
 part: 6
 chapter_number: 5
 permalink: /learn/hanuman-chalisa/interactive-exploration/
-source_file: "chapters/06-interactive-exploration.md"
+source_file: "chapters/05-guided-journey-through-the-hanuman-chalisa.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
 ## What unfolds when we walk through the whole prayer together?

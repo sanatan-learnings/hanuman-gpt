@@ -7,7 +7,7 @@ description: "Discover the texts and tellings behind Hanuman Ji’s story."
 part: 2
 chapter_number: 2
 permalink: /learn/foundations/ramayana-poets-and-tellings/
-source_file: "chapters/02-ramayana-poets-and-tellings.md"
+source_file: "chapters/02-hanuman-ji-in-the-ramayana.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
 ## Why do we hear different versions of Hanuman Ji’s story?

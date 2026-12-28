@@ -7,7 +7,7 @@ description: "What am I actually saying when I recite it?"
 part: 5
 chapter_number: 4
 permalink: /learn/hanuman-chalisa/understanding-the-hanuman-chalisa/
-source_file: "chapters/05-understanding-the-hanuman-chalisa.md"
+source_file: "chapters/04-understanding-the-hanuman-chalisa.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
 ## What am I actually saying when I recite the Hanuman Chalisa?

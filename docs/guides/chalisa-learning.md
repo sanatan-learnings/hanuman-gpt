@@ -94,7 +94,7 @@ The homepage can resume the last visited published chapter or verse using local 
 
 The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
 
-Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The registry now pins the merged [guide PR #7](https://github.com/sanatan-learnings/hanuman-guide/pull/7), including the Ramayana chapter’s revised flow, other tellings and grouped comparisons. The exact source revision is recorded in `_data/chalisa-learning.json`. Source merges are not pulled automatically; future updates follow the pinned import procedure above. The old GitHub repository URL returns a permanent redirect to the new location.
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The registry pins the merged [guide PR #8](https://github.com/sanatan-learnings/hanuman-guide/pull/8), including the revised chapter filenames and the Ramayana content from [guide PR #7](https://github.com/sanatan-learnings/hanuman-guide/pull/7). The exact source revision is recorded in `_data/chalisa-learning.json`. Source merges are not pulled automatically; future updates follow the pinned import procedure above. The old GitHub repository URL returns a permanent redirect to the new location.
 
 For an existing source checkout, update its remote after the rename:
 
@@ -103,4 +103,4 @@ git remote set-url origin https://github.com/sanatan-learnings/hanuman-guide.git
 git remote -v
 ```
 
-CI reads both repository and revision from the registry. The import script, registry filename, snapshot paths, chapter filenames, `decoded/` export IDs and `/content/v1/` URLs keep their existing names for compatibility. The website's `/learn/` hierarchy and eight legacy redirects stay in place. See [source issue #1](https://github.com/sanatan-learnings/hanuman-guide/issues/1) for the migration and [source issue #2](https://github.com/sanatan-learnings/hanuman-guide/issues/2) for the broader README refactor.
+CI reads both repository and revision from the registry. The import script and registry filename retain their existing names. Registry `source` values and generated snapshot filenames follow the guide’s descriptive chapter filenames; public routes, internal chapter IDs, `decoded/` export IDs and `/content/v1/` URLs remain stable. The website's `/learn/` hierarchy and eight legacy redirects stay in place. See [source issue #1](https://github.com/sanatan-learnings/hanuman-guide/issues/1) for the migration and [source issue #2](https://github.com/sanatan-learnings/hanuman-guide/issues/2) for the broader README refactor.

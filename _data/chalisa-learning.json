@@ -1,6 +1,6 @@
 {
   "repository": "sanatan-learnings/hanuman-guide",
-  "revision": "aacc4b56735710ae5cd9387f826d8adf32d969cb",
+  "revision": "659fb61d7493c53fc844781c52bd4ddb3b032d68",
   "title": "Hanuman Guide",
   "credit": "Hanuman Guide — Sanatan Learnings and contributors (originally Hanuman Chalisa Decoded)",
   "license": "CC BY-SA 4.0",
@@ -9,7 +9,7 @@
     {
       "number": 3,
       "slug": "who-is-hanumanji",
-      "source": "03-who-is-hanumanji.md",
+      "source": "01-meet-hanuman-ji.md",
       "title": "Meet Hanuman Ji",
       "question": "Discover his origins, learning and devotion to Shri Ram.",
       "group": "Hanuman Ji and Tulsidas",
@@ -21,7 +21,7 @@
     {
       "number": 2,
       "slug": "ramayana-poets-and-tellings",
-      "source": "02-ramayana-poets-and-tellings.md",
+      "source": "02-hanuman-ji-in-the-ramayana.md",
       "title": "Hanuman Ji in the Ramayana: the story and its tellings",
       "question": "Discover the texts and tellings behind Hanuman Ji’s story.",
       "group": "Background and context",
@@ -33,7 +33,7 @@
     {
       "number": 4,
       "slug": "goswami-tulsidas",
-      "source": "04-goswami-tulsidas.md",
+      "source": "03-tulsidas-and-hanuman-ji.md",
       "title": "Tulsidas and Hanuman Ji: a relationship of devotion",
       "question": "Explore Tulsidas’s devotion to Hanuman Ji and Shri Ram.",
       "group": "Hanuman Ji and Tulsidas",
@@ -45,7 +45,7 @@
     {
       "number": 5,
       "slug": "understanding-the-hanuman-chalisa",
-      "source": "05-understanding-the-hanuman-chalisa.md",
+      "source": "04-understanding-the-hanuman-chalisa.md",
       "title": "Understanding the Hanuman Chalisa",
       "question": "What am I actually saying when I recite it?",
       "group": "Understanding and exploring the prayer",
@@ -57,7 +57,7 @@
     {
       "number": 6,
       "slug": "interactive-exploration",
-      "source": "06-interactive-exploration.md",
+      "source": "05-guided-journey-through-the-hanuman-chalisa.md",
       "title": "A guided journey through the Hanuman Chalisa",
       "question": "Walk through both opening dohas, all forty chaupais and the closing doha.",
       "group": "Understanding and exploring the prayer",
@@ -69,7 +69,7 @@
     {
       "number": 7,
       "slug": "living-the-chalisa",
-      "source": "07-living-the-chalisa.md",
+      "source": "06-learning-from-hanuman-ji.md",
       "title": "Learning from Hanuman Ji in everyday life",
       "question": "Bringing reflection into everyday life.",
       "group": "What comes next",
@@ -81,7 +81,7 @@
     {
       "number": 1,
       "slug": "yugas-and-chronology",
-      "source": "01-yugas-and-chronology.md",
+      "source": "appendix-yugas-and-chronology.md",
       "title": "The world of Hanuman Ji: yugas and chronology",
       "question": "How long ago did Shri Ram live?",
       "group": "Appendix",

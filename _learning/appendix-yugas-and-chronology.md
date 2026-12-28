@@ -7,7 +7,7 @@ description: "How long ago did Shri Ram live?"
 part: 1
 chapter_number: null
 permalink: /learn/foundations/yugas-and-chronology/
-source_file: "chapters/01-yugas-and-chronology.md"
+source_file: "chapters/appendix-yugas-and-chronology.md"
 ---
 <!-- Generated from the pinned guide revision. Edit the source repository, then run scripts/import-chalisa-learning.mjs. -->
 *Appendix — optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Meet Hanuman Ji](/learn/foundations/who-is-hanumanji/).*

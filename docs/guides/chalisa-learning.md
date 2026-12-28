@@ -58,6 +58,19 @@ The importer preserves chapter text and graphic alt text, moves the original tit
 
 Original source text and graphics retain **CC BY-SA 4.0** licensing and creator credits; third-party exclusions remain applicable. Every guide page displays attribution and links to the pinned source. The original license is preserved at `assets/chalisa-learn/SOURCE-LICENSE.txt`. This license does not relicense the rest of the site.
 
+## Comparison cards
+
+The Ramayana chapter keeps grouped, three-column Markdown tables in the source
+so GitHub readers can scan the tellings side by side. On the website,
+`assets/js/learning-comparisons.js` enhances matching tables within
+**How do the two tellings differ?** into paired copper and teal cards. The work
+names remain visible, the text stays selectable, and the panels stack on narrow
+screens. Without JavaScript, the original tables remain available.
+
+Keep the column order **What to notice | Valmiki Ramayana | Ramcharitmanas**.
+An inline `<br>` separates each explanation from its source references. Change
+the prose in the guide repository, then follow the pin/import process above.
+
 ## Local checks
 
 ```bash

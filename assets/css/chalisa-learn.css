@@ -109,3 +109,30 @@
 .learning-foundations-note h2 { margin-top: 0; }
 .learning-toc h2 { font-size: .85rem; color: #514639; margin: 18px 8px 6px; }
 .learning-toc h2 a { padding: 0; font-weight: 600; }
+
+/* Paired Ramayana readings: names identify each work as well as color. */
+.learning-content .learning-comparison-group {
+    margin-top: 38px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e8d8c2;
+    color: #684521;
+    font-size: 1.2rem;
+}
+.learning-comparison { margin: 24px 0 30px; break-inside: avoid; }
+.learning-comparison > h4 { margin: 0 0 12px; color: #35302a; font-size: 1.05rem; line-height: 1.5; }
+.learning-comparison-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.learning-comparison-panel { min-width: 0; padding: 18px; border: 1px solid; border-top-width: 4px; border-radius: 8px; }
+.learning-comparison-valmiki { background: #fff5ec; border-color: #b36132; }
+.learning-comparison-manas { background: #eef7f5; border-color: #39716d; }
+.learning-comparison-panel > h5 { margin: 0 0 12px; font-size: 1rem; line-height: 1.5; }
+.learning-comparison-valmiki > h5, .learning-comparison-valmiki a { color: #8a421e; }
+.learning-comparison-manas > h5, .learning-comparison-manas a { color: #225c58; }
+.learning-comparison-panel > p { font-size: .95rem; line-height: 1.75; margin-bottom: 14px; }
+.learning-comparison-panel > .learning-comparison-sources { font-size: .8rem; line-height: 1.7; }
+.learning-comparison-panel > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+    .learning-comparison-pair { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+    .learning-comparison-panel { background: white; }
+}

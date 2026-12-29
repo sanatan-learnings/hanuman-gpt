@@ -1,0 +1,52 @@
+{% assign coll = include.collection %}
+{% assign coll_key = coll.key %}
+{% assign coverage = site.data.homepage_coverage[coll_key] %}
+<article class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
+    <div class="collection-card-overlay">
+        <a href="{{ coll.permalink_base | relative_url }}" class="collection-card-main">
+            <div class="collection-header">
+                <span class="collection-icon" aria-hidden="true">{{ coll.icon }}</span>
+                <div class="collection-title">
+                    <{{ include.heading | default: "h3" }}><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></{{ include.heading | default: "h3" }}>
+                    {% if coll_key == "hanuman-chalisa" %}<p class="collection-start"><span data-lang="en">A good place to begin</span><span data-lang="hi">शुरुआत के लिए अच्छा विकल्प</span></p>{% endif %}
+                    <p class="collection-author"><span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span></p>
+                </div>
+            </div>
+            <p class="collection-description"><span data-lang="en">{{ coll.description_en }}</span><span data-lang="hi">{{ coll.description_hi }}</span></p>
+            <p class="collection-publication">
+                {% assign label_en = coll.count_label_en | default: 'entries' %}
+                {% assign label_hi = coll.count_label_hi | default: 'पाठ-अंश' %}
+                {% assign label_count = coverage.canonical | default: coverage.published %}
+                {% if label_count == 1 %}
+                    {% if label_en == 'verses' %}{% assign label_en = 'verse' %}{% endif %}
+                    {% if label_en == 'entries' %}{% assign label_en = 'entry' %}{% endif %}
+                {% endif %}
+                {% if coverage.canonical %}
+                    {% if coverage.complete %}
+                    <span data-lang="en">Complete · {{ coverage.published }} {{ label_en }}</span>
+                    <span data-lang="hi">पूर्ण · {{ coverage.published }} {{ label_hi }}</span>
+                    {% else %}
+                    <span data-lang="en">{{ coverage.published }} of {{ coverage.canonical }} {{ label_en }} available</span>
+                    <span data-lang="hi">{{ coverage.canonical }} में से {{ coverage.published }} {{ label_hi }} उपलब्ध</span>
+                    {% endif %}
+                {% else %}
+                <span data-lang="en">{{ coverage.published }} {{ label_en }} available · Total not recorded</span>
+                <span data-lang="hi">{{ coverage.published }} {{ label_hi }} उपलब्ध · कुल संख्या दर्ज नहीं</span>
+                {% endif %}
+            </p>
+            <span class="collection-link"><span data-lang="en">Explore the text →</span><span data-lang="hi">ग्रंथ पढ़ें →</span></span>
+        </a>
+        <ul class="collection-features" aria-label="Features / सुविधाएं">
+            {% for feature in site.data.homepage.features %}
+            <li>
+                {% assign en_key = feature.key %}{% assign hi_key = feature.key %}
+                {% if feature.key == 'meaning' %}{% assign en_key = 'meaning_en' %}{% assign hi_key = 'meaning_hi' %}{% endif %}
+                {% assign en_count = coverage.counts[en_key] %}{% assign hi_count = coverage.counts[hi_key] %}
+                {% include collection-feature-badge.html count=en_count total=coverage.published label=feature.en icon=feature.icon lang='en' %}
+                {% include collection-feature-badge.html count=hi_count total=coverage.published label=feature.hi icon=feature.icon lang='hi' %}
+            </li>
+            {% endfor %}
+        </ul>
+
+    </div>
+</article>

@@ -44,6 +44,12 @@ profile requires an explicit reevaluation decision here.
 
 ## Configuration and evidence
 
+**Maruti Stotram, 2026-12-28 (#89):** retained `gpt-6.2-sol` for seventeen
+Marathi text drafts after a three-verse pilot, with assistant editorial review
+and recorded corrections. Retained both registered embedding models. No new
+model selected; pronunciation/media work remains in #109. See
+[publication notes](../guides/maruti-stotram-text.md) and linked evidence.
+
 - Runtime: [chat defaults](../../_data/chat.yml), [chat profiles](../../_data/chat-providers.json), [embedding defaults](../../_data/embeddings.yml), [embedding profiles](../../_data/embedding-providers.json), [indexes](../../_data/embedding-indexes.json).
 - Chat: [setup](../guides/chat-provider-switching.md), [initial comparison](../guides/lightning-initial-results.md), [Guidance results](../evidence/guidance-grounding.md).
 - Content: [Panchmukhi publication evidence](../evidence/panchmukhi-hanuman-kavacham.md), [model evaluation](../guides/sundar-kaand-model-evaluation.md), [Sundar Kaand](../guides/sundar-kaand-text-generation.md), [Stuti](../guides/hanuman-stuti-text.md), [Kavacham](../guides/hanuman-kavacham-text.md), [Pancharatnam](../guides/hanumat-pancharatnam-text.md).

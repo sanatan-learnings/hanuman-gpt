@@ -1,0 +1,53 @@
+---
+layout: default
+title: Maruti Stotram
+description: Seventeen Marathi verses attributed to Samarth Ramdas, praising Hanuman Ji with English and Hindi explanations.
+permalink: /maruti-stotram/
+source_nonverse:
+- kind: title
+  text: मारुति स्तोत्र
+  source_lines:
+  - 12
+  - 12
+- kind: colophon
+  text: इति श्रीरामदासकृतं संकटनिरसनं मारुतिस्तोत्रं संपूर्णम् ॥
+  source_lines:
+  - 65
+  - 65
+---
+{% assign coll = site.data.collections.maruti-stotram %}
+{% assign verses = site.verses | where: "collection_key", "maruti-stotram" | sort: "verse_number" %}
+
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">Bhimrupi Maharudra: strength devoted to Shri Ram</span><span data-lang="hi">भीमरूपी महारुद्रा: श्रीराम की सेवा में समर्पित शक्ति</span></p>
+    </div>
+    <p class="site-description"><span data-lang="en">How does immense strength become a source of courage and care? This Marathi hymn praises Hanuman Ji's formidable form, swift service, protection and inner devotion to Shri Ram. It is also known by its opening words, <span lang="mr">भीमरूपी महारुद्रा</span>.</span><span data-lang="hi">असीम शक्ति साहस और सहारे का स्रोत कैसे बनती है? यह मराठी स्तोत्र हनुमान जी के प्रचंड रूप, त्वरित सेवा, रक्षा और श्रीराम में लीन अंतर्मन की स्तुति करता है। इसे इसके आरंभिक शब्दों <span lang="mr">भीमरूपी महारुद्रा</span> से भी जाना जाता है।</span></p>
+    <p><span data-lang="en">Read all seventeen Marathi verses with transliteration, word meanings and English/Hindi explanations.</span><span data-lang="hi">सभी सत्रह मूल मराठी श्लोक लिप्यंतरण, शब्दार्थ और अंग्रेज़ी/हिंदी व्याख्या सहित पढ़ें।</span></p>
+    <div class="quick-actions"><a href="{{ '/maruti-stotram/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Start with the first verse →</span><span data-lang="hi">पहले श्लोक से पढ़ें →</span></a></div>
+</div>
+
+<section class="verse-navigation">
+    <h2><span data-lang="en">Seventeen verses</span><span data-lang="hi">सत्रह श्लोक</span></h2>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Verse {{ verse.verse_number }}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p lang="mr">{{ verse.devanagari | newline_to_br }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">Background and devotional significance</span><span data-lang="hi">पृष्ठभूमि और भक्तिपरक महत्त्व</span></h2>
+    <p><span data-lang="en">The hymn is traditionally attributed to Samarth Ramdas, the seventeenth-century Marathi saint-poet devoted to Shri Ram and Hanuman Ji. Its praise of strength is joined to service and devotion. It continues to be recited in Maharashtra, including among students and in wrestling akhadas. See the <a href="https://chinfo.org/maruti-stotra-bhimrupi-maharudra/">Chinmaya International Foundation reference</a> and <a href="https://indianexpress.com/article/explained/explained-history/samarth-ramdas-chhatrapati-shivaji-maharaj-8598333/">historical overview</a>.</span><span data-lang="hi">यह स्तोत्र परंपरा से श्रीराम और हनुमान जी के भक्त, सत्रहवीं शताब्दी के मराठी संत-कवि समर्थ रामदास की रचना माना जाता है। इसमें शक्ति की स्तुति सेवा और भक्ति से जुड़ी है। महाराष्ट्र में विद्यार्थियों और कुश्ती के अखाड़ों सहित अनेक स्थानों पर इसका पाठ प्रचलित है। देखें <a href="https://chinfo.org/maruti-stotra-bhimrupi-maharudra/">चिन्मय इंटरनेशनल फाउंडेशन का पाठ</a> और <a href="https://indianexpress.com/article/explained/explained-history/samarth-ramdas-chhatrapati-shivaji-maharaj-8598333/">ऐतिहासिक परिचय</a>।</span></p>
+    <p><span data-lang="en">The original Marathi follows the selected Chinmaya reference, including its seventeen numbered verses and separate closing colophon. Verse 16 refers internally to fifteen verses; that wording is preserved without dropping or renumbering the remaining entries. English/Hindi explanations are original reading aids, not reproductions of the reference's modern translations.</span><span data-lang="hi">मूल मराठी पाठ चुने हुए चिन्मय स्रोत के अनुसार है, जिसमें सत्रह क्रमांकित श्लोक और अलग समापन-पंक्ति है। श्लोक 16 में पंद्रह श्लोकों का उल्लेख है; उस कथन को यथावत् रखते हुए किसी श्लोक को हटाया या उसका क्रमांक बदला नहीं गया है। अंग्रेज़ी/हिंदी अर्थ स्वतंत्र पाठ-सहायक व्याख्याएँ हैं; स्रोत के आधुनिक अनुवादों की प्रतिलिपि नहीं।</span></p>
+    <p><span data-lang="en">Cosmic descriptions are devotional poetry. The stated fruits of recitation are presented as the hymn's devotional assurances; contemporary practice suggestions are distinguished from literal meaning.</span><span data-lang="hi">ब्रह्मांडीय वर्णन भक्तिकाव्य के बिंब हैं। पाठ के बताए गए फल स्तोत्र के भक्तिपरक आश्वासन के रूप में प्रस्तुत हैं; आज के जीवन के अभ्यास-सुझाव शाब्दिक अर्थ से अलग रखे गए हैं।</span></p>
+    <p><span data-lang="en">The source closes with:</span><span data-lang="hi">स्रोत की समापन-पंक्ति है:</span> <span lang="mr">{{ page.source_nonverse[1].text }}</span></p>
+</section>

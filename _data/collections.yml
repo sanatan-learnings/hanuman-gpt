@@ -139,3 +139,26 @@ panchmukhi-hanuman-kavacham:
   icon: "🛡️"
   subdirectory: "panchmukhi-hanuman-kavacham"
   enabled: true
+
+maruti-stotram:
+  key: "maruti-stotram"
+  canonical_entries: 17
+  source_language: mr
+  transliteration_scheme: iso15919
+  text_only: true
+  verse_label_hi: "श्लोक"
+  name_en: "Maruti Stotram"
+  name_hi: "मारुति स्तोत्र"
+  search_aliases:
+    - "Maruti Stotra"
+    - "Bhimarupi Stotra"
+    - "Bhimrupi Maharudra"
+    - "भीमरूपी महारुद्रा"
+  author_en: "Samarth Ramdas (traditional attribution)"
+  author_hi: "समर्थ रामदास (पारंपरिक संबद्धता)"
+  description_en: "A Marathi hymn celebrating Hanuman Ji’s mighty form, courage and devoted service to Shri Ram."
+  description_hi: "हनुमान जी के प्रचंड रूप, साहस और श्रीराम के प्रति सेवाभाव की स्तुति करता मराठी स्तोत्र।"
+  permalink_base: "/maruti-stotram/"
+  icon: "🚩"
+  subdirectory: "maruti-stotram"
+  enabled: true

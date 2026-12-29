@@ -1,0 +1,140 @@
+{
+  "devanagari": "लोकनाथा जगन्नाथा प्राणनाथा पुरातना ।\nपुण्यवंता पुण्यशीला पावना परितोषका ॥ ४ ॥",
+  "transliteration": "lokanāthā jagannāthā prāṇanāthā purātanā । puṇyavaṃtā puṇyaśīlā pāvanā paritoṣakā ॥ ४ ॥",
+  "title_en": "Lordship, Virtue, and Grace",
+  "title_hi": "प्रभुता, सद्गुण और कृपा",
+  "phonetic_notes": [
+    {
+      "word": "लोकनाथा",
+      "phonetic": "lo-ka-nā-thā",
+      "emphasis": "No fixed stress; keep both ā vowels long"
+    },
+    {
+      "word": "जगन्नाथा",
+      "phonetic": "ja-gan-nā-thā",
+      "emphasis": "No fixed stress; hold the doubled n briefly"
+    },
+    {
+      "word": "प्राणनाथा",
+      "phonetic": "prā-ṇa-nā-thā",
+      "emphasis": "No fixed stress; curl the tongue back for ṇ, then use dental n in nā"
+    },
+    {
+      "word": "पुरातना",
+      "phonetic": "pu-rā-ta-nā",
+      "emphasis": "No fixed stress; keep u short and both ā vowels long"
+    },
+    {
+      "word": "पुण्यवंता",
+      "phonetic": "puṇ-ya-van-tā",
+      "emphasis": "No fixed stress; use retroflex ṇ before y and dental n before t"
+    },
+    {
+      "word": "पुण्यशीला",
+      "phonetic": "puṇ-ya-śī-lā",
+      "emphasis": "No fixed stress; use retroflex ṇ and keep ī long"
+    },
+    {
+      "word": "पावना",
+      "phonetic": "pā-va-nā",
+      "emphasis": "No fixed stress; keep both ā vowels long"
+    },
+    {
+      "word": "परितोषका",
+      "phonetic": "pa-ri-to-ṣa-kā",
+      "emphasis": "No fixed stress; use retroflex ṣ and keep the final ā long"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "लोकनाथा",
+      "roman": "lokanāthā",
+      "meaning": {
+        "en": "O lord of the people",
+        "hi": "हे जनों के नाथ"
+      }
+    },
+    {
+      "word": "जगन्नाथा",
+      "roman": "jagannāthā",
+      "meaning": {
+        "en": "O lord of the universe",
+        "hi": "हे जगत के नाथ"
+      }
+    },
+    {
+      "word": "प्राणनाथा",
+      "roman": "prāṇanāthā",
+      "meaning": {
+        "en": "O lord of life itself",
+        "hi": "हे प्राणों के नाथ"
+      }
+    },
+    {
+      "word": "पुरातना",
+      "roman": "purātanā",
+      "meaning": {
+        "en": "O ancient one",
+        "hi": "हे पुरातन प्रभु"
+      }
+    },
+    {
+      "word": "पुण्यवंता",
+      "roman": "puṇyavaṃtā",
+      "meaning": {
+        "en": "O one endowed with spiritual merit",
+        "hi": "हे पुण्य से संपन्न प्रभु"
+      }
+    },
+    {
+      "word": "पुण्यशीला",
+      "roman": "puṇyaśīlā",
+      "meaning": {
+        "en": "O one of virtuous character",
+        "hi": "हे पुण्यमय आचरण वाले प्रभु"
+      }
+    },
+    {
+      "word": "पावना",
+      "roman": "pāvanā",
+      "meaning": {
+        "en": "O purifier",
+        "hi": "हे पवित्र करने वाले प्रभु"
+      }
+    },
+    {
+      "word": "परितोषका",
+      "roman": "paritoṣakā",
+      "meaning": {
+        "en": "O giver of contentment",
+        "hi": "हे संतोष देने वाले प्रभु"
+      }
+    }
+  ],
+  "meaning": "",
+  "literal_translation": {
+    "en": "O lord of the people, O lord of the universe, O lord of life, O ancient one! O one endowed with merit, O one of virtuous character, O purifier, O giver of contentment!",
+    "hi": "हे जनों के नाथ, हे जगत के नाथ, हे प्राणों के नाथ, हे पुरातन प्रभु! हे पुण्य से संपन्न, हे पुण्यशील, हे पवित्र करने वाले, हे संतोष देने वाले प्रभु!"
+  },
+  "interpretive_meaning": {
+    "en": "The three titles ending in *nāthā* bring the praise from the public and cosmic realms to something intimate: the devotee’s own life. The second line places virtue, purification, and contentment alongside greatness, inviting devotees to take Hanuman Ji’s service to Shri Ram as a model for their own conduct.",
+    "hi": "नाथ कहकर किए गए तीन संबोधन स्तुति को जनों और जगत से भक्त के अपने प्राणों तक ले आते हैं। दूसरी पंक्ति में महिमा के साथ सदाचार, पवित्रता और संतोष का स्मरण है; यह भक्त को श्रीराम के प्रति हनुमान जी की सेवा से अपने आचरण की प्रेरणा लेने का निमंत्रण देता है।"
+  },
+  "story": {
+    "en": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. This verse does not narrate an episode; it praises Hanuman Ji through eight direct addresses. In the wider hymn, such titles of lordship stand alongside his devotion to Shri Ram: the praise honors the greatness of a servant whose service remains centered on Shri Ram.",
+    "hi": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। इस पद में किसी घटना का वर्णन नहीं है; आठ संबोधनों से हनुमान जी की स्तुति की गई है। पूरे स्तोत्र के संदर्भ में उनकी प्रभुता और श्रीराम के प्रति उनकी भक्ति साथ-साथ दिखाई देती हैं: उनकी महिमा का केंद्र श्रीराम की सेवा ही है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let devotion show in one honest or helpful act. Take Hanuman Ji’s service to Shri Ram as your example, and do the act without seeking praise.",
+      "hi": "अपनी भक्ति को किसी एक ईमानदार या सेवाभाव से किए गए काम में उतारें। श्रीराम के प्रति हनुमान जी की सेवा को आदर्श मानकर वह काम प्रशंसा की अपेक्षा के बिना करें।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse before a daily duty or when you feel restless. Let *paritoṣakā*, “giver of contentment,” remind you to do the task well without depending on recognition.",
+      "hi": "किसी दैनिक कर्तव्य से पहले या मन में बेचैनी होने पर इस पद का पाठ करें। “परितोषका” का स्मरण करें और सराहना की चिंता किए बिना अपना काम अच्छी तरह करें।"
+    }
+  },
+  "translation": {
+    "en": "O lord of the people, O lord of the universe, O lord of life, O ancient one! O one endowed with merit, O one of virtuous character, O purifier, O giver of contentment!"
+  }
+}

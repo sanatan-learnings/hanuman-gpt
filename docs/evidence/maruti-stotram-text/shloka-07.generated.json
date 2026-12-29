@@ -1,0 +1,192 @@
+{
+  "devanagari": "पुच्छ ते मुरडिले माथा किरीटी कुंडले बरी ।\nसुवर्णकटी कासोटी घंटा किंकिणी नागरा ॥ ७ ॥",
+  "transliteration": "puccha te muraḍile māthā kirīṭī kuṃḍale barī । suvarṇakaṭī kāsoṭī ghaṃṭā kiṃkiṇī nāgarā ॥ ७ ॥",
+  "title_en": "Hanuman Ji’s Royal Adornments",
+  "title_hi": "हनुमान जी का राजसी श्रृंगार",
+  "phonetic_notes": [
+    {
+      "word": "पुच्छ",
+      "phonetic": "puch-chha",
+      "emphasis": "release the second syllable with a puff of air"
+    },
+    {
+      "word": "ते",
+      "phonetic": "te",
+      "emphasis": "keep e steady, without an English y-glide"
+    },
+    {
+      "word": "मुरडिले",
+      "phonetic": "mu-ra-ḍi-le",
+      "emphasis": "curl the tongue back for ḍ in ḍi"
+    },
+    {
+      "word": "माथा",
+      "phonetic": "mā-thā",
+      "emphasis": "hold both ā vowels; aspirate t in thā"
+    },
+    {
+      "word": "किरीटी",
+      "phonetic": "ki-rī-ṭī",
+      "emphasis": "hold both ī vowels; curl the tongue back for ṭ"
+    },
+    {
+      "word": "कुंडले",
+      "phonetic": "kuṇ-ḍa-le",
+      "emphasis": "curl the tongue back for both ṇ and ḍ"
+    },
+    {
+      "word": "बरी",
+      "phonetic": "ba-rī",
+      "emphasis": "hold the final ī"
+    },
+    {
+      "word": "सुवर्णकटी",
+      "phonetic": "su-var-ṇa-ka-ṭī",
+      "emphasis": "curl the tongue back for ṇ and ṭ; hold the final ī"
+    },
+    {
+      "word": "कासोटी",
+      "phonetic": "kā-so-ṭī",
+      "emphasis": "hold ā and ī; curl the tongue back for ṭ"
+    },
+    {
+      "word": "घंटा",
+      "phonetic": "ghaṇ-ṭā",
+      "emphasis": "aspirate gh; curl the tongue back for ṇ and ṭ"
+    },
+    {
+      "word": "किंकिणी",
+      "phonetic": "kiṅ-ki-ṇī",
+      "emphasis": "use the ng sound before k, then a retroflex ṇ in ṇī"
+    },
+    {
+      "word": "नागरा",
+      "phonetic": "nā-ga-rā",
+      "emphasis": "hold the first and last ā vowels"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "पुच्छ",
+      "roman": "puccha",
+      "meaning": {
+        "en": "tail",
+        "hi": "पूँछ"
+      }
+    },
+    {
+      "word": "ते",
+      "roman": "te",
+      "meaning": {
+        "en": "that, referring back to the tail",
+        "hi": "वह, पूँछ की ओर संकेत"
+      }
+    },
+    {
+      "word": "मुरडिले",
+      "roman": "muraḍile",
+      "meaning": {
+        "en": "curled or twisted",
+        "hi": "मोड़ी या घुमाई हुई"
+      }
+    },
+    {
+      "word": "माथा",
+      "roman": "māthā",
+      "meaning": {
+        "en": "on the head, in this phrase",
+        "hi": "सिर पर"
+      }
+    },
+    {
+      "word": "किरीटी",
+      "roman": "kirīṭī",
+      "meaning": {
+        "en": "crowned, wearing a diadem",
+        "hi": "मुकुटधारी, मुकुट पहने हुए"
+      }
+    },
+    {
+      "word": "कुंडले",
+      "roman": "kuṃḍale",
+      "meaning": {
+        "en": "earrings",
+        "hi": "कुंडल"
+      }
+    },
+    {
+      "word": "बरी",
+      "roman": "barī",
+      "meaning": {
+        "en": "fine, pleasing; describes the earrings",
+        "hi": "सुंदर, मनोहर; कुंडलों का विशेषण"
+      }
+    },
+    {
+      "word": "सुवर्णकटी",
+      "roman": "suvarṇakaṭī",
+      "meaning": {
+        "en": "at the waist adorned with gold",
+        "hi": "स्वर्णाभूषित कटि पर"
+      }
+    },
+    {
+      "word": "कासोटी",
+      "roman": "kāsoṭī",
+      "meaning": {
+        "en": "tucked fastening or fold of the waistcloth",
+        "hi": "कमर के वस्त्र की खोंस या कसावट"
+      }
+    },
+    {
+      "word": "घंटा",
+      "roman": "ghaṃṭā",
+      "meaning": {
+        "en": "bell or bells",
+        "hi": "घंटा या घंटियाँ"
+      }
+    },
+    {
+      "word": "किंकिणी",
+      "roman": "kiṃkiṇī",
+      "meaning": {
+        "en": "small tinkling bells",
+        "hi": "छोटी झंकारती घंटियाँ, किंकिणियाँ"
+      }
+    },
+    {
+      "word": "नागरा",
+      "roman": "nāgarā",
+      "meaning": {
+        "en": "elegant or graceful one, a likely epithet here",
+        "hi": "सुदर्शन या सुघड़ स्वरूप वाले; यहाँ संभावित विशेषण"
+      }
+    }
+  ],
+  "meaning": "**पुच्छ ते मुरडिले** describes the tail curled up: **ते** points back to **पुच्छ**, and **मुरडिले** describes its shape. **माथा किरीटी** places the crown on the head, while **कुंडले बरी** describes the earrings as fine or beautiful. The second line turns to the gold-adorned waist (**सुवर्णकटी**), the tucked waistcloth (**कासोटी**), and the bells (**घंटा किंकिणी**). The closing **नागरा** is read here as an epithet for Hanuman Ji, “the graceful one,” though its exact force in this compact line is not certain.",
+  "literal_translation": {
+    "en": "That tail is curled; on the head is a crown, and the earrings are fine. At the gold-adorned waist are the tucked cloth, bells, and little tinkling bells—such is the graceful one.",
+    "hi": "वह पूँछ मुड़ी हुई है; सिर पर मुकुट है और कुंडल सुंदर हैं। स्वर्णाभूषित कमर पर खोंसा हुआ वस्त्र, घंटियाँ और छोटी झंकारती किंकिणियाँ हैं—ऐसा है उनका सुदर्शन रूप।"
+  },
+  "interpretive_meaning": {
+    "en": "The crown and ornaments show Hanuman Ji’s dignity without diminishing the strength suggested by his curled tail. Read devotionally, this is the splendor of a servant whose strength and dignity are devoted to Shri Ram.",
+    "hi": "मुकुट और आभूषण हनुमान जी की गरिमा दिखाते हैं, और मुड़ी हुई पूँछ उनके बलशाली रूप की याद दिलाती है। भक्ति की दृष्टि से यह उस सेवक की शोभा है जिसका बल और गौरव श्रीराम की सेवा में समर्पित है।"
+  },
+  "story": {
+    "en": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century Samarth Ramdas. This verse continues the hymn’s portrait of Hanuman Ji rather than narrating a separate episode: the eye moves from the curled tail to the crown and earrings, then to the waist, where the little bells add a suggestion of sound.",
+    "hi": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यह पद किसी अलग घटना की कथा नहीं कहता, बल्कि हनुमान जी के रूप-वर्णन को आगे बढ़ाता है: दृष्टि मुड़ी हुई पूँछ से मुकुट और कुंडलों पर जाती है, फिर कमर की किंकिणियों की झंकार का बोध होता है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let the crown remind you to carry responsibility with dignity, and let Hanuman Ji’s devotion remind you to use that responsibility in service rather than for display.",
+      "hi": "मुकुट को गरिमा के साथ जिम्मेदारी निभाने की याद मानें, और हनुमान जी की भक्ति से सीखें कि जिम्मेदारी का उपयोग दिखावे के लिए नहीं, सेवा के लिए हो।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse during worship while picturing Hanuman Ji’s form, or before taking on a task that calls for strength and humility.",
+      "hi": "पूजा में हनुमान जी के स्वरूप का ध्यान करते समय, या बल और विनम्रता माँगने वाला कोई काम शुरू करने से पहले इस पद का पाठ करें।"
+    }
+  },
+  "translation": {
+    "en": "That tail is curled; on the head is a crown, and the earrings are fine. At the gold-adorned waist are the tucked cloth, bells, and little tinkling bells—such is the graceful one."
+  }
+}

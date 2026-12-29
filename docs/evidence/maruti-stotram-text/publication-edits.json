@@ -1,0 +1,2233 @@
+{
+  "note": "Edits from preserved SDK-parsed drafts; page navigation and provenance assembled separately.",
+  "changes": [
+    {
+      "verse_id": "shloka-01",
+      "field": "transliteration",
+      "before": "bhīmarūpī mahārudrā vajrahanumāna mārutī। vanārī añjanīsutā rāmadūtā prabhañjanā ॥ १ ॥",
+      "after": "bhīmarūpī mahārudrā vajrahanumāna mārutī। vanārī aṁjanīsutā rāmadūtā prabhaṁjanā ॥ 1 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.5.roman",
+      "before": "añjanīsutā",
+      "after": "aṁjanīsutā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "word_meanings.7.roman",
+      "before": "prabhañjanā",
+      "after": "prabhaṁjanā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "भीमरूपी",
+          "phonetic": "bhī-ma-rū-pī",
+          "emphasis": "No fixed stress; hold ī and ū long."
+        },
+        {
+          "word": "महारुद्रा",
+          "phonetic": "ma-hā-ru-drā",
+          "emphasis": "No fixed stress; hold both ā vowels long and keep dr together."
+        },
+        {
+          "word": "वज्रहनुमान",
+          "phonetic": "va-jra-ha-nu-mān",
+          "emphasis": "No fixed stress; keep jr together and end on n."
+        },
+        {
+          "word": "मारुती",
+          "phonetic": "mā-ru-tī",
+          "emphasis": "No fixed stress; hold ā and ī long, and keep u short."
+        },
+        {
+          "word": "वनारी",
+          "phonetic": "va-nā-rī",
+          "emphasis": "No fixed stress; hold ā and ī long."
+        },
+        {
+          "word": "अंजनीसुता",
+          "phonetic": "añ-ja-nī-su-tā",
+          "emphasis": "No fixed stress; let the nasal before j blend into it, and hold ī and ā long."
+        },
+        {
+          "word": "रामदूता",
+          "phonetic": "rā-ma-dū-tā",
+          "emphasis": "No fixed stress; hold ā and ū long."
+        },
+        {
+          "word": "प्रभंजना",
+          "phonetic": "pra-bhañ-ja-nā",
+          "emphasis": "No fixed stress; keep pr together, let the nasal blend into j, and hold the final ā long."
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.en",
+      "before": "This is the opening verse of the Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, traditionally attributed to the seventeenth-century saint Samarth Ramdas. The verse invokes Hanuman Ji through his names rather than retelling an episode. The pairing of रामदूता and वनारी recalls his mission to Lanka for Shri Ram, where he found Sita and later laid waste to the Ashoka grove.",
+      "after": "The verse invokes Hanuman Ji through his names rather than retelling an episode. The pairing of रामदूता and वनारी recalls his mission to Lanka for Shri Ram, where he found Sita and later laid waste to the Ashok Vatika.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "story.hi",
+      "before": "यह मराठी *मारुति स्तोत्र* का आरंभिक पद है। *भीमरूपी महारुद्र* के नाम से भी प्रसिद्ध यह स्तोत्र परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। पद किसी प्रसंग को विस्तार से नहीं सुनाता, बल्कि हनुमान जी का नामों से आवाहन करता है। रामदूता और वनारी से लंका का प्रसंग याद आता है, जहाँ हनुमान जी ने श्रीराम के दूत के रूप में सीता जी को खोजा और बाद में अशोक वाटिका उजाड़ दी।",
+      "after": "पद किसी प्रसंग को विस्तार से नहीं सुनाता, बल्कि हनुमान जी का नामों से आवाहन करता है। रामदूता और वनारी से लंका का प्रसंग याद आता है, जहाँ हनुमान जी ने श्रीराम के दूत के रूप में सीता जी को खोजा और बाद में अशोक वाटिका उजाड़ दी।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-01",
+      "field": "meaning",
+      "before": "",
+      "after": "O one of fearsome form, O Great Rudra, O thunderbolt-mighty Hanuman Ji, O Maruti! O enemy of the grove, O son of Anjani, O messenger of Shri Ram, O mighty shatterer!",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "transliteration",
+      "before": "mahābaḷī prāṇadātā sakaḷāṃ uṭhavī baḷeṃ । saukhyakārī duḥkhahārī dhūrta vaiṣṇava gāyakā ॥ २ ॥",
+      "after": "mahābaḷī prāṇadātā sakaḷāṁ uṭhavī baḷēṁ । saukhyakārī duḥkhahārī dhūrta vaiṣṇava gāyakā ॥ 2 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.2.roman",
+      "before": "sakaḷāṃ",
+      "after": "sakaḷāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "word_meanings.4.roman",
+      "before": "baḷeṃ",
+      "after": "baḷēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "महाबळी",
+          "phonetic": "ma-hā-ba-ḷī",
+          "emphasis": "No fixed stress; hold hā and ḷī, with a retroflex ḷ"
+        },
+        {
+          "word": "प्राणदाता",
+          "phonetic": "prā-ṇa-dā-tā",
+          "emphasis": "No fixed stress; hold each ā and curl the tongue back for ṇ"
+        },
+        {
+          "word": "सकळां",
+          "phonetic": "sa-ka-ḷā̃",
+          "emphasis": "No fixed stress; use retroflex ḷ and nasalize the final ā"
+        },
+        {
+          "word": "उठवी",
+          "phonetic": "u-ṭha-vī",
+          "emphasis": "No fixed stress; give retroflex ṭh a puff of air and hold ī"
+        },
+        {
+          "word": "बळें",
+          "phonetic": "ba-ḷẽ",
+          "emphasis": "No fixed stress; use retroflex ḷ and lightly nasalize the final e"
+        },
+        {
+          "word": "सौख्यकारी",
+          "phonetic": "sau-khya-kā-rī",
+          "emphasis": "No fixed stress; keep khya together and hold ā and ī"
+        },
+        {
+          "word": "दुःखहारी",
+          "phonetic": "duḥ-kha-hā-rī",
+          "emphasis": "No fixed stress; let the visarga be a light breath before kh"
+        },
+        {
+          "word": "धूर्त",
+          "phonetic": "dhūrt",
+          "emphasis": "No fixed stress; make dh breathy, hold ū, and finish with rt"
+        },
+        {
+          "word": "वैष्णव",
+          "phonetic": "vai-ṣṇav",
+          "emphasis": "No fixed stress; use retroflex ṣ and ṇ without inserting a vowel between them"
+        },
+        {
+          "word": "गायका",
+          "phonetic": "gā-ya-kā",
+          "emphasis": "No fixed stress; hold the first and final ā"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. After the opening verse’s formidable portrait of Hanuman Ji, this verse shows what his strength means to those he helps. “Giver of life” can recall the Ramayana episode in which Hanuman Ji brings the life-restoring herb for Lakshmana in Shri Ram’s service, though the verse itself does not narrate that event.",
+      "after": "After the opening verse’s formidable portrait of Hanuman Ji, this verse shows what his strength means to those he helps. “Giver of life” can recall the Ramayana episode in which Hanuman Ji brings the life-restoring herb for Lakshmana in Shri Ram’s service, though the verse itself does not narrate that event.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा में सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। आरंभिक पद में हनुमान जी के प्रचंड रूप के बाद यहाँ दिखाया गया है कि उनका बल दूसरों के किस काम आता है। ‘प्राणदाता’ से रामायण का वह प्रसंग याद आ सकता है जिसमें हनुमान जी श्रीराम की सेवा में लक्ष्मण के लिए संजीवनी लाते हैं, लेकिन पद स्वयं उस घटना का वर्णन नहीं करता।",
+      "after": "आरंभिक पद में हनुमान जी के प्रचंड रूप के बाद यहाँ दिखाया गया है कि उनका बल दूसरों के किस काम आता है। ‘प्राणदाता’ से रामायण का वह प्रसंग याद आ सकता है जिसमें हनुमान जी श्रीराम की सेवा में लक्ष्मण के लिए संजीवनी लाते हैं, लेकिन पद स्वयं उस घटना का वर्णन नहीं करता।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-02",
+      "field": "meaning",
+      "before": "",
+      "after": "Mighty and life-giving, he raises everyone by his strength. O bringer of comfort, remover of sorrow, clever Vaishnava singer!",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "transliteration",
+      "before": "dīnānāthā harīrupā suṃdarā jagadaṃtarā । pātāḷadevatāhaṃtā bhavyasiṃdūralepanā ॥ ३ ॥",
+      "after": "dīnānāthā harīrupā suṁdarā jagadaṁtarā । pātāḷadēvatāhaṁtā bhavyasiṁdūralēpanā ॥ 3 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.2.roman",
+      "before": "suṃdarā",
+      "after": "suṁdarā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.3.roman",
+      "before": "jagadaṃtarā",
+      "after": "jagadaṁtarā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.4.roman",
+      "before": "pātāḷadevatāhaṃtā",
+      "after": "pātāḷadēvatāhaṁtā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "word_meanings.5.roman",
+      "before": "bhavyasiṃdūralepanā",
+      "after": "bhavyasiṁdūralēpanā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "दीनानाथा",
+          "phonetic": "dī-nā-nā-thā",
+          "emphasis": "keep ī and all three ā vowels long"
+        },
+        {
+          "word": "हरीरुपा",
+          "phonetic": "ha-rī-ru-pā",
+          "emphasis": "long rī, short ru, long pā"
+        },
+        {
+          "word": "सुंदरा",
+          "phonetic": "sun-da-rā",
+          "emphasis": "n before d; hold the final ā"
+        },
+        {
+          "word": "जगदंतरा",
+          "phonetic": "ja-ga-dan-ta-rā",
+          "emphasis": "n before t; hold the final ā"
+        },
+        {
+          "word": "पाताळदेवताहंता",
+          "phonetic": "pā-tā-ḷa-de-va-tā-han-tā",
+          "emphasis": "curl the tongue tip for ḷ; n before t"
+        },
+        {
+          "word": "भव्यसिंदूरलेपना",
+          "phonetic": "bha-vya-sin-dū-ra-le-pa-nā",
+          "emphasis": "aspirate bh, keep vya together, and hold ū and final ā"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.en",
+      "before": "This verse comes from the Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, traditionally attributed to the seventeenth-century saint Samarth Ramdas. It is a series of addresses rather than a narrated episode: the netherworld epithet evokes Hanuman Ji’s heroic power without naming an adversary, while the vermilion recalls his familiar form in worship. Together these images praise the protector whose strength is devoted to Shri Ram.",
+      "after": "It is a series of addresses rather than a narrated episode: the netherworld epithet evokes Hanuman Ji’s heroic power without naming an adversary, while the vermilion recalls his familiar form in worship. Together these images praise the protector whose strength is devoted to Shri Ram.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "story.hi",
+      "before": "यह पद मराठी *मारुति स्तोत्र* का है, जिसे *भीमरूपी महारुद्र* भी कहा जाता है और जो परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। यहाँ किसी घटना की कथा नहीं कही गई है; पाताल का उल्लेख हनुमान जी के पराक्रम का स्मरण कराता है, पर किसी विरोधी का नाम नहीं बताता। सिंदूर उनके पूजित स्वरूप की याद दिलाता है, और इस स्तुति में उनका बल श्रीराम की सेवा को समर्पित है।",
+      "after": "यहाँ किसी घटना की कथा नहीं कही गई है; पाताल का उल्लेख हनुमान जी के पराक्रम का स्मरण कराता है, पर किसी विरोधी का नाम नहीं बताता। सिंदूर उनके पूजित स्वरूप की याद दिलाता है, और इस स्तुति में उनका बल श्रीराम की सेवा को समर्पित है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-03",
+      "field": "meaning",
+      "before": "",
+      "after": "O protector of the helpless, O one in the form of Hari, O beautiful one who dwells within the world! O slayer of the deities of the netherworld, O one splendidly anointed with vermilion!",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "transliteration",
+      "before": "lokanāthā jagannāthā prāṇanāthā purātanā । puṇyavaṃtā puṇyaśīlā pāvanā paritoṣakā ॥ ४ ॥",
+      "after": "lōkanāthā jagannāthā prāṇanāthā purātanā । puṇyavaṁtā puṇyaśīlā pāvanā paritōṣakā ॥ 4 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.0.roman",
+      "before": "lokanāthā",
+      "after": "lōkanāthā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.4.roman",
+      "before": "puṇyavaṃtā",
+      "after": "puṇyavaṁtā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "word_meanings.7.roman",
+      "before": "paritoṣakā",
+      "after": "paritōṣakā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "लोकनाथा",
+          "phonetic": "lo-ka-nā-thā",
+          "emphasis": "No fixed stress; keep both ā vowels long"
+        },
+        {
+          "word": "जगन्नाथा",
+          "phonetic": "ja-gan-nā-thā",
+          "emphasis": "No fixed stress; hold the doubled n briefly"
+        },
+        {
+          "word": "प्राणनाथा",
+          "phonetic": "prā-ṇa-nā-thā",
+          "emphasis": "No fixed stress; curl the tongue back for ṇ, then use dental n in nā"
+        },
+        {
+          "word": "पुरातना",
+          "phonetic": "pu-rā-ta-nā",
+          "emphasis": "No fixed stress; keep u short and both ā vowels long"
+        },
+        {
+          "word": "पुण्यवंता",
+          "phonetic": "puṇ-ya-van-tā",
+          "emphasis": "No fixed stress; use retroflex ṇ before y and dental n before t"
+        },
+        {
+          "word": "पुण्यशीला",
+          "phonetic": "puṇ-ya-śī-lā",
+          "emphasis": "No fixed stress; use retroflex ṇ and keep ī long"
+        },
+        {
+          "word": "पावना",
+          "phonetic": "pā-va-nā",
+          "emphasis": "No fixed stress; keep both ā vowels long"
+        },
+        {
+          "word": "परितोषका",
+          "phonetic": "pa-ri-to-ṣa-kā",
+          "emphasis": "No fixed stress; use retroflex ṣ and keep the final ā long"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. This verse does not narrate an episode; it praises Hanuman Ji through eight direct addresses. In the wider hymn, such titles of lordship stand alongside his devotion to Shri Ram: the praise honors the greatness of a servant whose service remains centered on Shri Ram.",
+      "after": "This verse does not narrate an episode; it praises Hanuman Ji through eight direct addresses. In the wider hymn, such titles of lordship stand alongside his devotion to Shri Ram: the praise honors the greatness of a servant whose service remains centered on Shri Ram.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। इस पद में किसी घटना का वर्णन नहीं है; आठ संबोधनों से हनुमान जी की स्तुति की गई है। पूरे स्तोत्र के संदर्भ में उनकी प्रभुता और श्रीराम के प्रति उनकी भक्ति साथ-साथ दिखाई देती हैं: उनकी महिमा का केंद्र श्रीराम की सेवा ही है।",
+      "after": "इस पद में किसी घटना का वर्णन नहीं है; आठ संबोधनों से हनुमान जी की स्तुति की गई है। पूरे स्तोत्र के संदर्भ में उनकी प्रभुता और श्रीराम के प्रति उनकी भक्ति साथ-साथ दिखाई देती हैं: उनकी महिमा का केंद्र श्रीराम की सेवा ही है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-04",
+      "field": "meaning",
+      "before": "",
+      "after": "O lord of the people, O lord of the universe, O lord of life, O ancient one! O one endowed with merit, O one of virtuous character, O purifier, O giver of contentment!",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "transliteration",
+      "before": "dhvajāṃge ucalī bāho āveśeṃ loṭalā puḍheṃ । kāḷāgnī kāḷarudrāgnī dekhitāṃ kāṃpatī bhayeṃ ॥ ५ ॥",
+      "after": "dhvajāṁgē ucalī bāhō āvēśēṁ lōṭalā puḍhēṁ । kāḷāgnī kāḷarudrāgnī dēkhitāṁ kāṁpatī bhayēṁ ॥ 5 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.0.roman",
+      "before": "dhvajāṃge",
+      "after": "dhvajāṁgē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.2.roman",
+      "before": "bāho",
+      "after": "bāhō",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.3.roman",
+      "before": "āveśeṃ",
+      "after": "āvēśēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.4.roman",
+      "before": "loṭalā",
+      "after": "lōṭalā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.5.roman",
+      "before": "puḍheṃ",
+      "after": "puḍhēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.8.roman",
+      "before": "dekhitāṃ",
+      "after": "dēkhitāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.9.roman",
+      "before": "kāṃpatī",
+      "after": "kāṁpatī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "word_meanings.10.roman",
+      "before": "bhayeṃ",
+      "after": "bhayēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "ध्वजांगे",
+          "phonetic": "dhva-jāṃ-ge",
+          "emphasis": "no fixed stress; keep jā long and carry the nasal into ge"
+        },
+        {
+          "word": "उचली",
+          "phonetic": "u-cha-lī",
+          "emphasis": "no fixed stress; keep final lī long"
+        },
+        {
+          "word": "बाहो",
+          "phonetic": "bā-ho",
+          "emphasis": "no fixed stress; keep bā long"
+        },
+        {
+          "word": "आवेशें",
+          "phonetic": "ā-ve-sheṃ",
+          "emphasis": "no fixed stress; keep initial ā long and nasalize the ending in a traditional reading"
+        },
+        {
+          "word": "लोटला",
+          "phonetic": "lo-ṭa-lā",
+          "emphasis": "no fixed stress; curl the tongue back for ṭ and keep lā long"
+        },
+        {
+          "word": "पुढें",
+          "phonetic": "pu-ḍheṃ",
+          "emphasis": "no fixed stress; use a retroflex, breathy ḍh and nasalize the ending in a traditional reading"
+        },
+        {
+          "word": "काळाग्नी",
+          "phonetic": "kā-ḷāg-nī",
+          "emphasis": "no fixed stress; use retroflex ḷ and keep both ā vowels and final ī long"
+        },
+        {
+          "word": "काळरुद्राग्नी",
+          "phonetic": "kāḷ-ru-drāg-nī",
+          "emphasis": "no fixed stress; use retroflex ḷ and keep dr together"
+        },
+        {
+          "word": "देखितां",
+          "phonetic": "de-khi-tāṃ",
+          "emphasis": "no fixed stress; release kh with a breath and keep tā long and nasal"
+        },
+        {
+          "word": "कांपती",
+          "phonetic": "kāṃ-pa-tī",
+          "emphasis": "no fixed stress; let the nasal close toward m before p and keep tī long"
+        },
+        {
+          "word": "भयें",
+          "phonetic": "bha-yeṃ",
+          "emphasis": "no fixed stress; release bh with a breath and nasalize the ending in a traditional reading"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.en",
+      "before": "This verse belongs to the Marathi *Maruti Stotram*, also known by its opening words, *Bhimrupi Maharudra*, and traditionally attributed to the seventeenth-century saint Samarth Ramdas. The selected Chinmaya reference numbers seventeen verses. Here the raised arms and forward surge turn a description of Hanuman Ji’s mighty form into a scene of movement. The trembling fires magnify his presence through devotional imagery; the verse does not identify a specific episode from the Ramayana.",
+      "after": "The selected Chinmaya reference numbers seventeen verses. Here the raised arms and forward surge turn a description of Hanuman Ji’s mighty form into a scene of movement. The trembling fires magnify his presence through devotional imagery; the verse does not identify a specific episode from the Ramayana.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.hi",
+      "before": "यह पद मराठी *मारुति स्तोत्र* का अंश है, जिसे उसके आरंभिक शब्दों के आधार पर *भीमरूपी महारुद्र* भी कहते हैं। यह रचना परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास से जुड़ी है, और चुने गए चिन्मय संदर्भ में इसके सत्रह पद क्रमांकित हैं। यहाँ उठी हुई भुजाएँ और आगे की लपक हनुमान जी के विराट रूप को गतिमान कर देती हैं। काँपती अग्नियाँ उनकी प्रचंडता का भक्तिपरक चित्र हैं; पद रामायण के किसी निश्चित प्रसंग का नाम नहीं लेता।",
+      "after": "उठी हुई भुजाएँ और आगे की लपक हनुमान जी के रूप-वर्णन को गतिमान करती हैं। काँपती अग्नियाँ उनकी प्रचंडता का भक्तिपरक चित्र हैं; पद रामायण के किसी निश्चित प्रसंग का नाम नहीं लेता। ध्वजांगे का ठीक व्याकरणिक संबंध स्पष्ट नहीं है; यहाँ इसे ध्वजधारी रूप के संकेत की तरह पढ़ा गया है।",
+      "reason": "Explain the provisional reading without inventing a specific episode."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "story.en",
+      "before": "The selected Chinmaya reference numbers seventeen verses. Here the raised arms and forward surge turn a description of Hanuman Ji’s mighty form into a scene of movement. The trembling fires magnify his presence through devotional imagery; the verse does not identify a specific episode from the Ramayana.",
+      "after": "Raised arms and a forward surge turn the portrait of Hanuman Ji into movement. The trembling fires magnify his presence through devotional imagery; no particular Ramayana episode is named. The precise construction of ध्वजांगे is uncertain; it is read here as suggesting a banner-bearing form.",
+      "reason": "State uncertainty in the selected printed reading."
+    },
+    {
+      "verse_id": "shloka-05",
+      "field": "meaning",
+      "before": "",
+      "after": "With banner-bearing form, Hanuman Ji raises his arms and surges forward in fierce ardor. At the sight of him, the fire of Time and the fire of Kālarudra tremble with fear.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "transliteration",
+      "before": "brahmāṇḍeṃ māīlī neṇoṃ āvaḷe daṃtapaṃgatī । netrāgnī cālilyā jvālā bhrukuṭī tāṭhilyā baḷeṃ ॥ ६ ॥",
+      "after": "brahmāṁḍēṁ māīlī nēṇōṁ āvaḷē daṁtapaṁgatī । nētrāgnī cālilyā jvāḷā bhrukuṭī tāṭhilyā baḷēṁ ॥ 6 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.0.roman",
+      "before": "brahmāṇḍeṃ",
+      "after": "brahmāṁḍēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.2.roman",
+      "before": "neṇoṃ",
+      "after": "nēṇōṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.3.roman",
+      "before": "āvaḷe",
+      "after": "āvaḷē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.4.roman",
+      "before": "daṃtapaṃgatī",
+      "after": "daṁtapaṁgatī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.5.roman",
+      "before": "netrāgnī",
+      "after": "nētrāgnī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.7.roman",
+      "before": "jvālā",
+      "after": "jvāḷā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "word_meanings.10.roman",
+      "before": "baḷeṃ",
+      "after": "baḷēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "ब्रह्मांडें",
+          "phonetic": "brah-māṇ-ḍeṃ",
+          "emphasis": "curl the tongue for ṇ and ḍ"
+        },
+        {
+          "word": "माईली",
+          "phonetic": "mā-ī-lī",
+          "emphasis": "keep ā and ī separate"
+        },
+        {
+          "word": "नेणों",
+          "phonetic": "ne-ṇoṃ",
+          "emphasis": "use retroflex ṇ; nasalize o"
+        },
+        {
+          "word": "आवळे",
+          "phonetic": "ā-va-ḷe",
+          "emphasis": "use retroflex ḷ, not plain l"
+        },
+        {
+          "word": "दंतपंगती",
+          "phonetic": "dan-ta-paṅ-ga-tī",
+          "emphasis": "use n before t and ṅ before g"
+        },
+        {
+          "word": "नेत्राग्नी",
+          "phonetic": "ne-trāg-nī",
+          "emphasis": "hold ā and final ī"
+        },
+        {
+          "word": "चालिल्या",
+          "phonetic": "cā-li-lyā",
+          "emphasis": "c sounds like “ch”; keep ly together"
+        },
+        {
+          "word": "ज्वाळा",
+          "phonetic": "jvā-ḷā",
+          "emphasis": "keep jv together; use retroflex ḷ"
+        },
+        {
+          "word": "भ्रुकुटी",
+          "phonetic": "bhru-ku-ṭī",
+          "emphasis": "keep bhr together; use retroflex ṭ"
+        },
+        {
+          "word": "ताठिल्या",
+          "phonetic": "tā-ṭhi-lyā",
+          "emphasis": "use aspirated retroflex ṭh"
+        },
+        {
+          "word": "बळें",
+          "phonetic": "ba-ḷeṃ",
+          "emphasis": "use retroflex ḷ; nasalize e"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. Here the hymn moves from the vast image of universes to a close view of Hanuman Ji’s face. The verse names no particular episode; it builds a devotional portrait through those striking details.",
+      "after": "Here the hymn moves from the vast image of universes to a close view of Hanuman Ji’s face. The verse names no particular episode; it builds a devotional portrait through those striking details.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहा जाता है, परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। यहाँ स्तोत्र ब्रह्मांडों की विराट छवि से हनुमान जी के मुख की ओर आता है। पद किसी विशेष घटना का नाम नहीं लेता; वह इन सजीव बिंबों से उनका भक्तिपरक चित्र रचता है।",
+      "after": "यहाँ स्तोत्र ब्रह्मांडों की विराट छवि से हनुमान जी के मुख की ओर आता है। पद किसी विशेष घटना का नाम नहीं लेता; वह इन सजीव बिंबों से उनका भक्तिपरक चित्र रचता है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.en",
+      "before": "Here the hymn moves from the vast image of universes to a close view of Hanuman Ji’s face. The verse names no particular episode; it builds a devotional portrait through those striking details.",
+      "after": "The image moves from universes to the clenched teeth, fiery eyes and taut brows of Hanuman Ji. The unusual printed word माईली is retained; “fit within” is a tentative contextual reading, not a correction of the Marathi. No particular battle or place is named.",
+      "reason": "Make the tentative reading explicit beside the translation."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "story.hi",
+      "before": "यहाँ स्तोत्र ब्रह्मांडों की विराट छवि से हनुमान जी के मुख की ओर आता है। पद किसी विशेष घटना का नाम नहीं लेता; वह इन सजीव बिंबों से उनका भक्तिपरक चित्र रचता है।",
+      "after": "चित्र ब्रह्मांडों से हनुमान जी के भींचे हुए दाँतों, अग्निमय नेत्रों और तनी भौंहों की ओर आता है। स्रोत का असामान्य शब्द माईली यथावत् है; “भीतर समा गए” प्रसंगानुसार संभावित अर्थ है, मराठी पाठ का संशोधन नहीं। किसी विशेष युद्ध या स्थान का नाम नहीं है।",
+      "reason": "Make the tentative reading explicit beside the translation."
+    },
+    {
+      "verse_id": "shloka-06",
+      "field": "meaning",
+      "before": "",
+      "after": "Who knows what universes fit within? Hanuman Ji clenched his rows of teeth. Flames streamed from the fire of his eyes; his brows drew taut with force.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "transliteration",
+      "before": "puccha te muraḍile māthā kirīṭī kuṃḍale barī । suvarṇakaṭī kāsoṭī ghaṃṭā kiṃkiṇī nāgarā ॥ ७ ॥",
+      "after": "puccha tē muraḍilē māthā kirīṭī kuṁḍalē barī । suvarṇakaṭī kāsōṭī ghaṁṭā kiṁkiṇī nāgarā ॥ 7 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.1.roman",
+      "before": "te",
+      "after": "tē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.2.roman",
+      "before": "muraḍile",
+      "after": "muraḍilē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.5.roman",
+      "before": "kuṃḍale",
+      "after": "kuṁḍalē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.8.roman",
+      "before": "kāsoṭī",
+      "after": "kāsōṭī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.9.roman",
+      "before": "ghaṃṭā",
+      "after": "ghaṁṭā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "word_meanings.10.roman",
+      "before": "kiṃkiṇī",
+      "after": "kiṁkiṇī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "पुच्छ",
+          "phonetic": "puch-chha",
+          "emphasis": "release the second syllable with a puff of air"
+        },
+        {
+          "word": "ते",
+          "phonetic": "te",
+          "emphasis": "keep e steady, without an English y-glide"
+        },
+        {
+          "word": "मुरडिले",
+          "phonetic": "mu-ra-ḍi-le",
+          "emphasis": "curl the tongue back for ḍ in ḍi"
+        },
+        {
+          "word": "माथा",
+          "phonetic": "mā-thā",
+          "emphasis": "hold both ā vowels; aspirate t in thā"
+        },
+        {
+          "word": "किरीटी",
+          "phonetic": "ki-rī-ṭī",
+          "emphasis": "hold both ī vowels; curl the tongue back for ṭ"
+        },
+        {
+          "word": "कुंडले",
+          "phonetic": "kuṇ-ḍa-le",
+          "emphasis": "curl the tongue back for both ṇ and ḍ"
+        },
+        {
+          "word": "बरी",
+          "phonetic": "ba-rī",
+          "emphasis": "hold the final ī"
+        },
+        {
+          "word": "सुवर्णकटी",
+          "phonetic": "su-var-ṇa-ka-ṭī",
+          "emphasis": "curl the tongue back for ṇ and ṭ; hold the final ī"
+        },
+        {
+          "word": "कासोटी",
+          "phonetic": "kā-so-ṭī",
+          "emphasis": "hold ā and ī; curl the tongue back for ṭ"
+        },
+        {
+          "word": "घंटा",
+          "phonetic": "ghaṇ-ṭā",
+          "emphasis": "aspirate gh; curl the tongue back for ṇ and ṭ"
+        },
+        {
+          "word": "किंकिणी",
+          "phonetic": "kiṅ-ki-ṇī",
+          "emphasis": "use the ng sound before k, then a retroflex ṇ in ṇī"
+        },
+        {
+          "word": "नागरा",
+          "phonetic": "nā-ga-rā",
+          "emphasis": "hold the first and last ā vowels"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century Samarth Ramdas. This verse continues the hymn’s portrait of Hanuman Ji rather than narrating a separate episode: the eye moves from the curled tail to the crown and earrings, then to the waist, where the little bells add a suggestion of sound.",
+      "after": "This verse continues the hymn’s portrait of Hanuman Ji rather than narrating a separate episode: the eye moves from the curled tail to the crown and earrings, then to the waist, where the little bells add a suggestion of sound.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यह पद किसी अलग घटना की कथा नहीं कहता, बल्कि हनुमान जी के रूप-वर्णन को आगे बढ़ाता है: दृष्टि मुड़ी हुई पूँछ से मुकुट और कुंडलों पर जाती है, फिर कमर की किंकिणियों की झंकार का बोध होता है।",
+      "after": "यह पद किसी अलग घटना की कथा नहीं कहता, बल्कि हनुमान जी के रूप-वर्णन को आगे बढ़ाता है: दृष्टि मुड़ी हुई पूँछ से मुकुट और कुंडलों पर जाती है, फिर कमर की किंकिणियों की झंकार का बोध होता है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.en",
+      "before": "This verse continues the hymn’s portrait of Hanuman Ji rather than narrating a separate episode: the eye moves from the curled tail to the crown and earrings, then to the waist, where the little bells add a suggestion of sound.",
+      "after": "This verse continues the hymn’s portrait of Hanuman Ji rather than narrating a separate episode: the eye moves from the curled tail to the crown and earrings, then to the waist, where the little bells add a suggestion of sound. नागरा is read here as “graceful”; its precise force in the compact line remains uncertain.",
+      "reason": "Expose the qualified gloss in readable context."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "story.hi",
+      "before": "यह पद किसी अलग घटना की कथा नहीं कहता, बल्कि हनुमान जी के रूप-वर्णन को आगे बढ़ाता है: दृष्टि मुड़ी हुई पूँछ से मुकुट और कुंडलों पर जाती है, फिर कमर की किंकिणियों की झंकार का बोध होता है।",
+      "after": "यह पद किसी अलग घटना की कथा नहीं कहता, बल्कि हनुमान जी के रूप-वर्णन को आगे बढ़ाता है: दृष्टि मुड़ी हुई पूँछ से मुकुट और कुंडलों पर जाती है, फिर कमर की किंकिणियों की झंकार का बोध होता है। यहाँ नागरा का संभावित अर्थ “सुदर्शन” लिया गया है; इस संक्षिप्त पंक्ति में उसका ठीक भाव निश्चित नहीं है।",
+      "reason": "Expose the qualified gloss in readable context."
+    },
+    {
+      "verse_id": "shloka-07",
+      "field": "meaning",
+      "before": "**पुच्छ ते मुरडिले** describes the tail curled up: **ते** points back to **पुच्छ**, and **मुरडिले** describes its shape. **माथा किरीटी** places the crown on the head, while **कुंडले बरी** describes the earrings as fine or beautiful. The second line turns to the gold-adorned waist (**सुवर्णकटी**), the tucked waistcloth (**कासोटी**), and the bells (**घंटा किंकिणी**). The closing **नागरा** is read here as an epithet for Hanuman Ji, “the graceful one,” though its exact force in this compact line is not certain.",
+      "after": "That tail is curled; on the head is a crown, and the earrings are fine. At the gold-adorned waist are the tucked cloth, bells, and little tinkling bells—such is the graceful one.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "transliteration",
+      "before": "ṭhakāre parvatā aisā neṭakā saḍapātaḷū । capaḷāṅga pāhatāṃ moṭheṃ mahāvidyullateparī ॥ ८ ॥",
+      "after": "ṭhakārē parvatā aisā nēṭakā saḍapātaḷū । capaḷāṁga pāhatāṁ mōṭhēṁ mahāvidyullatēparī ॥ 8 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.0.roman",
+      "before": "ṭhakāre",
+      "after": "ṭhakārē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.3.roman",
+      "before": "neṭakā",
+      "after": "nēṭakā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.5.roman",
+      "before": "capaḷāṅga",
+      "after": "capaḷāṁga",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.6.roman",
+      "before": "pāhatāṃ",
+      "after": "pāhatāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.7.roman",
+      "before": "moṭheṃ",
+      "after": "mōṭhēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "word_meanings.8.roman",
+      "before": "mahāvidyullateparī",
+      "after": "mahāvidyullatēparī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "ठकारे",
+          "phonetic": "ṭha-kā-re",
+          "emphasis": "aspirate the retroflex ṭh"
+        },
+        {
+          "word": "पर्वता",
+          "phonetic": "par-va-tā",
+          "emphasis": "keep the final ā long"
+        },
+        {
+          "word": "ऐसा",
+          "phonetic": "ai-sā",
+          "emphasis": "keep ai together and the final ā long"
+        },
+        {
+          "word": "नेटका",
+          "phonetic": "ne-ṭa-kā",
+          "emphasis": "curl the tongue back for ṭ"
+        },
+        {
+          "word": "सडपातळू",
+          "phonetic": "sa-ḍa-pā-ta-ḷū",
+          "emphasis": "use retroflex ḍ and ḷ; keep ū long"
+        },
+        {
+          "word": "चपळांग",
+          "phonetic": "ca-pa-ḷāṅg",
+          "emphasis": "use retroflex ḷ and an ng sound before g"
+        },
+        {
+          "word": "पाहतां",
+          "phonetic": "pā-ha-tā̃",
+          "emphasis": "lightly nasalize the final long ā"
+        },
+        {
+          "word": "मोठें",
+          "phonetic": "mo-ṭhẽ",
+          "emphasis": "aspirate the retroflex ṭh and lightly nasalize the final e"
+        },
+        {
+          "word": "महाविद्युल्लतेपरी",
+          "phonetic": "ma-hā-vid-yul-la-te-pa-rī",
+          "emphasis": "carry the doubled l across yul-la; keep the final ī long"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. This verse describes Hanuman Ji’s form rather than narrating an episode. Its mountain and lightning imagery prepares the reader for the following verses, which evoke the lifting of Mount Drona and the speed with which Hanuman Ji carries it in Shri Ram’s service.",
+      "after": "This verse describes Hanuman Ji’s form rather than narrating an episode. Its mountain and lightning imagery prepares the reader for the following verses, which evoke the lifting of Mount Drona and the speed with which Hanuman Ji carries it in Shri Ram’s service.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहा जाता है, परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। इस पद में किसी घटना की कथा नहीं, बल्कि हनुमान जी के रूप का वर्णन है। पर्वत और बिजली की उपमाएँ अगले पदों की भूमिका बनाती हैं, जहाँ श्रीराम की सेवा में द्रोण पर्वत उठाने और उसे तीव्र गति से ले जाने का स्मरण है।",
+      "after": "इस पद में किसी घटना की कथा नहीं, बल्कि हनुमान जी के रूप का वर्णन है। पर्वत और बिजली की उपमाएँ अगले पदों की भूमिका बनाती हैं, जहाँ श्रीराम की सेवा में द्रोण पर्वत उठाने और उसे तीव्र गति से ले जाने का स्मरण है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-08",
+      "field": "meaning",
+      "before": "",
+      "after": "Mountain-like in build, well-proportioned and slender, with agile limbs—when seen, Hanuman Ji appears immense, like a great streak of lightning.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "transliteration",
+      "before": "koṭicyā koṭi uḍḍāṇeṃ jhepāve uttarekaḍe । mandrādrīsārikhā droṇū krodheṃ utpāṭilā baḷeṃ ॥ ९ ॥",
+      "after": "kōṭicyā kōṭi uḍḍāṇēṁ jhēpāvē uttarēkaḍē । maṁdrādrīsārikhā drōṇū krōdhēṁ utpāṭilā baḷēṁ ॥ 9 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.0.roman",
+      "before": "koṭicyā",
+      "after": "kōṭicyā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.1.roman",
+      "before": "koṭi",
+      "after": "kōṭi",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.2.roman",
+      "before": "uḍḍāṇeṃ",
+      "after": "uḍḍāṇēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.3.roman",
+      "before": "jhepāve",
+      "after": "jhēpāvē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.4.roman",
+      "before": "uttarekaḍe",
+      "after": "uttarēkaḍē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.5.roman",
+      "before": "mandrādrīsārikhā",
+      "after": "maṁdrādrīsārikhā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.6.roman",
+      "before": "droṇū",
+      "after": "drōṇū",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.7.roman",
+      "before": "krodheṃ",
+      "after": "krōdhēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "word_meanings.9.roman",
+      "before": "baḷeṃ",
+      "after": "baḷēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "कोटिच्या",
+          "phonetic": "ko-ṭi-cyā",
+          "emphasis": "short i; hold final ā"
+        },
+        {
+          "word": "कोटि",
+          "phonetic": "ko-ṭi",
+          "emphasis": "retroflex ṭ; short final i"
+        },
+        {
+          "word": "उड्डाणें",
+          "phonetic": "uḍ-ḍā-ṇeṃ",
+          "emphasis": "double retroflex ḍ; retroflex ṇ and nasalized e"
+        },
+        {
+          "word": "झेपावे",
+          "phonetic": "jhe-pā-ve",
+          "emphasis": "aspirate jh; hold ā"
+        },
+        {
+          "word": "उत्तरेकडे",
+          "phonetic": "ut-ta-re-ka-ḍe",
+          "emphasis": "double dental t; retroflex ḍ"
+        },
+        {
+          "word": "मंद्राद्रीसारिखा",
+          "phonetic": "man-drā-drī-sā-ri-khā",
+          "emphasis": "hold ā and ī; aspirate kh"
+        },
+        {
+          "word": "द्रोणू",
+          "phonetic": "dro-ṇū",
+          "emphasis": "retroflex ṇ; hold ū"
+        },
+        {
+          "word": "क्रोधें",
+          "phonetic": "kro-dheṃ",
+          "emphasis": "aspirate dh; nasalize final e"
+        },
+        {
+          "word": "उत्पाटिला",
+          "phonetic": "ut-pā-ṭi-lā",
+          "emphasis": "dental t before p; retroflex ṭ in ṭi"
+        },
+        {
+          "word": "बळें",
+          "phonetic": "ba-ḷeṃ",
+          "emphasis": "retroflex ḷ, distinct from l; nasalize final e"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century Samarth Ramdas. This verse evokes the Ramayana episode in which Hanuman Ji goes north to fetch a life-restoring herb for Lakshmana in Shri Ram’s service. It focuses on the northward leap and the uprooting of Mount Drona, likening it to Mount Mandara; the next verse continues with the bringing back of the mountain and celebrates Hanuman Ji’s unmatched speed.",
+      "after": "This verse evokes the Ramayana episode in which Hanuman Ji goes north to fetch a life-restoring herb for Lakshmana in Shri Ram’s service. It focuses on the northward leap and the uprooting of Mount Drona, likening it to Mount Mandara; the next verse continues with the bringing back of the mountain and celebrates Hanuman Ji’s unmatched speed.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यह पद रामायण के उस प्रसंग की याद दिलाता है जिसमें हनुमान जी श्रीराम की सेवा में लक्ष्मण के लिए जीवनदायी औषधि लाने उत्तर की ओर जाते हैं। यहाँ उत्तर की ओर छलाँग और मंदर के समान द्रोण पर्वत को उखाड़ने पर बल है; अगला पद पर्वत को वापस लाने और हनुमान जी की बेजोड़ गति का वर्णन आगे बढ़ाता है।",
+      "after": "यह पद रामायण के उस प्रसंग की याद दिलाता है जिसमें हनुमान जी श्रीराम की सेवा में लक्ष्मण के लिए जीवनदायी औषधि लाने उत्तर की ओर जाते हैं। यहाँ उत्तर की ओर छलाँग और मंदर के समान द्रोण पर्वत को उखाड़ने पर बल है; अगला पद पर्वत को वापस लाने और हनुमान जी की बेजोड़ गति का वर्णन आगे बढ़ाता है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-09",
+      "field": "meaning",
+      "before": "",
+      "after": "Hanuman Ji bounds northward in leaps by the crore upon crore; in anger, he uprooted Mount Drona, like Mount Mandara, by sheer strength.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "transliteration",
+      "before": "āṇilā māgutīṃ nelā ālā gelā manogatī । manāsī ṭākileṃ māgeṃ gatīsī tuḷaṇā nase ॥ १० ॥",
+      "after": "āṇilā māgutīṁ nēlā ālā gēlā manōgatī । manāsī ṭākilēṁ māgēṁ gatīsī tuḷaṇā nasē ॥ 10 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.1.roman",
+      "before": "māgutīṃ",
+      "after": "māgutīṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.2.roman",
+      "before": "nelā",
+      "after": "nēlā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.4.roman",
+      "before": "gelā",
+      "after": "gēlā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.5.roman",
+      "before": "manogatī",
+      "after": "manōgatī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.7.roman",
+      "before": "ṭākileṃ",
+      "after": "ṭākilēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.8.roman",
+      "before": "māgeṃ",
+      "after": "māgēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "word_meanings.11.roman",
+      "before": "nase",
+      "after": "nasē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "आणिला",
+          "phonetic": "ā-ṇi-lā",
+          "emphasis": "no fixed stress; sustain both ā vowels"
+        },
+        {
+          "word": "मागुतीं",
+          "phonetic": "mā-gu-tīṃ",
+          "emphasis": "no fixed stress; lightly nasalize the ending"
+        },
+        {
+          "word": "नेला",
+          "phonetic": "ne-lā",
+          "emphasis": "no fixed stress; keep e steady"
+        },
+        {
+          "word": "आला",
+          "phonetic": "ā-lā",
+          "emphasis": "no fixed stress; sustain both ā vowels"
+        },
+        {
+          "word": "गेला",
+          "phonetic": "ge-lā",
+          "emphasis": "no fixed stress; keep e steady"
+        },
+        {
+          "word": "मनोगती",
+          "phonetic": "ma-no-ga-tī",
+          "emphasis": "no fixed stress; sustain final ī"
+        },
+        {
+          "word": "मनासी",
+          "phonetic": "ma-nā-sī",
+          "emphasis": "no fixed stress; sustain ā and ī"
+        },
+        {
+          "word": "टाकिलें",
+          "phonetic": "ṭā-ki-leṃ",
+          "emphasis": "no fixed stress; use retroflex ṭ and a lightly nasalized ending"
+        },
+        {
+          "word": "मागें",
+          "phonetic": "mā-geṃ",
+          "emphasis": "no fixed stress; lightly nasalize the ending"
+        },
+        {
+          "word": "गतीसी",
+          "phonetic": "ga-tī-sī",
+          "emphasis": "no fixed stress; sustain both ī vowels"
+        },
+        {
+          "word": "तुळणा",
+          "phonetic": "tu-ḷa-ṇā",
+          "emphasis": "no fixed stress; use retroflex ḷ and ṇ"
+        },
+        {
+          "word": "नसे",
+          "phonetic": "na-se",
+          "emphasis": "no fixed stress; keep final e steady"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. The preceding verse evokes Hanuman Ji uprooting Mount Drona and compares the mountain with Mandara. This verse continues with the bringing and returning of the mountain, shifting the focus from its size to the unmatched speed with which Hanuman Ji serves Shri Ram.",
+      "after": "The preceding verse evokes Hanuman Ji uprooting Mount Drona and compares the mountain with Mandara. This verse continues with the bringing and returning of the mountain, shifting the focus from its size to the unmatched speed with which Hanuman Ji serves Shri Ram.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा में सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। पिछले पद में हनुमान जी द्रोण पर्वत उखाड़ते हैं और पर्वत की तुलना मंदर से की जाती है। यह पद उसी पर्वत को लाने और वापस ले जाने का वर्णन करता है। यहाँ ध्यान पर्वत के आकार से हटकर उस अतुलनीय गति पर जाता है जिससे हनुमान जी श्रीराम की सेवा करते हैं।",
+      "after": "पिछले पद में हनुमान जी द्रोण पर्वत उखाड़ते हैं और पर्वत की तुलना मंदर से की जाती है। यह पद उसी पर्वत को लाने और वापस ले जाने का वर्णन करता है। यहाँ ध्यान पर्वत के आकार से हटकर उस अतुलनीय गति पर जाता है जिससे हनुमान जी श्रीराम की सेवा करते हैं।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-10",
+      "field": "meaning",
+      "before": "",
+      "after": "He brought it and took it back; he came and went at the speed of thought. He left the mind behind; his speed has no equal.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "transliteration",
+      "before": "aṇupāsoni brahmāṃḍāevaḍhā hota jātase । tayāsī tuḷaṇā kaisī meru mandāra dhākuṭe ॥ ११ ॥",
+      "after": "aṇupāsōni brahmāṁḍāēvaḍhā hōta jātasē । tayāsī tuḷaṇā kaisī mēru maṁdāra dhākuṭē ॥ 11 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.0.roman",
+      "before": "aṇupāsoni",
+      "after": "aṇupāsōni",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.1.roman",
+      "before": "brahmāṃḍāevaḍhā",
+      "after": "brahmāṁḍāēvaḍhā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.2.roman",
+      "before": "hota",
+      "after": "hōta",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.3.roman",
+      "before": "jātase",
+      "after": "jātasē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.7.roman",
+      "before": "meru",
+      "after": "mēru",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.8.roman",
+      "before": "mandāra",
+      "after": "maṁdāra",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "word_meanings.9.roman",
+      "before": "dhākuṭe",
+      "after": "dhākuṭē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "अणुपासोनि",
+          "phonetic": "a-ṇu-pā-so-ni",
+          "emphasis": "keep pā long"
+        },
+        {
+          "word": "ब्रह्मांडाएवढा",
+          "phonetic": "brah-māṇ-ḍā-e-va-ḍhā",
+          "emphasis": "keep ḍā and e distinct"
+        },
+        {
+          "word": "होत",
+          "phonetic": "ho-t",
+          "emphasis": "finish on t without adding a vowel"
+        },
+        {
+          "word": "जातसे",
+          "phonetic": "jā-ta-se",
+          "emphasis": "keep jā long"
+        },
+        {
+          "word": "तयासी",
+          "phonetic": "ta-yā-sī",
+          "emphasis": "keep yā and sī long"
+        },
+        {
+          "word": "तुळणा",
+          "phonetic": "tu-ḷa-ṇā",
+          "emphasis": "distinguish retroflex ḷ and ṇ"
+        },
+        {
+          "word": "कैसी",
+          "phonetic": "kai-sī",
+          "emphasis": "keep sī long"
+        },
+        {
+          "word": "मेरु",
+          "phonetic": "me-ru",
+          "emphasis": "keep the final u short"
+        },
+        {
+          "word": "मंदार",
+          "phonetic": "man-dār",
+          "emphasis": "keep dār long"
+        },
+        {
+          "word": "धाकुटे",
+          "phonetic": "dhā-ku-ṭe",
+          "emphasis": "keep dhā long and ṭ retroflex"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "story.en",
+      "before": "The *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is a Marathi hymn traditionally attributed to the seventeenth-century Samarth Ramdas. After the preceding verses evoke Hanuman Ji lifting Mount Drona and carrying it with unmatched speed, this verse shifts from what he carries to the scale of his own form. Meru and Mandara serve as familiar images of immensity; even they seem small beside him.",
+      "after": "After the preceding verses evoke Hanuman Ji lifting Mount Drona and carrying it with unmatched speed, this verse shifts from what he carries to the scale of his own form. Meru and Mandara serve as familiar images of immensity; even they seem small beside him.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "story.hi",
+      "before": "*मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, सत्रहवीं शताब्दी के समर्थ रामदास से परंपरागत रूप से जुड़ा मराठी स्तोत्र है। पिछले पदों में हनुमान जी के द्रोण पर्वत को उठाने और बेजोड़ गति से ले जाने का वर्णन है; यहाँ ध्यान उनके अपने रूप के विस्तार पर जाता है। विशालता के प्रतीक मेरु और मंदार भी उनके सामने छोटे पड़ जाते हैं।",
+      "after": "पिछले पदों में हनुमान जी के द्रोण पर्वत को उठाने और बेजोड़ गति से ले जाने का वर्णन है; यहाँ ध्यान उनके अपने रूप के विस्तार पर जाता है। विशालता के प्रतीक मेरु और मंदार भी उनके सामने छोटे पड़ जाते हैं।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-11",
+      "field": "meaning",
+      "before": "**अणुपासोनि** gives the starting point, “from the size of an atom,” and **ब्रह्मांडाएवढा** gives the scale reached, “as large as the universe.” **होत जातसे** expresses an ongoing change: Hanuman Ji goes on growing. **तयासी तुळणा कैसी** asks how anything can compare with him, and **मेरु मंदार धाकुटे** answers through an image: even Meru and Mandara are small beside him. **अणुपासोनि** आरंभिक आकार बताता है—अणु जितना छोटा—और **ब्रह्मांडाएवढा** विस्तार की सीमा बताता है—ब्रह्मांड जितना बड़ा। **होत जातसे** में बढ़ते जाने का भाव है। **तयासी तुळणा कैसी** का आशय है, “उनसे तुलना कैसे हो?” **मेरु मंदार धाकुटे** बताता है कि हनुमान जी के सामने मेरु और मंदार भी छोटे हैं।",
+      "after": "Starting from the size of an atom, Hanuman Ji grows to be as large as the universe. How can anything compare with him? Meru and Mandara are small beside him.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "transliteration",
+      "before": "brahmāṃḍābhovate veḍhe vajrapuccheṃ karūṃ śake । tayāsī tuḷaṇā kaiṃcī brahmāṃḍīṃ pāhatāṃ nase ॥ १२ ॥",
+      "after": "brahmāṁḍābhōvatē vēḍhē vajrapucchēṁ karūṁ śakē । tayāsī tuḷaṇā kaiṁcī brahmāṁḍīṁ pāhatāṁ nasē ॥ 12 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.0.roman",
+      "before": "brahmāṃḍābhovate",
+      "after": "brahmāṁḍābhōvatē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.1.roman",
+      "before": "veḍhe",
+      "after": "vēḍhē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.2.roman",
+      "before": "vajrapuccheṃ",
+      "after": "vajrapucchēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.3.roman",
+      "before": "karūṃ",
+      "after": "karūṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.4.roman",
+      "before": "śake",
+      "after": "śakē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.7.roman",
+      "before": "kaiṃcī",
+      "after": "kaiṁcī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.8.roman",
+      "before": "brahmāṃḍīṃ",
+      "after": "brahmāṁḍīṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.9.roman",
+      "before": "pāhatāṃ",
+      "after": "pāhatāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "word_meanings.10.roman",
+      "before": "nase",
+      "after": "nasē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "ब्रह्मांडाभोवते",
+          "phonetic": "brah-māṇ-ḍā-bho-va-te",
+          "emphasis": "long ā in māṇ and ḍā"
+        },
+        {
+          "word": "वेढे",
+          "phonetic": "ve-ḍhe",
+          "emphasis": "retroflex ḍh with a puff of breath"
+        },
+        {
+          "word": "वज्रपुच्छें",
+          "phonetic": "vaj-ra-puc-cheṃ",
+          "emphasis": "short u; nasalize final e"
+        },
+        {
+          "word": "करूं",
+          "phonetic": "ka-rūṃ",
+          "emphasis": "long, nasalized final ū"
+        },
+        {
+          "word": "शके",
+          "phonetic": "śa-ke",
+          "emphasis": "begin with a soft sh sound"
+        },
+        {
+          "word": "तयासी",
+          "phonetic": "ta-yā-sī",
+          "emphasis": "long ā and ī"
+        },
+        {
+          "word": "तुळणा",
+          "phonetic": "tu-ḷa-ṇā",
+          "emphasis": "retroflex ḷ and ṇ; long final ā"
+        },
+        {
+          "word": "कैंची",
+          "phonetic": "kaiṃ-cī",
+          "emphasis": "nasal sound before c; long final ī"
+        },
+        {
+          "word": "ब्रह्मांडीं",
+          "phonetic": "brah-māṇ-ḍīṃ",
+          "emphasis": "retroflex ṇ and ḍ; long, nasalized final ī"
+        },
+        {
+          "word": "पाहतां",
+          "phonetic": "pā-ha-tāṃ",
+          "emphasis": "long ā in pā and tāṃ; nasalize the last vowel"
+        },
+        {
+          "word": "नसे",
+          "phonetic": "na-se",
+          "emphasis": "keep the final e clear and steady"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century Samarth Ramdas. This verse belongs to a sequence that praises Hanuman Ji through cosmic imagery; the following verse recalls his reaching toward the Sun. Here, the poet imagines even the universe encircled by his tail, then says that within that same universe no equal can be found. The image conveys devotional wonder rather than a physical measurement or a separate narrative episode.",
+      "after": "This verse belongs to a sequence that praises Hanuman Ji through cosmic imagery; the following verse recalls his reaching toward the Sun. Here, the poet imagines even the universe encircled by his tail, then says that within that same universe no equal can be found. The image conveys devotional wonder rather than a physical measurement or a separate narrative episode.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यह पद उस क्रम का हिस्सा है जिसमें हनुमान जी की महिमा विराट बिंबों से कही गई है; अगले पद में उनके सूर्य की ओर बढ़ने का स्मरण आता है। यहाँ कवि पहले उनकी पूँछ से ब्रह्मांड को घिरा हुआ कल्पित करता है, फिर कहता है कि उसी ब्रह्मांड में उनकी बराबरी का कोई नहीं मिलता। यह भक्ति के विस्मय की अभिव्यक्ति है, कोई भौतिक माप या अलग कथा-प्रसंग नहीं।",
+      "after": "यह पद उस क्रम का हिस्सा है जिसमें हनुमान जी की महिमा विराट बिंबों से कही गई है; अगले पद में उनके सूर्य की ओर बढ़ने का स्मरण आता है। यहाँ कवि पहले उनकी पूँछ से ब्रह्मांड को घिरा हुआ कल्पित करता है, फिर कहता है कि उसी ब्रह्मांड में उनकी बराबरी का कोई नहीं मिलता। यह भक्ति के विस्मय की अभिव्यक्ति है, कोई भौतिक माप या अलग कथा-प्रसंग नहीं।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-12",
+      "field": "meaning",
+      "before": "",
+      "after": "With his vajra-like tail, Hanuman Ji can form coils around the universe. What comparison could there be with him? Look throughout the universe, and none is found.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "transliteration",
+      "before": "ārakta dekhileṃ ḍoḷāṃ grāsileṃ sūryamaṃḍaḷā । vāḍhatāṃ vāḍhatāṃ vāḍhe bhedileṃ śūnyamaṃḍaḷā ॥ १३ ॥",
+      "after": "ārakta dēkhilēṁ ḍōḷāṁ grāsilēṁ sūryamaṁḍaḷā । vāḍhatāṁ vāḍhatāṁ vāḍhē bhēdilēṁ śūnyamaṁḍaḷā ॥ 13 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.1.roman",
+      "before": "dekhileṃ",
+      "after": "dēkhilēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.2.roman",
+      "before": "ḍoḷāṃ",
+      "after": "ḍōḷāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.3.roman",
+      "before": "grāsileṃ",
+      "after": "grāsilēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.4.roman",
+      "before": "sūryamaṃḍaḷā",
+      "after": "sūryamaṁḍaḷā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.5.roman",
+      "before": "vāḍhatāṃ",
+      "after": "vāḍhatāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.6.roman",
+      "before": "vāḍhatāṃ",
+      "after": "vāḍhatāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.7.roman",
+      "before": "vāḍhe",
+      "after": "vāḍhē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.8.roman",
+      "before": "bhedileṃ",
+      "after": "bhēdilēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "word_meanings.9.roman",
+      "before": "śūnyamaṃḍaḷā",
+      "after": "śūnyamaṁḍaḷā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "आरक्त",
+          "phonetic": "ā-rak-ta",
+          "emphasis": "keep the initial ā long"
+        },
+        {
+          "word": "देखिलें",
+          "phonetic": "de-khi-lẽ",
+          "emphasis": "aspirate kh and nasalize the final e"
+        },
+        {
+          "word": "डोळां",
+          "phonetic": "ḍo-ḷā̃",
+          "emphasis": "use retroflex ḍ and ḷ, and nasalize the final ā"
+        },
+        {
+          "word": "ग्रासिलें",
+          "phonetic": "grā-si-lẽ",
+          "emphasis": "keep ā long and nasalize the final e"
+        },
+        {
+          "word": "सूर्यमंडळा",
+          "phonetic": "sūr-ya-maṇ-ḍa-ḷā",
+          "emphasis": "keep ū long and curl the tongue back for ṇ, ḍ, and ḷ"
+        },
+        {
+          "word": "वाढतां",
+          "phonetic": "vā-ḍha-tā̃",
+          "emphasis": "aspirate the retroflex ḍh and nasalize the final ā"
+        },
+        {
+          "word": "वाढतां",
+          "phonetic": "vā-ḍha-tā̃",
+          "emphasis": "repeat with the same retroflex ḍh and nasalized ā"
+        },
+        {
+          "word": "वाढे",
+          "phonetic": "vā-ḍhe",
+          "emphasis": "keep ā long and aspirate the retroflex ḍh"
+        },
+        {
+          "word": "भेदिलें",
+          "phonetic": "bhe-di-lẽ",
+          "emphasis": "aspirate bh and nasalize the final e"
+        },
+        {
+          "word": "शून्यमंडळा",
+          "phonetic": "śūn-ya-maṇ-ḍa-ḷā",
+          "emphasis": "keep ū long and distinguish the n in śūn from the retroflex ṇ in maṇ"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "story.hi",
+      "before": "यह पद मराठी *मारुति स्तोत्र* का है, जिसे *भीमरूपी महारुद्र* भी कहा जाता है और जो परंपरा से सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। यह हनुमान जी के सूर्य तक पहुँचने की कथा का स्मरण कराता है और अरुण सूर्यबिंब को निगलने का चित्र प्रस्तुत करता है। पिछले पदों की तरह यहाँ भी विराटता दिखाने के लिए आकाशीय बिंबों का प्रयोग है, किसी भौतिक माप का वर्णन नहीं।",
+      "after": "यह हनुमान जी के सूर्य तक पहुँचने की कथा का स्मरण कराता है और अरुण सूर्यबिंब को निगलने का चित्र प्रस्तुत करता है। पिछले पदों की तरह यहाँ भी विराटता दिखाने के लिए आकाशीय बिंबों का प्रयोग है, किसी भौतिक माप का वर्णन नहीं।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "story.en",
+      "before": "",
+      "after": "This verse recalls the story of Hanuman Ji reaching the Sun and pictures him swallowing its ruddy disc. Repeated words for growth continue the cosmic imagery of the preceding verses. The hymn does not give physical measurements or narrate the whole childhood episode.",
+      "reason": "Supply the missing English textual context."
+    },
+    {
+      "verse_id": "shloka-13",
+      "field": "meaning",
+      "before": "",
+      "after": "With his eyes he saw the ruddy orb and swallowed the Sun’s disc. Growing and growing, he grows larger; he pierced the expanse of the sky.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "transliteration",
+      "before": "dhanadhānya paśuvṛddhī putrapautra samagrahī । pāvatī rūpavidyādī stotrapāṭheṃ karūniyāṃ ॥ १४ ॥",
+      "after": "dhanadhānya paśuvr̥ddhī putrapautra samagrahī । pāvatī rūpavidyādī stōtrapāṭhēṁ karūniyāṁ ॥ 14 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "word_meanings.1.roman",
+      "before": "paśuvṛddhī",
+      "after": "paśuvr̥ddhī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "word_meanings.6.roman",
+      "before": "stotrapāṭheṃ",
+      "after": "stōtrapāṭhēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "word_meanings.7.roman",
+      "before": "karūniyāṃ",
+      "after": "karūniyāṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "धनधान्य",
+          "phonetic": "dha-na-dhā-nya",
+          "emphasis": "no fixed stress; hold dhā long"
+        },
+        {
+          "word": "पशुवृद्धी",
+          "phonetic": "pa-śu-vṛd-dhī",
+          "emphasis": "no fixed stress; keep d-dh distinct and hold dhī long"
+        },
+        {
+          "word": "पुत्रपौत्र",
+          "phonetic": "pu-tra-pau-tra",
+          "emphasis": "no fixed stress; keep pau together in one syllable"
+        },
+        {
+          "word": "समग्रही",
+          "phonetic": "sa-ma-gra-hī",
+          "emphasis": "no fixed stress; hold hī long"
+        },
+        {
+          "word": "पावती",
+          "phonetic": "pā-va-tī",
+          "emphasis": "no fixed stress; hold pā and tī long"
+        },
+        {
+          "word": "रूपविद्यादी",
+          "phonetic": "rū-pa-vid-yā-dī",
+          "emphasis": "no fixed stress; hold rū, yā, and dī long"
+        },
+        {
+          "word": "स्तोत्रपाठें",
+          "phonetic": "sto-tra-pā-ṭhẽ",
+          "emphasis": "no fixed stress; use a retroflex ṭh and lightly nasalize the ending in a spelling-based reading"
+        },
+        {
+          "word": "करूनियां",
+          "phonetic": "ka-rū-ni-yā̃",
+          "emphasis": "no fixed stress; hold rū and yā long, with light nasalization at the end in a spelling-based reading"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. In the selected seventeen-verse reference, this verse follows the hymn’s sweeping portrayals of Hanuman Ji’s power and turns to the fruits of recitation. It narrates no new episode; instead, it names blessings recognizable in household life, while the hymn’s closing verse brings Hanuman Ji’s devotion to Shri Ram into focus.",
+      "after": "In the selected seventeen-verse reference, this verse follows the hymn’s sweeping portrayals of Hanuman Ji’s power and turns to the fruits of recitation. It narrates no new episode; instead, it names blessings recognizable in household life, while the hymn’s closing verse brings Hanuman Ji’s devotion to Shri Ram into focus.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहा जाता है, परंपरा में सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। चुने हुए सत्रह-पदों वाले पाठ में हनुमान जी की विराट शक्ति के वर्णन के बाद यह पद स्तोत्र-पाठ के फल बताता है। इसमें कोई नई कथा नहीं है; यहाँ गृहस्थ जीवन से जुड़े मंगल फलों का उल्लेख है, जबकि अंतिम पद श्रीराम के प्रति हनुमान जी की भक्ति को केंद्र में रखता है।",
+      "after": "चुने हुए सत्रह-पदों वाले पाठ में हनुमान जी की विराट शक्ति के वर्णन के बाद यह पद स्तोत्र-पाठ के फल बताता है। इसमें कोई नई कथा नहीं है; यहाँ गृहस्थ जीवन से जुड़े मंगल फलों का उल्लेख है, जबकि अंतिम पद श्रीराम के प्रति हनुमान जी की भक्ति को केंद्र में रखता है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-14",
+      "field": "meaning",
+      "before": "",
+      "after": "By reciting the hymn, they obtain wealth and grain, an increase in livestock, sons and grandsons, and beauty, learning, and the like—all in full.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "transliteration",
+      "before": "bhūtapretasamaṃdhādī rogavyādhī samastahī । nāsatī tūṭatī ciṃtā ānaṃdeṃ bhīmadarśaneṃ ॥ १५ ॥",
+      "after": "bhūtaprētasamaṁdhādī rōgavyādhī samastahī । nāsatī tūṭatī ciṁtā ānaṁdēṁ bhīmadarśanēṁ ॥ 15 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.0.roman",
+      "before": "bhūtapretasamaṃdhādī",
+      "after": "bhūtaprētasamaṁdhādī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.1.roman",
+      "before": "rogavyādhī",
+      "after": "rōgavyādhī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.5.roman",
+      "before": "ciṃtā",
+      "after": "ciṁtā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.6.roman",
+      "before": "ānaṃdeṃ",
+      "after": "ānaṁdēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "word_meanings.7.roman",
+      "before": "bhīmadarśaneṃ",
+      "after": "bhīmadarśanēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "भूतप्रेतसमंधादी",
+          "phonetic": "bhū-ta-pre-ta-sa-man-dhā-dī",
+          "emphasis": "no fixed stress; hold ū, ā, and ī"
+        },
+        {
+          "word": "रोगव्याधी",
+          "phonetic": "ro-ga-vyā-dhī",
+          "emphasis": "no fixed stress; hold ā and ī"
+        },
+        {
+          "word": "समस्तही",
+          "phonetic": "sa-mas-ta-hī",
+          "emphasis": "no fixed stress; hold the final ī"
+        },
+        {
+          "word": "नासती",
+          "phonetic": "nā-sa-tī",
+          "emphasis": "no fixed stress; hold ā and ī"
+        },
+        {
+          "word": "तूटती",
+          "phonetic": "tū-ṭa-tī",
+          "emphasis": "no fixed stress; curl the tongue back for ṭ"
+        },
+        {
+          "word": "चिंता",
+          "phonetic": "chin-tā",
+          "emphasis": "no fixed stress; ch as in “chair,” with a long final ā"
+        },
+        {
+          "word": "आनंदें",
+          "phonetic": "ā-nan-dẽ",
+          "emphasis": "no fixed stress; ẽ marks the traditional written nasal ending"
+        },
+        {
+          "word": "भीमदर्शनें",
+          "phonetic": "bhī-ma-dar-sha-nẽ",
+          "emphasis": "no fixed stress; hold ī, and note the traditional written nasal ending"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "story.en",
+      "before": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century Samarth Ramdas. Near the close of the seventeen-verse recension, this verse follows a list of the fruits of recitation and turns to relief from affliction and worry. It does not tell a new episode; it shows what beholding Hanuman Ji’s mighty form means to a devotee.",
+      "after": "Near the close of the seventeen-verse recension, this verse follows a list of the fruits of recitation and turns to relief from affliction and worry. It does not tell a new episode; it shows what beholding Hanuman Ji’s mighty form means to a devotee.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "story.hi",
+      "before": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहते हैं, परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। सत्रह पदों वाले इस पाठ के अंतिम भाग में, पाठ के फल गिनाने के बाद, यह पद पीड़ा और चिंता से राहत की बात करता है। इसमें कोई नई कथा नहीं कही गई है; यह बताता है कि हनुमान जी के भीम रूप के दर्शन भक्त को कैसे आश्वस्त करते हैं।",
+      "after": "सत्रह पदों वाले इस पाठ के अंतिम भाग में, पाठ के फल गिनाने के बाद, यह पद पीड़ा और चिंता से राहत की बात करता है। इसमें कोई नई कथा नहीं कही गई है; यह बताता है कि हनुमान जी के भीम रूप के दर्शन भक्त को कैसे आश्वस्त करते हैं।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-15",
+      "field": "meaning",
+      "before": "भूतप्रेतसमंधादी names spirits from traditional belief, with आदी meaning “and the like.” रोगव्याधी adds diseases and ailments, and समस्तही gathers them together emphatically: “all of them.” नासती says these afflictions disappear, while तूटती चिंता pictures worry as something that breaks. आनंदें conveys joy, and the older Marathi instrumental form भीमदर्शनें means “through beholding the awe-inspiring form,” here the form of Hanuman Ji.",
+      "after": "Ghosts, departed spirits, samandha spirits and the like, and diseases and ailments—all disappear. Worry breaks, with joy, at the sight of Hanuman Ji’s awe-inspiring form.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "transliteration",
+      "before": "he dharā paṃdharā ślokī lābhalī śobhalī barī । dṛḍhadeho niḥsaṃdeho saṃkhyā caṃdrakaḷā guṇeṃ ॥ १६ ॥",
+      "after": "hē dharā paṁdharā ślōkī lābhalī śōbhalī barī । dr̥ḍhadēhō ni:saṁdēhō saṁkhyā caṁdrakaḷā guṇēṁ ॥ 16 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.0.roman",
+      "before": "he",
+      "after": "hē",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.2.roman",
+      "before": "paṃdharā",
+      "after": "paṁdharā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.3.roman",
+      "before": "ślokī",
+      "after": "ślōkī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.5.roman",
+      "before": "śobhalī",
+      "after": "śōbhalī",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.7.roman",
+      "before": "dṛḍhadeho",
+      "after": "dr̥ḍhadēhō",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.8.roman",
+      "before": "niḥsaṃdeho",
+      "after": "ni:saṁdēhō",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.9.roman",
+      "before": "saṃkhyā",
+      "after": "saṁkhyā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.10.roman",
+      "before": "caṃdrakaḷā",
+      "after": "caṁdrakaḷā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.11.roman",
+      "before": "guṇeṃ",
+      "after": "guṇēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "हे",
+          "phonetic": "he",
+          "emphasis": "keep e steady"
+        },
+        {
+          "word": "धरा",
+          "phonetic": "dha-rā",
+          "emphasis": "breathe out on dh; sustain ā"
+        },
+        {
+          "word": "पंधरा",
+          "phonetic": "pan-dha-rā",
+          "emphasis": "use dental n and dh; sustain ā"
+        },
+        {
+          "word": "श्लोकी",
+          "phonetic": "ślo-kī",
+          "emphasis": "keep śl together; sustain ī"
+        },
+        {
+          "word": "लाभली",
+          "phonetic": "lā-bha-lī",
+          "emphasis": "sustain ā and ī; breathe out on bh"
+        },
+        {
+          "word": "शोभली",
+          "phonetic": "śo-bha-lī",
+          "emphasis": "keep o steady; sustain ī"
+        },
+        {
+          "word": "बरी",
+          "phonetic": "ba-rī",
+          "emphasis": "sustain ī"
+        },
+        {
+          "word": "दृढदेहो",
+          "phonetic": "dṛ-ḍha-de-ho",
+          "emphasis": "curl the tongue back for ḍh"
+        },
+        {
+          "word": "नि:संदेहो",
+          "phonetic": "niḥ-san-de-ho",
+          "emphasis": "keep ḥ light and n dental"
+        },
+        {
+          "word": "संख्या",
+          "phonetic": "saṅ-khyā",
+          "emphasis": "use the ng sound before kh; sustain ā"
+        },
+        {
+          "word": "चंद्रकळा",
+          "phonetic": "can-dra-ka-ḷā",
+          "emphasis": "curl the tongue back for Marathi ḷ"
+        },
+        {
+          "word": "गुणें",
+          "phonetic": "gu-ṇẽ",
+          "emphasis": "curl the tongue back for ṇ; lightly nasalize e"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.en",
+      "before": "This is a closing verse of the Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra* and traditionally attributed to the seventeenth-century Samarth Ramdas. Rather than recounting another deed of Hanuman Ji, it turns to the hymn itself and evokes the lunar digits to mark its count. “Fifteen verses” is the text’s own description; the selected Chinmaya edition contains seventeen numbered verses, and the internal count is not a reason to omit or renumber any of them.",
+      "after": "Rather than recounting another deed of Hanuman Ji, it turns to the hymn itself and evokes the lunar digits to mark its count. “Fifteen verses” is the text’s own description; the selected Chinmaya edition contains seventeen numbered verses, and the internal count is not a reason to omit or renumber any of them.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.hi",
+      "before": "यह मराठी *मारुति स्तोत्र* का एक समापन पद है। *भीमरूपी महारुद्र* नाम से भी प्रचलित यह स्तोत्र परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यहाँ हनुमान जी का कोई नया पराक्रम नहीं बताया गया है; पद स्वयं स्तोत्र की ओर लौटता है और चंद्रकलाओं के संकेत से उसकी संख्या बताता है। “पंद्रह श्लोक” पाठ का अपना कथन है; चुने हुए चिन्मय संस्करण में सत्रह क्रमांकित पद हैं, इसलिए इस कथन के आधार पर किसी पद को हटाना या उसका क्रमांक बदलना उचित नहीं है।",
+      "after": "यहाँ हनुमान जी का कोई नया पराक्रम नहीं बताया गया है; पद स्वयं स्तोत्र की ओर लौटता है और चंद्रकलाओं के संकेत से उसकी संख्या बताता है। “पंद्रह श्लोक” पाठ का अपना कथन है; चुने हुए चिन्मय संस्करण में सत्रह क्रमांकित पद हैं, इसलिए इस कथन के आधार पर किसी पद को हटाना या उसका क्रमांक बदलना उचित नहीं है।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "title_en",
+      "before": "The Fifteen-Verse Hymn",
+      "after": "Taking the Hymn to Heart",
+      "reason": "Avoid presenting the collection as fifteen verses when the selected source numbers seventeen."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "title_hi",
+      "before": "पंद्रह श्लोकों की स्तुति",
+      "after": "स्तोत्र को हृदय में धारण करना",
+      "reason": "Keep the title consistent with the selected seventeen-verse text."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.10.meaning.en",
+      "before": "lunar digits or portions, associated here with fifteen",
+      "after": "lunar digits or portions; the text invokes their count",
+      "reason": "Do not assert an unsupported equation between fifteen and the lunar digits."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "word_meanings.10.meaning.hi",
+      "before": "चंद्रमा की कलाएँ, यहाँ पंद्रह की संख्या के संकेत के रूप में",
+      "after": "चंद्रमा की कलाएँ; पाठ में उनकी संख्या का संकेत",
+      "reason": "Do not assert an unsupported equation between fifteen and the lunar digits."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.en",
+      "before": "Rather than recounting another deed of Hanuman Ji, it turns to the hymn itself and evokes the lunar digits to mark its count. “Fifteen verses” is the text’s own description; the selected Chinmaya edition contains seventeen numbered verses, and the internal count is not a reason to omit or renumber any of them.",
+      "after": "The hymn turns to its own recitation and invokes the lunar digits in connection with its count. “Fifteen verses” is the wording of this verse, while the selected Chinmaya reference numbers seventeen. Both are preserved; the discrepancy alone does not establish which verses, if any, were added later.",
+      "reason": "Explain the source count without inventing textual history."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "story.hi",
+      "before": "यहाँ हनुमान जी का कोई नया पराक्रम नहीं बताया गया है; पद स्वयं स्तोत्र की ओर लौटता है और चंद्रकलाओं के संकेत से उसकी संख्या बताता है। “पंद्रह श्लोक” पाठ का अपना कथन है; चुने हुए चिन्मय संस्करण में सत्रह क्रमांकित पद हैं, इसलिए इस कथन के आधार पर किसी पद को हटाना या उसका क्रमांक बदलना उचित नहीं है।",
+      "after": "यहाँ स्तोत्र अपने पाठ की ओर लौटता है और संख्या के संबंध में चंद्रकलाओं का संकेत देता है। “पंद्रह श्लोक” इसी पद का कथन है, जबकि चुने हुए चिन्मय स्रोत में सत्रह पद क्रमांकित हैं। दोनों यथावत् हैं; केवल इस अंतर से यह तय नहीं होता कि कोई पद बाद में जोड़ा गया था या नहीं।",
+      "reason": "Explain the source count without inventing textual history."
+    },
+    {
+      "verse_id": "shloka-16",
+      "field": "meaning",
+      "before": "",
+      "after": "Hold on to this fifteen-verse hymn, now received, lovely and good. The body becomes firm, without doubt; the number accords with the lunar digits.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "transliteration",
+      "before": "rāmadāsīṃ agragaṇyū kapikuḷāsi maṃḍaṇū । rāmarūpīṃ aṃtarātmā darśaneṃ doṣa nāsatī ॥ १७ ॥",
+      "after": "rāmadāsīṁ agragaṇyū kapikuḷāsi maṁḍaṇū । rāmarūpīṁ aṁtarātmā darśanēṁ dōṣa nāsatī ॥ 17 ॥",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged Marathi source; this is not a pronunciation transcription."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.0.roman",
+      "before": "rāmadāsīṃ",
+      "after": "rāmadāsīṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.3.roman",
+      "before": "maṃḍaṇū",
+      "after": "maṁḍaṇū",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.4.roman",
+      "before": "rāmarūpīṃ",
+      "after": "rāmarūpīṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.5.roman",
+      "before": "aṃtarātmā",
+      "after": "aṁtarātmā",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.6.roman",
+      "before": "darśaneṃ",
+      "after": "darśanēṁ",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "word_meanings.7.roman",
+      "before": "doṣa",
+      "after": "dōṣa",
+      "reason": "Derive ISO 15919 from the exact source token."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "रामदासीं",
+          "phonetic": "rā-ma-dā-sī̃",
+          "emphasis": "no fixed stress; gently nasalize final ī"
+        },
+        {
+          "word": "अग्रगण्यू",
+          "phonetic": "a-gra-ga-ṇyū",
+          "emphasis": "no fixed stress; curl the tongue for ṇ and hold ū"
+        },
+        {
+          "word": "कपिकुळासि",
+          "phonetic": "ka-pi-ku-ḷā-si",
+          "emphasis": "no fixed stress; curl the tongue for ḷ and keep final i short"
+        },
+        {
+          "word": "मंडणू",
+          "phonetic": "maṇ-ḍa-ṇū",
+          "emphasis": "no fixed stress; use retroflex ṇ and ḍ and hold final ū"
+        },
+        {
+          "word": "रामरूपीं",
+          "phonetic": "rā-ma-rū-pī̃",
+          "emphasis": "no fixed stress; hold ū and gently nasalize final ī"
+        },
+        {
+          "word": "अंतरात्मा",
+          "phonetic": "an-ta-rāt-mā",
+          "emphasis": "no fixed stress; keep both ā vowels long"
+        },
+        {
+          "word": "दर्शनें",
+          "phonetic": "dar-śa-nẽ",
+          "emphasis": "no fixed stress; gently nasalize final e"
+        },
+        {
+          "word": "दोष",
+          "phonetic": "doṣ",
+          "emphasis": "single syllable; use retroflex ṣ"
+        },
+        {
+          "word": "नासती",
+          "phonetic": "nā-sa-tī",
+          "emphasis": "no fixed stress; keep ā and ī long"
+        }
+      ],
+      "after": [],
+      "reason": "Defer pronunciation coaching to the Marathi review in issue #109; retain spelling-based transliteration for #89."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "story.en",
+      "before": "This is the closing verse of the seventeen-verse Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra* and traditionally attributed to the seventeenth-century Samarth Ramdas. After earlier verses celebrate the strength and exploits of Hanuman Ji, the closing verse turns to his place among Shri Ram’s servants and the devotion that animates his service. Here रामदासीं means “among the servants of Shri Ram”; it is not a reference to the poet as the master of Hanuman Ji.",
+      "after": "After earlier verses celebrate the strength and exploits of Hanuman Ji, the closing verse turns to his place among Shri Ram’s servants and the devotion that animates his service. Here रामदासीं means “among the servants of Shri Ram”; it is not a reference to the poet as the master of Hanuman Ji.",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "story.hi",
+      "before": "यह सत्रह पदों वाले मराठी *मारुति स्तोत्र* का अंतिम पद है। *भीमरूपी महारुद्र* के नाम से भी प्रसिद्ध यह स्तोत्र परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। पहले के पदों में हनुमान जी के बल और पराक्रम का वर्णन है; अंतिम पद उनकी रामभक्ति और सेवाभाव पर ध्यान केंद्रित करता है। यहाँ रामदासीं का अर्थ “श्रीराम के सेवकों में” है; यह कवि को हनुमान जी का स्वामी नहीं बताता।",
+      "after": "पहले के पदों में हनुमान जी के बल और पराक्रम का वर्णन है; अंतिम पद उनकी रामभक्ति और सेवाभाव पर ध्यान केंद्रित करता है। यहाँ रामदासीं का अर्थ “श्रीराम के सेवकों में” है; यह कवि को हनुमान जी का स्वामी नहीं बताता।",
+      "reason": "Keep verse-specific context concise; provide attribution once on the collection page and use Ashok Vatika in authored prose."
+    },
+    {
+      "verse_id": "shloka-17",
+      "field": "meaning",
+      "before": "",
+      "after": "Foremost among Shri Ram’s servants, Hanuman Ji is the ornament of the vanara lineage. His inner self is absorbed in Shri Ram’s form; through his darshan, faults disappear.",
+      "reason": "Use the reviewed English literal meaning consistently in the legacy compatibility field."
+    }
+  ]
+}

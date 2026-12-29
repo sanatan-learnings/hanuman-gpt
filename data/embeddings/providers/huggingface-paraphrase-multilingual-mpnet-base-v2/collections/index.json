@@ -112,6 +112,18 @@
         "hi": 21
       },
       "checksum": "8c24960740760ccfe5f339e3d7ee4b0b1d40454aca8b7f1ba660ba0df25bfc0b"
+    },
+    {
+      "collection": "maruti-stotram",
+      "path": "maruti-stotram.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "checksum": "5747c8cabd9bfc6fc09b7725d22106eb0337ce2e5811f2fa21fcbe798e310c74"
     }
   ]
 }

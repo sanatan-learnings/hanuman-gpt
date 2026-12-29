@@ -1,0 +1,515 @@
+{
+  "scope": "Seventeen text-only verses for issue #89. Pilot: 1, 9, 16; subsequent source/literal/context editorial review. No independent Marathi scholarly or pronunciation review claimed. Media deferred to #109.",
+  "requests": [
+    {
+      "verse_id": "shloka-01",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "854e89f4c03ef61e783c6f853515674819aa178b6aa127bd04c31e4872913987",
+      "elapsed_seconds": 19.82,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1339,
+        "input_tokens_details": {
+          "cache_write_tokens": 1336,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1336
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1674,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3013
+      }
+    },
+    {
+      "verse_id": "shloka-02",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "9d054254020f6d68e08665f871711784e8200c2e965ae035540d170e835dd636",
+      "elapsed_seconds": 20.53,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1343,
+        "input_tokens_details": {
+          "cache_write_tokens": 1340,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1340
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1775,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3118
+      }
+    },
+    {
+      "verse_id": "shloka-03",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "f248857013f9babe148dab1abf2a23cf34bf2e3979bebf9c721f8cdff3330d4c",
+      "elapsed_seconds": 18.6,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1343,
+        "input_tokens_details": {
+          "cache_write_tokens": 1340,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1340
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1598,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2941
+      }
+    },
+    {
+      "verse_id": "shloka-04",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "72fd966c3aeca610de8bf690ba9b29d052e714905b12ce96ede9100149c28008",
+      "elapsed_seconds": 19.62,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1340,
+        "input_tokens_details": {
+          "cache_write_tokens": 1337,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1337
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1616,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2956
+      }
+    },
+    {
+      "verse_id": "shloka-05",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "e94c7e3b688cfee3d35cc914a4e0062e7c6888a80b5f24d873a2d0499055a192",
+      "elapsed_seconds": 21.84,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1346,
+        "input_tokens_details": {
+          "cache_write_tokens": 1343,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1343
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1915,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3261
+      }
+    },
+    {
+      "verse_id": "shloka-06",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "68075f83bc291a93099ffdde475c8909c4efcb8dce5ab762e9ce8e40f8dcb5f9",
+      "elapsed_seconds": 20.63,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1351,
+        "input_tokens_details": {
+          "cache_write_tokens": 1348,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1348
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1781,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3132
+      }
+    },
+    {
+      "verse_id": "shloka-07",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "27bd0893a272fd776581cb04b81852327457ad7670b2bd952d5d4329ef25f1ed",
+      "elapsed_seconds": 20.23,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1343,
+        "input_tokens_details": {
+          "cache_write_tokens": 1340,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1340
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1759,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3102
+      }
+    },
+    {
+      "verse_id": "shloka-08",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "3b4f48b3db43d4d8f539e45d97ab1e55b97f28e1d6d61b85a387ff293ff9ffe5",
+      "elapsed_seconds": 18.57,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1342,
+        "input_tokens_details": {
+          "cache_write_tokens": 1339,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1339
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1592,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2934
+      }
+    },
+    {
+      "verse_id": "shloka-09",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "1c050c997865038db6d5b508e41920e78aeab93a7f158a6e58de8cdfcc356bf4",
+      "elapsed_seconds": 22.8,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1348,
+        "input_tokens_details": {
+          "cache_write_tokens": 1345,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1345
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1831,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3179
+      }
+    },
+    {
+      "verse_id": "shloka-10",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "3a859ff1925df142335e64550d0f7d34e13f09b4b8d61bd4470ec4e7ee3a4d95",
+      "elapsed_seconds": 19.61,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1340,
+        "input_tokens_details": {
+          "cache_write_tokens": 1337,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1337
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1676,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3016
+      }
+    },
+    {
+      "verse_id": "shloka-11",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "d042ac954299f594e9496df9d940bfd119aad41822487b4f3a0a2d264ef47de4",
+      "elapsed_seconds": 18.58,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1342,
+        "input_tokens_details": {
+          "cache_write_tokens": 1339,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1339
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1594,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2936
+      }
+    },
+    {
+      "verse_id": "shloka-12",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "18873ccc0b6ce6328490fe97d65095f1b408a1cf903cdff38ae4d00e0c78fd43",
+      "elapsed_seconds": 21.2,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1351,
+        "input_tokens_details": {
+          "cache_write_tokens": 1348,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1348
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1839,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3190
+      }
+    },
+    {
+      "verse_id": "shloka-13",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "dc70a8fd5bbade88b709182d65c2bb87c9b4b8e4e217ede84d7c701fe3f744ce",
+      "elapsed_seconds": 20.95,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1347,
+        "input_tokens_details": {
+          "cache_write_tokens": 1344,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1344
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1809,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3156
+      }
+    },
+    {
+      "verse_id": "shloka-14",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "2d68c18b5f9b9ed12200012ff38a887890a96fce78ec906128442a3a2e85167c",
+      "elapsed_seconds": 18.53,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1339,
+        "input_tokens_details": {
+          "cache_write_tokens": 1336,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1336
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1601,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2940
+      }
+    },
+    {
+      "verse_id": "shloka-15",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "cee5d8b06dfa518f97b15cf9dad85cb3181ae25299e431309b9c956be830d0fb",
+      "elapsed_seconds": 16.73,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1338,
+        "input_tokens_details": {
+          "cache_write_tokens": 1335,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1335
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1440,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2778
+      }
+    },
+    {
+      "verse_id": "shloka-16",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "60385061d9739c5d6840a23e87695832a18213e9a76d0f318d998c8830dab140",
+      "elapsed_seconds": 23.37,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1346,
+        "input_tokens_details": {
+          "cache_write_tokens": 1343,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1343
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1961,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3307
+      }
+    },
+    {
+      "verse_id": "shloka-17",
+      "model": "gpt-6.2-sol",
+      "sdk_version": "0.103.0",
+      "sdk_prompt_sha256": "a1e3f2243c49f1fd91d6d183ed6b75e68c22b11905905df143129c999bd5b15b",
+      "api": "responses",
+      "reasoning_effort": "low",
+      "max_output_tokens": 8192,
+      "http_status": 200,
+      "request_sha256": "0c3b5abe80fcfd0daaec7526efb2e8c6add51ecbe70bd1dae959fa00b073e575",
+      "elapsed_seconds": 18.56,
+      "returned_model": "gpt-6.2-sol",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1339,
+        "input_tokens_details": {
+          "cache_write_tokens": 1336,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1336
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1596,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2935
+      }
+    }
+  ]
+}

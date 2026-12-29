@@ -11,6 +11,13 @@ This directory contains authoritative source texts for sacred verse collections 
 
 ## Files
 
+### Maruti Stotram (Bhimarupi)
+
+- **File**: [maruti-stotram.txt](maruti-stotram.txt)
+- **Source**: [Chinmaya International Foundation](https://chinfo.org/maruti-stotra-bhimrupi-maharudra/), accessed 2026-12-28; original Marathi only, traditionally attributed to Samarth Ramdas.
+- **Structure**: Seventeen numbered two-line verses, with title and closing colophon preserved separately. Verse 16's internal reference to fifteen is retained without changing the seventeen-entry sequence.
+- **Parser**: `./venv/bin/python scripts/parse-maruti-stotram.py`. See [publication notes](../../docs/guides/maruti-stotram-text.md) for readings and review limits.
+
 ### sundar-kaand-wikipedia.txt
 - **Source**: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1
 - **Description**: Sundar Kaand from Ramcharitmanas by Goswami Tulsidas (Wikipedia version)

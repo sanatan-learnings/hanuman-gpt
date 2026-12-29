@@ -1,0 +1,179 @@
+{
+  "devanagari": "ध्वजांगे उचली बाहो आवेशें लोटला पुढें ।\nकाळाग्नी काळरुद्राग्नी देखितां कांपती भयें ॥ ५ ॥",
+  "transliteration": "dhvajāṃge ucalī bāho āveśeṃ loṭalā puḍheṃ । kāḷāgnī kāḷarudrāgnī dekhitāṃ kāṃpatī bhayeṃ ॥ ५ ॥",
+  "title_en": "Hanuman Ji’s Fearless Advance",
+  "title_hi": "हनुमान जी की निर्भीक बढ़त",
+  "phonetic_notes": [
+    {
+      "word": "ध्वजांगे",
+      "phonetic": "dhva-jāṃ-ge",
+      "emphasis": "no fixed stress; keep jā long and carry the nasal into ge"
+    },
+    {
+      "word": "उचली",
+      "phonetic": "u-cha-lī",
+      "emphasis": "no fixed stress; keep final lī long"
+    },
+    {
+      "word": "बाहो",
+      "phonetic": "bā-ho",
+      "emphasis": "no fixed stress; keep bā long"
+    },
+    {
+      "word": "आवेशें",
+      "phonetic": "ā-ve-sheṃ",
+      "emphasis": "no fixed stress; keep initial ā long and nasalize the ending in a traditional reading"
+    },
+    {
+      "word": "लोटला",
+      "phonetic": "lo-ṭa-lā",
+      "emphasis": "no fixed stress; curl the tongue back for ṭ and keep lā long"
+    },
+    {
+      "word": "पुढें",
+      "phonetic": "pu-ḍheṃ",
+      "emphasis": "no fixed stress; use a retroflex, breathy ḍh and nasalize the ending in a traditional reading"
+    },
+    {
+      "word": "काळाग्नी",
+      "phonetic": "kā-ḷāg-nī",
+      "emphasis": "no fixed stress; use retroflex ḷ and keep both ā vowels and final ī long"
+    },
+    {
+      "word": "काळरुद्राग्नी",
+      "phonetic": "kāḷ-ru-drāg-nī",
+      "emphasis": "no fixed stress; use retroflex ḷ and keep dr together"
+    },
+    {
+      "word": "देखितां",
+      "phonetic": "de-khi-tāṃ",
+      "emphasis": "no fixed stress; release kh with a breath and keep tā long and nasal"
+    },
+    {
+      "word": "कांपती",
+      "phonetic": "kāṃ-pa-tī",
+      "emphasis": "no fixed stress; let the nasal close toward m before p and keep tī long"
+    },
+    {
+      "word": "भयें",
+      "phonetic": "bha-yeṃ",
+      "emphasis": "no fixed stress; release bh with a breath and nasalize the ending in a traditional reading"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "ध्वजांगे",
+      "roman": "dhvajāṃge",
+      "meaning": {
+        "en": "with or by the banner-bearing body; the precise construction is uncertain",
+        "hi": "ध्वजधारी देह के साथ या उसके द्वारा; पद का ठीक संबंध स्पष्ट नहीं है"
+      }
+    },
+    {
+      "word": "उचली",
+      "roman": "ucalī",
+      "meaning": {
+        "en": "raises, lifts",
+        "hi": "उठाते हैं"
+      }
+    },
+    {
+      "word": "बाहो",
+      "roman": "bāho",
+      "meaning": {
+        "en": "arm or arms",
+        "hi": "भुजा या भुजाएँ"
+      }
+    },
+    {
+      "word": "आवेशें",
+      "roman": "āveśeṃ",
+      "meaning": {
+        "en": "with fierce ardor, with a surge of energy",
+        "hi": "प्रबल आवेश से, तीव्र जोश में"
+      }
+    },
+    {
+      "word": "लोटला",
+      "roman": "loṭalā",
+      "meaning": {
+        "en": "surged, rushed",
+        "hi": "उमड़कर बढ़े, लपके"
+      }
+    },
+    {
+      "word": "पुढें",
+      "roman": "puḍheṃ",
+      "meaning": {
+        "en": "forward, ahead",
+        "hi": "आगे"
+      }
+    },
+    {
+      "word": "काळाग्नी",
+      "roman": "kāḷāgnī",
+      "meaning": {
+        "en": "the fire of Time or dissolution",
+        "hi": "कालाग्नि, प्रलय की अग्नि"
+      }
+    },
+    {
+      "word": "काळरुद्राग्नी",
+      "roman": "kāḷarudrāgnī",
+      "meaning": {
+        "en": "the fire of Kālarudra, Rudra in his dread aspect",
+        "hi": "कालरुद्र की अग्नि, रुद्र के उग्र रूप की ज्वाला"
+      }
+    },
+    {
+      "word": "देखितां",
+      "roman": "dekhitāṃ",
+      "meaning": {
+        "en": "upon seeing, at the sight of",
+        "hi": "देखते ही, देखकर"
+      }
+    },
+    {
+      "word": "कांपती",
+      "roman": "kāṃpatī",
+      "meaning": {
+        "en": "tremble, quake",
+        "hi": "काँपते हैं, थरथराते हैं"
+      }
+    },
+    {
+      "word": "भयें",
+      "roman": "bhayeṃ",
+      "meaning": {
+        "en": "from fear, in fear",
+        "hi": "भय से, डर के मारे"
+      }
+    }
+  ],
+  "meaning": "",
+  "literal_translation": {
+    "en": "With banner-bearing form, Hanuman Ji raises his arms and surges forward in fierce ardor. At the sight of him, the fire of Time and the fire of Kālarudra tremble with fear.",
+    "hi": "ध्वजधारी रूप में हनुमान जी भुजाएँ उठाते हैं और प्रबल आवेश में आगे लपकते हैं। उन्हें देखते ही कालाग्नि और कालरुद्र की अग्नि भय से काँप उठती हैं।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse reverses the usual relation between fire and fear: even the fires of dissolution tremble before Hanuman Ji. Read devotionally, his fierceness is not anger for its own sake but strength wholly directed toward serving Shri Ram.",
+    "hi": "पद भय की सामान्य दिशा उलट देता है: जिन प्रलयकारी अग्नियों से भय होता है, वे स्वयं हनुमान जी को देखकर काँपती हैं। भक्ति की दृष्टि से उनकी उग्रता निरुद्देश्य क्रोध नहीं, बल्कि श्रीराम की सेवा में लगी शक्ति है।"
+  },
+  "story": {
+    "en": "This verse belongs to the Marathi *Maruti Stotram*, also known by its opening words, *Bhimrupi Maharudra*, and traditionally attributed to the seventeenth-century saint Samarth Ramdas. The selected Chinmaya reference numbers seventeen verses. Here the raised arms and forward surge turn a description of Hanuman Ji’s mighty form into a scene of movement. The trembling fires magnify his presence through devotional imagery; the verse does not identify a specific episode from the Ramayana.",
+    "hi": "यह पद मराठी *मारुति स्तोत्र* का अंश है, जिसे उसके आरंभिक शब्दों के आधार पर *भीमरूपी महारुद्र* भी कहते हैं। यह रचना परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास से जुड़ी है, और चुने गए चिन्मय संदर्भ में इसके सत्रह पद क्रमांकित हैं। यहाँ उठी हुई भुजाएँ और आगे की लपक हनुमान जी के विराट रूप को गतिमान कर देती हैं। काँपती अग्नियाँ उनकी प्रचंडता का भक्तिपरक चित्र हैं; पद रामायण के किसी निश्चित प्रसंग का नाम नहीं लेता।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Let Hanuman Ji’s advance remind you to put your energy into the duty before you. In the spirit of service to Shri Ram, move with resolve rather than letting fear or anger decide your next step.",
+      "hi": "हनुमान जी की आगे बढ़ती छवि से सीखें कि अपनी शक्ति सामने के कर्तव्य में लगाएँ। श्रीराम की सेवा का भाव रखते हुए अगला कदम दृढ़ता से उठाएँ, भय या क्रोध के वश में होकर नहीं।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse before a difficult but necessary conversation or task. Then name one action you can take and begin with it.",
+      "hi": "किसी कठिन लेकिन ज़रूरी बातचीत या काम से पहले इस पद का पाठ करें। फिर एक ऐसा कदम तय करें जिसे आप अभी उठा सकते हैं, और वहीं से शुरू करें।"
+    }
+  },
+  "translation": {
+    "en": "With banner-bearing form, Hanuman Ji raises his arms and surges forward in fierce ardor. At the sight of him, the fire of Time and the fire of Kālarudra tremble with fear."
+  }
+}

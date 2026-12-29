@@ -1,6 +1,7 @@
 ---
 verse_number: 2
 verse_type: shloka
+source_language: sa
 devanagari: 'नान्या स्पृहा रघुपते हृदयेऽस्मदीये
 
   सत्यं वदामि च भवानखिलान्तरात्मा।

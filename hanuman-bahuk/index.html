@@ -13,6 +13,7 @@ title: Hanuman Bahuk
             <span data-lang="en">{{ coll.name_en }}</span>
             <span data-lang="hi">{{ coll.name_hi }}</span>
         </h1>
+        {% include collection-language.html collection=coll %}
         <p class="collection-author-large">
             <span data-lang="en">by {{ coll.author_en }}</span>
             <span data-lang="hi">{{ coll.author_hi }} द्वारा</span>

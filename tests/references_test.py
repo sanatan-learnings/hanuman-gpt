@@ -22,9 +22,9 @@ class ReferencesTests(unittest.TestCase):
         for directory in ['_data', '_includes', '_layouts', '_verses', '_learning', 'sources']:
             (cls.source / directory).mkdir(parents=True)
         cls.write_data('_config.yml', {'url': 'https://example.test', 'baseurl': '/preview', 'collections': {'verses': {'output': True}, 'learning': {'output': True}}})
-        for name in ['references.yml', 'collections.yml']:
+        for name in ['references.yml', 'collections.yml', 'source-languages.yml']:
             shutil.copy(ROOT / '_data' / name, cls.source / '_data' / name)
-        for name in ['reference-entry.html', 'collection-reference-link.html']:
+        for name in ['reference-entry.html', 'collection-reference-link.html', 'collection-language.html']:
             shutil.copy(ROOT / '_includes' / name, cls.source / '_includes' / name)
         shutil.copy(ROOT / 'sources/index.html', cls.source / 'sources/index.html')
         cls.write('_layouts/default.html', '{{ content }}')

@@ -44,6 +44,25 @@ certify their availability or textual accuracy.
 
 ## Files
 
+### Original language labels
+
+Record the collection's primary original language in `_data/collections.yml`
+as `source_language`, using a language tag listed in `_data/source-languages.yml`.
+Use `additional_source_languages` for distinct passages in another language
+and set `source_language` in those pages' front matter. Sundar Kaand uses
+Awadhi by default and Sanskrit for its three opening shlokas.
+
+The [Learn chapter on the Chalisa](../../_learning/04-understanding-the-hanuman-chalisa.md)
+identifies its language as Awadhi. The saved Sundar Kaand text preserves both
+its Sanskrit opening and the Awadhi that follows. Bajrang Baan is predominantly
+Awadhi, with Braj forms in the [comparative reading](https://bajrangbaanlyrics.co.in/bajrang-baan-lyrics-in-english/).
+Hanuman Bahuk and Sankat Mochan Hanumanashtak are Braj Bhasha (see the
+[Bahuk overview](https://en.wikipedia.org/wiki/Tulsidas) and the
+[Hanumanashtak language notes](https://pramanabharat.com/sankatmochan-hanuman-ashtak/)).
+The two Kavacham collections, Hanuman Stuti and Hanumat Pancharatnam use Sanskrit.
+Maruti Stotram uses Marathi and the selected Hanuman Aarti is catalogued as
+traditional Hindi, following the collection source notes below.
+
 ### Hanuman Aarti
 
 - **File**: [hanuman-aarti.txt](hanuman-aarti.txt)

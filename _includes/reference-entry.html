@@ -21,6 +21,7 @@
         <div class="reference-details-content">
             {% if collection %}<p class="reference-attribution"><span data-lang="en">{{ collection.author_en | escape }}</span><span data-lang="hi">{{ collection.author_hi | escape }}</span></p>{% endif %}
             <p><span data-lang="en">{{ reference.edition.en | escape }}</span><span data-lang="hi">{{ reference.edition.hi | escape }}</span></p>
+            {% include collection-language.html collection=collection %}
             {% if reference.credit %}<p class="reference-credit"><span data-lang="en">{{ reference.credit.en | escape }}</span><span data-lang="hi">{{ reference.credit.hi | escape }}</span></p>{% endif %}
             {% unless reference.collection %}<p><strong><span data-lang="en">Used for: </span><span data-lang="hi">उपयोग: </span></strong><span data-lang="en">{{ reference.use.en | escape }}</span><span data-lang="hi">{{ reference.use.hi | escape }}</span></p>{% endunless %}
             <p class="reference-note"><span data-lang="en">{{ reference.note.en | escape }}</span><span data-lang="hi">{{ reference.note.hi | escape }}</span></p>

@@ -1,6 +1,7 @@
 ---
 verse_number: 3
 verse_type: shloka
+source_language: sa
 devanagari: 'अतुलितबलधामं हेमशैलाभदेहं
 
   दनुजवनकृशानुं ज्ञानिनामग्रगण्यम्।

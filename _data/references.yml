@@ -27,9 +27,9 @@ references:
     en: Original text and numbering for the published Sundar Kaand entries.
     hi: सुंदर कांड के प्रकाशित पाठ-अंशों का मूल पाठ और क्रमांकन।
   note:
-    en: Only part of the saved text has published reading pages. Source readings and transcription anomalies are
+    en: Three Sanskrit invocations open the Awadhi text. Only part of the saved text has published reading pages. Source readings and transcription anomalies are
       retained; entry boundaries are specific to this project.
-    hi: सहेजे गए पाठ के केवल कुछ अंशों के पठन-पृष्ठ प्रकाशित हैं। स्रोत के पाठ और लिप्यंतरण-दोष यथावत् हैं; पाठ-अंशों
+    hi: अवधी पाठ की शुरुआत संस्कृत के तीन श्लोकों से होती है। सहेजे गए पाठ के केवल कुछ अंशों के पठन-पृष्ठ प्रकाशित हैं। स्रोत के पाठ और लिप्यंतरण-दोष यथावत् हैं; पाठ-अंशों
       का विभाजन इस वेबसाइट की व्यवस्था है।
   links:
   - label: Hindi Wikipedia
@@ -46,8 +46,8 @@ references:
     en: Original text for the Bajrang Baan collection.
     hi: बजरंग बाण संग्रह का मूल पाठ।
   note:
-    en: This identifies the selected web reference, not a critical edition or a universal numbering convention.
-    hi: यह चुने गए वेब-संदर्भ की पहचान है; इसे आलोचनात्मक संस्करण या सभी परंपराओं का समान क्रमांकन न मानें।
+    en: The verse is predominantly Awadhi, with some Braj forms and embedded mantra syllables. Numbering follows the selected web reference.
+    hi: पदों की मुख्य भाषा अवधी है। इनमें ब्रज के कुछ रूप और मंत्राक्षर भी हैं। क्रमांकन चुने हुए वेब-संदर्भ के अनुसार है।
   links:
   - label: Vedpuran PDF
     url: https://vedpuran.net/wp-content/uploads/2021/05/bajrang-baan.pdf

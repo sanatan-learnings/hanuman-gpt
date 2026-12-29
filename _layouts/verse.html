@@ -69,8 +69,18 @@ layout: default
         </div>
         {% endif %}
 
-        <h2 id="original-text"><span data-lang="en">{{ t_en.sections.devanagari }}</span><span data-lang="hi">{{ t_hi.sections.devanagari }}</span></h2>
-        <pre{% if page.source_language %} lang="{{ page.source_language | escape }}"{% endif %}>{{ page.devanagari }}</pre>
+        {% assign original_language_code = page.source_language | default: collection_data.source_language %}
+        {% assign original_language = site.data.source-languages[original_language_code] %}
+        <h2 id="original-text">
+            {% if original_language %}
+                <span data-lang="en">1. Original text ({{ original_language.en }})</span>
+                <span data-lang="hi">1. मूल पाठ ({{ original_language.hi }})</span>
+            {% else %}
+                <span data-lang="en">{{ t_en.sections.devanagari }}</span>
+                <span data-lang="hi">{{ t_hi.sections.devanagari }}</span>
+            {% endif %}
+        </h2>
+        <pre{% if original_language_code %} lang="{{ original_language_code | escape }}"{% endif %}>{{ page.devanagari }}</pre>
 
         <div data-lang="en">
             <h2 id="transliteration">{{ t_en.sections.transliteration }}</h2>

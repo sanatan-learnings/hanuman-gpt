@@ -22,6 +22,7 @@ source_nonverse:
     <div class="collection-banner">
         <span class="collection-icon-large">{{ coll.icon }}</span>
         <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        {% include collection-language.html collection=coll %}
         <p class="collection-description-large"><span data-lang="en">What does it mean to put on a prayer?</span><span data-lang="hi">प्रार्थना को कवच बनाने का क्या अर्थ है?</span></p>
     </div>
     <p class="site-description">

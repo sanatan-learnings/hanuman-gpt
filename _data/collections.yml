@@ -1,5 +1,6 @@
 hanuman-chalisa:
   key: "hanuman-chalisa"
+  source_language: awd
   name_en: "Hanuman Chalisa"
   name_hi: "हनुमान चालीसा"
   author_en: "Goswami Tulsidas"
@@ -13,6 +14,8 @@ hanuman-chalisa:
 
 sundar-kaand:
   key: "sundar-kaand"
+  source_language: awd
+  additional_source_languages: [sa]
   canonical_entries: 598
   transliteration_scheme: iso15919
   name_en: "Sundar Kaand"
@@ -28,6 +31,7 @@ sundar-kaand:
 
 bajrang-baan:
   key: "bajrang-baan"
+  source_language: awd
   name_en: "Bajrang Baan"
   name_hi: "बजरंग बाण"
   author_en: "Goswami Tulsidas"
@@ -41,6 +45,7 @@ bajrang-baan:
 
 hanuman-bahuk:
   key: "hanuman-bahuk"
+  source_language: bra
   count_label_en: "verses"
   count_label_hi: "पद"
   name_en: "Hanuman Bahuk"
@@ -56,6 +61,7 @@ hanuman-bahuk:
 
 sankat-mochan-hanumanashtak:
   key: "sankat-mochan-hanumanashtak"
+  source_language: bra
   count_label_en: "verses"
   count_label_hi: "पद"
   name_en: "Sankat Mochan Hanumanashtak"
@@ -71,6 +77,7 @@ sankat-mochan-hanumanashtak:
 
 hanuman-kavacham:
   key: "hanuman-kavacham"
+  source_language: sa
   count_label_en: "verses"
   count_label_hi: "श्लोक"
   canonical_entries: 17
@@ -90,6 +97,7 @@ hanuman-kavacham:
 
 hanuman-stuti:
   key: "hanuman-stuti"
+  source_language: sa
   count_label_en: "verses"
   count_label_hi: "श्लोक"
   canonical_entries: 4

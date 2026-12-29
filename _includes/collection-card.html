@@ -12,6 +12,7 @@
                     <p class="collection-author"><span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span></p>
                 </div>
             </div>
+            {% include collection-language.html collection=coll %}
             <p class="collection-description"><span data-lang="en">{{ coll.description_en }}</span><span data-lang="hi">{{ coll.description_hi }}</span></p>
             <p class="collection-publication">
                 {% assign label_en = coll.count_label_en | default: 'entries' %}

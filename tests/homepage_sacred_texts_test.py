@@ -29,9 +29,10 @@ class SacredTextsTests(unittest.TestCase):
 
         data('_config.yml', {'url': 'https://example.test', 'baseurl': '/preview', 'collections': {'verses': {'output': True}, 'learning': {'output': True}}})
         data('_data/chalisa-learning.yml', {'repository': 'example/guide', 'revision': 'a' * 40, 'title': 'Guide', 'credit': 'Authors', 'license': 'CC BY-SA 4.0', 'chapters': []})
-        for name in ['collections-grid.html', 'collection-card.html', 'collection-feature-badge.html', 'collection-feature-status.html']:
+        for name in ['collections-grid.html', 'collection-card.html', 'collection-language.html', 'collection-feature-badge.html', 'collection-feature-status.html']:
             shutil.copy(ROOT / '_includes' / name, source / '_includes' / name)
         shutil.copy(ROOT / '_data/homepage.yml', source / '_data/homepage.yml')
+        shutil.copy(ROOT / '_data/source-languages.yml', source / '_data/source-languages.yml')
         groups = yaml.safe_load((ROOT / '_data/sacred-texts.yml').read_text())
         groups['groups'].append({'id': 'hidden', 'title_en': 'Hidden group', 'collections': ['disabled']})
         data('_data/sacred-texts.yml', groups)
@@ -39,6 +40,7 @@ class SacredTextsTests(unittest.TestCase):
         for key in ['hanuman-chalisa', 'sundar-kaand', 'hanuman-kavacham', 'future-text', 'disabled']:
             collections[key] = {'key': key, 'name_en': key, 'name_hi': 'प्रार्थना', 'author_en': 'Traditional', 'author_hi': 'पारंपरिक', 'description_en': 'An explanation.', 'description_hi': 'एक परिचय।', 'enabled': key != 'disabled', 'text_only': True, 'permalink_base': '/' + key + '/'}
         collections['hanuman-kavacham'].update({'count_label_en': 'verses', 'count_label_hi': 'श्लोक'})
+        collections['sundar-kaand'].update({'source_language': 'awd', 'additional_source_languages': ['sa']})
         data('_data/collections.yml', collections)
         for key in collections:
             ids = ['verse-01', 'verse-02'] if key == 'sundar-kaand' else ['verse-01']
@@ -67,6 +69,10 @@ class SacredTextsTests(unittest.TestCase):
             self.assertEqual([link['href'] for link in page.select('.collection-card-main')], expected)
             self.assertEqual(page.select_one('#texts-more').get_text(' ', strip=True), 'More texts अन्य ग्रंथ')
             self.assertIsNone(page.select_one('#texts-hidden'))
+            mixed = page.select_one('a[href="/preview/sundar-kaand/"] .collection-language')
+            self.assertIn('Awadhi, Sanskrit', mixed.select_one('[data-lang="en"]').get_text())
+            self.assertIn('अवधी, संस्कृत', mixed.select_one('[data-lang="hi"]').get_text())
+            self.assertIsNone(page.select_one('a[href="/preview/future-text/"] .collection-language'))
             for link in page.select('.collection-sections-nav a'):
                 self.assertIsNotNone(page.select_one(link['href']))
 

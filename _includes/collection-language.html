@@ -1,0 +1,7 @@
+{%- assign primary_language = site.data.source-languages[include.collection.source_language] -%}
+{%- if primary_language -%}
+<p class="collection-language">
+    <span data-lang="en">Original language · {{ primary_language.en }}{% for code in include.collection.additional_source_languages %}, {{ site.data.source-languages[code].en }}{% endfor %}</span>
+    <span data-lang="hi">मूल भाषा · {{ primary_language.hi }}{% for code in include.collection.additional_source_languages %}, {{ site.data.source-languages[code].hi }}{% endfor %}</span>
+</p>
+{%- endif -%}

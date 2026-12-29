@@ -1051,6 +1051,11 @@ footer .footer-project-links {
     font-weight: 700;
 }
 
+.collection-language {
+    margin: .35rem 0;
+    font-size: .875rem;
+}
+
 .collection-author {
     font-size: 0.9rem;
     color: #4d4d4d;

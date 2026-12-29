@@ -90,14 +90,27 @@ test('a repository made public fails closed before any private request details a
     assert.equal(issues.length, 0);
 });
 
-test('concurrent submissions create one issue; confirmed retries return a receipt without a duplicate post', async t => {
+test('out-of-order concurrent submissions create one issue; confirmed retries return a receipt without a duplicate post', async t => {
     const { issues } = upstream(t), v = visitor(), body = request();
-    const replies = await Promise.all(Array.from({ length: 8 }, (_, n) => v.send(n ? request() : body)));
+    const submissions = Array.from({ length: 8 }, (_, n) => n ? request() : body);
+    // Model the first request taking longer before admission, without a timer.
+    let releaseFirst;
+    const firstReady = new Promise(resolve => { releaseFirst = resolve; });
+    const pending = submissions.map((submission, index) => index
+        ? v.send(submission) : firstReady.then(() => v.send(submission)));
+    await Promise.race(pending.slice(1));
+    releaseFirst();
+    const replies = await Promise.all(pending);
     assert.equal(replies.filter(reply => reply.status === 201).length, 1);
     assert.equal(replies.filter(reply => reply.status === 429).length, 7);
-    const repeated = await v.send(body);
+    assert.equal(replies[0].status, 429);
+    // Asynchronous work before admission can finish in any order. Retry the
+    // request actually accepted, rather than assuming the first call won.
+    const accepted = submissions[replies.findIndex(reply => reply.status === 201)];
+    assert.deepEqual(await replies.find(reply => reply.status === 201).json(), { receipt: accepted.requestId });
+    const repeated = await v.send(accepted);
     assert.equal(repeated.status, 200);
-    assert.deepEqual(await repeated.json(), { receipt: body.requestId, duplicate: true });
+    assert.deepEqual(await repeated.json(), { receipt: accepted.requestId, duplicate: true });
     assert.equal(issues.length, 1);
 });
 

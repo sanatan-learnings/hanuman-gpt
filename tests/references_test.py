@@ -112,7 +112,11 @@ class ReferencesTests(unittest.TestCase):
     def test_browse_cards_and_compact_disclosures_preserve_visible_source_gaps(self):
         cards = self.page.select('.reference-browse-card')
         self.assertEqual([card['href'] for card in cards], ['#texts', '#background', '#learn-references'])
-        self.assertEqual(len(self.page.select('.reference-details')), 13)
+        registry = yaml.safe_load((ROOT / '_data/references.yml').read_text())['references']
+        self.assertCountEqual(
+            [item.find_parent('article')['id'] for item in self.page.select('.reference-details')],
+            [record['id'] for record in registry],
+        )
         self.assertFalse(any(item.has_attr('open') for item in self.page.select('.reference-details')))
         for key in ['hanuman-chalisa', 'sankat-mochan-hanumanashtak']:
             status = self.page.select_one('#' + key + ' .reference-status')

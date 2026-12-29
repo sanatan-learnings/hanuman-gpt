@@ -176,3 +176,30 @@ maruti-stotram:
   icon: "🚩"
   subdirectory: "maruti-stotram"
   enabled: true
+
+hanuman-aarti:
+  key: "hanuman-aarti"
+  canonical_entries: 12
+  source_language: hi
+  transliteration_scheme: iso15919
+  text_only: true
+  count_label_en: "couplets"
+  count_label_hi: "पद"
+  verse_label_hi: "पद"
+  name_en: "Hanuman Aarti"
+  name_hi: "हनुमान आरती"
+  search_aliases:
+    - "Hanuman Ji Ki Aarti"
+    - "Hanuman Arati"
+    - "Aarti Kije Hanuman Lala Ki"
+    - "Aarti Kijai Hanuman Lala Ki"
+    - "आरती कीजै हनुमान लला की"
+    - "हनुमान जी की आरती"
+  author_en: "Traditional"
+  author_hi: "पारंपरिक"
+  description_en: "A lamp-offering prayer recalling Hanuman Ji’s deeds and devoted service to Shri Ram."
+  description_hi: "हनुमान जी के पराक्रम और श्रीराम के प्रति सेवाभाव का स्मरण कराती आरती।"
+  permalink_base: "/hanuman-aarti/"
+  icon: "🪔"
+  subdirectory: "hanuman-aarti"
+  enabled: true

@@ -1,0 +1,153 @@
+{
+  "devanagari": "दे बीरा रघुनाथ पठाये । लंका जारि सीय सुधि लाये ॥ ४",
+  "transliteration": "de bīrā raghunātha paṭhāye । laṅkā jāri sīya sudhi lāye ॥ ४",
+  "title_en": "Hanuman Ji Brings News",
+  "title_hi": "हनुमान जी लाए समाचार",
+  "phonetic_notes": [
+    {
+      "word": "दे",
+      "phonetic": "de",
+      "emphasis": "only syllable"
+    },
+    {
+      "word": "बीरा",
+      "phonetic": "bī-rā",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "रघुनाथ",
+      "phonetic": "ra-ghu-nāth",
+      "emphasis": "third syllable"
+    },
+    {
+      "word": "पठाये",
+      "phonetic": "pa-ṭhā-ye",
+      "emphasis": "second syllable"
+    },
+    {
+      "word": "लंका",
+      "phonetic": "laṅ-kā",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "जारि",
+      "phonetic": "jā-ri",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "सीय",
+      "phonetic": "sī-ya",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "सुधि",
+      "phonetic": "su-dhi",
+      "emphasis": "first syllable"
+    },
+    {
+      "word": "लाये",
+      "phonetic": "lā-ye",
+      "emphasis": "first syllable"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "दे",
+      "roman": "de",
+      "meaning": {
+        "en": "having given; by entrusting",
+        "hi": "देकर; सौंपकर"
+      }
+    },
+    {
+      "word": "बीरा",
+      "roman": "bīrā",
+      "meaning": {
+        "en": "an entrusted charge or pledge, comparable to बीड़ा",
+        "hi": "बीड़े के अर्थ में सौंपा गया दायित्व या संकल्प"
+      }
+    },
+    {
+      "word": "रघुनाथ",
+      "roman": "raghunātha",
+      "meaning": {
+        "en": "Lord of the Raghu lineage, Shri Ram",
+        "hi": "रघुवंश के नाथ, श्रीराम"
+      }
+    },
+    {
+      "word": "पठाये",
+      "roman": "paṭhāye",
+      "meaning": {
+        "en": "sent; dispatched",
+        "hi": "भेजा; रवाना किया"
+      }
+    },
+    {
+      "word": "लंका",
+      "roman": "laṅkā",
+      "meaning": {
+        "en": "Lanka, Ravana’s city",
+        "hi": "रावण की नगरी लंका"
+      }
+    },
+    {
+      "word": "जारि",
+      "roman": "jāri",
+      "meaning": {
+        "en": "having burned",
+        "hi": "जलाकर"
+      }
+    },
+    {
+      "word": "सीय",
+      "roman": "sīya",
+      "meaning": {
+        "en": "Sita Ji",
+        "hi": "सीता जी"
+      }
+    },
+    {
+      "word": "सुधि",
+      "roman": "sudhi",
+      "meaning": {
+        "en": "news; tidings",
+        "hi": "समाचार; ख़बर"
+      }
+    },
+    {
+      "word": "लाये",
+      "roman": "lāye",
+      "meaning": {
+        "en": "brought back",
+        "hi": "वापस लाए"
+      }
+    }
+  ],
+  "meaning": "दे बीरा means “having entrusted a charge,” with बीरा evoking बीड़ा rather than an address to a brave person. रघुनाथ पठाये names Shri Ram as the one who sent Hanuman Ji, whose name is understood from the Aarti. लंका जारि means “having burned Lanka,” and सीय सुधि लाये means “brought back news of Sita Ji.” Here जारि describes an action already completed when Hanuman Ji returned; the line does not say that he first found Sita Ji after burning Lanka.",
+  "literal_translation": {
+    "en": "Shri Ram entrusted Hanuman Ji with a charge and sent him forth. Having burned Lanka, Hanuman Ji brought back news of Sita Ji.",
+    "hi": "श्रीराम ने हनुमान जी को दायित्व सौंपकर भेजा। लंका जलाकर हनुमान जी सीता जी का समाचार ले आए।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse presents courage as a form of service: Hanuman Ji uses his strength to carry out the responsibility Shri Ram entrusts to him. The closing words place the emphasis on what he brings back—news of Sita Ji, the very thing Shri Ram was waiting for.",
+    "hi": "इस पद में साहस सेवा का रूप लेता है: हनुमान जी अपनी शक्ति श्रीराम के सौंपे हुए दायित्व को निभाने में लगाते हैं। पद के अंतिम शब्द उस समाचार पर ध्यान टिकाते हैं जिसकी श्रीराम को प्रतीक्षा थी—सीता जी की सुधि।"
+  },
+  "story": {
+    "en": "In the Ramayana narrative, Hanuman Ji goes to Lanka in search of Sita Ji, whom Ravana has abducted. He finds her in Ashok Vatika and assures her that Shri Ram is seeking her. The burning of Lanka takes place after that meeting. This couplet of the traditional Hanuman Aarti compresses the episode into three moments: Shri Ram sends Hanuman Ji, Hanuman Ji burns Lanka, and he returns with news of Sita Ji. It closes with his return because bringing that news fulfills the entrusted task.",
+    "hi": "रामकथा में रावण सीता जी का हरण कर उन्हें लंका ले जाता है। हनुमान जी उनकी खोज में लंका पहुँचते हैं। अशोक वाटिका में वे सीता जी से मिलते हैं और उन्हें विश्वास दिलाते हैं कि श्रीराम उनकी खोज कर रहे हैं। लंका-दहन इस भेंट के बाद होता है। पारंपरिक हनुमान आरती का यह पद कथा के तीन प्रसंगों को संक्षेप में कहता है: श्रीराम का हनुमान जी को भेजना, लंका-दहन और सीता जी का समाचार लेकर लौटना। समाचार के साथ पद का समापन दिखाता है कि सौंपा गया काम कैसे पूरा हुआ।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "When someone entrusts you with a task, stay focused on what they need. If they ask you to check on someone, follow through and report what you actually learned.",
+      "hi": "जब कोई आपको दायित्व सौंपे, तो उसकी ज़रूरत को ध्यान में रखें। यदि आपको किसी की कुशल-क्षेम जानने भेजा गया है, तो पता करके जो जानकारी मिली है, उसे ठीक-ठीक लौटकर बताएँ।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse during Hanuman Aarti or before taking on a difficult responsibility on someone else’s behalf.",
+      "hi": "हनुमान आरती के समय या किसी दूसरे की ओर से कोई कठिन ज़िम्मेदारी निभाने से पहले इस पद का पाठ करें।"
+    }
+  },
+  "translation": {
+    "en": "Shri Ram entrusted Hanuman Ji with a charge and sent him forth. Having burned Lanka, Hanuman Ji brought back news of Sita Ji."
+  }
+}

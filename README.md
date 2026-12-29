@@ -41,6 +41,7 @@ See [monitoring access and current instrumentation](docs/guides/observability.md
 | [Hanumat Pancharatnam](https://hanumanji.ai/hanumat-pancharatnam/) | 6; text only |
 | [Panchmukhi Hanuman Kavacham](https://hanumanji.ai/panchmukhi-hanuman-kavacham/) | 21; text only |
 | [Maruti Stotram (Bhimarupi)](https://hanumanji.ai/maruti-stotram/) | 17; Marathi, text only |
+| [Hanuman Aarti](https://hanumanji.ai/hanuman-aarti/) | 12 couplets including opening refrain; text only |
 
 These counts describe published pages, not uniform translation, source-review or
 media completeness. Sundar Kaand is partial; its latest ten entries are text only.

@@ -167,3 +167,10 @@ Entries 1–5 have `section: principal`; entry 6 is a four-line `phalashruti`
 (concluding statement of the fruit of recitation). The title and colophon are
 separate `_meta.nonverse` entries. Original wording, Devanagari numbers,
 punctuation and inclusive source line references are retained.
+
+### panchmukhi-hanuman-kavacham.yml
+- Canonical source for the 21-verse text-only collection added under #108.
+- Main sequence: `shloka-01` through `shloka-21`, preserving printed Devanagari numbers.
+- `_meta.supporting_sections` preserves dialogue verses `dialogue-01` through `dialogue-28`, invocations, speakers, ritual/mantra sections and colophon.
+- `_meta.source_sequence` interleaves main and supporting records in source order. Every nonempty body line is accounted for once.
+- The main sequence has reviewed English/Hindi pages and matching OpenAI/Hugging Face entries. Supporting sections are Sanskrit reference material, outside that publication sequence. Images and audio are deferred.

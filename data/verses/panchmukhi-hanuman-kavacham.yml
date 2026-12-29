@@ -1,0 +1,879 @@
+_meta:
+  collection: panchmukhi-hanuman-kavacham
+  source: https://sanskritdocuments.org/doc_hanumaana/panchamukha.html
+  source_file: data/sources/panchmukhi-hanuman-kavacham.txt
+  source_body_sha256: b2ee4ba9509c1aeca0af360e0fbdd19cb8c68693ac9b5a6819e6dbae357a642b
+  source_attribution: Traditional; selected source colophon identifies Sudarshana Samhita
+  description: Twenty-one numbered kavacham verses; dialogue and ritual sections preserved separately
+  publication_scope: Owner-selected 21 main numbered verses; dialogue and ritual sections preserved separately
+  counts:
+    shloka: 21
+  supporting_counts:
+    dialogue_verses: 28
+    ritual_sections: 7
+  supporting_sections:
+  - id: opening-01
+    kind: invocation
+    section: opening
+    devanagari: ॥ श्रीगणेशाय नमः ॥
+    source_lines:
+    - 12
+    - 12
+  - id: opening-02
+    kind: invocation
+    section: opening
+    devanagari: ॥ श्रीउमामहेश्वराभ्यां नमः ॥
+    source_lines:
+    - 14
+    - 14
+  - id: opening-03
+    kind: invocation
+    section: opening
+    devanagari: ॥ श्रीसीतारामचन्द्राभ्यां नमः ॥
+    source_lines:
+    - 16
+    - 16
+  - id: opening-04
+    kind: invocation
+    section: opening
+    devanagari: ॥ श्रीपञ्चवदनायाञ्जनेयाय नमः ॥
+    source_lines:
+    - 18
+    - 18
+  - id: opening-05
+    kind: heading
+    section: opening
+    devanagari: अथ श्रीपञ्चमुखहनुमत्कवचप्रारम्भः ॥
+    source_lines:
+    - 20
+    - 20
+  - id: speaker-01
+    kind: speaker
+    section: introductory-dialogue
+    devanagari: श्रीपार्वत्युवाच ।
+    source_lines:
+    - 22
+    - 22
+  - id: dialogue-01
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'सदाशिव वरस्वामिञ्ज्ञानद प्रियकारकः ।
+
+      कवचादि मया सर्वं देवानां संश्रुतं प्रिय ॥ १॥'
+    source_lines:
+    - 23
+    - 24
+    verse_type: shloka
+    source_number: १
+  - id: dialogue-02
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'इदानीं श्रोतुमिच्छामि कवचं करुणानिधे ।
+
+      वायुसूनोर्वरं येन नान्यदन्वेषितं भवेत् ।
+
+      साधकानां च सर्वस्वं हनुमत्प्रीति वर्द्धनम् ॥ २॥'
+    source_lines:
+    - 26
+    - 28
+    verse_type: shloka
+    source_number: २
+  - id: speaker-02
+    kind: speaker
+    section: introductory-dialogue
+    devanagari: श्रीशिव उवाच ।
+    source_lines:
+    - 30
+    - 30
+  - id: dialogue-03
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'देवेशि दीर्घनयने दीक्षादीप्तकलेवरे ।
+
+      मां पृच्छसि वरारोहे न कस्यापि मयोदितम् ॥ ३॥'
+    source_lines:
+    - 31
+    - 32
+    verse_type: shloka
+    source_number: ३
+  - id: dialogue-04
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'कथं वाच्यं हनुमतः कवचं कल्पपादपम् ।
+
+      स्रीरूपा त्वमिदं नानाकूटमण्डितविग्रहम् ॥ ४॥'
+    source_lines:
+    - 34
+    - 35
+    verse_type: shloka
+    source_number: ४
+  - id: dialogue-05
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'गह्वरं गुरुगम्यं च यत्र कुत्र वदिष्यसि ।
+
+      तेन प्रत्युत पापानि जायन्ते गजगामिनि ॥ ५॥'
+    source_lines:
+    - 37
+    - 38
+    verse_type: shloka
+    source_number: ५
+  - id: dialogue-06
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: अतएव महेशानि नो वाच्यं कवचं प्रिये ॥ ६॥
+    source_lines:
+    - 40
+    - 40
+    verse_type: shloka
+    source_number: ६
+  - id: speaker-03
+    kind: speaker
+    section: introductory-dialogue
+    devanagari: श्रीपार्वत्युवाच ।
+    source_lines:
+    - 42
+    - 42
+  - id: dialogue-07
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'वदान्यस्य वचोनेदं नादेयं जगतीतले ।
+
+      स्वं वदान्यावधिः प्राणनाथो मे प्रियकृत्सदा ॥ ७॥'
+    source_lines:
+    - 43
+    - 44
+    verse_type: shloka
+    source_number: ७
+  - id: dialogue-08
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'मह्यं च किं न दत्तं ते तदिदानीं वदाम्यहम ।
+
+      गणपं शाक्त सौरे च शैवं वैष्णवमुत्तमम् ॥ ८॥'
+    source_lines:
+    - 46
+    - 47
+    verse_type: shloka
+    source_number: ८
+  - id: dialogue-09
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'मन्त्रयन्त्रादिजालं हि मह्यं सामान्यतस्त्वया ।
+
+      दत्तं विशेषतो यद्यत्तत्सर्वं कथयामि ते ॥ ९॥'
+    source_lines:
+    - 49
+    - 50
+    verse_type: shloka
+    source_number: ९
+  - id: dialogue-10
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'श्रीराम तारको मन्त्रः कोदण्डस्यापि मे प्रियः ।
+
+      नृहरेः सामराजो हि कालिकाद्याः प्रियंवद ॥ १०॥'
+    source_lines:
+    - 52
+    - 53
+    verse_type: shloka
+    source_number: १०
+  - id: dialogue-11
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'दशाविद्याविशेषेण षोडशीमन्त्रनायिकाः ।
+
+      दक्षिणामूर्तिसंज्ञोऽन्यो मन्त्रराजो धरापते ॥ ११॥'
+    source_lines:
+    - 55
+    - 56
+    verse_type: shloka
+    source_number: ११
+  - id: dialogue-12
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'सहस्रार्जुनकस्यापि मन्त्रा येऽन्ये हनूमतः ।
+
+      ये ते ह्यदेया देवेश तेऽपि मह्यं समर्पिताः ॥ १२॥'
+    source_lines:
+    - 57
+    - 58
+    verse_type: shloka
+    source_number: १२
+  - id: dialogue-13
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'किं बहूक्तेन गिरिश प्रेमयान्त्रितचेतसा ।
+
+      अर्धाङ्गमपि मह्यं ते दत्तं किं ते वदाम्यहम् ।
+
+      स्त्रीरूपं मम जीवेश पूर्वं तु न विचारितम् ॥ १३॥'
+    source_lines:
+    - 60
+    - 62
+    verse_type: shloka
+    source_number: १३
+  - id: speaker-04
+    kind: speaker
+    section: introductory-dialogue
+    devanagari: श्रीशिव उवाच ।
+    source_lines:
+    - 64
+    - 64
+  - id: dialogue-14
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'सत्यं सत्यं वरारोहे सर्वं दत्तं मया तव ।
+
+      परं तु गिरिजे तुभ्यं कथ्यते श्रुणु साम्प्रतम् ॥ १४॥'
+    source_lines:
+    - 65
+    - 66
+    verse_type: shloka
+    source_number: १४
+  - id: dialogue-15
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'कलौ पाखण्डबहुला नानावेषधरा नराः ।
+
+      ज्ञानहीना लुब्धकाश्च वर्णाश्रमबहिष्कृताः ॥ १५॥'
+    source_lines:
+    - 68
+    - 69
+    verse_type: shloka
+    source_number: १५
+  - id: dialogue-16
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'वैष्णवत्वेन विख्याताः शैवत्वेन वरानन ।
+
+      शाक्तत्वेन च देवेशि सौरत्वेनेतरे जनाः ॥ १६॥'
+    source_lines:
+    - 70
+    - 71
+    verse_type: shloka
+    source_number: १६
+  - id: dialogue-17
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'गाणपत्वेन गिरिजे शास्त्रज्ञानबहिष्कृताः ।
+
+      गुरुत्वेन समाख्याता विचरिष्यन्ति भूतले ॥ १७॥'
+    source_lines:
+    - 73
+    - 74
+    verse_type: shloka
+    source_number: १७
+  - id: dialogue-18
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'ते शिष्यसङ्ग्रहं कर्तुमुद्युक्ता यत्र कुत्राचित् ।
+
+      मन्त्राद्युच्चारणे तेषां नास्ति सामर्थ्यमम्बिके ॥ १८॥'
+    source_lines:
+    - 76
+    - 77
+    verse_type: shloka
+    source_number: १८
+  - id: dialogue-19
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'तच्छिष्याणां च गिरिजे तथापि जगतीतले ।
+
+      पठन्ति पाठयिष्यति विप्रद्वेषपराः सदा ॥ १९॥'
+    source_lines:
+    - 79
+    - 80
+    verse_type: shloka
+    source_number: १९
+  - id: dialogue-20
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'द्विजद्वेषपराणां हि नरके पतनं ध्रुवम् ।
+
+      प्रकृतं वच्मि गिरिजे यन्मया पूर्वमीरितम् ॥ २०॥'
+    source_lines:
+    - 82
+    - 83
+    verse_type: shloka
+    source_number: २०
+  - id: dialogue-21
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'नानारूपमिदं नानाकूटमण्डितविग्रहम् ।
+
+      तत्रोत्तरं महेशाने श‍ृणु यत्नेन साम्प्रतम् ॥ २१॥'
+    source_lines:
+    - 84
+    - 85
+    verse_type: shloka
+    source_number: २१
+  - id: dialogue-22
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'तुभ्यं मया यदा देवि वक्तव्यं कवचं शुभम् ।
+
+      नानाकूटमयं पश्चात्त्वयाऽपि प्रेमतः प्रियम् ॥ २२॥'
+    source_lines:
+    - 87
+    - 88
+    verse_type: shloka
+    source_number: २२
+  - id: dialogue-23
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'वक्तव्यं कत्रचित्तत्तु भुवने विचरिष्यति ।
+
+      विश्वान्तःपातिनां भद्रे यदि पुण्यवतां सताम् ॥ २३॥'
+    source_lines:
+    - 90
+    - 91
+    verse_type: shloka
+    source_number: २३
+  - id: dialogue-24
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'सत्सम्प्रदायशुद्धानां दीक्षामन्त्रवतां प्रिये ।
+
+      ब्राह्मणाः क्षत्रिया वैश्या विशेषेण वरानने ॥ २४॥'
+    source_lines:
+    - 93
+    - 94
+    verse_type: shloka
+    source_number: २४
+  - id: dialogue-25
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'उचारणे समर्थानां शास्त्रनिष्ठावतां सदा ।
+
+      हस्तागतं भवेद्भद्रे तदा ते पुण्यमुत्तमम् ॥ २५॥'
+    source_lines:
+    - 96
+    - 97
+    verse_type: shloka
+    source_number: २५
+  - id: dialogue-26
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'अन्यथा शूद्रजातीनां पूर्वोक्तानां महेश्वरि ।
+
+      मुखशुद्धिविहीनानां दाम्भिकानां सुरेश्वरि ॥ २६॥'
+    source_lines:
+    - 99
+    - 100
+    verse_type: shloka
+    source_number: २६
+  - id: dialogue-27
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'यदा हस्तगतं तत्स्यात्तदा पापं महत्तव ।
+
+      तस्माद्विचार्यदेवेशि ह्यधिकारिणमम्बिके ॥ २७॥'
+    source_lines:
+    - 102
+    - 103
+    verse_type: shloka
+    source_number: २७
+  - id: dialogue-28
+    kind: numbered-verse
+    section: introductory-dialogue
+    devanagari: 'वक्तव्यं नात्र सन्देहो ह्यन्यथा निरयं व्रजेत् ।
+
+      किं कर्तव्यं मया तुभ्यमुच्यते प्रेमतः प्रिये ।
+
+      त्वयापीदं विशेषेण गेपनीयं स्वयोनिवत् ॥ २८॥'
+    source_lines:
+    - 105
+    - 107
+    verse_type: shloka
+    source_number: २८
+  - id: opening-viniyoga
+    kind: viniyoga-and-speaker
+    section: ritual
+    devanagari: 'ॐ श्री पञ्चवदनायाञ्जनेयाय नमः । ॐ अस्य श्री
+
+      पञ्चमुखहनुमन्मन्त्रस्य ब्रह्मा ऋषिः ।
+
+      गायत्रीछन्दः । पञ्चमुखविराट् हनुमान्देवता । ह्रीं बीजम् ।
+
+      श्रीं शक्तिः । क्रौं कीलकम् । क्रूं कवचम् । क्रैं अस्त्राय फट् ।
+
+      इति दिग्बन्धः । श्री गरुड उवाच ।'
+    source_lines:
+    - 109
+    - 113
+  - id: ritual-five-face-mantras
+    kind: five-face-mantras
+    section: ritual
+    devanagari: "ॐ हरिमर्कटाय स्वाहा ।\nॐ नमो भगवते पञ्चवदनाय पूर्वकपिमुखाय\n       सकलशत्रुसंहारकाय स्वाहा ।\nॐ नमो भगवते पञ्चवदनाय दक्षिणमुखाय करालवदनाय\n       नरसिंहाय सकलभूतप्रमथनाय स्वाहा ।\nॐ नमो भगवते पञ्चवदनाय पश्चिममुखाय गरुडाननाय\n       सकलविषहराय स्वाहा ।\nॐ नमो भगवते पञ्चवदनायोत्तरमुखायादिवराहाय\n       सकलसम्पत्कराय स्वाहा ।\nॐ नमो भगवते पञ्चवदनायोर्ध्वमुखाय हयग्रीवाय\n       सकलजनवशङ्कराय स्वाहा ।"
+    source_lines:
+    - 159
+    - 169
+  - id: ritual-viniyoga
+    kind: viniyoga
+    section: ritual
+    devanagari: 'ॐ अस्य श्री पञ्चमुखहनुमन्मन्त्रस्य श्रीरामचन्द्र
+
+      ऋषिः । अनुष्टुप्छन्दः । पञ्चमुखवीरहनुमान् देवता ।
+
+      हनुमानिति बीजम् । वायुपुत्र इति शक्तिः । अञ्जनासुत इति कीलकम् ।
+
+      श्रीरामदूतहनुमत्प्रसादसिद्ध्यर्थे जपे विनियोगः ।
+
+      इति ऋष्यादिकं विन्यसेत् ॥'
+    source_lines:
+    - 170
+    - 174
+  - id: ritual-karanyasa
+    kind: karanyasa
+    section: ritual
+    devanagari: 'ॐ अञ्जनासुताय अङ्गुष्ठाभ्यां नमः ।
+
+      ॐ रुद्रमूर्तये तर्जनीभ्यां नमः ।
+
+      ॐ वायुपुत्राय मध्यमाभ्यां नमः ।
+
+      ॐ अग्निगर्भाय अनामिकाभ्यां नमः ।
+
+      ॐ रामदूताय कनिष्ठिकाभ्यां नमः ।
+
+      ॐ पञ्चमुखहनुमते करतलकरपृष्ठाभ्यां नमः ।
+
+      इति करन्यासः ॥'
+    source_lines:
+    - 176
+    - 182
+  - id: ritual-anganyasa
+    kind: anganyasa
+    section: ritual
+    devanagari: 'ॐ अञ्जनासुताय हृदयाय नमः ।
+
+      ॐ रुद्रमूर्तये शिरसे स्वाहा ।
+
+      ॐ वायुपुत्राय शिखायै वषट् ।
+
+      ॐ अग्निगर्भाय कवचाय हुम् ।
+
+      ॐ रामदूताय नेत्रत्रयाय वौषट् ।
+
+      ॐ पञ्चमुखहनुमते अस्त्राय फट् ।
+
+      पञ्चमुखहनुमते स्वाहा ।
+
+      इति दिग्बन्धः ॥'
+    source_lines:
+    - 184
+    - 191
+  - id: ritual-dhyana
+    kind: dhyana
+    section: ritual
+    devanagari: 'अथ ध्यानम् ।
+
+      वन्दे वानरनारसिंहखगराट्क्रोडाश्ववक्त्रान्वितं
+
+      दिव्यालङ्करणं त्रिपञ्चनयनं देदीप्यमानं रुचा ।
+
+      हस्ताब्जैरसिखेटपुस्तकसुधाकुम्भाङ्कुशाद्रिं हलं
+
+      खट्वाङ्गं फणिभूरुहं दशभुजं सर्वारिवीरापहम् ।'
+    source_lines:
+    - 193
+    - 197
+  - id: ritual-mantras
+    kind: mantras
+    section: ritual
+    devanagari: 'अथ मन्त्रः ।
+
+      ॐ श्रीरामदूतायाञ्जनेयाय वायुपुत्राय महाबलपराक्रमाय
+
+      सीतादुःखनिवारणाय लङ्कादहनकारणाय महाबलप्रचण्डाय
+
+      फाल्गुनसखाय कोलाहलसकलब्रह्माण्डविश्वरूपाय
+
+      सप्तसमुद्रनिर्लङ्घनाय पिङ्गलनयनायामितविक्रमाय
+
+      सूर्यबिम्बफलसेवनाय दुष्टनिवारणाय दृष्टिनिरालङ्कृताय
+
+      सञ्जीविनीसञ्जीविताङ्गदलक्ष्मणमहाकपिसैन्यप्राणदाय
+
+      दशकण्ठविध्वंसनाय रामेष्टाय महाफाल्गुनसखाय सीतासहित-
+
+      रामवरप्रदाय षट्प्रयोगागमपञ्चमुखवीरहनुमन्मन्त्रजपे विनियोगः ।
+
+      ॐ हरिमर्कटमर्कटाय बं बं बं बं बं वौषट् स्वाहा ।
+
+      ॐ हरिमर्कटमर्कटाय फं फं फं फं फं फट् स्वाहा ।
+
+      ॐ हरिमर्कटमर्कटाय खें खें खें खें खें मारणाय स्वाहा ।
+
+      ॐ हरिमर्कटमर्कटाय लुं लुं लुं लुं लुं आकर्षितसकलसम्पत्कराय स्वाहा ।
+
+      ॐ हरिमर्कटमर्कटाय धं धं धं धं धं शत्रुस्तम्भनाय स्वाहा ।
+
+      ॐ टं टं टं टं टं कूर्ममूर्तये पञ्चमुखवीरहनुमते
+
+      परयन्त्रपरतन्त्रोच्चाटनाय स्वाहा ।
+
+      ॐ कं खं गं घं ङं चं छं जं झं ञं टं ठं डं ढं णं
+
+      तं थं दं धं नं पं फं बं भं मं यं रं लं वं शं षं सं हं
+
+      ळं क्षं स्वाहा ।
+
+      इति दिग्बन्धः ।
+
+      ॐ पूर्वकपिमुखाय पञ्चमुखहनुमते टं टं टं टं टं
+
+      सकलशत्रुसंहरणाय स्वाहा ।
+
+      ॐ दक्षिणमुखाय पञ्चमुखहनुमते करालवदनाय नरसिंहाय
+
+      ॐ ह्रां ह्रीं ह्रूं ह्रैं ह्रौं ह्रः सकलभूतप्रेतदमनाय स्वाहा ।
+
+      ॐ पश्चिममुखाय गरुडाननाय पञ्चमुखहनुमते मं मं मं मं मं
+
+      सकलविषहराय स्वाहा ।
+
+      ॐ उत्तरमुखायादिवराहाय लं लं लं लं लं नृसिंहाय नीलकण्ठमूर्तये
+
+      पञ्चमुखहनुमते स्वाहा ।
+
+      ॐ ऊर्ध्वमुखाय हयग्रीवाय रुं रुं रुं रुं रुं रुद्रमूर्तये
+
+      सकलप्रयोजननिर्वाहकाय स्वाहा ।
+
+      ॐ अञ्जनासुताय वायुपुत्राय महाबलाय सीताशोकनिवारणाय
+
+      श्रीरामचन्द्रकृपापादुकाय महावीर्यप्रमथनाय ब्रह्माण्डनाथाय
+
+      कामदाय पञ्चमुखवीरहनुमते स्वाहा ।
+
+      भूतप्रेतपिशाचब्रह्मराक्षसशाकिनीडाकिन्यन्तरिक्षग्रह-
+
+      परयन्त्रपरतन्त्रोच्चटनाय स्वाहा ।
+
+      सकलप्रयोजननिर्वाहकाय पञ्चमुखवीरहनुमते
+
+      श्रीरामचन्द्रवरप्रसादाय जं जं जं जं जं स्वाहा ।'
+    source_lines:
+    - 198
+    - 234
+  - id: colophon
+    kind: colophon
+    section: closing
+    devanagari: '॥ इति श्रीसुदर्शनसंहितायां श्रीरामचन्द्रसीताप्रोक्तं
+
+      श्रीपञ्चमुखहनुमत्कवचं सम्पूर्णम् ॥'
+    source_lines:
+    - 256
+    - 257
+  source_sequence:
+  - opening-01
+  - opening-02
+  - opening-03
+  - opening-04
+  - opening-05
+  - speaker-01
+  - dialogue-01
+  - dialogue-02
+  - speaker-02
+  - dialogue-03
+  - dialogue-04
+  - dialogue-05
+  - dialogue-06
+  - speaker-03
+  - dialogue-07
+  - dialogue-08
+  - dialogue-09
+  - dialogue-10
+  - dialogue-11
+  - dialogue-12
+  - dialogue-13
+  - speaker-04
+  - dialogue-14
+  - dialogue-15
+  - dialogue-16
+  - dialogue-17
+  - dialogue-18
+  - dialogue-19
+  - dialogue-20
+  - dialogue-21
+  - dialogue-22
+  - dialogue-23
+  - dialogue-24
+  - dialogue-25
+  - dialogue-26
+  - dialogue-27
+  - dialogue-28
+  - opening-viniyoga
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+  - shloka-07
+  - shloka-08
+  - shloka-09
+  - shloka-10
+  - shloka-11
+  - shloka-12
+  - shloka-13
+  - shloka-14
+  - ritual-five-face-mantras
+  - ritual-viniyoga
+  - ritual-karanyasa
+  - ritual-anganyasa
+  - ritual-dhyana
+  - ritual-mantras
+  - shloka-15
+  - shloka-16
+  - shloka-17
+  - shloka-18
+  - shloka-19
+  - shloka-20
+  - shloka-21
+  - colophon
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+  - shloka-07
+  - shloka-08
+  - shloka-09
+  - shloka-10
+  - shloka-11
+  - shloka-12
+  - shloka-13
+  - shloka-14
+  - shloka-15
+  - shloka-16
+  - shloka-17
+  - shloka-18
+  - shloka-19
+  - shloka-20
+  - shloka-21
+shloka-01:
+  section: kavacham
+  devanagari: 'अथ ध्यानं प्रवक्ष्यामि श‍ृणुसर्वाङ्गसुन्दरि ।
+
+    यत्कृतं देवदेवेन ध्यानं हनुमतः प्रियम् ॥ १॥'
+  source_lines:
+  - 114
+  - 115
+  verse_type: shloka
+  source_number: १
+shloka-02:
+  section: kavacham
+  devanagari: 'पञ्चवक्त्रं महाभीमं त्रिपञ्चनयनैर्युतम् ।
+
+    बाहुभिर्दशभिर्युक्तं सर्वकामार्थसिद्धिदम् ॥ २॥'
+  source_lines:
+  - 117
+  - 118
+  verse_type: shloka
+  source_number: २
+shloka-03:
+  section: kavacham
+  devanagari: 'पूर्वं तु वानरं वक्त्रं कोटिसूर्यसमप्रभम् ।
+
+    दन्ष्ट्राकरालवदनं भृकुटीकुटिलेक्षणम् ॥ ३॥'
+  source_lines:
+  - 120
+  - 121
+  verse_type: shloka
+  source_number: ३
+shloka-04:
+  section: kavacham
+  devanagari: 'अस्यैव दक्षिणं वक्त्रं नारसिंहं महाद्भुतम् ।
+
+    अत्युग्रतेजोवपुषं भीषणं भयनाशनम् ॥ ४॥'
+  source_lines:
+  - 122
+  - 123
+  verse_type: shloka
+  source_number: ४
+shloka-05:
+  section: kavacham
+  devanagari: 'पश्चिमं गारुडं वक्त्रं वक्रतुण्डं महाबलम् ॥
+
+
+    सर्वनागप्रशमनं विषभूतादिकृन्तनम् ॥ ५॥'
+  source_lines:
+  - 125
+  - 127
+  verse_type: shloka
+  source_number: ५
+shloka-06:
+  section: kavacham
+  devanagari: 'उत्तरं सौकरं वक्त्रं कृष्णं दीप्तं नभोपमम् ।
+
+    पातालसिंहवेतालज्वररोगादिकृन्तनम् ॥ ६॥'
+  source_lines:
+  - 129
+  - 130
+  verse_type: shloka
+  source_number: ६
+shloka-07:
+  section: kavacham
+  devanagari: 'ऊर्ध्वं हयाननं घोरं दानवान्तकरं परम् ।
+
+    येन वक्त्रेण विप्रेन्द्र तारकाख्यं महासुरम् ॥ ७॥'
+  source_lines:
+  - 132
+  - 133
+  verse_type: shloka
+  source_number: ७
+shloka-08:
+  section: kavacham
+  devanagari: 'जघान शरणं तत्स्यात्सर्वशत्रुहरं परम् ।
+
+    ध्यात्वा पञ्चमुखं रुद्रं हनुमन्तं दयानिधिम् ॥ ८॥'
+  source_lines:
+  - 135
+  - 136
+  verse_type: shloka
+  source_number: ८
+shloka-09:
+  section: kavacham
+  devanagari: 'खड्गं त्रिशूलं खट्वाङ्गं पाशमङ्कुशपर्वतम् ।
+
+    मुष्टिं कौमोदकीं वृक्षं धारयन्तं कमण्डलुम् ॥ ९॥'
+  source_lines:
+  - 137
+  - 138
+  verse_type: shloka
+  source_number: ९
+shloka-10:
+  section: kavacham
+  devanagari: 'भिन्दिपालं ज्ञानमुद्रां दशभिर्मुनिपुङ्गवम् ।
+
+    एतान्यायुधजालानि धारयन्तं भजाम्यहम् ॥ १०॥'
+  source_lines:
+  - 140
+  - 141
+  verse_type: shloka
+  source_number: १०
+shloka-11:
+  section: kavacham
+  devanagari: 'प्रेतासनोपविष्टं तं सर्वाभरणभूषितम् ।
+
+    दिव्यमाल्याम्बरधरं दिव्यगन्धानुलेपनम् ॥ ११॥'
+  source_lines:
+  - 143
+  - 144
+  verse_type: shloka
+  source_number: ११
+shloka-12:
+  section: kavacham
+  devanagari: 'सर्वाश्चर्यमयं देवं हनुमद्विश्वतोमुखम् ।
+
+    पञ्चास्यमच्युतमनेकविचित्रवर्णवक्त्रं
+
+    शशाङ्कशिखरं कपिराजवर्यम ।
+
+    पीताम्बरादिमुकुटैरूपशोभिताङ्गं
+
+    पिङ्गाक्षमाद्यमनिशं मनसा स्मरामि ॥ १२॥'
+  source_lines:
+  - 146
+  - 150
+  verse_type: shloka
+  source_number: १२
+shloka-13:
+  section: kavacham
+  devanagari: 'मर्कटेशं महोत्साहं सर्वशत्रुहरं परम् ।
+
+    शत्रु संहर मां रक्ष श्रीमन्नापदमुद्धर ॥ १३॥'
+  source_lines:
+  - 151
+  - 152
+  verse_type: shloka
+  source_number: १३
+shloka-14:
+  section: kavacham
+  devanagari: 'ॐ हरिमर्कट मर्कट मन्त्रमिदं
+
+    परिलिख्यति लिख्यति वामतले ।
+
+    यदि नश्यति नश्यति शत्रुकुलं
+
+    यदि मुञ्चति मुञ्चति वामलता ॥ १४॥'
+  source_lines:
+  - 154
+  - 157
+  verse_type: shloka
+  source_number: १४
+shloka-15:
+  section: kavacham
+  devanagari: 'इदं कवचं पठित्वा तु महाकवचं पठेन्नरः ।
+
+    एकवारं जपेत्स्तोत्रं सर्वशत्रुनिवारणम् ॥ १५॥'
+  source_lines:
+  - 235
+  - 236
+  verse_type: shloka
+  source_number: १५
+shloka-16:
+  section: kavacham
+  devanagari: 'द्विवारं तु पठेन्नित्यं पुत्रपौत्रप्रवर्धनम् ।
+
+    त्रिवारं च पठेन्नित्यं सर्वसम्पत्करं शुभम् ॥ १६॥'
+  source_lines:
+  - 238
+  - 239
+  verse_type: shloka
+  source_number: १६
+shloka-17:
+  section: kavacham
+  devanagari: 'चतुर्वारं पठेन्नित्यं सर्वरोगनिवारणम् ।
+
+    पञ्चवारं पठेन्नित्यं सर्वलोकवशङ्करम् ॥ १७॥'
+  source_lines:
+  - 241
+  - 242
+  verse_type: shloka
+  source_number: १७
+shloka-18:
+  section: kavacham
+  devanagari: 'षड्वारं च पठेन्नित्यं सर्वदेववशङ्करम् ।
+
+    सप्तवारं पठेन्नित्यं सर्वसौभाग्यदायकम् ॥ १८॥'
+  source_lines:
+  - 244
+  - 245
+  verse_type: shloka
+  source_number: १८
+shloka-19:
+  section: kavacham
+  devanagari: 'अष्टवारं पठेन्नित्यमिष्टकामार्थसिद्धिदम् ।
+
+    नववारं पठेन्नित्यं राजभोगमवाप्नुयात् ॥ १९॥'
+  source_lines:
+  - 247
+  - 248
+  verse_type: shloka
+  source_number: १९
+shloka-20:
+  section: kavacham
+  devanagari: 'दशवारं पठेन्नित्यं त्रैलोक्यज्ञानदर्शनम् ।
+
+    रुद्रावृत्तिं पठेन्नित्यं सर्वसिद्धिर्भवेद्ध्रुवम् ॥ २०॥'
+  source_lines:
+  - 250
+  - 251
+  verse_type: shloka
+  source_number: २०
+shloka-21:
+  section: kavacham
+  devanagari: 'निर्बलो रोगयुक्तश्च महाव्याध्यादिपीडितः ।
+
+    कवचस्मरणेनैव महाबलमवाप्नुयात् ॥ २१॥'
+  source_lines:
+  - 253
+  - 254
+  verse_type: shloka
+  source_number: २१

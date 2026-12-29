@@ -16,6 +16,7 @@ to the same depth, nor that every tradition uses the same verse boundaries.
 | Hanuman Kavacham | 17 / 17 | 0 | 0 |
 | Hanuman Stuti | 4 / 4 | 0 | 0 |
 | Hanumat Pancharatnam | 6 / 6 | 0 | 0 |
+| Panchmukhi Hanuman Kavacham | 21 / 21 | 0 | 0 |
 
 For each enabled collection, published page IDs match a subset of its canonical
 sequence, with no extra IDs. Sundar Kaand has 553 unpublished canonical entries;
@@ -38,6 +39,10 @@ Hanuman Kavacham has seventeen text-only shlokas, also without image references 
 controls. Its opening viniyoga and closing colophon are separate from the verse sequence.
 Hanumat Pancharatnam has six text-only pages: five principal verses and a sixth
 concluding phalashruti, with a separate title and colophon.
+Panchmukhi Hanuman Kavacham adds 21 reviewed text-only pages under #108
+(2026-12-28). The 28-verse introductory dialogue and ritual passages are preserved
+separately as Sanskrit reference material, not additional translated pages.
+Existing media counts above retain the 2026-12-26 audit; no new media is added.
 
 ## Learn and guidance
 

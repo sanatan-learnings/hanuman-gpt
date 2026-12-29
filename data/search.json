@@ -13,6 +13,7 @@ layout: none
     "collection": {{ verse.collection_key | jsonify }},
     "collection_name_en": {% if coll_info %}{{ coll_info.name_en | jsonify }}{% else %}null{% endif %},
     "collection_name_hi": {% if coll_info %}{{ coll_info.name_hi | jsonify }}{% else %}null{% endif %},
+    "collection_aliases": {{ coll_info.search_aliases | jsonify }},
     "collection_icon": {% if coll_info %}{{ coll_info.icon | jsonify }}{% else %}null{% endif %},
     "devanagari": {{ verse.devanagari | jsonify }},
     "transliteration": {{ verse.transliteration | jsonify }},

@@ -123,6 +123,13 @@ When adding a new source text:
 
 4. **Update this README** with the new file details
 
+### panchmukhi-hanuman-kavacham.txt
+- **Selected reference**: https://sanskritdocuments.org/doc_hanumaana/panchamukha.html (Sudarshana Samhita attribution in the colophon).
+- **Scope**: Complete Sanskrit display text: opening invocations, 28 introductory dialogue verses, 21 kavacham verses, seven unnumbered ritual/mantra sections, and colophon.
+- **Boundaries**: Numbering restarts after the dialogue. The parser keeps the 21 main verses and supporting sections separate, with exact source line ranges and an ordered inventory of the complete source.
+- **Publication**: Under [#108](https://github.com/sanatan-learnings/hanuman-gpt/issues/108), the owner selected the 21 main numbered verses for English/Hindi publication. The dialogue and unnumbered rituals are preserved separately in Sanskrit on the collection landing page.
+- **Review**: Apparent source readings, joiners and eligibility/ritual claims are preserved, not silently corrected or endorsed. This text is distinct from the selected 17-verse Hanuman Kavacham. Comparing complete verses after ignoring whitespace, punctuation, joiners and digits found no exact duplicates in the existing Kavacham or Stuti sources; shared names/invocations are not evidence of identical works.
+
 ## Parsing
 
 To parse a source text into structured YAML:

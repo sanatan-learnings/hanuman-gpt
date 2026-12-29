@@ -27,7 +27,8 @@ class AgenticExportsTests(unittest.TestCase):
             'disabled': {'enabled': False}}))
         cls.write('data/verses/active.yml', yaml.safe_dump({
             '_meta': {'sequence': ['verse-01', 'verse-02'], 'source': 'https://example.org/canonical',
-                      'source_file': 'data/sources/original.txt'},
+                      'source_file': 'data/sources/original.txt',
+                      'supporting_sections': [{'devanagari': 'सहायक संस्कृत पाठ'}]},
             'verse-01': {'source_number': '१', 'source_lines': [29, 30], 'source_section': 'दोहा',
                          'devanagari': 'Canonical variant must not replace the published text'},
             'verse-02': {'source_number': '२', 'source_lines': [31, 32], 'source_section': 'दोहा'}}))
@@ -64,6 +65,8 @@ class AgenticExportsTests(unittest.TestCase):
                       '## My question\n\n[Read a verse](/active/verse-01/)\n\n[Source](https://example.org/source)\n')
         cls.write_doc('_learning/02-planned.md', {'layout': 'learning', 'part': 2,
                       'permalink': '/chalisa/learn/planned/'}, 'UNFINISHED PRIVATE DRAFT')
+        cls.write_doc('source-context.md', {'permalink': '/source-context/'},
+                      "{{ site.data.canonical_source_metadata.active.supporting_sections[0].devanagari }}")
         cls.build()
 
     @classmethod
@@ -124,6 +127,9 @@ class AgenticExportsTests(unittest.TestCase):
         self.assertEqual(chapter['provenance']['source_revision'], 'a' * 40)
         self.assertEqual(chapter['provenance']['attribution'], 'Guide authors')
         self.assertEqual(chapter['provenance']['content_license'], 'CC BY-SA 4.0')
+
+    def test_collection_pages_can_render_preserved_canonical_supporting_text(self):
+        self.assertIn('सहायक संस्कृत पाठ', (self.site / 'source-context/index.html').read_text())
 
     def test_canonical_fallback_preserves_published_text_and_metadata(self):
         record = self.record('en/verses/active/verse-01.json')

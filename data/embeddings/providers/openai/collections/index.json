@@ -78,6 +78,18 @@
         "hi": 6
       },
       "checksum": "15b35900c344ef4e7fe6a50cf13d9d989476cfcca87de2cb2c7855b2c6d261b3"
+    },
+    {
+      "collection": "panchmukhi-hanuman-kavacham",
+      "path": "/data/embeddings/providers/openai/collections/panchmukhi-hanuman-kavacham.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 21,
+        "hi": 21
+      },
+      "checksum": "36d201d780802f4ccfef729f32310fc1886b7d74716c2c01a5fb6091eb9d4f96"
     }
   ]
 }

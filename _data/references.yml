@@ -1,4 +1,4 @@
-# Reader-facing reference inventory. See docs/guides/sources-and-references.md.
+# Reader-facing reference inventory. See data/sources/README.md#maintaining-sources-and-references.
 references:
 - id: hanuman-chalisa
   group: texts

@@ -296,6 +296,10 @@
 .collection-legend summary { cursor: pointer; min-height: 44px; padding: .25rem 0; font-weight: 600; }
 .collection-legend p { margin: .75rem 0; }
 .collection-legend ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.collections-heading-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
+.collections-heading-row #sacred-texts { margin: 0; }
+.collections-heading-row > a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; font-size: .9rem; color: #863b17; text-underline-offset: .2em; }
+.collections-heading-row > a:focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
 :is(.home-page, .library-page) .collections-grid { gap: 1rem; margin-top: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 :is(.home-page, .library-page) .collection-card-overlay { flex: 1; padding: 1rem; }
 :is(.home-page, .library-page) .collection-card { min-width: 0; }

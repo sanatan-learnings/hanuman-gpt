@@ -5,11 +5,11 @@ title: Sources and References
 description: The selected texts, editions and references behind Hanumanji.ai, with notes on how they are used.
 reference_sections:
   - key: texts
-    en: Sacred-text sources
-    hi: पवित्र ग्रंथों के स्रोत
+    en: Sacred texts and editions
+    hi: पवित्र ग्रंथ और संस्करण
   - key: background
-    en: Background stories
-    hi: कथाओं के संदर्भ
+    en: Stories and background
+    hi: कथाएँ और पृष्ठभूमि
   - key: proposed
     en: Proposed additions
     hi: प्रस्तावित स्रोत
@@ -20,17 +20,26 @@ reference_sections:
 <div class="references-page">
     <h1><span data-lang="en">Sources and References</span><span data-lang="hi">स्रोत और संदर्भ</span></h1>
     <p class="references-intro"><span data-lang="en">Explore the texts and references behind the reading pages, stories and Learn chapters. Each entry explains which version we use and where questions remain.</span><span data-lang="hi">पठन-पृष्ठों, कथाओं और सीखें खंड के पीछे के ग्रंथ और संदर्भ जानें। हर प्रविष्टि में चुने गए पाठ और बची हुई अनिश्चितताओं की जानकारी है।</span></p>
-    <p><span data-lang="en">English and Hindi explanations and reflections are the site’s reading aids and may be model-assisted. They are separate from the traditional text and from translations published by the linked sources. Review and source matching vary across collections. A traditional attribution or a complete set of pages does not establish historical authorship or textual accuracy.</span><span data-lang="hi">अंग्रेज़ी और हिंदी व्याख्याएँ तथा चिंतन इस वेबसाइट की पठन-सहायता हैं और उन्हें तैयार करने में भाषा-मॉडल की मदद ली जा सकती है। वे पारंपरिक पाठ और जुड़े स्रोतों के प्रकाशित अनुवादों से अलग हैं। समीक्षा और स्रोत से मिलान की स्थिति संग्रहों में भिन्न है। पारंपरिक संबद्धता या सभी पृष्ठों की उपलब्धता ऐतिहासिक लेखकीयता या पाठ की शुद्धता का प्रमाण नहीं है।</span></p>
-    <nav class="references-nav" aria-label="Reference sections / संदर्भों के विभाग">
-        {% for section in page.reference_sections %}
-            {% assign records = site.data.references.references | where: 'group', section.key %}
-            {% if records.size > 0 %}<a href="#{{ section.key }}"><span data-lang="en">{{ section.en }}</span><span data-lang="hi">{{ section.hi }}</span></a>{% endif %}
-        {% endfor %}
-        <a href="#learn-references"><span data-lang="en">Learn references</span><span data-lang="hi">सीखें खंड के संदर्भ</span></a>
-    </nav>
+    <section class="references-browse" aria-labelledby="browse-references">
+        <h2 id="browse-references"><span data-lang="en">Browse references</span><span data-lang="hi">संदर्भ चुनें</span></h2>
+        <nav class="references-nav" aria-label="Browse references / संदर्भ चुनें">
+            <a class="reference-browse-card reference-browse-texts" href="#texts">
+                <h3><span aria-hidden="true">📖</span> <span data-lang="en">Sacred texts and editions</span><span data-lang="hi">पवित्र ग्रंथ और संस्करण</span></h3>
+                <p><span data-lang="en">References for the prayers and texts you read here.</span><span data-lang="hi">यहाँ प्रकाशित प्रार्थनाओं और ग्रंथों के स्रोत।</span></p>
+            </a>
+            <a class="reference-browse-card reference-browse-stories" href="#background">
+                <h3><span aria-hidden="true">📜</span> <span data-lang="en">Stories and background</span><span data-lang="hi">कथाएँ और पृष्ठभूमि</span></h3>
+                <p><span data-lang="en">Sources behind the stories and contextual explanations.</span><span data-lang="hi">कथाओं और उनके संदर्भ की व्याख्याओं के स्रोत।</span></p>
+            </a>
+            <a class="reference-browse-card reference-browse-learn" href="#learn-references">
+                <h3><span aria-hidden="true">📚</span> <span data-lang="en">Learn and further reading</span><span data-lang="hi">सीखें और आगे पढ़ें</span></h3>
+                <p><span data-lang="en">Scripture, translations and scholarship cited in Learn.</span><span data-lang="hi">सीखें खंड में उद्धृत ग्रंथ, अनुवाद और शोध।</span></p>
+            </a>
+        </nav>
+    </section>
     {% for section in page.reference_sections %}
         {% assign records = site.data.references.references | where: 'group', section.key %}
-        {% if records.size > 0 %}
+        {% if records.size > 0 and section.key != 'proposed' and section.key != 'retired' %}
         <section aria-labelledby="{{ section.key }}">
             <h2 id="{{ section.key }}" tabindex="-1"><span data-lang="en">{{ section.en }}</span><span data-lang="hi">{{ section.hi }}</span></h2>
             {% for reference in records %}{% include reference-entry.html reference=reference %}{% endfor %}
@@ -38,10 +47,9 @@ reference_sections:
         {% endif %}
     {% endfor %}
     <section aria-labelledby="learn-references">
-        <h2 id="learn-references" tabindex="-1"><span data-lang="en">Learn references</span><span data-lang="hi">सीखें खंड के संदर्भ</span></h2>
+        <h2 id="learn-references" tabindex="-1"><span data-lang="en">Learn and further reading</span><span data-lang="hi">सीखें और आगे पढ़ें</span></h2>
         {% assign guide = site.data.chalisa-learning %}
         <p><span data-lang="en">The Learn chapters come from <a href="https://github.com/{{ guide.repository | escape }}/tree/{{ guide.revision | escape }}">{{ guide.title | escape }}</a>, credited to {{ guide.credit | escape }} and shared under <a href="{{ guide.license_url | escape }}">{{ guide.license | escape }}</a>. Third-party references retain their own terms.</span><span data-lang="hi">सीखें खंड के अध्याय <a href="https://github.com/{{ guide.repository | escape }}/tree/{{ guide.revision | escape }}">{{ guide.title | escape }}</a> से लिए गए हैं। श्रेय: {{ guide.credit | escape }}। यह सामग्री <a href="{{ guide.license_url | escape }}">{{ guide.license | escape }}</a> के अंतर्गत साझा है; अन्य संदर्भों की अपनी शर्तें लागू हैं।</span></p>
-        <p><span data-lang="en">Below are the external references linked in the published chapters, including traditional texts, translations, scholarship and modern retellings. Open a chapter for passage numbers, translator details and qualifications. This list follows the pinned guide; it does not mean these works have been indexed for Guidance.</span><span data-lang="hi">नीचे प्रकाशित अध्यायों में जुड़े बाहरी संदर्भ हैं: पारंपरिक ग्रंथ, अनुवाद, शोध और आधुनिक पुनर्कथन। अंश-क्रमांक, अनुवादक और सीमाएँ संबंधित अध्याय में देखें। यह सूची सहेजे गए गाइड के अनुसार है; इसका अर्थ यह नहीं कि ये सभी ग्रंथ मार्गदर्शन के लिए अनुक्रमित हैं।</span></p>
         <p><span data-lang="en">The guide is currently English-only, so chapter and citation titles below retain their published wording.</span><span data-lang="hi">गाइड अभी केवल अंग्रेज़ी में है, इसलिए नीचे अध्यायों और उद्धृत संदर्भों के शीर्षक मूल भाषा में रखे गए हैं।</span></p>
         {% for chapter in site.data.reference_guide_chapters %}
         <details class="guide-reference-list">
@@ -53,5 +61,23 @@ reference_sections:
         </details>
         {% endfor %}
     </section>
+    {% for section in page.reference_sections %}
+        {% if section.key == 'proposed' or section.key == 'retired' %}
+        {% assign records = site.data.references.references | where: 'group', section.key %}
+        {% if records.size > 0 %}
+        <section class="references-secondary" aria-labelledby="{{ section.key }}">
+            <details>
+                <summary><h2 id="{{ section.key }}"><span data-lang="en">{{ section.en }}</span><span data-lang="hi">{{ section.hi }}</span></h2></summary>
+                {% for reference in records %}{% include reference-entry.html reference=reference %}{% endfor %}
+            </details>
+        </section>
+        {% endif %}
+        {% endif %}
+    {% endfor %}
+    <details class="references-method">
+        <summary><span data-lang="en">About the texts and explanations</span><span data-lang="hi">पाठ और व्याख्याओं के बारे में</span></summary>
+<p><span data-lang="en">English and Hindi explanations and reflections are the site’s reading aids and may be model-assisted. They are separate from the traditional text and from translations published by the linked sources. Review and source matching vary across collections. A traditional attribution or a complete set of pages does not establish historical authorship or textual accuracy.</span><span data-lang="hi">अंग्रेज़ी और हिंदी व्याख्याएँ तथा चिंतन इस वेबसाइट की पठन-सहायता हैं और उन्हें तैयार करने में भाषा-मॉडल की मदद ली जा सकती है। वे पारंपरिक पाठ और जुड़े स्रोतों के प्रकाशित अनुवादों से अलग हैं। समीक्षा और स्रोत से मिलान की स्थिति संग्रहों में भिन्न है। पारंपरिक संबद्धता या सभी पृष्ठों की उपलब्धता ऐतिहासिक लेखकीयता या पाठ की शुद्धता का प्रमाण नहीं है।</span></p>
+<p><span data-lang="en">The Learn lists contain external references linked in the published chapters, including traditional texts, translations, scholarship and modern retellings. Open a chapter for passage numbers, translator details and qualifications. This list follows the pinned guide; it does not mean these works have been indexed for Guidance.</span><span data-lang="hi">सीखें खंड की सूचियों में प्रकाशित अध्यायों के बाहरी संदर्भ हैं: पारंपरिक ग्रंथ, अनुवाद, शोध और आधुनिक पुनर्कथन। अंश-क्रमांक, अनुवादक और सीमाएँ संबंधित अध्याय में देखें। यह सूची सहेजे गए गाइड के अनुसार है; इसका अर्थ यह नहीं कि ये सभी ग्रंथ मार्गदर्शन के लिए अनुक्रमित हैं।</span></p>
+    </details>
     <p class="references-maintenance"><span data-lang="en">For transcription conventions, unresolved readings and contributor notes, see the <a href="https://github.com/sanatan-learnings/hanuman-gpt/blob/main/data/sources/README.md">source documentation</a>. Found a problem? <a href="https://github.com/sanatan-learnings/hanuman-gpt/issues/new">Report a source or citation correction</a>.</span><span data-lang="hi">पाठ-संकलन के नियम, अनिश्चित पाठ और योगदानकर्ताओं के विवरण <a href="https://github.com/sanatan-learnings/hanuman-gpt/blob/main/data/sources/README.md">स्रोत-दस्तावेज़</a> में देखें। कोई त्रुटि मिली? <a href="https://github.com/sanatan-learnings/hanuman-gpt/issues/new">स्रोत या संदर्भ में सुधार सुझाएँ</a>।</span></p>
 </div>

@@ -1,26 +1,42 @@
 {% assign reference = include.reference %}
 {% assign collection = site.data.collections[reference.collection] %}
+{% assign coverage = site.data.homepage_coverage[reference.collection] %}
 <article class="reference-entry" id="{{ reference.id | escape }}" tabindex="-1">
-    <h3><span data-lang="en">{{ reference.title.en | default: collection.name_en | escape }}</span><span data-lang="hi">{{ reference.title.hi | default: collection.name_hi | escape }}</span></h3>
+    <div class="reference-overview">
+        <h3><span data-lang="en">{{ reference.title.en | default: collection.name_en | escape }}</span><span data-lang="hi">{{ reference.title.hi | default: collection.name_hi | escape }}</span></h3>
+        <div class="reference-primary">
+            {% if reference.links.size > 0 %}
+            <ul>{% for link in reference.links %}<li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>{% endfor %}</ul>
+            {% elsif reference.status == 'provenance-gap' %}
+            <p class="reference-status"><span data-lang="en">Edition not recorded</span><span data-lang="hi">संस्करण दर्ज नहीं है</span></p>
+            {% else %}
+            <p><span data-lang="en">Saved text; edition details below</span><span data-lang="hi">सहेजा गया पाठ; संस्करण का विवरण नीचे है</span></p>
+            {% endif %}
+        </div>
+    </div>
     {% if reference.status == 'selected' %}<p class="reference-status"><span data-lang="en">Selected reference; reconciliation pending</span><span data-lang="hi">चुना गया संदर्भ; प्रकाशित पाठ से मिलान शेष है</span></p>{% endif %}
-    {% if reference.status == 'provenance-gap' %}<p class="reference-status"><span data-lang="en">Edition not recorded</span><span data-lang="hi">संस्करण दर्ज नहीं है</span></p>{% endif %}
-    {% if collection %}<p class="reference-attribution"><span data-lang="en">{{ collection.author_en | escape }}</span><span data-lang="hi">{{ collection.author_hi | escape }}</span></p>{% endif %}
-    <p><span data-lang="en">{{ reference.edition.en | escape }}</span><span data-lang="hi">{{ reference.edition.hi | escape }}</span></p>
-    {% if reference.credit %}<p class="reference-credit"><span data-lang="en">{{ reference.credit.en | escape }}</span><span data-lang="hi">{{ reference.credit.hi | escape }}</span></p>{% endif %}
-    <p><strong><span data-lang="en">Used for: </span><span data-lang="hi">उपयोग: </span></strong><span data-lang="en">{{ reference.use.en | escape }}</span><span data-lang="hi">{{ reference.use.hi | escape }}</span></p>
-    <p class="reference-note"><span data-lang="en">{{ reference.note.en | escape }}</span><span data-lang="hi">{{ reference.note.hi | escape }}</span></p>
-    <ul class="reference-links">
-        {% for link in reference.links %}<li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>{% endfor %}
-        {% if collection.enabled %}<li><a href="{{ collection.permalink_base | relative_url }}"><span data-lang="en">Read {{ collection.name_en | escape }}</span><span data-lang="hi">{{ collection.name_hi | escape }} पढ़ें</span></a></li>{% endif %}
-        {% assign record = reference.source_file | default: reference.record %}
-        {% if record %}<li><a href="https://github.com/sanatan-learnings/hanuman-gpt/blob/main/{{ record | escape }}"><span data-lang="en">Saved text record</span><span data-lang="hi">सहेजा गया पाठ-अभिलेख</span></a></li>{% endif %}
-    </ul>
-    {% if reference.context_source_name %}
-        {% assign cited_pages = site.data.reference_context_pages[reference.context_source_name] %}
-        {% if cited_pages.size > 0 %}
-        <details><summary><span data-lang="en">Verse pages citing this source</span><span data-lang="hi">इस स्रोत का संदर्भ देने वाले पदों के पृष्ठ</span> ({{ cited_pages.size }})</summary>
-            <ul>{% for cited in cited_pages %}<li><a href="{{ cited.url | relative_url }}#sources"><span data-lang="en">{{ cited.en | escape }}</span><span data-lang="hi">{{ cited.hi | escape }}</span></a></li>{% endfor %}</ul>
-        </details>
-        {% endif %}
-    {% endif %}
+    {% if coverage.canonical and coverage.complete == false %}<p class="reference-publication"><span data-lang="en">Partially published</span><span data-lang="hi">आंशिक रूप से प्रकाशित</span></p>{% endif %}
+    <details class="reference-details">
+        <summary><span data-lang="en">Details</span><span data-lang="hi">विवरण</span><span class="sr-only"> — <span data-lang="en">{{ reference.title.en | default: collection.name_en | escape }}</span><span data-lang="hi">{{ reference.title.hi | default: collection.name_hi | escape }}</span></span></summary>
+        <div class="reference-details-content">
+            {% if collection %}<p class="reference-attribution"><span data-lang="en">{{ collection.author_en | escape }}</span><span data-lang="hi">{{ collection.author_hi | escape }}</span></p>{% endif %}
+            <p><span data-lang="en">{{ reference.edition.en | escape }}</span><span data-lang="hi">{{ reference.edition.hi | escape }}</span></p>
+            {% if reference.credit %}<p class="reference-credit"><span data-lang="en">{{ reference.credit.en | escape }}</span><span data-lang="hi">{{ reference.credit.hi | escape }}</span></p>{% endif %}
+            {% unless reference.collection %}<p><strong><span data-lang="en">Used for: </span><span data-lang="hi">उपयोग: </span></strong><span data-lang="en">{{ reference.use.en | escape }}</span><span data-lang="hi">{{ reference.use.hi | escape }}</span></p>{% endunless %}
+            <p class="reference-note"><span data-lang="en">{{ reference.note.en | escape }}</span><span data-lang="hi">{{ reference.note.hi | escape }}</span></p>
+            <ul class="reference-links">
+                {% if collection.enabled %}<li><a href="{{ collection.permalink_base | relative_url }}"><span data-lang="en">Read {{ collection.name_en | escape }}</span><span data-lang="hi">{{ collection.name_hi | escape }} पढ़ें</span></a></li>{% endif %}
+                {% assign record = reference.source_file | default: reference.record %}
+                {% if record %}<li><a href="https://github.com/sanatan-learnings/hanuman-gpt/blob/main/{{ record | escape }}"><span data-lang="en">Saved text record</span><span data-lang="hi">सहेजा गया पाठ-अभिलेख</span></a></li>{% endif %}
+            </ul>
+            {% if reference.context_source_name %}
+                {% assign cited_pages = site.data.reference_context_pages[reference.context_source_name] %}
+                {% if cited_pages.size > 0 %}
+                <div class="reference-citing-pages"><p><span data-lang="en">Verse pages citing this source</span><span data-lang="hi">इस स्रोत का संदर्भ देने वाले पदों के पृष्ठ</span> ({{ cited_pages.size }})</p>
+                    <ul>{% for cited in cited_pages %}<li><a href="{{ cited.url | relative_url }}#sources"><span data-lang="en">{{ cited.en | escape }}</span><span data-lang="hi">{{ cited.hi | escape }}</span></a></li>{% endfor %}</ul>
+                </div>
+                {% endif %}
+            {% endif %}
+        </div>
+    </details>
 </article>

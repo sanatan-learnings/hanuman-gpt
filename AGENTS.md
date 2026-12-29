@@ -33,7 +33,7 @@ multimedia verse pages, the Decoded guide and retrieval-based chat.
 - Keep canonical IDs, printed source references and global `verse_number` distinct.
   See [canonical data conventions](data/verses/README.md).
 - Keep verse numbers out of new titles; the UI displays numbering separately.
-- When adopting, changing or retiring a source, update the [Sources and References registry](_data/references.yml) in the same change. Follow the [reference workflow](docs/guides/sources-and-references.md); keep research candidates distinct from sources in use.
+- When adopting, changing or retiring a source, update the [Sources and References registry](_data/references.yml) in the same change. Follow the [reference workflow](data/sources/README.md#maintaining-sources-and-references); keep research candidates distinct from sources in use.
 - Review generated explanations against the source. Structural validation alone
   does not establish translation or narrative accuracy.
 

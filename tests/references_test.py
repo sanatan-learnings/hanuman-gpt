@@ -109,6 +109,18 @@ class ReferencesTests(unittest.TestCase):
         self.assertEqual(proposal.parent.select_one('h2')['id'], 'proposed')
         self.assertIn('Not integrated', proposal.get_text())
 
+    def test_browse_cards_and_compact_disclosures_preserve_visible_source_gaps(self):
+        cards = self.page.select('.reference-browse-card')
+        self.assertEqual([card['href'] for card in cards], ['#texts', '#background', '#learn-references'])
+        self.assertEqual(len(self.page.select('.reference-details')), 13)
+        self.assertFalse(any(item.has_attr('open') for item in self.page.select('.reference-details')))
+        for key in ['hanuman-chalisa', 'sankat-mochan-hanumanashtak']:
+            status = self.page.select_one('#' + key + ' .reference-status')
+            self.assertIsNone(status.find_parent('details'))
+        proposed = self.page.select_one('#parasara-samhita').find_parent('details')
+        self.assertIsNotNone(proposed)
+        self.assertFalse(proposed.has_attr('open'))
+
     def test_guide_links_follow_published_pin_deduplicate_and_preserve_original_urls(self):
         lists = self.page.select('.guide-reference-list')
         self.assertEqual(len(lists), 1)
@@ -118,9 +130,9 @@ class ReferencesTests(unittest.TestCase):
         self.assertEqual(lists[0].select_one('a[data-fixed-lang]')['href'], '/preview/learn/published/?lang=en')
 
     def test_background_usage_comes_from_published_citations(self):
-        links = self.page.select('#ananda-ramayan details a')
+        links = self.page.select('#ananda-ramayan .reference-citing-pages a')
         self.assertEqual([link['href'] for link in links], ['/preview/chalisa/verse-01/#sources'])
-        self.assertIsNone(self.page.select_one('#shiv-puran-part1 details'))
+        self.assertIsNone(self.page.select_one('#shiv-puran-part1 .reference-citing-pages'))
 
     def test_rendered_internal_links_and_anchors_exist_under_baseurl(self):
         ids = [tag['id'] for tag in self.page.select('[id]')]

@@ -2,7 +2,10 @@
 
 The homepage retains three entry paths: meet Hanuman Ji, read or recite, and
 seek guidance. Collection cards help readers choose a text; they are also shared
-with the Library page. Editorial reading descriptions live in `_data/homepage.yml`.
+with the Library page. Both use `description_en` and `description_hi` from
+`_data/collections.yml`; there are no separate homepage overrides. Keep each
+description short and focused on the text’s distinctive subject or devotional
+character. Counts, publication status and language availability are shown separately.
 
 ## Availability and publication progress
 

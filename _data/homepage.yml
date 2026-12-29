@@ -1,32 +1,4 @@
-# Reading experiences are editorial; availability is generated from published content.
-experiences:
-  hanuman-chalisa:
-    en: Read the complete prayer, then explore each verse.
-    hi: पूरी प्रार्थना पढ़ें, फिर हर पद का अर्थ जानें।
-  sundar-kaand:
-    en: Follow Hanuman Ji’s journey to Lanka through the verses published so far.
-    hi: अब तक प्रकाशित पदों से हनुमान जी की लंका यात्रा जानें।
-  bajrang-baan:
-    en: Explore a prayer calling on Hanuman Ji for protection.
-    hi: हनुमान जी से रक्षा की प्रार्थना का पाठ और अर्थ जानें।
-  hanuman-bahuk:
-    en: Explore a personal prayer to Hanuman Ji in a time of illness.
-    hi: बीमारी के समय हनुमान जी से की गई व्यक्तिगत प्रार्थना जानें।
-  sankat-mochan-hanumanashtak:
-    en: Read eight verses remembering Hanuman Ji’s help in times of difficulty.
-    hi: कठिन समय में हनुमान जी की सहायता का स्मरण करते आठ पद पढ़ें।
-  hanuman-kavacham:
-    en: A prayer for protection of the body.
-    hi: शरीर की रक्षा के लिए प्रार्थना।
-  panchmukhi-hanuman-kavacham:
-    en: A prayer to Hanuman Ji’s five-faced form.
-    hi: हनुमान जी के पंचमुखी रूप की प्रार्थना।
-  hanuman-stuti:
-    en: Begin with four Sanskrit verses remembering Hanuman Ji’s twelve names.
-    hi: हनुमान जी के बारह नामों का स्मरण करते चार संस्कृत श्लोकों से शुरुआत करें।
-  hanumat-pancharatnam:
-    en: Reflect on Hanuman Ji through a short Sanskrit hymn.
-    hi: एक छोटे संस्कृत स्तोत्र से हनुमान जी का ध्यान करें।
+# Availability is generated from published content; collection descriptions live in collections.yml.
 features:
   - key: reading
     icon: अ/A

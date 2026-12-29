@@ -4,7 +4,6 @@
         {% assign coll = collection_data[1] %}
         {% if coll.enabled %}
         {% assign coverage = site.data.homepage_coverage[coll_key] %}
-        {% assign experience = site.data.homepage.experiences[coll_key] %}
         <article class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
             <div class="collection-card-overlay">
                 <a href="{{ coll.permalink_base | relative_url }}" class="collection-card-main">
@@ -15,7 +14,7 @@
                             <p class="collection-author"><span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span></p>
                         </div>
                     </div>
-                    <p class="collection-description"><span data-lang="en">{{ experience.en | default: coll.description_en }}</span><span data-lang="hi">{{ experience.hi | default: coll.description_hi }}</span></p>
+                    <p class="collection-description"><span data-lang="en">{{ coll.description_en }}</span><span data-lang="hi">{{ coll.description_hi }}</span></p>
                     <p class="collection-publication">
                         {% if coverage.canonical %}
                         <span data-lang="en">{{ coverage.published }} of {{ coverage.canonical }} verse pages published{% if coverage.complete %} · Complete{% else %} · In progress{% endif %}</span>

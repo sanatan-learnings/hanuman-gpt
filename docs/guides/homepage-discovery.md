@@ -15,8 +15,10 @@ and collection order live in `_data/sacred-texts.yml`. These are editorial entry
 points, not exclusive traditional classifications. Assign each collection once;
 enabled collections omitted from the groups remain visible under **More texts**.
 
-Section links jump to visible headings. Cards use two columns on desktop and one
-on narrow screens, with a beginner label on Hanuman Chalisa. Publication counts
+Section links jump to visible headings. Cards use three columns on wide screens,
+two on tablets and one on mobile, with compact spacing and a beginner label on
+Hanuman Chalisa. Incomplete rows stay left-aligned at the same column width as
+full rows. Publication counts
 remain generated: mixed collections use **entries**, while `count_label_en` and
 `count_label_hi` identify collections whose pages each represent a verse. A
 complete collection shows **Complete · N verses/entries**; partial publication

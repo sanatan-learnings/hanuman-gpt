@@ -41,6 +41,8 @@ bajrang-baan:
 
 hanuman-bahuk:
   key: "hanuman-bahuk"
+  count_label_en: "verses"
+  count_label_hi: "पद"
   name_en: "Hanuman Bahuk"
   name_hi: "हनुमान बाहुक"
   author_en: "Goswami Tulsidas"
@@ -54,6 +56,8 @@ hanuman-bahuk:
 
 sankat-mochan-hanumanashtak:
   key: "sankat-mochan-hanumanashtak"
+  count_label_en: "verses"
+  count_label_hi: "पद"
   name_en: "Sankat Mochan Hanumanashtak"
   name_hi: "संकट मोचन हनुमानाष्टक"
   author_en: "Goswami Tulsidas"
@@ -67,6 +71,8 @@ sankat-mochan-hanumanashtak:
 
 hanuman-kavacham:
   key: "hanuman-kavacham"
+  count_label_en: "verses"
+  count_label_hi: "श्लोक"
   canonical_entries: 17
   transliteration_scheme: iso15919
   text_only: true
@@ -84,6 +90,8 @@ hanuman-kavacham:
 
 hanuman-stuti:
   key: "hanuman-stuti"
+  count_label_en: "verses"
+  count_label_hi: "श्लोक"
   canonical_entries: 4
   transliteration_scheme: iso15919
   text_only: true
@@ -101,6 +109,8 @@ hanuman-stuti:
 
 hanumat-pancharatnam:
   key: "hanumat-pancharatnam"
+  count_label_en: "verses"
+  count_label_hi: "श्लोक"
   canonical_entries: 6
   source_language: sa
   transliteration_scheme: iso15919
@@ -119,6 +129,8 @@ hanumat-pancharatnam:
 
 panchmukhi-hanuman-kavacham:
   key: "panchmukhi-hanuman-kavacham"
+  count_label_en: "verses"
+  count_label_hi: "श्लोक"
   canonical_entries: 21
   source_language: sa
   transliteration_scheme: iso15919
@@ -142,6 +154,8 @@ panchmukhi-hanuman-kavacham:
 
 maruti-stotram:
   key: "maruti-stotram"
+  count_label_en: "verses"
+  count_label_hi: "पद"
   canonical_entries: 17
   source_language: mr
   transliteration_scheme: iso15919

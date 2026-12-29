@@ -1,0 +1,32 @@
+# Reader-facing browsing groups, not exclusive traditional classifications.
+# Each collection belongs in one group. Enabled collections omitted here remain
+# visible under More texts until an editorial placement is chosen.
+groups:
+  - id: praise
+    title_en: Praise and devotion
+    title_hi: स्तुति और भक्ति
+    description_en: Remember Hanuman Ji’s qualities through prayers of praise and contemplation.
+    description_hi: स्तुति और ध्यान की प्रार्थनाओं से हनुमान जी के गुणों का स्मरण करें।
+    collections:
+      - hanuman-chalisa
+      - hanuman-stuti
+      - hanumat-pancharatnam
+      - maruti-stotram
+  - id: stories
+    title_en: Stories of courage and service
+    title_hi: साहस और सेवा के प्रसंग
+    description_en: Follow Hanuman Ji’s journeys and remember his help in times of difficulty.
+    description_hi: हनुमान जी की यात्राओं और संकट के समय उनकी सहायता के प्रसंग जानें।
+    collections:
+      - sundar-kaand
+      - sankat-mochan-hanumanashtak
+  - id: protection
+    title_en: Prayers for help and protection
+    title_hi: सहायता और रक्षा की प्रार्थनाएँ
+    description_en: Explore prayers calling on Hanuman Ji in pain, distress and uncertainty.
+    description_hi: पीड़ा, संकट और अनिश्चितता में हनुमान जी से की गई प्रार्थनाएँ पढ़ें।
+    collections:
+      - hanuman-bahuk
+      - bajrang-baan
+      - hanuman-kavacham
+      - panchmukhi-hanuman-kavacham

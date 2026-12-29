@@ -7,6 +7,22 @@ with the Library page. Both use `description_en` and `description_hi` from
 description short and focused on the text’s distinctive subject or devotional
 character. Counts, publication status and language availability are shown separately.
 
+## Sacred Texts browsing
+
+Homepage and Library share three browsing groups: praise and devotion, stories
+of courage and service, and prayers for help and protection. Labels, introductions
+and collection order live in `_data/sacred-texts.yml`. These are editorial entry
+points, not exclusive traditional classifications. Assign each collection once;
+enabled collections omitted from the groups remain visible under **More texts**.
+
+Section links jump to visible headings. Cards use two columns on desktop and one
+on narrow screens, with a beginner label on Hanuman Chalisa. Publication counts
+remain generated: mixed collections use **entries**, while `count_label_en` and
+`count_label_hi` identify collections whose pages each represent a verse. A
+complete collection shows **Complete · N verses/entries**; partial publication
+shows **N of M verses/entries available**. Feature indicators still describe actual
+published-page support and are explained by the shared legend below all groups.
+
 ## Availability and publication progress
 
 `_plugins/homepage_discovery.rb` computes coverage on every Jekyll build. The
@@ -83,7 +99,7 @@ Cream, lavender and aqua backgrounds distinguish the cards with equal borders.
 
 ```bash
 node --test tests/homepage-discovery.test.mjs
-BUNDLE_PATH=/path/to/bundle ./venv/bin/python -m unittest discover -s tests -p 'homepage_discovery_test.py' -v
+BUNDLE_PATH=/path/to/bundle ./venv/bin/python -m unittest discover -s tests -p 'homepage*_test.py' -v
 bundle exec jekyll build
 ```
 

@@ -1,0 +1,269 @@
+# Reader-facing reference inventory. See data/sources/README.md#maintaining-sources-and-references.
+references:
+- id: hanuman-chalisa
+  group: texts
+  status: provenance-gap
+  edition:
+    en: The current text record names Goswami Tulsidas but does not identify a particular edition.
+    hi: वर्तमान पाठ-अभिलेख में गोस्वामी तुलसीदास का नाम है, पर किसी विशेष संस्करण का उल्लेख नहीं है।
+  use:
+    en: Original text for the Hanuman Chalisa collection.
+    hi: हनुमान चालीसा संग्रह का मूल पाठ।
+  note:
+    en: The Vedanta Society booklet cited in Learn is a separate reading reference; it is not recorded as the source
+      of this collection’s text.
+    hi: सीखें खंड में उद्धृत वेदांत सोसाइटी की पुस्तिका एक अलग पठन-संदर्भ है; वह इस संग्रह के मूल पाठ का दर्ज स्रोत
+      नहीं है।
+  links: []
+  collection: hanuman-chalisa
+  record: data/verses/hanuman-chalisa.yml
+- id: sundar-kaand
+  group: texts
+  status: in-use
+  edition:
+    en: The saved Hindi Wikipedia transcription of Ramcharitmanas, Sundar Kaand.
+    hi: रामचरितमानस के सुंदर कांड का सहेजा गया हिंदी विकिपीडिया पाठ।
+  use:
+    en: Original text and numbering for the published Sundar Kaand entries.
+    hi: सुंदर कांड के प्रकाशित पाठ-अंशों का मूल पाठ और क्रमांकन।
+  note:
+    en: Only part of the saved text has published reading pages. Source readings and transcription anomalies are
+      retained; entry boundaries are specific to this project.
+    hi: सहेजे गए पाठ के केवल कुछ अंशों के पठन-पृष्ठ प्रकाशित हैं। स्रोत के पाठ और लिप्यंतरण-दोष यथावत् हैं; पाठ-अंशों
+      का विभाजन इस वेबसाइट की व्यवस्था है।
+  links:
+  - label: Hindi Wikipedia
+    url: https://hi.wikipedia.org/wiki/सुन्दरकाण्ड
+  collection: sundar-kaand
+  source_file: data/sources/sundar-kaand-wikipedia.txt
+- id: bajrang-baan
+  group: texts
+  status: in-use
+  edition:
+    en: The Bajrang Baan PDF recorded in the saved text and canonical metadata.
+    hi: सहेजे गए पाठ और मूल पाठ-अभिलेख में दर्ज बजरंग बाण की PDF।
+  use:
+    en: Original text for the Bajrang Baan collection.
+    hi: बजरंग बाण संग्रह का मूल पाठ।
+  note:
+    en: This identifies the selected web reference, not a critical edition or a universal numbering convention.
+    hi: यह चुने गए वेब-संदर्भ की पहचान है; इसे आलोचनात्मक संस्करण या सभी परंपराओं का समान क्रमांकन न मानें।
+  links:
+  - label: Vedpuran PDF
+    url: https://vedpuran.net/wp-content/uploads/2021/05/bajrang-baan.pdf
+  collection: bajrang-baan
+  source_file: data/sources/bajrang-baan.txt
+- id: hanuman-bahuk
+  group: texts
+  status: in-use
+  edition:
+    en: The Navbharat Times text saved on 31 May 2026; the source header records a comparison with Shri Hindu Dharma
+      Vedic Education Foundation.
+    hi: 31 मई 2026 को सहेजा गया नवभारत टाइम्स का पाठ; स्रोत की भूमिका में श्री हिंदू धर्म वैदिक एजुकेशन फाउंडेशन
+      से तुलना दर्ज है।
+  use:
+    en: Original text for the Hanuman Bahuk collection.
+    hi: हनुमान बाहुक संग्रह का मूल पाठ।
+  note:
+    en: The comparison reference is recorded only at website level, without an exact PDF link. Published explanations
+      and translations have uneven coverage.
+    hi: तुलना का संदर्भ केवल वेबसाइट के स्तर पर दर्ज है; उसकी PDF का सटीक लिंक नहीं है। प्रकाशित व्याख्याओं और अनुवादों
+      की उपलब्धता समान नहीं है।
+  links:
+  - label: Navbharat Times
+    url: https://navbharattimes.indiatimes.com/astro/religion-rituals/arti-bhajan/hanuman-bahuk-path-lyrics-in-hindi/articleshow/120234026.cms
+  - label: Shri Hindu Dharma Vedic Education Foundation
+    url: https://www.shdvef.com
+  collection: hanuman-bahuk
+  source_file: data/sources/hanuman-bahuk.txt
+- id: sankat-mochan-hanumanashtak
+  group: texts
+  status: selected
+  edition:
+    en: The eight numbered padas in the selected Sanskrit Documents PDF; appended closing prayers are excluded.
+    hi: चुनी गई संस्कृत डॉक्युमेंट्स PDF के आठ क्रमांकित पद; अंत में जोड़ी गई प्रार्थनाएँ शामिल नहीं हैं।
+  use:
+    en: Selected reference for correcting the Sankat Mochan Hanumanashtak collection.
+    hi: संकट मोचन हनुमानाष्टक संग्रह के सुधार के लिए चुना गया संदर्भ।
+  note:
+    en: Published pages still differ from this reference, including missing or differently placed episodes. Saving
+      this reference has not completed reconciliation of the text, explanations or media.
+    hi: प्रकाशित पृष्ठ अभी इस संदर्भ से भिन्न हैं; कुछ प्रसंग अनुपस्थित हैं या अलग स्थान पर हैं। संदर्भ सहेजने से
+      पाठ, व्याख्या और मीडिया का मिलान पूरा नहीं हुआ है।
+  links:
+  - label: Sanskrit Documents PDF
+    url: https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.pdf
+  collection: sankat-mochan-hanumanashtak
+  source_file: data/sources/sankat-mochan-hanumanashtak.txt
+  credit:
+    en: 'Encoding: Girish Beeharry; additional proofreading: Anil Gur and Sunder Hattangadi.'
+    hi: 'पाठ-संकलन: गिरीश बीहैरी; अतिरिक्त प्रूफ़रीडिंग: अनिल गुर और सुंदर हट्टंगड़ी।'
+- id: hanuman-kavacham
+  group: texts
+  status: in-use
+  edition:
+    en: Shlokam’s seventeen-verse Hanumat Kavacham, with its opening dedication and closing formula preserved separately.
+    hi: श्लोकम् का सत्रह श्लोकों वाला हनुमत्कवचम्; आरंभिक विनियोग और समापन अलग सुरक्षित हैं।
+  use:
+    en: Original Sanskrit for the Hanuman Kavacham collection.
+    hi: हनुमान कवचम् संग्रह का मूल संस्कृत पाठ।
+  note:
+    en: Distinct from Panchmukhi Hanuman Kavacham. Unusual readings in verses 10 and 17 are retained and discussed
+      on those pages.
+    hi: पंचमुखी हनुमान कवचम् से अलग रचना। श्लोक 10 और 17 के असामान्य पाठ यथावत् हैं और उन्हीं पृष्ठों पर समझाए गए
+      हैं।
+  links:
+  - label: Shlokam
+    url: https://shlokam.org/shloka/hanuman-kavacham.htm
+  collection: hanuman-kavacham
+  source_file: data/sources/hanuman-kavacham.txt
+- id: hanuman-stuti
+  group: texts
+  status: in-use
+  edition:
+    en: Sanskrit Documents’ four-verse text, attributed there to Ananda Ramayana, Manohara Kanda 13.8–11.
+    hi: संस्कृत डॉक्युमेंट्स का चार श्लोकों वाला पाठ, जिसे वहाँ आनंद रामायण, मनोहर कांड 13.8–11 से संबद्ध बताया
+      गया है।
+  use:
+    en: Original Sanskrit for the Hanuman Stuti collection.
+    hi: हनुमान स्तुति संग्रह का मूल संस्कृत पाठ।
+  note:
+    en: This is the prayer remembering Hanuman Ji’s twelve names, not the similarly titled Lanka Kanda stuti. The
+      attribution follows the selected reference.
+    hi: यह हनुमान जी के बारह नामों के स्मरण की प्रार्थना है, इसी नाम से प्रचलित लंका कांड की स्तुति नहीं। संबद्धता
+      चुने गए संदर्भ के अनुसार है।
+  links:
+  - label: Sanskrit Documents
+    url: https://sanskritdocuments.org/doc_hanumaana/hanumatstuti.html
+  collection: hanuman-stuti
+  source_file: data/sources/hanuman-stuti.txt
+  credit:
+    en: 'Encoding and proofreading: N. Balasubramanian.'
+    hi: 'पाठ-संकलन और प्रूफ़रीडिंग: एन. बालसुब्रमणियन।'
+- id: hanumat-pancharatnam
+  group: texts
+  status: in-use
+  edition:
+    en: 'The Sanskrit Documents text beginning Vītākhilaviṣayeccham: five principal verses and a numbered concluding
+      verse.'
+    hi: 'वीताखिलविषयेच्छं से शुरू होने वाला संस्कृत डॉक्युमेंट्स का पाठ: पाँच मुख्य श्लोक और एक क्रमांकित समापन
+      श्लोक।'
+  use:
+    en: Original Sanskrit for the Hanumat Pancharatnam collection.
+    hi: हनुमत् पञ्चरत्नम् संग्रह का मूल संस्कृत पाठ।
+  note:
+    en: The closing formula names Shankara Bhagavat; the attribution to Adi Shankaracharya is traditional. Modern
+      translations on the source website are separate from this site’s reading aids.
+    hi: समापन में शंकर भगवत् का नाम है; आदि शंकराचार्य से संबद्धता पारंपरिक है। स्रोत वेबसाइट के आधुनिक अनुवाद इस
+      वेबसाइट की पठन-सहायता से अलग हैं।
+  links:
+  - label: Sanskrit Documents
+    url: https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html
+  collection: hanumat-pancharatnam
+  source_file: data/sources/hanumat-pancharatnam.txt
+  credit:
+    en: 'Encoding and proofreading: Raman Anantaraman.'
+    hi: 'पाठ-संकलन और प्रूफ़रीडिंग: रमन अनंतरामन।'
+- id: panchmukhi-hanuman-kavacham
+  group: texts
+  status: in-use
+  edition:
+    en: Sanskrit Documents’ Panchamukha Hanumat Kavacham; its closing formula attributes it to Sudarshana Samhita.
+    hi: संस्कृत डॉक्युमेंट्स का पञ्चमुखहनुमत्कवचम्; समापन में इसे सुदर्शन संहिता से संबद्ध बताया गया है।
+  use:
+    en: Original Sanskrit for the Panchmukhi Hanuman Kavacham collection.
+    hi: पंचमुखी हनुमान कवचम् संग्रह का मूल संस्कृत पाठ।
+  note:
+    en: The 21 main verses have English/Hindi reading pages. The introductory dialogue and ritual material are preserved
+      separately in Sanskrit. Traditional attribution does not establish historical authorship.
+    hi: 21 मुख्य श्लोकों के अंग्रेज़ी/हिंदी पठन-पृष्ठ हैं। आरंभिक संवाद और अनुष्ठानिक सामग्री अलग संस्कृत में सुरक्षित
+      हैं। पारंपरिक संबद्धता ऐतिहासिक लेखकीयता का प्रमाण नहीं है।
+  links:
+  - label: Sanskrit Documents
+    url: https://sanskritdocuments.org/doc_hanumaana/panchamukha.html
+  collection: panchmukhi-hanuman-kavacham
+  source_file: data/sources/panchmukhi-hanuman-kavacham.txt
+  credit:
+    en: 'Proofreading: Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhyay.'
+    hi: 'प्रूफ़रीडिंग: रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय।'
+- id: maruti-stotram
+  group: texts
+  status: in-use
+  edition:
+    en: Chinmaya International Foundation’s Marathi Maruti Stotra / Bhimrupi Maharudra text.
+    hi: चिन्मय इंटरनेशनल फाउंडेशन का मराठी मारुति स्तोत्र / भीमरूपी महारुद्रा पाठ।
+  use:
+    en: Original Marathi for the Maruti Stotram collection.
+    hi: मारुति स्तोत्र संग्रह का मूल मराठी पाठ।
+  note:
+    en: All seventeen numbered verses in the selected reference are retained, including verse 16’s reference to
+      fifteen verses. The traditional attribution is to Samarth Ramdas.
+    hi: चुने हुए संदर्भ के सभी सत्रह क्रमांकित पद रखे गए हैं, जिनमें पद 16 का पंद्रह पदों का उल्लेख भी है। पारंपरिक
+      संबद्धता समर्थ रामदास से है।
+  links:
+  - label: Chinmaya International Foundation
+    url: https://chinfo.org/maruti-stotra-bhimrupi-maharudra/
+  collection: maruti-stotram
+  source_file: data/sources/maruti-stotram.txt
+- id: ananda-ramayan
+  group: background
+  status: in-use
+  edition:
+    en: Saved Hindi OCR text linked to an Internet Archive scan.
+    hi: इंटरनेट आर्काइव के स्कैन से जुड़ा सहेजा गया हिंदी OCR पाठ।
+  use:
+    en: Background stories cited in Puranic Context sections on verse pages.
+    hi: पदों के पृष्ठों पर पौराणिक संदर्भ खंड में उद्धृत कथाओं का आधार।
+  note:
+    en: The saved record does not reliably identify a translator or exact edition. OCR and generated contextual
+      summaries require passage-level checking; indexing alone does not establish accuracy.
+    hi: सहेजे गए अभिलेख से अनुवादक या सटीक संस्करण की विश्वसनीय पहचान नहीं होती। OCR और तैयार किए गए संदर्भ-सारों
+      का मूल अंश से मिलान आवश्यक है; अनुक्रमण मात्र शुद्धता का प्रमाण नहीं है।
+  links:
+  - label: Internet Archive text
+    url: https://archive.org/stream/HindiBookAnandRamayan/Hindi%20Book-Anand%20Ramayan_djvu.txt
+  title:
+    en: Ananda Ramayan
+    hi: आनंद रामायण
+  source_file: data/sources/ananda-ramayan.txt
+  context_source_name: Ananda Ramayan
+- id: shiv-puran-part1
+  group: background
+  status: in-use
+  edition:
+    en: Saved Sanskrit/Hindi OCR text whose opening pages identify Gita Press, Gorakhpur.
+    hi: सहेजा गया संस्कृत/हिंदी OCR पाठ, जिसके आरंभिक पृष्ठों पर गीता प्रेस, गोरखपुर का उल्लेख है।
+  use:
+    en: Background stories cited in Puranic Context sections on verse pages.
+    hi: पदों के पृष्ठों पर पौराणिक संदर्भ खंड में उद्धृत कथाओं का आधार।
+  note:
+    en: The scan URL and precise edition are not recorded. The text has OCR errors; contextual summaries and their
+      section citations need checking against the selected text.
+    hi: स्कैन का URL और सटीक संस्करण दर्ज नहीं हैं। पाठ में OCR-दोष हैं; संदर्भ-सारों और उनके खंड-संदर्भों को चुने
+      गए पाठ से जाँचना आवश्यक है।
+  links: []
+  title:
+    en: Shiv Puran Part 1
+    hi: शिव पुराण, भाग 1
+  source_file: data/sources/shiv-puran-part1.txt
+  context_source_name: Shiv Puran Part1
+- id: parasara-samhita
+  group: proposed
+  status: proposed
+  edition:
+    en: A Hanuman-focused edition has not yet been selected for this project.
+    hi: इस परियोजना के लिए हनुमान जी से संबंधित संस्करण अभी चुना नहीं गया है।
+  use:
+    en: 'Proposed background source under issue #20.'
+    hi: 'इश्यू #20 के अंतर्गत प्रस्तावित पृष्ठभूमि-स्रोत।'
+  note:
+    en: Not integrated as an indexed background source. This proposal is separate from any individual passage or
+      work cited in Learn.
+    hi: अनुक्रमित पृष्ठभूमि-स्रोत के रूप में शामिल नहीं है। यह प्रस्ताव सीखें खंड में उद्धृत किसी विशेष अंश या रचना
+      से अलग है।
+  links:
+  - label: 'Issue #20'
+    url: https://github.com/sanatan-learnings/hanuman-gpt/issues/20
+  title:
+    en: Parasara Samhita
+    hi: पराशर संहिता

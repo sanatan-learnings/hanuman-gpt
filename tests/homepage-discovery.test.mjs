@@ -103,3 +103,31 @@ test('language selection and navigation work with disabled browser storage', asy
     context.window.location.search = '';
     assert.equal(context.getCurrentLanguage(), 'en');
 });
+
+test('reference deep links preserve the selected language, fragment and other query parameters', async () => {
+    const source = await readFile(new URL('../assets/js/language.js', import.meta.url), 'utf8');
+    const links = [
+        { href: '/sources/#hanuman-stuti' },
+        { href: '/preview/sources/?lang=en&view=all#background' },
+        { href: '/learn/intro/?lang=hi#sources', fixed: 'en' },
+        { href: '../sources/?view=all&lang=en#learn-references' }
+    ].map(values => ({
+        ...values,
+        getAttribute(name) { return name === 'href' ? this.href : name === 'data-fixed-lang' ? this.fixed : null; },
+        setAttribute(name, value) { this[name] = value; }
+    }));
+    const context = vm.createContext({ URL, URLSearchParams,
+        window: { location: { search: '?lang=hi' } },
+        document: { addEventListener() {}, querySelectorAll() { return links; } }
+    });
+    vm.runInContext(source, context);
+    context.updateNavigationLinks();
+    assert.deepEqual(links.map(link => link.href), [
+        '/sources/?lang=hi#hanuman-stuti',
+        '/preview/sources/?lang=hi&view=all#background',
+        '/learn/intro/?lang=en#sources',
+        '../sources/?view=all&lang=hi#learn-references'
+    ]);
+    context.updateNavigationLinks();
+    assert.equal(links[0].href, '/sources/?lang=hi#hanuman-stuti');
+});

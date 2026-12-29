@@ -22,6 +22,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 | --- | --- |
 | Check publication and media coverage | [Coverage audit](reference/content-coverage.md) |
 | Add a scripture collection | [Collection workflow](guides/adding-a-collection.md) |
+| Maintain the Sources and References page | [Reference workflow](../data/sources/README.md#maintaining-sources-and-references), [shared inventory](../_data/references.yml) |
 | Preserve source wording and canonical IDs | [Source conventions](../data/sources/README.md), [canonical data](../data/verses/README.md) |
 | Review the seventeen-verse Hanuman Kavacham text collection | [Kavacham publication notes](guides/hanuman-kavacham-text.md) |
 | Review the four-verse Hanuman Stuti text collection | [Stuti publication notes](guides/hanuman-stuti-text.md) |

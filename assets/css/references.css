@@ -1,0 +1,43 @@
+.references-page { max-width: 850px; margin: 1rem auto 2rem; color: #493b2f; line-height: 1.65; }
+.references-page h1 { font-size: 1.8rem; line-height: 1.3; }
+.references-page h2 { font-size: 1.4rem; margin: 1.75rem 0 .5rem; }
+.references-page h3 { font-size: 1.05rem; margin: 0; }
+.references-page :is(h2, article) { scroll-margin-top: 1rem; }
+.references-page p { margin: .5rem 0; }
+.references-intro { font-size: 1.05rem; }
+.references-page a { color: #863b17; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.references-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: .75rem 0 1.5rem; }
+.references-nav .reference-browse-card { padding: 1rem; border: 1px solid #dfd3c7; border-radius: 8px; color: inherit; text-decoration: none; }
+.reference-browse-card h3 { line-height: 1.4; }
+.reference-browse-card p { font-size: .9rem; line-height: 1.5; }
+.reference-browse-card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
+.reference-browse-texts { background: #f0f6fb; }
+.reference-browse-stories { background: #f3f8ef; }
+.reference-browse-learn { background: #f5f1fa; }
+.reference-entry { position: relative; border-top: 1px solid #dfd3c7; padding: .75rem 0; }
+.reference-overview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); align-items: start; gap: 1rem; padding-right: 7rem; min-height: 44px; }
+.reference-primary { font-size: .95rem; }
+.reference-primary :is(p, ul) { margin: 0; }
+.references-page .reference-primary ul { list-style: none; padding: 0; }
+.references-page .reference-primary li { margin: 0 0 .25rem; }
+.reference-attribution, .reference-credit, .reference-host, .reference-count, .reference-publication { color: #66584b; font-size: .9rem; }
+.reference-status { font-weight: 600; color: #763d16; font-size: .9rem; }
+.reference-note { border-left: 3px solid #cfb9a7; padding-left: .75rem; }
+.references-page ul { margin: .5rem 0; padding-left: 1.3rem; }
+.references-page li { margin: .4rem 0; overflow-wrap: anywhere; }
+.reference-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.references-page summary { min-height: 44px; padding: .5rem 0; cursor: pointer; }
+.reference-details > summary { position: absolute; top: .5rem; right: 0; width: 6rem; color: #863b17; }
+.reference-details-content { padding: .75rem 1rem; margin-top: .5rem; background: #fbf8f4; border-radius: 6px; }
+.guide-reference-list { border-top: 1px solid #dfd3c7; padding: .25rem 0; }
+.references-secondary, .references-method { border-top: 1px solid #dfd3c7; margin-top: 1rem; }
+.references-secondary summary h2 { display: inline; font-size: 1.1rem; margin: 0; }
+.references-maintenance { border-top: 1px solid #dfd3c7; padding-top: 1rem; }
+.references-page :is(a, summary):focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
+@media (max-width: 650px) {
+    .references-nav { grid-template-columns: minmax(0, 1fr); }
+    .reference-overview { display: block; padding-right: 0; min-height: 0; }
+    .reference-overview h3 { margin-bottom: .25rem; }
+    .reference-details > summary { position: static; width: auto; }
+    .reference-links { display: block; }
+}

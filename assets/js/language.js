@@ -26,15 +26,16 @@ function updateNavigationLinks() {
     // Update all internal links to include/update lang parameter
     document.querySelectorAll('a[href^="/"], a[href^="./"], a[href^="../"]').forEach(link => {
         let href = link.getAttribute('href');
-        if (href && !href.includes('#')) {
+        if (href) {
             const linkLang = link.getAttribute('data-fixed-lang') || lang;
-            // Remove existing lang parameter if present
-            href = href.replace(/[?&]lang=[^&]*/, '');
-            // Remove trailing ? or & if left behind
-            href = href.replace(/[?&]$/, '');
-            // Add current language parameter
-            const separator = href.includes('?') ? '&' : '?';
-            link.setAttribute('href', href + separator + 'lang=' + linkLang);
+            const fragmentStart = href.indexOf('#');
+            const fragment = fragmentStart < 0 ? '' : href.slice(fragmentStart);
+            if (fragmentStart >= 0) href = href.slice(0, fragmentStart);
+            const queryStart = href.indexOf('?');
+            const path = queryStart < 0 ? href : href.slice(0, queryStart);
+            const params = new URLSearchParams(queryStart < 0 ? '' : href.slice(queryStart + 1));
+            params.set('lang', linkLang);
+            link.setAttribute('href', path + '?' + params.toString() + fragment);
         }
     });
 }

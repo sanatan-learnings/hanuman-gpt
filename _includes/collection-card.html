@@ -1,18 +1,20 @@
 {% assign coll = include.collection %}
 {% assign coll_key = coll.key %}
 {% assign coverage = site.data.homepage_coverage[coll_key] %}
-<article class="collection-card"{% unless coll.text_only %} style="background-image: url('{{ '/images/' | append: coll_key | append: '/modern-minimalist/title-page.png' | relative_url }}');"{% endunless %}>
+<article class="collection-card">
     <div class="collection-card-overlay">
         <a href="{{ coll.permalink_base | relative_url }}" class="collection-card-main">
             <div class="collection-header">
                 <span class="collection-icon" aria-hidden="true">{{ coll.icon }}</span>
                 <div class="collection-title">
                     <{{ include.heading | default: "h3" }}><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></{{ include.heading | default: "h3" }}>
-                    {% if coll_key == "hanuman-chalisa" %}<p class="collection-start"><span data-lang="en">A good place to begin</span><span data-lang="hi">शुरुआत के लिए अच्छा विकल्प</span></p>{% endif %}
-                    <p class="collection-author"><span data-lang="en">{% unless coll.author_en == 'Traditional' %}by {% endunless %}{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}{% unless coll.author_en == 'Traditional' %} द्वारा{% endunless %}</span></p>
                 </div>
             </div>
-            {% include collection-language.html collection=coll %}
+            <div class="collection-card-meta">
+                <p class="collection-author"><span data-lang="en">{{ coll.author_en }}</span><span data-lang="hi">{{ coll.author_hi }}</span></p>
+                {% include collection-language.html collection=coll %}
+                {% if coll_key == "hanuman-chalisa" %}<span class="collection-start"><span data-lang="en">A good place to begin</span><span data-lang="hi">शुरुआत के लिए अच्छा विकल्प</span></span>{% endif %}
+            </div>
             <p class="collection-description"><span data-lang="en">{{ coll.description_en }}</span><span data-lang="hi">{{ coll.description_hi }}</span></p>
             <p class="collection-publication">
                 {% assign label_en = coll.count_label_en | default: 'entries' %}

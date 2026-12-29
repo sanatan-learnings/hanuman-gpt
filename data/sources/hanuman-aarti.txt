@@ -1,0 +1,38 @@
+--- BEGIN SOURCE METADATA ---
+Title: Hanuman Aarti (हनुमान् आरती)
+Source: https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf
+Accessed: 2026-12-28
+Project authority: Issue #116 candidate selected after visual inspection of all three PDF pages.
+Attribution: Traditional Hindi devotional prayer; this PDF names no author. Do not assert verified authorship from other versions' closing lines.
+Structure: Twelve numbered couplets: 1-5 on PDF page 1, 6-11 on page 2, 12 on page 3. The opening couplet serves as the familiar refrain; this reference prints it once and does not print repeated refrains or a colophon.
+Transcription: Original Devanagari visually transcribed; retain the printed single-line couplets, joined words, hyphens and bare closing numbers. PDF extraction splits/reorders some matras, so extracted text is not the canonical input.
+Rights and reuse: Only the underlying traditional prayer is transcribed. Its older print history is documented in the bibliographic comparison at https://pujadeep.com/prayers/aarti-kije-hanuman-lala-ki/ (1900 and 1913 printings, including https://archive.org/details/in.ernet.dli.2015.539600). No license for the modern PDF's English translations, Roman text, layout or illustrations is assumed; none is reproduced. New explanations are independently written.
+Editorial notes: Preserve कलाकी, अंजनिपुत्र, बीरा, सीय, पैठी, पताल, जम-कारे and सकारे rather than silently substituting common variants. Preserve both आरती and आरति where printed. Do not add a Tulsidas/Ramanand closing couplet, conflate Ahiravan with Ravan, or claim every recalled episode belongs to the Valmiki Ramayana.
+PDF SHA256: b4da533d57de758e2ce0650ff77a45e8be2e4628add6a3899667f34170fb6999
+--- END SOURCE METADATA ---
+
+हनुमान् आरती
+
+आरती कीजै हनुमान-लला की । दुष्ट-दलन रघुनाथ कलाकी ॥ १
+
+जाके बलसे गिरिवर काँपै । रोग दोष जाके निकट न झाँपै ॥ २
+
+अंजनिपुत्र महा बलदाई । संतनके प्रभु सदा सहाई ॥ ३
+
+दे बीरा रघुनाथ पठाये । लंका जारि सीय सुधि लाये ॥ ४
+
+लंका-सो कोट समुद्र-सी खाई । जात पवनसुत बार न लाई ॥ ५
+
+लंका जारि असुर संहारे । सियारामजीके काज सँवारे ॥ ६
+
+लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥ ७
+
+पैठी पताल तोरि जम-कारे । अहिरावन की भुजा उखारे ॥ ८
+
+बायें भुजा असुरदल मारे । दहिने भुजा संतजन तारे ॥ ९
+
+सुर नर मुनि आरती उतारे । जय जय जय हनुमान उचारे ॥ १०
+
+कंचन थार कपूर लौ छाई । आरति करत अंजना माई ॥ ११
+
+जो हनुमानजी की आरति गावै । बसि बैकुंठ परम पद पावै॥ १२

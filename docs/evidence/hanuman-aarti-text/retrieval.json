@@ -1,0 +1,287 @@
+{
+  "new_source_records_verified": 24,
+  "scope": "Four focused queries per provider over all enabled collection payloads, using production semantic selection and source-verification helpers. No live chat/reranker assessment.",
+  "reports": [
+    {
+      "provider": "openai",
+      "language": "en",
+      "query": "In Hanuman Aarti, who offers the camphor flame on a golden plate?",
+      "expected_url": "/hanuman-aarti/pada-11/",
+      "rank": 1,
+      "score": 0.6830916768892555,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-11/",
+          "label": "Hanuman Aarti · Pada 11"
+        },
+        {
+          "url": "/hanuman-aarti/pada-01/",
+          "label": "Hanuman Aarti · Pada 1"
+        },
+        {
+          "url": "/hanuman-aarti/pada-10/",
+          "label": "Hanuman Aarti · Pada 10"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-11/",
+          "label": "Panchmukhi Hanuman Kavacham · Shloka 11"
+        },
+        {
+          "url": "/hanuman-aarti/pada-12/",
+          "label": "Hanuman Aarti · Pada 12"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-04/",
+          "label": "Hanuman Kavacham · Shloka 4"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "hi",
+      "query": "हनुमान आरती में अहिरावन की भुजा और पाताल का उल्लेख किस पद में है?",
+      "expected_url": "/hanuman-aarti/pada-08/",
+      "rank": 1,
+      "score": 0.5149408706758951,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-08/",
+          "label": "हनुमान आरती · पद ८"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-28/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 28"
+        },
+        {
+          "url": "/hanuman-aarti/pada-09/",
+          "label": "हनुमान आरती · पद ९"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-12/",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 12"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-10/",
+          "label": "पंचमुखी हनुमान कवचम् · श्लोक १०"
+        },
+        {
+          "url": "/hanuman-bahuk/ghanakshari-13/",
+          "label": "हनुमान बाहुक · घनाक्षरी प्रविष्टि 13"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "en",
+      "query": "In the Aarti, Shri Ram entrusts Hanuman with a charge and he brings back news of Sita.",
+      "expected_url": "/hanuman-aarti/pada-04/",
+      "rank": 1,
+      "score": 0.7650344783956328,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-04/",
+          "label": "Hanuman Aarti · Pada 4"
+        },
+        {
+          "url": "/hanuman-aarti/pada-06/",
+          "label": "Hanuman Aarti · Pada 6"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-13/",
+          "label": "Sundar Kaand · Chaupai entry 13"
+        },
+        {
+          "url": "/sankat-mochan-hanumanashtak/pada-04/",
+          "label": "Sankat Mochan Hanumanashtak · Pada entry 4"
+        },
+        {
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "label": "Sankat Mochan Hanumanashtak · Pada entry 3"
+        },
+        {
+          "url": "/chalisa/chaupai-02/",
+          "label": "Hanuman Chalisa · Chaupai 2"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "hi",
+      "query": "आरती में देवता मनुष्य और मुनि मिलकर हनुमान जी की जय कैसे बोलते हैं?",
+      "expected_url": "/hanuman-aarti/pada-10/",
+      "rank": 1,
+      "score": 0.5570662319400312,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-10/",
+          "label": "हनुमान आरती · पद १०"
+        },
+        {
+          "url": "/maruti-stotram/shloka-15/",
+          "label": "मारुति स्तोत्र · श्लोक १५"
+        },
+        {
+          "url": "/maruti-stotram/shloka-07/",
+          "label": "मारुति स्तोत्र · श्लोक ७"
+        },
+        {
+          "url": "/maruti-stotram/shloka-06/",
+          "label": "मारुति स्तोत्र · श्लोक ६"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-02/",
+          "label": "हनुमत् पञ्चरत्नम् · श्लोक २"
+        }
+      ],
+      "excluded_preexisting_sources": [
+        {
+          "url": "/hanuman-bahuk/ghanakshari-20/",
+          "reason": "Published source text is missing"
+        }
+      ]
+    },
+    {
+      "provider": "huggingface",
+      "language": "en",
+      "query": "In Hanuman Aarti, who offers the camphor flame on a golden plate?",
+      "expected_url": "/hanuman-aarti/pada-11/",
+      "rank": 1,
+      "score": 0.655542294183784,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-11/",
+          "label": "Hanuman Aarti · Pada 11"
+        },
+        {
+          "url": "/maruti-stotram/shloka-06/",
+          "label": "Maruti Stotram · Shloka 6"
+        },
+        {
+          "url": "/sundar-kaand/shloka-03/",
+          "label": "Sundar Kaand · Shloka 3"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-11/",
+          "label": "Panchmukhi Hanuman Kavacham · Shloka 11"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-03/",
+          "label": "Hanumat Pancharatnam · Shloka 3"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-01/",
+          "label": "Hanuman Kavacham · Shloka 1"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "hi",
+      "query": "हनुमान आरती में अहिरावन की भुजा और पाताल का उल्लेख किस पद में है?",
+      "expected_url": "/hanuman-aarti/pada-08/",
+      "rank": 1,
+      "score": 0.7529542664910491,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-08/",
+          "label": "हनुमान आरती · पद ८"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-10/",
+          "label": "पंचमुखी हनुमान कवचम् · श्लोक १०"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-28/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 28"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-04/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 4"
+        },
+        {
+          "url": "/maruti-stotram/shloka-17/",
+          "label": "मारुति स्तोत्र · श्लोक १७"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-51/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 51"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "en",
+      "query": "In the Aarti, Shri Ram entrusts Hanuman with a charge and he brings back news of Sita.",
+      "expected_url": "/hanuman-aarti/pada-04/",
+      "rank": 2,
+      "score": 0.7491319576225947,
+      "citations": [
+        {
+          "url": "/sundar-kaand/chaupai-13/",
+          "label": "Sundar Kaand · Chaupai entry 13"
+        },
+        {
+          "url": "/hanuman-aarti/pada-04/",
+          "label": "Hanuman Aarti · Pada 4"
+        },
+        {
+          "url": "/hanuman-aarti/pada-06/",
+          "label": "Hanuman Aarti · Pada 6"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-20/",
+          "label": "Sundar Kaand · Chaupai entry 20"
+        },
+        {
+          "url": "/maruti-stotram/shloka-17/",
+          "label": "Maruti Stotram · Shloka 17"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-04/",
+          "label": "Hanumat Pancharatnam · Shloka 4"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "hi",
+      "query": "आरती में देवता मनुष्य और मुनि मिलकर हनुमान जी की जय कैसे बोलते हैं?",
+      "expected_url": "/hanuman-aarti/pada-10/",
+      "rank": 1,
+      "score": 0.8624777197624837,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-10/",
+          "label": "हनुमान आरती · पद १०"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-51/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 51"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-01/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 1"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-21/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 21"
+        },
+        {
+          "url": "/sundar-kaand/shloka-03/",
+          "label": "सुंदर कांड · श्लोक ३"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-03/",
+          "label": "हनुमान कवचम् · श्लोक 3"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    }
+  ]
+}

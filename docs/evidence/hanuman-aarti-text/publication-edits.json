@@ -1,0 +1,1304 @@
+{
+  "note": "Field-level edits to preserved SDK-parsed drafts; navigation and provenance assembled separately.",
+  "changes": [
+    {
+      "verse_id": "pada-01",
+      "field": "transliteration",
+      "before": "āratī kījai hanumāna-lalā kī । duṣṭa-dalana raghunātha kalākī ॥ १",
+      "after": "āratī kījai hanumāna-lalā kī । duṣṭa-dalana raghunātha kalākī ॥ 1",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-01",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "आरती",
+          "phonetic": "ār-tī",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "कीजै",
+          "phonetic": "kī-jai",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "हनुमान-लला",
+          "phonetic": "ha-nu-mān-la-lā",
+          "emphasis": "third and fifth syllables"
+        },
+        {
+          "word": "की",
+          "phonetic": "kī",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "दुष्ट-दलन",
+          "phonetic": "duṣṭ-da-lan",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "रघुनाथ",
+          "phonetic": "ra-ghu-nāth",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "कलाकी",
+          "phonetic": "ka-lā-kī",
+          "emphasis": "second syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-01",
+      "field": "story.en",
+      "before": "The later stanzas recall deeds that give those qualities substance. Hanuman Ji’s search for Sita Ji, for example, shows courage directed toward a task entrusted to him by Shri Ram. The opening couplet prepares listeners to hear such deeds as acts of devoted service.",
+      "after": "The opening is the familiar refrain, inviting lamp-offering worship. Its affectionate “dear child” address stands beside praise of Hanuman Ji as the vanquisher of the wicked. The selected reference prints this couplet once; the reading sequence does not insert unprinted repetitions. Kala is read here as an aspect or expression of Shri Ram’s power, without making that the only theological reading.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-01",
+      "field": "story.hi",
+      "before": "यह दोहा पारंपरिक हिंदी हनुमान आरती की टेक है और उसी से आरती आरंभ होती है। इसमें किसी एक घटना का वर्णन नहीं है; यह दीप अर्पित करने का निमंत्रण देता है और बताता है कि भक्त हनुमान जी के किन गुणों का स्मरण करते हैं। आगे के पद उन गुणों को हनुमान जी के कार्यों में दिखाते हैं। उदाहरण के लिए, सीता जी की खोज में उनका साहस श्रीराम के सौंपे हुए कार्य को पूरा करने में लगता है। आरंभिक टेक ऐसे कार्यों को केवल पराक्रम नहीं, भक्ति और सेवा के रूप में सुनने की दिशा देती है।",
+      "after": "आरंभिक पद परिचित टेक है, जिसमें दीप अर्पित करने का निमंत्रण है। लला का स्नेहभरा संबोधन दुष्टों का दमन करने वाले हनुमान जी की स्तुति के साथ आता है। चुने हुए स्रोत में यह पद एक बार छपा है; पाठ-क्रम में अतिरिक्त पुनरावृत्तियाँ नहीं जोड़ी गई हैं। यहाँ कला को श्रीराम की शक्ति का अंश या अभिव्यक्ति पढ़ा गया है; इसे एकमात्र दार्शनिक अर्थ नहीं कहा गया है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-01",
+      "field": "meaning",
+      "before": "आरती कीजै is a respectful invitation to perform lamp-offering worship. हनुमान-लला की names the one being honored: Hanuman Ji, addressed with the affection of “dear child.” दुष्ट-दलन praises him as the vanquisher of the wicked. In रघुनाथ कलाकी, the printed कलाकी joins कला and की; the closing phrase carries forward the invitation to offer ārati and describes Hanuman Ji in relation to the power of Shri Ram. पहली पंक्ति में आरती करने का आग्रह है और लला संबोधन उसमें स्नेह जोड़ता है। दूसरी पंक्ति में दुष्ट-दलन हनुमान जी के पराक्रम का वर्णन करता है। रघुनाथ कलाकी में कला और की साथ छपे हैं; यहाँ पहली पंक्ति का आरती करने का आग्रह निहित है।",
+      "after": "Offer lamp worship to dear Hanuman Ji, vanquisher of the wicked and an expression of Shri Ram’s power.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "transliteration",
+      "before": "jāke balase girivara kā̃pai । roga doṣa jāke nikaṭa na jhā̃pai ॥ २",
+      "after": "jākē balasē girivara kām̐pai । rōga dōṣa jākē nikaṭa na jhām̐pai ॥ 2",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.0.roman",
+      "before": "jāke",
+      "after": "jākē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.1.roman",
+      "before": "balase",
+      "after": "balasē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.3.roman",
+      "before": "kā̃pai",
+      "after": "kām̐pai",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.4.roman",
+      "before": "roga",
+      "after": "rōga",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.5.roman",
+      "before": "doṣa",
+      "after": "dōṣa",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.6.roman",
+      "before": "jāke",
+      "after": "jākē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "word_meanings.9.roman",
+      "before": "jhā̃pai",
+      "after": "jhām̐pai",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "जाके",
+          "phonetic": "jā-ke",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "बलसे",
+          "phonetic": "bal-se",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "गिरिवर",
+          "phonetic": "gi-ri-var",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "काँपै",
+          "phonetic": "kā̃-pai",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "रोग",
+          "phonetic": "rog",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "दोष",
+          "phonetic": "doṣ",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "जाके",
+          "phonetic": "jā-ke",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "निकट",
+          "phonetic": "ni-kaṭ",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "न",
+          "phonetic": "na",
+          "emphasis": "only syllable, lightly"
+        },
+        {
+          "word": "झाँपै",
+          "phonetic": "jhā̃-pai",
+          "emphasis": "first syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "story.en",
+      "before": "This couplet follows the familiar opening refrain of the traditional Hanuman Aarti. Rather than narrating an episode, it praises Hanuman Ji through two images: a mountain that trembles and ailments and faults that are portrayed as unable to draw near. The mountain may remind listeners of the Ramayana narrative in which Hanuman Ji carries a mountain bearing the life-restoring herb for Lakshmana. The couplet itself does not name that episode. The association nevertheless brings out a theme of the aarti: the extraordinary strength of Hanuman Ji finds its purpose in service to Shri Ram and in helping others.",
+      "after": "A trembling mountain and afflictions unable to approach form a poetic portrait of Hanuman Ji’s protective strength. No particular mountain or healing episode is named. The literal disease language is retained as devotional praise, while contemporary reflection is kept separate from a medical claim.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "story.hi",
+      "before": "यह पद पारंपरिक हनुमान आरती की परिचित टेक के बाद आता है। यहाँ कोई घटना नहीं सुनाई गई है; दो चित्रों से हनुमान जी की स्तुति की गई है—एक ओर काँपता हुआ पर्वत है, दूसरी ओर रोग और दोष हैं, जो उनके निकट नहीं आ पाते। पर्वत का उल्लेख रामकथा का वह प्रसंग याद दिला सकता है जिसमें हनुमान जी लक्ष्मण के लिए जीवनदायी औषधि वाला पर्वत ले आते हैं। इस पद में उस प्रसंग का नाम नहीं है। फिर भी यह स्मरण आरती के एक भाव को उभारता है: हनुमान जी का असाधारण बल श्रीराम की सेवा और दूसरों की सहायता में लगता है।",
+      "after": "काँपता हुआ पर्वत और निकट न आ पाने वाले रोग-दोष हनुमान जी के रक्षक बल का काव्यात्मक चित्र हैं। किसी विशेष पर्वत या उपचार-प्रसंग का नाम नहीं है। रोग संबंधी मूल कथन भक्तिपरक स्तुति के रूप में यथावत् है; आज के जीवन का चिंतन किसी चिकित्सकीय दावे से अलग है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-02",
+      "field": "meaning",
+      "before": "",
+      "after": "By whose strength a mighty mountain trembles; near whom disease and faults dare not come.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "transliteration",
+      "before": "añjaniputra mahā baladāī । saṃtanake prabhu sadā sahāī ॥ ३",
+      "after": "aṁjaniputra mahā baladāī । saṁtanakē prabhu sadā sahāī ॥ 3",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "word_meanings.0.roman",
+      "before": "añjaniputra",
+      "after": "aṁjaniputra",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "word_meanings.3.roman",
+      "before": "saṃtanake",
+      "after": "saṁtanakē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "अंजनिपुत्र",
+          "phonetic": "añ-ja-ni-pu-tra",
+          "emphasis": "first and fourth syllables, lightly"
+        },
+        {
+          "word": "महा",
+          "phonetic": "ma-hā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "बलदाई",
+          "phonetic": "bal-dā-ī",
+          "emphasis": "second syllable; keep the final ī distinct"
+        },
+        {
+          "word": "संतनके",
+          "phonetic": "san-tan-ke",
+          "emphasis": "third syllable, lightly"
+        },
+        {
+          "word": "प्रभु",
+          "phonetic": "pra-bhu",
+          "emphasis": "first syllable, lightly"
+        },
+        {
+          "word": "सदा",
+          "phonetic": "sa-dā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "सहाई",
+          "phonetic": "sa-hā-ī",
+          "emphasis": "second syllable; keep the final ī distinct"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "story.en",
+      "before": "The traditional Hanuman Aarti opens with “Aarti Kijai Hanuman Lala Ki,” an invitation to offer a lamp in worship. This couplet names Hanuman Ji through his mother, Anjani, and praises him as a giver of strength. It does not narrate a particular event.",
+      "after": "Hanuman Ji is named through his mother and praised as a giver of strength. The compact phrase santanake prabhu is read in the literal translation as “Lord of the saints, ever a helper.” Another devotional reading makes him the constant helper of Shri Ram, the saints’ Lord. Neither reading requires a new narrative episode.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "story.hi",
+      "before": "परंपरागत हनुमान आरती “आरती कीजै हनुमान लला की” से आरंभ होती है, जिसमें दीप अर्पित करके पूजन करने का आह्वान है। यह पद हनुमान जी को उनकी माता अंजनि के पुत्र के रूप में पहचानता है और उन्हें बल देने वाला कहता है। इसमें किसी एक घटना का वर्णन नहीं है। आसपास के पद उनके ऐसे कार्यों का स्मरण कराते हैं जिनसे सहायता का भाव स्पष्ट होता है। उदाहरण के लिए, सीता जी की खोज में हनुमान जी समुद्र पार करते हैं और उनका समाचार श्रीराम तक पहुँचाते हैं। इस कथा में पद की स्तुति का ठोस रूप दिखता है: उनका बल दूसरों के काम आता है।",
+      "after": "हनुमान जी का परिचय उनकी माता के संबंध से होता है और उन्हें बल देने वाला कहा गया है। संक्षिप्त पद संतनके प्रभु को शाब्दिक अनुवाद में “संतों के प्रभु, सदा सहायक” पढ़ा गया है। एक अन्य भक्तिपरक अर्थ उन्हें संतों के प्रभु श्रीराम का सदा सहायक मानता है। किसी भी अर्थ से अलग कथा गढ़ना आवश्यक नहीं है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "interpretive_meaning.en",
+      "before": "The verse praises Hanuman Ji not simply for possessing strength, but for giving others the strength they need. If “the Lord of the saints” refers to Shri Ram, the line can also be heard as praise of Shri Ram’s abiding help alongside praise of Hanuman Ji, who serves him.",
+      "after": "The verse praises Hanuman Ji for giving strength and coming to others’ aid. The alternative reading, “ever a helper of Shri Ram, the saints’ Lord,” links those qualities directly to his devotion and service. Both readings direct attention to strength used for someone else.",
+      "reason": "Correct the alternative syntax: Hanuman Ji helps the saints’ Lord, rather than changing the subject to Shri Ram helping others."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "interpretive_meaning.hi",
+      "before": "यह पद हनुमान जी के बल की ही नहीं, दूसरों को बल देने की उनकी भूमिका की भी प्रशंसा करता है। यदि “संतों के प्रभु” से श्रीराम अभिप्रेत हैं, तो हनुमान जी की स्तुति के साथ इस पंक्ति में उनके आराध्य श्रीराम की निरंतर सहायता का स्मरण भी सुनाई देता है।",
+      "after": "यह पद हनुमान जी के बल देने और दूसरों के सहायक होने की स्तुति करता है। “संतों के प्रभु श्रीराम के सदा सहायक” वाला वैकल्पिक अर्थ इन गुणों को उनकी भक्ति और सेवा से सीधे जोड़ता है। दोनों अर्थ दूसरों के काम आने वाली शक्ति की ओर ध्यान ले जाते हैं।",
+      "reason": "Keep the alternative syntax and subject aligned with the documented reading."
+    },
+    {
+      "verse_id": "pada-03",
+      "field": "meaning",
+      "before": "अंजनिपुत्र identifies Hanuman Ji as the son of Anjani. महा intensifies बलदाई: the praise is not merely that he is strong, but that he is a great giver of strength. संतनके प्रभु means “the Lord of the saints,” and सदा सहाई means “always a helper.” In the compact second line, “the Lord of the saints” can be an address to Hanuman Ji or a reference to Shri Ram, whom Hanuman Ji serves. अंजनिपुत्र से हनुमान जी का परिचय अंजनि के पुत्र के रूप में मिलता है। महा, बलदाई पर बल देता है: यहाँ केवल उनके अपने बल की नहीं, बल्कि दूसरों को बल देने की प्रशंसा है। संतनके प्रभु का अर्थ है “संतों के प्रभु” और सदा सहाई का अर्थ है “हमेशा सहायता करने वाले।” संक्षिप्त पद-रचना में “संतों के प्रभु” हनुमान जी का संबोधन भी हो सकता है और उनके आराध्य श्रीराम का संकेत भी।",
+      "after": "Son of Anjani, great giver of strength; Lord of the saints, ever a helper.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "transliteration",
+      "before": "de bīrā raghunātha paṭhāye । laṅkā jāri sīya sudhi lāye ॥ ४",
+      "after": "dē bīrā raghunātha paṭhāyē । laṁkā jāri sīya sudhi lāyē ॥ 4",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "word_meanings.0.roman",
+      "before": "de",
+      "after": "dē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "word_meanings.3.roman",
+      "before": "paṭhāye",
+      "after": "paṭhāyē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "word_meanings.4.roman",
+      "before": "laṅkā",
+      "after": "laṁkā",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "word_meanings.8.roman",
+      "before": "lāye",
+      "after": "lāyē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "दे",
+          "phonetic": "de",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "बीरा",
+          "phonetic": "bī-rā",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "रघुनाथ",
+          "phonetic": "ra-ghu-nāth",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "पठाये",
+          "phonetic": "pa-ṭhā-ye",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "लंका",
+          "phonetic": "laṅ-kā",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "जारि",
+          "phonetic": "jā-ri",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "सीय",
+          "phonetic": "sī-ya",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "सुधि",
+          "phonetic": "su-dhi",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "लाये",
+          "phonetic": "lā-ye",
+          "emphasis": "first syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "story.en",
+      "before": "In the Ramayana narrative, Hanuman Ji goes to Lanka in search of Sita Ji, whom Ravana has abducted. He finds her in Ashok Vatika and assures her that Shri Ram is seeking her. The burning of Lanka takes place after that meeting. This couplet of the traditional Hanuman Aarti compresses the episode into three moments: Shri Ram sends Hanuman Ji, Hanuman Ji burns Lanka, and he returns with news of Sita Ji. It closes with his return because bringing that news fulfills the entrusted task.",
+      "after": "The couplet compresses an entrusted mission, Lanka’s burning and the return with news of Sita Ji. In the wider Ramayana narrative, Hanuman Ji meets Sita Ji in Ashok Vatika before the burning. Bira is read here in the sense of an entrusted charge or pledge, comparable to bida; the spelling is not changed to a more familiar variant.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "story.hi",
+      "before": "रामकथा में रावण सीता जी का हरण कर उन्हें लंका ले जाता है। हनुमान जी उनकी खोज में लंका पहुँचते हैं। अशोक वाटिका में वे सीता जी से मिलते हैं और उन्हें विश्वास दिलाते हैं कि श्रीराम उनकी खोज कर रहे हैं। लंका-दहन इस भेंट के बाद होता है। पारंपरिक हनुमान आरती का यह पद कथा के तीन प्रसंगों को संक्षेप में कहता है: श्रीराम का हनुमान जी को भेजना, लंका-दहन और सीता जी का समाचार लेकर लौटना। समाचार के साथ पद का समापन दिखाता है कि सौंपा गया काम कैसे पूरा हुआ।",
+      "after": "पद सौंपे हुए अभियान, लंका-दहन और सीता जी की सुधि लेकर लौटने को संक्षेप में कहता है। व्यापक रामकथा में हनुमान जी लंका-दहन से पहले अशोक वाटिका में सीता जी से मिलते हैं। यहाँ बीरा को बीड़े के समान सौंपे हुए दायित्व या संकल्प के अर्थ में पढ़ा गया है; शब्द को किसी अधिक परिचित रूप में बदला नहीं गया है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-04",
+      "field": "meaning",
+      "before": "दे बीरा means “having entrusted a charge,” with बीरा evoking बीड़ा rather than an address to a brave person. रघुनाथ पठाये names Shri Ram as the one who sent Hanuman Ji, whose name is understood from the Aarti. लंका जारि means “having burned Lanka,” and सीय सुधि लाये means “brought back news of Sita Ji.” Here जारि describes an action already completed when Hanuman Ji returned; the line does not say that he first found Sita Ji after burning Lanka.",
+      "after": "Shri Ram entrusted Hanuman Ji with a charge and sent him forth. Having burned Lanka, Hanuman Ji brought back news of Sita Ji.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "transliteration",
+      "before": "laṅkā-so koṭ samudra-sī khāī । jāt pavanasut bār na lāī ॥ ५",
+      "after": "laṁkā-sō kōṭa samudra-sī khāī । jāta pavanasuta bāra na lāī ॥ 5",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "word_meanings.0.roman",
+      "before": "laṅkā-so",
+      "after": "laṁkā-sō",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "word_meanings.1.roman",
+      "before": "koṭ",
+      "after": "kōṭa",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "word_meanings.4.roman",
+      "before": "jāt",
+      "after": "jāta",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "word_meanings.5.roman",
+      "before": "pavanasut",
+      "after": "pavanasuta",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "word_meanings.6.roman",
+      "before": "bār",
+      "after": "bāra",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "लंका-सो",
+          "phonetic": "laṅ-kā-so",
+          "emphasis": "none required"
+        },
+        {
+          "word": "कोट",
+          "phonetic": "koṭ",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "समुद्र-सी",
+          "phonetic": "sa-mu-dra-sī",
+          "emphasis": "none required"
+        },
+        {
+          "word": "खाई",
+          "phonetic": "khā-ī",
+          "emphasis": "none required"
+        },
+        {
+          "word": "जात",
+          "phonetic": "jāt",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "पवनसुत",
+          "phonetic": "pa-van-sut",
+          "emphasis": "none required"
+        },
+        {
+          "word": "बार",
+          "phonetic": "bār",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "न",
+          "phonetic": "na",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "लाई",
+          "phonetic": "lā-ī",
+          "emphasis": "none required"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "story.en",
+      "before": "In the traditional Hanuman Aarti, this couplet recalls Hanuman Ji’s journey to Lanka in search of Sita Ji on Shri Ram’s behalf. The sea-like moat evokes the ocean that separates Lanka from the shore, while the fort evokes the difficulty of entering the guarded city.",
+      "after": "Fort and moat convey the difficulty of reaching Lanka, while “took no time” praises Hanuman Ji’s promptness. Kot means a fort here, not crore; khai is a defensive moat. The verse does not specify a travel duration or measurement.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "story.hi",
+      "before": "पारंपरिक हनुमान आरती का यह पद उस प्रसंग का स्मरण कराता है जिसमें हनुमान जी श्रीराम के कार्य से सीता जी की खोज में लंका जाते हैं। समुद्र जैसी खाई लंका और तट के बीच फैले सागर की याद दिलाती है, और किले की छवि बताती है कि सुरक्षित नगरी में पहुँचना कितना कठिन था। रामकथा में लंका पहुँचने के बाद हनुमान जी सीता जी को अशोक वाटिका में पाते हैं। यह पद उस भेंट का वर्णन नहीं करता; इसका ध्यान इस बात पर है कि इतने दुर्गम स्थान तक पहुँचने में भी उन्होंने देर नहीं लगाई।",
+      "after": "किले और खाई का बिंब लंका पहुँचने की कठिनाई बताता है, जबकि बार न लाई हनुमान जी की तत्परता की स्तुति है। यहाँ कोट का अर्थ किला है, करोड़ नहीं; खाई रक्षा की खंदक है। पद यात्रा की कोई अवधि या दूरी नहीं बताता।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-05",
+      "field": "meaning",
+      "before": "The first half pairs लंका-सो with कोट and समुद्र-सी with खाई: a fort like Lanka, a moat like the sea. In the second half, जात means “in going,” पवनसुत identifies Hanuman Ji, and बार न लाई means “took no time” or “did not delay.” पहले चरण में ‘लंका-सो’ से ‘कोट’ और ‘समुद्र-सी’ से ‘खाई’ की उपमा दी गई है। दूसरे चरण में ‘जात’ का अर्थ ‘जाने में’ है, ‘पवनसुत’ हनुमान जी का नाम है, और ‘बार न लाई’ का अर्थ है ‘देर नहीं लगाई’।",
+      "after": "A fort like Lanka, a moat like the sea—the Wind’s son took no time in going there.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "transliteration",
+      "before": "laṅkā jāri asura saṃhāre । siyārāmajīke kāja sãvāre ॥ ६",
+      "after": "laṁkā jāri asura saṁhārē । siyārāmajīkē kāja sam̐vārē ॥ 6",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "word_meanings.0.roman",
+      "before": "laṅkā",
+      "after": "laṁkā",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "word_meanings.3.roman",
+      "before": "saṃhāre",
+      "after": "saṁhārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "word_meanings.4.roman",
+      "before": "siyārāmajīke",
+      "after": "siyārāmajīkē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "word_meanings.6.roman",
+      "before": "sãvāre",
+      "after": "sam̐vārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "लंका",
+          "phonetic": "laṅ-kā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "जारि",
+          "phonetic": "jā-ri",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "असुर",
+          "phonetic": "a-sur",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "संहारे",
+          "phonetic": "saṃ-hā-re",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "सियारामजीके",
+          "phonetic": "si-yā-rām-jī-ke",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "काज",
+          "phonetic": "kāj",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "सँवारे",
+          "phonetic": "sã-vā-re",
+          "emphasis": "second syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "story.en",
+      "before": "",
+      "after": "The earlier commissioning verse ends with news of Sita Ji; this one gathers conflict in Lanka and the completion of Sita Ji and Shri Ram’s work. It recalls deeds rather than supplying their full chronological account. The joined printed token siyarāmajīke names Sita Ji and Shri Ram together.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "story.hi",
+      "before": "रामकथा में हनुमान जी सीता जी की खोज में लंका जाते हैं और उन्हें अशोक वाटिका में पाते हैं। रावण के राक्षसों से उनका सामना और लंका-दहन उसी अभियान के प्रसंग हैं। आरती इन घटनाओं को क्रम से सुनाने के बजाय कुछ शब्दों में उनका स्मरण करती है। पद का अंत लंका-दहन पर नहीं, बल्कि सीता जी और श्रीराम के काज सँवारने पर होता है। इस तरह स्तुति का केंद्र हनुमान जी के पराक्रम का चमत्कार नहीं, उनका सेवाभाव है।",
+      "after": "पहले अभियान वाले पद का अंत सीता जी की सुधि से होता है; यह पद लंका में संघर्ष और सीता जी तथा श्रीराम के काम पूरे होने का स्मरण जोड़ता है। यह कार्यों का संक्षिप्त स्मरण है, पूरा कालक्रम नहीं। मुद्रित संयुक्त पद सियारामजीके में सीता जी और श्रीराम का नाम साथ आता है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-06",
+      "field": "meaning",
+      "before": "",
+      "after": "Having burned Lanka, Hanuman Ji slew the demons and accomplished the tasks of Sita Ji and Shri Ram.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "transliteration",
+      "before": "lakṣmaṇa mūrchita paṛe sakāre । āni sajīvana prāṇa ubāre ॥ ७",
+      "after": "lakṣmaṇa mūrchita paṛē sakārē । āni sajīvana prāṇa ubārē ॥ 7",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "word_meanings.2.roman",
+      "before": "paṛe",
+      "after": "paṛē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "word_meanings.3.roman",
+      "before": "sakāre",
+      "after": "sakārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "word_meanings.7.roman",
+      "before": "ubāre",
+      "after": "ubārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "लक्ष्मण",
+          "phonetic": "lakṣ-maṇ",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "मूर्छित",
+          "phonetic": "mūr-chit",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "पड़े",
+          "phonetic": "pa-ṛe",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "सकारे",
+          "phonetic": "sa-kā-re",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "आनि",
+          "phonetic": "ā-ni",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "सजीवन",
+          "phonetic": "sa-jī-van",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "प्राण",
+          "phonetic": "prāṇ",
+          "emphasis": "sole syllable"
+        },
+        {
+          "word": "उबारे",
+          "phonetic": "u-bā-re",
+          "emphasis": "second syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "story.en",
+      "before": "In the Ramayana’s account of the war in Lanka, Lakshmana is gravely wounded and falls unconscious. Hanuman Ji goes to fetch the healing herb needed to save him. The aarti compresses the episode into two moments: Lakshmana lies unconscious at dawn, and Hanuman Ji brings the herb that saves him. The couplet leaves the journey untold and focuses instead on what his service accomplishes.",
+      "after": "This recalls Hanuman Ji bringing the life-restoring herb for Lakshman during the Lanka war. The word sakare is read as dawn or early morning. The couplet mentions the herb and the saving of life, without naming a mountain, prescribing a remedy or detailing the journey.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "story.hi",
+      "before": "रामायण के लंका-युद्ध के प्रसंग में लक्ष्मण गंभीर रूप से घायल होकर मूर्छित हो जाते हैं। उनके प्राण बचाने के लिए जिस औषधि की आवश्यकता होती है, उसे लेने हनुमान जी जाते हैं। आरती इस प्रसंग को दो दृश्यों में समेटती है: भोर में लक्ष्मण मूर्छित पड़े हैं और हनुमान जी संजीवनी लाकर उनके प्राण बचाते हैं। पद यात्रा का विवरण नहीं देता; उसका ध्यान इस बात पर है कि हनुमान जी की सेवा से लक्ष्मण का जीवन बचता है।",
+      "after": "यह लंका-युद्ध में लक्ष्मण के लिए हनुमान जी के जीवनदायी औषधि लाने का स्मरण है। सकारे को भोर या सवेरे के अर्थ में पढ़ा गया है। पद में औषधि और प्राण बचाने का उल्लेख है; किसी पर्वत का नाम, उपचार-विधि या यात्रा का विवरण नहीं है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-07",
+      "field": "meaning",
+      "before": "In the first line, लक्ष्मण names the person, मूर्छित describes his condition, पड़े tells how he lay, and सकारे places the scene at dawn. In the second line, आनि means “having brought” and सजीवन names what was brought. प्राण उबारे means “saved his life.” The second line does not name its subject; the aarti makes clear that it is Hanuman Ji. पहली पंक्ति में लक्ष्मण का नाम है, मूर्छित उनकी अवस्था बताता है, पड़े से उनके अचेत पड़े रहने का बोध होता है और सकारे का अर्थ है ‘भोर में’। दूसरी पंक्ति में आनि का अर्थ ‘लाकर’ है और सजीवन उस बूटी का नाम है। प्राण उबारे का अर्थ है ‘जीवन बचाया’। दूसरी पंक्ति में कर्ता का नाम नहीं आया है; आरती के संदर्भ से स्पष्ट है कि कर्ता हनुमान जी हैं।",
+      "after": "At dawn Lakshmana lay unconscious. Having brought the life-restoring herb, Hanuman Ji saved his life.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "transliteration",
+      "before": "paiṭhī patāl tori jam-kāre । ahirāvan kī bhujā ukhāre ॥ ८",
+      "after": "paiṭhī patāla tōri jama-kārē । ahirāvana kī bhujā ukhārē ॥ 8",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "word_meanings.1.roman",
+      "before": "patāl",
+      "after": "patāla",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "word_meanings.2.roman",
+      "before": "tori",
+      "after": "tōri",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "word_meanings.3.roman",
+      "before": "jam-kāre",
+      "after": "jama-kārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "word_meanings.4.roman",
+      "before": "ahirāvan",
+      "after": "ahirāvana",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "word_meanings.7.roman",
+      "before": "ukhāre",
+      "after": "ukhārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "पैठी",
+          "phonetic": "pai-ṭhī",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "पताल",
+          "phonetic": "pa-tāl",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "तोरि",
+          "phonetic": "to-ri",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "जम-कारे",
+          "phonetic": "jam-kā-re",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "अहिरावन",
+          "phonetic": "a-hi-rā-van",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "की",
+          "phonetic": "kī",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "भुजा",
+          "phonetic": "bhu-jā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "उखारे",
+          "phonetic": "u-khā-re",
+          "emphasis": "second syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "story.en",
+      "before": "",
+      "after": "Ahiravan belongs to later Ramayana traditions; this couplet is not presented as a passage from Valmiki’s account. It recalls entry into Patal and Ahiravan’s defeat. Jam-kare is provisionally read as the bonds or confinement of Yama, associated with death; the compact expression and printed spelling are preserved. Details such as five lamps or a five-faced form are not supplied by this couplet.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "story.hi",
+      "before": "पारंपरिक *हनुमान आरती* की यह पंक्ति पाताल में घटित अहिरावन-प्रसंग की याद दिलाती है, जो बाद की रामकथा-परंपराओं में मिलता है। आरती पूरी कथा कहने के बजाय कुछ शब्दों में उसका स्मरण कराती है। पद में पहले पाताल में प्रवेश, फिर यम के बंधन तोड़ने और अंत में अहिरावन को परास्त करने का चित्र है। अहिरावन की भुजा उखाड़ने का वर्णन उसकी हार को मूर्त रूप देता है: पाताल में जिस शक्ति का दबदबा था, वह भी हनुमान जी को रोक नहीं सकी।",
+      "after": "अहिरावन का प्रसंग बाद की रामकथा-परंपराओं में मिलता है; इस पद को वाल्मीकि के पाठ का अंश नहीं कहा गया है। इसमें पाताल में प्रवेश और अहिरावन की हार का स्मरण है। जम-कारे को प्रसंगानुसार मृत्यु से जुड़े यम के बंधन या कैद के अर्थ में पढ़ा गया है; संक्षिप्त पद और उसकी मुद्रित वर्तनी यथावत् हैं। पाँच दीपों या पंचमुखी रूप जैसे विवरण इस पद में नहीं हैं।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-08",
+      "field": "meaning",
+      "before": "“पैठी पताल” tells where Hanuman Ji went: into Patal. “तोरि” means “having broken,” and the compact expression “जम-कारे” is read in context as the bonds or confinement of Yama, associated with death. In “अहिरावन की भुजा उखारे,” “की” identifies the arm as Ahiravan’s, and “उखारे” tells what Hanuman Ji did: tore it out.",
+      "after": "Hanuman Ji entered Patal and, having broken Yama’s bonds, tore out Ahiravan’s arm.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "transliteration",
+      "before": "bāyeṃ bhujā asuradal māre । dahine bhujā santajan tāre ॥ ९",
+      "after": "bāyēṁ bhujā asuradala mārē । dahinē bhujā saṁtajana tārē ॥ 9",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.0.roman",
+      "before": "bāyeṃ",
+      "after": "bāyēṁ",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.2.roman",
+      "before": "asuradal",
+      "after": "asuradala",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.3.roman",
+      "before": "māre",
+      "after": "mārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.4.roman",
+      "before": "dahine",
+      "after": "dahinē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.6.roman",
+      "before": "santajan",
+      "after": "saṁtajana",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "word_meanings.7.roman",
+      "before": "tāre",
+      "after": "tārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "बायें",
+          "phonetic": "bā-yẽ",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "भुजा",
+          "phonetic": "bhu-jā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "असुरदल",
+          "phonetic": "a-sur-dal",
+          "emphasis": "final syllable"
+        },
+        {
+          "word": "मारे",
+          "phonetic": "mā-re",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "दहिने",
+          "phonetic": "da-hi-ne",
+          "emphasis": "final syllable"
+        },
+        {
+          "word": "भुजा",
+          "phonetic": "bhu-jā",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "संतजन",
+          "phonetic": "san-ta-jan",
+          "emphasis": "final syllable"
+        },
+        {
+          "word": "तारे",
+          "phonetic": "tā-re",
+          "emphasis": "first syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "story.en",
+      "before": "This couplet belongs to the traditional Hanuman Aarti that opens “Aarti Kijai Hanuman Lala Ki.” It does not name a battle or a particular demon. Instead, it gathers two familiar roles of Hanuman Ji from Ramayana traditions into a single image: he confronts hostile forces and comes to the aid of those in distress. The paired phrases “left arm” and “right arm” give the couplet its balance. The two closing verbs, मारे and तारे, sharpen the contrast: one tells what happens to the attacking force, the other what happens to the people he protects.",
+      "after": "The left and right arms balance two actions: striking down a hostile host and saving saintly people. No named battle is specified. The closing words mare and tare make the contrast between overcoming harm and offering protection especially clear.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "story.hi",
+      "before": "यह पद “आरती कीजै हनुमान लला की” से आरंभ होने वाली पारंपरिक हनुमान आरती का अंश है। इसमें किसी विशेष युद्ध या असुर का नाम नहीं है। रामकथा की परंपराओं में परिचित हनुमान जी की दो भूमिकाएँ यहाँ एक ही चित्र में आती हैं—अनिष्टकारी शक्तियों का सामना करना और संकट में पड़े लोगों की सहायता करना। बाईं और दाईं भुजा के उल्लेख से पद के दोनों चरणों में संतुलन आता है। “मारे” और “तारे” का अंतर उस चित्र को स्पष्ट करता है: पहला बताता है कि आक्रमण करने वाले दल का क्या होता है, और दूसरा कि हनुमान जी जिनकी रक्षा करते हैं, उनका क्या होता है।",
+      "after": "बाईं और दाईं भुजाएँ दो कार्य साथ रखती हैं—अनिष्टकारी दल को परास्त करना और संतजनों को तारना। किसी विशेष युद्ध का नाम नहीं है। मारे और तारे की तुक अनिष्ट का सामना करने और रक्षा करने का अंतर स्पष्ट करती है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-09",
+      "field": "meaning",
+      "before": "बायें भुजा means “with the left arm,” and असुरदल मारे says what Hanuman Ji does with it: he strikes down the demon host. दहिने भुजा means “with the right arm,” and संतजन तारे describes the corresponding act of rescue: he delivers saintly people from danger. The verse leaves both the subject, Hanuman Ji, and the instrumental “with” implicit.",
+      "after": "With his left arm, Hanuman Ji strikes down the demon host; with his right arm, he saves the saints.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "transliteration",
+      "before": "sur nar muni āratī utāre । jay jay jay hanumān ucāre ॥ १०",
+      "after": "sura nara muni āratī utārē । jaya jaya jaya hanumāna ucārē ॥ 10",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.0.roman",
+      "before": "sur",
+      "after": "sura",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.1.roman",
+      "before": "nar",
+      "after": "nara",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.4.roman",
+      "before": "utāre",
+      "after": "utārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.5.roman",
+      "before": "jay",
+      "after": "jaya",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.6.roman",
+      "before": "jay",
+      "after": "jaya",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.7.roman",
+      "before": "jay",
+      "after": "jaya",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.8.roman",
+      "before": "hanumān",
+      "after": "hanumāna",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "word_meanings.9.roman",
+      "before": "ucāre",
+      "after": "ucārē",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "सुर",
+          "phonetic": "sur",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "नर",
+          "phonetic": "nar",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "मुनि",
+          "phonetic": "mu-ni",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "आरती",
+          "phonetic": "ā-ra-tī",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "उतारे",
+          "phonetic": "u-tā-re",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "जय",
+          "phonetic": "jay",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "जय",
+          "phonetic": "jay",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "जय",
+          "phonetic": "jay",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "हनुमान",
+          "phonetic": "ha-nu-mān",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "उचारे",
+          "phonetic": "u-cā-re",
+          "emphasis": "second syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "story.en",
+      "before": "The preceding couplet praises Hanuman Ji for overcoming demons and protecting saints. This couplet shifts attention from those deeds to the worshippers: gods, human beings, and sages offer a lamp and raise their voices in praise. The next couplet narrows that broad gathering to a close devotional image: Mother Anjana performs aarti with a golden plate and a camphor flame. Verse 10 thus links praise of Hanuman Ji’s deeds with the act of worship itself.",
+      "after": "The attention shifts from Hanuman Ji’s deeds to those offering worship: gods, humans and sages share the threefold praise. The next couplet moves from this broad scene to Mother Anjana’s intimate offering. No historical gathering is being dated or identified.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "story.hi",
+      "before": "पिछले पद में हनुमान जी द्वारा असुरों का संहार और संतों की रक्षा करने का वर्णन है। इस पद में ध्यान उनके पराक्रम से आरती करने वालों की ओर जाता है: देवता, मनुष्य और मुनि दीप अर्पित करते हैं और जय बोलते हैं। अगले पद में इस व्यापक दृश्य की जगह एक आत्मीय चित्र आता है: माता अंजना सोने की थाली में कपूर की ज्योति से आरती करती हैं। इस तरह दसवाँ पद हनुमान जी के कार्यों की प्रशंसा को आरती के अनुष्ठान से जोड़ता है।",
+      "after": "ध्यान हनुमान जी के कार्यों से आरती करने वालों की ओर आता है—देवता, मनुष्य और मुनि तीन बार जय बोलते हैं। अगले पद में इस व्यापक दृश्य के बाद माता अंजना की आत्मीय आरती आती है। किसी ऐतिहासिक सभा की तिथि या पहचान नहीं दी गई है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-10",
+      "field": "meaning",
+      "before": "",
+      "after": "Gods, human beings, and sages perform the aarti and proclaim, “Hail, hail, hail to Hanuman Ji!”",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "transliteration",
+      "before": "kaṃcana thāra kapūra lau chāī । ārati karata aṃjanā māī ॥ ११",
+      "after": "kaṁcana thāra kapūra lau chāī । ārati karata aṁjanā māī ॥ 11",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "word_meanings.0.roman",
+      "before": "kaṃcana",
+      "after": "kaṁcana",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "word_meanings.7.roman",
+      "before": "aṃjanā",
+      "after": "aṁjanā",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "कंचन",
+          "phonetic": "kan-chan",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "थार",
+          "phonetic": "thār",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "कपूर",
+          "phonetic": "ka-pūr",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "लौ",
+          "phonetic": "lau",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "छाई",
+          "phonetic": "chhā-ī",
+          "emphasis": "both syllables are long"
+        },
+        {
+          "word": "आरति",
+          "phonetic": "ā-ra-ti",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "करत",
+          "phonetic": "ka-rat",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "अंजना",
+          "phonetic": "an-ja-nā",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "माई",
+          "phonetic": "mā-ī",
+          "emphasis": "both syllables are long"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "story.en",
+      "before": "Near the close of the traditional *Aarti Kijai Hanuman Lala Ki*, the song turns from praise by gods, humans, and sages to the intimate image of Mother Anjana offering a flame to Hanuman Ji. The scene echoes the affection of the refrain, which addresses Hanuman Ji as “लला,” or “dear child.” The couplet presents a devotional tableau, not a dated event. Its concrete details—the golden plate and the glow of camphor—let singers picture the very act of worship that the aarti invites them to perform.",
+      "after": "The golden plate and camphor flame make the act of aarti visible. Mother Anjana’s offering recalls the affection of lala, “dear child,” in the opening refrain. This is a devotional scene; the couplet supplies no date or requirement to use a golden plate.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "story.hi",
+      "before": "पारंपरिक ‘आरती कीजै हनुमान लला की’ के अंतिम भाग में देवताओं, मनुष्यों और मुनियों की स्तुति के बाद अंजना माँ की आरती का आत्मीय दृश्य आता है। मुखड़े में हनुमान जी के लिए प्रयुक्त स्नेहभरा शब्द “लला” यहाँ माँ के भाव से जुड़ जाता है। पद किसी निश्चित समय की घटना नहीं बताता, बल्कि उपासना का एक दृश्य सामने रखता है। सोने का थाल और कपूर की लौ गाने वाले को उसी आरती की कल्पना करने देते हैं जिसमें वह स्वयं भाग ले रहा है।",
+      "after": "सोने का थाल और कपूर की लौ आरती का दृश्य सामने लाते हैं। माता अंजना की आरती आरंभिक टेक के लला संबोधन का स्नेह याद दिलाती है। यह भक्तिपरक चित्र है; पद में कोई तिथि या सोने की थाली के उपयोग का अनिवार्य नियम नहीं है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-11",
+      "field": "meaning",
+      "before": "“कंचन थार” is the golden plate. In “कपूर लौ छाई,” camphor supplies the flame, and “छाई” describes its light spreading. “आरति करत” names the act of worship, while “अंजना माई,” placed at the end of the line, tells us who performs it: Mother Anjana. “कंचन थार” सोने का थाल है। “कपूर लौ छाई” में कपूर की लौ का उजाला फैलता है। “आरति करत” पूजा की क्रिया बताता है, और पंक्ति के अंत में “अंजना माई” बताता है कि आरती कौन कर रही हैं।",
+      "after": "On a golden plate, the camphor flame casts its glow; Mother Anjana performs the aarti.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "transliteration",
+      "before": "jo hanumāna jī kī ārati gāvai । basi baikuṃṭha parama pada pāvai॥ १२",
+      "after": "jō hanumānajī kī ārati gāvai । basi baikuṁṭha parama pada pāvai॥ 12",
+      "reason": "Derive spelling-based ISO 15919 from the unchanged definitive text."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "word_meanings.0.roman",
+      "before": "jo",
+      "after": "jō",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "word_meanings.1.roman",
+      "before": "hanumāna jī",
+      "after": "hanumānajī",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "word_meanings.6.roman",
+      "before": "baikuṃṭha",
+      "after": "baikuṁṭha",
+      "reason": "Derive Roman text from each exact printed token, including joined forms and hyphens."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "phonetic_notes",
+      "before": [
+        {
+          "word": "जो",
+          "phonetic": "jo",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "हनुमानजी",
+          "phonetic": "ha-nu-mān-jī",
+          "emphasis": "third syllable"
+        },
+        {
+          "word": "की",
+          "phonetic": "kī",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "आरति",
+          "phonetic": "ā-ra-ti",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "गावै",
+          "phonetic": "gā-vai",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "बसि",
+          "phonetic": "ba-si",
+          "emphasis": "first syllable"
+        },
+        {
+          "word": "बैकुंठ",
+          "phonetic": "bai-kuṇṭh",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "परम",
+          "phonetic": "pa-ram",
+          "emphasis": "second syllable"
+        },
+        {
+          "word": "पद",
+          "phonetic": "pad",
+          "emphasis": "only syllable"
+        },
+        {
+          "word": "पावै",
+          "phonetic": "pā-vai",
+          "emphasis": "first syllable"
+        }
+      ],
+      "after": [],
+      "reason": "Publish text-only ISO transliteration without claiming pronunciation certification."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "story.en",
+      "before": "This is the closing couplet of the traditional Hanuman Aarti that begins *Aarti Kijai Hanuman Lala Ki*. Rather than narrating another deed of Hanuman Ji, it turns from the one being praised to the person singing the praise. The preceding couplet pictures Mother Anjana offering aarti with a camphor flame on a golden plate. The last couplet brings that act of worship into the singer’s own present: it names the spiritual fruit associated with joining in the aarti.",
+      "after": "The concluding couplet turns from Hanuman Ji and those worshipping him to the person singing the aarti. It names dwelling in Vaikuntha and attaining the highest state as the devotional fruit. This is the end of the selected reference; no additional author-signature couplet is appended.",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "story.hi",
+      "before": "यह *आरती कीजै हनुमान लला की* से आरंभ होने वाली पारंपरिक हनुमान आरती का अंतिम पद है। यहाँ हनुमान जी के किसी नए पराक्रम का वर्णन नहीं है; ध्यान स्तुति के विषय से स्तुति गाने वाले भक्त की ओर जाता है। पिछले पद में माता अंजना सोने की थाली में कपूर की ज्योति से आरति उतारती हैं। अंतिम पद उसी उपासना से गाने वाले भक्त को जोड़ता है और आरति-गान से जुड़े आध्यात्मिक फल का वर्णन करता है।",
+      "after": "अंतिम पद हनुमान जी और उनकी आरती करने वालों से गाने वाले भक्त की ओर ध्यान ले जाता है। वैकुंठ में निवास और परम पद की प्राप्ति भक्तिपरक फल के रूप में कही गई है। चुना हुआ स्रोत यहीं समाप्त होता है; कवि का नाम बताने वाला कोई अतिरिक्त पद नहीं जोड़ा गया है।",
+      "reason": "Provide concise verse-specific context; restore missing parsed fields, identify provisional readings and avoid unverified narrative details."
+    },
+    {
+      "verse_id": "pada-12",
+      "field": "meaning",
+      "before": "“जो” begins “whoever,” and “हनुमानजी की आरति गावै” tells what that person does: sings the aarti of Hanuman Ji. “बसि बैकुंठ” means “having come to dwell in Vaikuntha”; “परम पद पावै” completes the thought with “attains the highest state.” “जो” का अर्थ है “जो कोई।” “हनुमानजी की आरति गावै” बताता है कि वह व्यक्ति हनुमान जी की आरति गाता है। “बसि बैकुंठ” का अर्थ है “वैकुंठ में बसकर,” और “परम पद पावै” का अर्थ है “सर्वोच्च अवस्था प्राप्त करता है।”",
+      "after": "Whoever sings the aarti of Hanuman Ji dwells in Vaikuntha and attains the highest state.",
+      "reason": "Keep the legacy English compatibility meaning aligned with the reviewed literal translation."
+    }
+  ]
+}

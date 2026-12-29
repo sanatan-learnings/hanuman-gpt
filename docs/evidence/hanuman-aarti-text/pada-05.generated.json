@@ -1,0 +1,153 @@
+{
+  "devanagari": "लंका-सो कोट समुद्र-सी खाई । जात पवनसुत बार न लाई ॥ ५",
+  "transliteration": "laṅkā-so koṭ samudra-sī khāī । jāt pavanasut bār na lāī ॥ ५",
+  "title_en": "Beyond Lanka’s Fortifications",
+  "title_hi": "लंका की दुर्गम रक्षा के पार",
+  "phonetic_notes": [
+    {
+      "word": "लंका-सो",
+      "phonetic": "laṅ-kā-so",
+      "emphasis": "none required"
+    },
+    {
+      "word": "कोट",
+      "phonetic": "koṭ",
+      "emphasis": "only syllable"
+    },
+    {
+      "word": "समुद्र-सी",
+      "phonetic": "sa-mu-dra-sī",
+      "emphasis": "none required"
+    },
+    {
+      "word": "खाई",
+      "phonetic": "khā-ī",
+      "emphasis": "none required"
+    },
+    {
+      "word": "जात",
+      "phonetic": "jāt",
+      "emphasis": "only syllable"
+    },
+    {
+      "word": "पवनसुत",
+      "phonetic": "pa-van-sut",
+      "emphasis": "none required"
+    },
+    {
+      "word": "बार",
+      "phonetic": "bār",
+      "emphasis": "only syllable"
+    },
+    {
+      "word": "न",
+      "phonetic": "na",
+      "emphasis": "only syllable"
+    },
+    {
+      "word": "लाई",
+      "phonetic": "lā-ī",
+      "emphasis": "none required"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "लंका-सो",
+      "roman": "laṅkā-so",
+      "meaning": {
+        "en": "like Lanka; सो marks comparison here",
+        "hi": "लंका जैसा; यहाँ ‘सो’ समानता बताता है"
+      }
+    },
+    {
+      "word": "कोट",
+      "roman": "koṭ",
+      "meaning": {
+        "en": "fort or fortified enclosure",
+        "hi": "किला या दुर्ग"
+      }
+    },
+    {
+      "word": "समुद्र-सी",
+      "roman": "samudra-sī",
+      "meaning": {
+        "en": "like the sea; सी agrees with the feminine noun खाई",
+        "hi": "समुद्र जैसी; ‘सी’ का संबंध स्त्रीलिंग ‘खाई’ से है"
+      }
+    },
+    {
+      "word": "खाई",
+      "roman": "khāī",
+      "meaning": {
+        "en": "moat or defensive ditch",
+        "hi": "किले की रक्षा के लिए बनी खंदक"
+      }
+    },
+    {
+      "word": "जात",
+      "roman": "jāt",
+      "meaning": {
+        "en": "in going; while going",
+        "hi": "जाते हुए; जाने में"
+      }
+    },
+    {
+      "word": "पवनसुत",
+      "roman": "pavanasut",
+      "meaning": {
+        "en": "son of the Wind (पवन, wind; सुत, son), an epithet of Hanuman Ji",
+        "hi": "पवन के पुत्र (पवन यानी वायु, सुत यानी पुत्र), हनुमान जी का नाम"
+      }
+    },
+    {
+      "word": "बार",
+      "roman": "bār",
+      "meaning": {
+        "en": "delay; time taken, in this expression",
+        "hi": "इस प्रयोग में देर या विलंब"
+      }
+    },
+    {
+      "word": "न",
+      "roman": "na",
+      "meaning": {
+        "en": "not",
+        "hi": "नहीं"
+      }
+    },
+    {
+      "word": "लाई",
+      "roman": "lāī",
+      "meaning": {
+        "en": "took or occasioned, in the expression “took no time”",
+        "hi": "लगाई; ‘बार न लाई’ अर्थात् देर नहीं लगाई"
+      }
+    }
+  ],
+  "meaning": "The first half pairs लंका-सो with कोट and समुद्र-सी with खाई: a fort like Lanka, a moat like the sea. In the second half, जात means “in going,” पवनसुत identifies Hanuman Ji, and बार न लाई means “took no time” or “did not delay.” पहले चरण में ‘लंका-सो’ से ‘कोट’ और ‘समुद्र-सी’ से ‘खाई’ की उपमा दी गई है। दूसरे चरण में ‘जात’ का अर्थ ‘जाने में’ है, ‘पवनसुत’ हनुमान जी का नाम है, और ‘बार न लाई’ का अर्थ है ‘देर नहीं लगाई’।",
+  "literal_translation": {
+    "en": "A fort like Lanka, a moat like the sea—the Wind’s son took no time in going there.",
+    "hi": "लंका जैसा किला, समुद्र जैसी खाई—पवनपुत्र ने वहाँ जाने में देर नहीं लगाई।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse sets the scale of the obstacles against the swiftness of Hanuman Ji. Read devotionally, his promptness shows how devotion to Shri Ram becomes action: he recognizes the difficulty without letting it keep him from the task.",
+    "hi": "पद एक ओर बाधाओं की विशालता दिखाता है, दूसरी ओर हनुमान जी की तत्परता। भक्ति की दृष्टि से, श्रीराम के प्रति उनका समर्पण कर्म में प्रकट होता है: कठिनाई सामने है, फिर भी वे अपने दायित्व से पीछे नहीं हटते।"
+  },
+  "story": {
+    "en": "In the traditional Hanuman Aarti, this couplet recalls Hanuman Ji’s journey to Lanka in search of Sita Ji on Shri Ram’s behalf. The sea-like moat evokes the ocean that separates Lanka from the shore, while the fort evokes the difficulty of entering the guarded city.",
+    "hi": "पारंपरिक हनुमान आरती का यह पद उस प्रसंग का स्मरण कराता है जिसमें हनुमान जी श्रीराम के कार्य से सीता जी की खोज में लंका जाते हैं। समुद्र जैसी खाई लंका और तट के बीच फैले सागर की याद दिलाती है, और किले की छवि बताती है कि सुरक्षित नगरी में पहुँचना कितना कठिन था। रामकथा में लंका पहुँचने के बाद हनुमान जी सीता जी को अशोक वाटिका में पाते हैं। यह पद उस भेंट का वर्णन नहीं करता; इसका ध्यान इस बात पर है कि इतने दुर्गम स्थान तक पहुँचने में भी उन्होंने देर नहीं लगाई।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Courage does not mean overlooking an obstacle. It means seeing it clearly and taking the next sound step without needless delay.",
+      "hi": "साहस का अर्थ बाधा को अनदेखा करना नहीं है। उसे समझकर बिना अनावश्यक देर के अगला उचित कदम उठाना ही साहस है।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse during Hanuman Aarti or before beginning a difficult responsibility you have been putting off. Then choose one concrete step, such as making the first call or asking for the help you need.",
+      "hi": "हनुमान आरती के समय या किसी टलते हुए कठिन दायित्व को शुरू करने से पहले इस पद का पाठ करें। फिर एक ठोस कदम चुनें, जैसे पहली ज़रूरी बातचीत करना या सहायता माँगना।"
+    }
+  },
+  "translation": {
+    "en": "A fort like Lanka, a moat like the sea—the Wind’s son took no time in going there."
+  }
+}

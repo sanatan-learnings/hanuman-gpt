@@ -1,0 +1,139 @@
+# Parsed from the visually checked definitive text.
+
+_meta:
+  collection: hanuman-aarti
+  source: https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf
+  source_file: data/sources/hanuman-aarti.txt
+  source_language: hi
+  source_attribution: Traditional; selected Chinmaya Mission Columbus reference names no author
+  counts:
+    pada: 12
+  opening_refrain: pada-01
+  repeated_refrains_printed: false
+  nonverse:
+  - kind: title
+    text: हनुमान् आरती
+    source_lines:
+    - 14
+    - 14
+  sequence:
+  - pada-01
+  - pada-02
+  - pada-03
+  - pada-04
+  - pada-05
+  - pada-06
+  - pada-07
+  - pada-08
+  - pada-09
+  - pada-10
+  - pada-11
+  - pada-12
+pada-01:
+  devanagari: आरती कीजै हनुमान-लला की । दुष्ट-दलन रघुनाथ कलाकी ॥ १
+  verse_type: pada
+  source_number: १
+  section: refrain
+  source_page: 1
+  source_lines:
+  - 16
+  - 16
+pada-02:
+  devanagari: जाके बलसे गिरिवर काँपै । रोग दोष जाके निकट न झाँपै ॥ २
+  verse_type: pada
+  source_number: २
+  section: stanza
+  source_page: 1
+  source_lines:
+  - 18
+  - 18
+pada-03:
+  devanagari: अंजनिपुत्र महा बलदाई । संतनके प्रभु सदा सहाई ॥ ३
+  verse_type: pada
+  source_number: ३
+  section: stanza
+  source_page: 1
+  source_lines:
+  - 20
+  - 20
+pada-04:
+  devanagari: दे बीरा रघुनाथ पठाये । लंका जारि सीय सुधि लाये ॥ ४
+  verse_type: pada
+  source_number: ४
+  section: stanza
+  source_page: 1
+  source_lines:
+  - 22
+  - 22
+pada-05:
+  devanagari: लंका-सो कोट समुद्र-सी खाई । जात पवनसुत बार न लाई ॥ ५
+  verse_type: pada
+  source_number: ५
+  section: stanza
+  source_page: 1
+  source_lines:
+  - 24
+  - 24
+pada-06:
+  devanagari: लंका जारि असुर संहारे । सियारामजीके काज सँवारे ॥ ६
+  verse_type: pada
+  source_number: ६
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 26
+  - 26
+pada-07:
+  devanagari: लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥ ७
+  verse_type: pada
+  source_number: ७
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 28
+  - 28
+pada-08:
+  devanagari: पैठी पताल तोरि जम-कारे । अहिरावन की भुजा उखारे ॥ ८
+  verse_type: pada
+  source_number: ८
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 30
+  - 30
+pada-09:
+  devanagari: बायें भुजा असुरदल मारे । दहिने भुजा संतजन तारे ॥ ९
+  verse_type: pada
+  source_number: ९
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 32
+  - 32
+pada-10:
+  devanagari: सुर नर मुनि आरती उतारे । जय जय जय हनुमान उचारे ॥ १०
+  verse_type: pada
+  source_number: १०
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 34
+  - 34
+pada-11:
+  devanagari: कंचन थार कपूर लौ छाई । आरति करत अंजना माई ॥ ११
+  verse_type: pada
+  source_number: ११
+  section: stanza
+  source_page: 2
+  source_lines:
+  - 36
+  - 36
+pada-12:
+  devanagari: जो हनुमानजी की आरति गावै । बसि बैकुंठ परम पद पावै॥ १२
+  verse_type: pada
+  source_number: १२
+  section: stanza
+  source_page: 3
+  source_lines:
+  - 38
+  - 38

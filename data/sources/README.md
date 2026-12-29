@@ -44,6 +44,14 @@ certify their availability or textual accuracy.
 
 ## Files
 
+### Hanuman Aarti
+
+- **File**: [hanuman-aarti.txt](hanuman-aarti.txt)
+- **Selected source**: [Chinmaya Mission Columbus PDF](https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf), all three pages visually checked, accessed 2026-12-28.
+- **Scope**: Twelve numbered Hindi couplets, including the opening refrain once. Preserve printed words, spacing, hyphens and bare closing numbers; no additional author-signature couplet is imported from another version.
+- **Attribution/reuse**: Traditional; the reference names no author. Only the underlying traditional prayer is transcribed, excluding the modern English translation, Roman text and layout. See [source and review notes](../../docs/guides/hanuman-aarti-text.md).
+- **Parser**: `./venv/bin/python scripts/parse-hanuman-aarti.py`; retains source line/page references and rejects incomplete or reordered input before writing.
+
 ### Maruti Stotram (Bhimarupi)
 
 - **File**: [maruti-stotram.txt](maruti-stotram.txt)

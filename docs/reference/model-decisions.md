@@ -44,6 +44,12 @@ profile requires an explicit reevaluation decision here.
 
 ## Configuration and evidence
 
+**Hanuman Aarti, 2026-12-28 (#116):** retain the existing `gpt-6.2-sol`
+Responses text profile (low reasoning) after a three-couplet pilot and assistant
+editorial review of all twelve couplets. Retain both registered embedding models.
+No media model selected. See [Aarti source/review notes](../guides/hanuman-aarti-text.md)
+for review limits, corrections and evidence.
+
 **Maruti Stotram, 2026-12-28 (#89):** retained `gpt-6.2-sol` for seventeen
 Marathi text drafts after a three-verse pilot, with assistant editorial review
 and recorded corrections. Retained both registered embedding models. No new

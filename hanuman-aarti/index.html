@@ -1,0 +1,44 @@
+---
+layout: default
+title: Hanuman Aarti
+description: A lamp-offering prayer to Hanuman Ji with the original Hindi, transliteration and English/Hindi explanations.
+permalink: /hanuman-aarti/
+source_nonverse:
+- kind: title
+  text: हनुमान् आरती
+  source_lines: [14, 14]
+---
+{% assign coll = site.data.collections.hanuman-aarti %}
+{% assign verses = site.verses | where: "collection_key", "hanuman-aarti" | sort: "verse_number" %}
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">Aarti Kijai Hanuman Lala Ki</span><span data-lang="hi">आरती कीजै हनुमान लला की</span></p>
+    </div>
+    <p class="site-description"><span data-lang="en">Aarti is worship through an offering of light, often at the close of prayer. This traditional Hindi prayer remembers Hanuman Ji’s strength, his search for Sita Ji, his help to Lakshman and his service to Shri Ram. It ends with shared praise and the image of Mother Anjana offering aarti.</span><span data-lang="hi">आरती दीप अर्पित करके की जाने वाली उपासना है, जो प्रायः पूजा के अंत में होती है। यह पारंपरिक हिंदी आरती हनुमान जी के बल, सीता जी की खोज, लक्ष्मण की सहायता और श्रीराम की सेवा का स्मरण कराती है। अंतिम भाग में सामूहिक जयकार और माता अंजना के आरती करने की छवि आती है।</span></p>
+    <p><span data-lang="en">Read the original Hindi with Roman transliteration, word meanings and English/Hindi explanations. You can also return here after reading the <a href="{{ '/chalisa/' | relative_url }}">Hanuman Chalisa</a>.</span><span data-lang="hi">मूल हिंदी पाठ रोमन लिप्यंतरण, शब्दार्थ और अंग्रेज़ी/हिंदी व्याख्या सहित पढ़ें। <a href="{{ '/chalisa/' | relative_url }}">हनुमान चालीसा</a> के पाठ के बाद भी यहाँ आ सकते हैं।</span></p>
+    <div class="quick-actions"><a href="{{ '/hanuman-aarti/pada-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Begin with the opening refrain →</span><span data-lang="hi">आरंभिक टेक से पढ़ें →</span></a></div>
+</div>
+
+<section class="verse-navigation">
+    <h2><span data-lang="en">Read the Aarti</span><span data-lang="hi">आरती पढ़ें</span></h2>
+    <p><span data-lang="en">The selected reference numbers twelve couplets. The first is the familiar opening refrain (tek); it is printed once here, followed by eleven verses. Repetition in worship can vary; no unprinted repetitions or extra closing verses have been added.</span><span data-lang="hi">चुने हुए स्रोत में बारह पद क्रमांकित हैं। पहला परिचित आरंभिक टेक है; यहाँ उसे एक बार और उसके बाद ग्यारह पद पढ़ सकते हैं। पूजा में टेक दोहराने की रीति अलग हो सकती है; स्रोत से बाहर की पुनरावृत्तियाँ या अतिरिक्त समापन-पद नहीं जोड़े गए हैं।</span></p>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">{% if verse.verse_number == 1 %}Opening refrain{% else %}Verse {{ verse.verse_number }}{% endif %}</span><span data-lang="hi">{% if verse.verse_number == 1 %}आरंभिक टेक{% else %}पद {{ verse.verse_number }}{% endif %}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p lang="hi">{{ verse.devanagari }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">About this text</span><span data-lang="hi">इस पाठ के बारे में</span></h2>
+    <p><span data-lang="en">The original follows the <a href="https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf">Chinmaya Mission Columbus reference</a>, checked against its printed pages. This reference names no author, so the collection is credited as traditional. Other versions can differ in wording, grouping and closing lines; they have not been combined here.</span><span data-lang="hi">मूल पाठ <a href="https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf">चिन्मय मिशन कोलंबस के स्रोत</a> के मुद्रित पृष्ठों से मिलाया गया है। उसमें रचनाकार का नाम नहीं है, इसलिए यहाँ इसे पारंपरिक आरती कहा गया है। दूसरे पाठों के शब्द, पद-विभाजन और अंतिम पंक्तियाँ अलग हो सकती हैं; उन्हें यहाँ मिलाया नहीं गया है।</span></p>
+    <p><span data-lang="en">The Ahiravan verse recalls later Ramayana traditions; every episode mentioned in the Aarti should not be assumed to occur in Valmiki’s account. The explanations distinguish literal meaning, devotional interpretation and contemporary reflection. They are independently written reading aids, rather than copies of the reference’s modern English translation.</span><span data-lang="hi">अहिरावन का पद बाद की रामकथा-परंपराओं का स्मरण कराता है; आरती के हर प्रसंग को वाल्मीकि के पाठ का हिस्सा नहीं मानना चाहिए। व्याख्याओं में शाब्दिक अर्थ, भक्तिपरक भाव और आज के जीवन का चिंतन अलग रखे गए हैं। ये स्वतंत्र रूप से लिखी गई पाठ-सहायक व्याख्याएँ हैं, स्रोत के आधुनिक अंग्रेज़ी अनुवाद की प्रतिलिपि नहीं।</span></p>
+</section>

@@ -1,0 +1,300 @@
+{
+  "document_builder": "SDK build_document; no existing document regeneration",
+  "reports": [
+    {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "new_vectors": 24,
+      "counts": {
+        "en": 12,
+        "hi": 12
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "api": "https://api.openai.com/v1/embeddings",
+        "usage": {
+          "prompt_tokens": 14249,
+          "total_tokens": 14249
+        }
+      },
+      "documents": [
+        {
+          "verse_id": "pada-01",
+          "language": "en",
+          "sha256": "2a35349b1dfde6778e0ddaf79b3a9b00cd178f3d7b5936bd6c1ffb5feb1db5e7"
+        },
+        {
+          "verse_id": "pada-01",
+          "language": "hi",
+          "sha256": "b457739126191dbe0693a116b1fcb641609f4c5d94f64c73bbca1351655865b0"
+        },
+        {
+          "verse_id": "pada-02",
+          "language": "en",
+          "sha256": "4c28ea8040304191a36f53fdd280d1e86cb5b38693453a2a3720465510cce705"
+        },
+        {
+          "verse_id": "pada-02",
+          "language": "hi",
+          "sha256": "ac9216601fc8e7ec98063d35af0437c2ac1c206bedc473d62af452713f06315d"
+        },
+        {
+          "verse_id": "pada-03",
+          "language": "en",
+          "sha256": "0398d31a7222b99faf9531c8cb869e856b3f6ce9cbf37003f1b5201550a3cd0e"
+        },
+        {
+          "verse_id": "pada-03",
+          "language": "hi",
+          "sha256": "0e6d8e058edd7007724b27cba5b252cd579bff1f8c26ada4fd3db695ec339cc5"
+        },
+        {
+          "verse_id": "pada-04",
+          "language": "en",
+          "sha256": "0e2b0ff8f0f032a08c114de9a0cc262ea784f7ca8878601b66ff9b70fffffb95"
+        },
+        {
+          "verse_id": "pada-04",
+          "language": "hi",
+          "sha256": "d28d6690b6834f37c6ff0aab40b17fb2f49a3129f581b4003fac9deef8f1bdf2"
+        },
+        {
+          "verse_id": "pada-05",
+          "language": "en",
+          "sha256": "b2baf1d086940c71d8bb6e65f00cced12ce7ea96274fe5bf319c28d5ef90a75b"
+        },
+        {
+          "verse_id": "pada-05",
+          "language": "hi",
+          "sha256": "cb696e92a08b48b9a4a3627c4a562219adb38ac1c95d2fa84d0976edbd5a213b"
+        },
+        {
+          "verse_id": "pada-06",
+          "language": "en",
+          "sha256": "cca11685ea7c2775d916d04f36e1a2fe01fb72b9982b3d8762690f85cd7a24ef"
+        },
+        {
+          "verse_id": "pada-06",
+          "language": "hi",
+          "sha256": "e8532eda1b63883fc2cdbd9af34ae9a1ee18b0992ae4963b1af790f94299d1ab"
+        },
+        {
+          "verse_id": "pada-07",
+          "language": "en",
+          "sha256": "40956ee0c65326a2d3e9ec8c3bc3aee57c4650c83a1d40e55103a3daa5c26339"
+        },
+        {
+          "verse_id": "pada-07",
+          "language": "hi",
+          "sha256": "35f852bf9873b5619a20c9c1fd468b7019e160d3e21a9d49956369c70f6eeac8"
+        },
+        {
+          "verse_id": "pada-08",
+          "language": "en",
+          "sha256": "f44ccab6a1002b57e116ae2b30a4ae3fcd9b438aa0f18ab1b9ee1aa65d3e6257"
+        },
+        {
+          "verse_id": "pada-08",
+          "language": "hi",
+          "sha256": "10d1839256056a08d600ff01f104fc6d2e9bafa6d8c0bbcf165e395547465e68"
+        },
+        {
+          "verse_id": "pada-09",
+          "language": "en",
+          "sha256": "d50194bc0c25f2e6449867ecbd90027e79857e6943498e93863d8dedc9facd4e"
+        },
+        {
+          "verse_id": "pada-09",
+          "language": "hi",
+          "sha256": "75c1aa23176601fbccaf21e3e0ab818233a329a86e6de4dc74ae2f3e485fb945"
+        },
+        {
+          "verse_id": "pada-10",
+          "language": "en",
+          "sha256": "a06a9f6f4333189a29f892e2475d8d656b8b22374e8c6b9b9a9953d379400a91"
+        },
+        {
+          "verse_id": "pada-10",
+          "language": "hi",
+          "sha256": "f7c6505ed0c521d39bfb83bbe4545863447d9b198c5c59f083c1bf51379bc25e"
+        },
+        {
+          "verse_id": "pada-11",
+          "language": "en",
+          "sha256": "d0d8cbd37fc778deb2cb6d1459a3227b35d6fdbf724de5072f066f925783b181"
+        },
+        {
+          "verse_id": "pada-11",
+          "language": "hi",
+          "sha256": "bb77dc17f8c80561dd3322bc303cc5fa9bab8bfb05dffb7745c67d1d0bacf08d"
+        },
+        {
+          "verse_id": "pada-12",
+          "language": "en",
+          "sha256": "eb5696f1c8e571e035137e1286bb90e714a0ed3f657fba17c4238da53c112e30"
+        },
+        {
+          "verse_id": "pada-12",
+          "language": "hi",
+          "sha256": "9334d844f7aedcbc3a197e90d04b18746f099048af3ac84c088396989ab57856"
+        }
+      ]
+    },
+    {
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "new_vectors": 24,
+      "counts": {
+        "en": 12,
+        "hi": 12
+      },
+      "existing_payloads_unchanged": true,
+      "metadata": {
+        "execution": "local SentenceTransformer.encode",
+        "normalize_embeddings": false,
+        "max_seq_length": 128,
+        "model_revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+        "versions": {
+          "sentence-transformers": "6.3.0",
+          "transformers": "5.27.1",
+          "torch": "2.16.0"
+        },
+        "elapsed_seconds": 2.48,
+        "baseline_checks": [
+          {
+            "language": "en",
+            "cosine_to_existing": 0.9999999584241924
+          },
+          {
+            "language": "hi",
+            "cosine_to_existing": 1.000000044189577
+          }
+        ]
+      },
+      "documents": [
+        {
+          "verse_id": "pada-01",
+          "language": "en",
+          "sha256": "2a35349b1dfde6778e0ddaf79b3a9b00cd178f3d7b5936bd6c1ffb5feb1db5e7"
+        },
+        {
+          "verse_id": "pada-01",
+          "language": "hi",
+          "sha256": "b457739126191dbe0693a116b1fcb641609f4c5d94f64c73bbca1351655865b0"
+        },
+        {
+          "verse_id": "pada-02",
+          "language": "en",
+          "sha256": "4c28ea8040304191a36f53fdd280d1e86cb5b38693453a2a3720465510cce705"
+        },
+        {
+          "verse_id": "pada-02",
+          "language": "hi",
+          "sha256": "ac9216601fc8e7ec98063d35af0437c2ac1c206bedc473d62af452713f06315d"
+        },
+        {
+          "verse_id": "pada-03",
+          "language": "en",
+          "sha256": "0398d31a7222b99faf9531c8cb869e856b3f6ce9cbf37003f1b5201550a3cd0e"
+        },
+        {
+          "verse_id": "pada-03",
+          "language": "hi",
+          "sha256": "0e6d8e058edd7007724b27cba5b252cd579bff1f8c26ada4fd3db695ec339cc5"
+        },
+        {
+          "verse_id": "pada-04",
+          "language": "en",
+          "sha256": "0e2b0ff8f0f032a08c114de9a0cc262ea784f7ca8878601b66ff9b70fffffb95"
+        },
+        {
+          "verse_id": "pada-04",
+          "language": "hi",
+          "sha256": "d28d6690b6834f37c6ff0aab40b17fb2f49a3129f581b4003fac9deef8f1bdf2"
+        },
+        {
+          "verse_id": "pada-05",
+          "language": "en",
+          "sha256": "b2baf1d086940c71d8bb6e65f00cced12ce7ea96274fe5bf319c28d5ef90a75b"
+        },
+        {
+          "verse_id": "pada-05",
+          "language": "hi",
+          "sha256": "cb696e92a08b48b9a4a3627c4a562219adb38ac1c95d2fa84d0976edbd5a213b"
+        },
+        {
+          "verse_id": "pada-06",
+          "language": "en",
+          "sha256": "cca11685ea7c2775d916d04f36e1a2fe01fb72b9982b3d8762690f85cd7a24ef"
+        },
+        {
+          "verse_id": "pada-06",
+          "language": "hi",
+          "sha256": "e8532eda1b63883fc2cdbd9af34ae9a1ee18b0992ae4963b1af790f94299d1ab"
+        },
+        {
+          "verse_id": "pada-07",
+          "language": "en",
+          "sha256": "40956ee0c65326a2d3e9ec8c3bc3aee57c4650c83a1d40e55103a3daa5c26339"
+        },
+        {
+          "verse_id": "pada-07",
+          "language": "hi",
+          "sha256": "35f852bf9873b5619a20c9c1fd468b7019e160d3e21a9d49956369c70f6eeac8"
+        },
+        {
+          "verse_id": "pada-08",
+          "language": "en",
+          "sha256": "f44ccab6a1002b57e116ae2b30a4ae3fcd9b438aa0f18ab1b9ee1aa65d3e6257"
+        },
+        {
+          "verse_id": "pada-08",
+          "language": "hi",
+          "sha256": "10d1839256056a08d600ff01f104fc6d2e9bafa6d8c0bbcf165e395547465e68"
+        },
+        {
+          "verse_id": "pada-09",
+          "language": "en",
+          "sha256": "d50194bc0c25f2e6449867ecbd90027e79857e6943498e93863d8dedc9facd4e"
+        },
+        {
+          "verse_id": "pada-09",
+          "language": "hi",
+          "sha256": "75c1aa23176601fbccaf21e3e0ab818233a329a86e6de4dc74ae2f3e485fb945"
+        },
+        {
+          "verse_id": "pada-10",
+          "language": "en",
+          "sha256": "a06a9f6f4333189a29f892e2475d8d656b8b22374e8c6b9b9a9953d379400a91"
+        },
+        {
+          "verse_id": "pada-10",
+          "language": "hi",
+          "sha256": "f7c6505ed0c521d39bfb83bbe4545863447d9b198c5c59f083c1bf51379bc25e"
+        },
+        {
+          "verse_id": "pada-11",
+          "language": "en",
+          "sha256": "d0d8cbd37fc778deb2cb6d1459a3227b35d6fdbf724de5072f066f925783b181"
+        },
+        {
+          "verse_id": "pada-11",
+          "language": "hi",
+          "sha256": "bb77dc17f8c80561dd3322bc303cc5fa9bab8bfb05dffb7745c67d1d0bacf08d"
+        },
+        {
+          "verse_id": "pada-12",
+          "language": "en",
+          "sha256": "eb5696f1c8e571e035137e1286bb90e714a0ed3f657fba17c4238da53c112e30"
+        },
+        {
+          "verse_id": "pada-12",
+          "language": "hi",
+          "sha256": "9334d844f7aedcbc3a197e90d04b18746f099048af3ac84c088396989ab57856"
+        }
+      ]
+    }
+  ]
+}

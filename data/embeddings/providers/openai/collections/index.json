@@ -102,6 +102,18 @@
         "hi": 17
       },
       "checksum": "c6e2e091124356b5b170b4d1500c52b12702091fa4e374260c079caa4fbd0846"
+    },
+    {
+      "collection": "hanuman-aarti",
+      "path": "/data/embeddings/providers/openai/collections/hanuman-aarti.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 12,
+        "hi": 12
+      },
+      "checksum": "d58f9aabe1c003900a0141d86007dc6f5222d36b6e226d33092529261f68cf44"
     }
   ]
 }

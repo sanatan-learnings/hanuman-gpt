@@ -124,6 +124,18 @@
         "hi": 17
       },
       "checksum": "5747c8cabd9bfc6fc09b7725d22106eb0337ce2e5811f2fa21fcbe798e310c74"
+    },
+    {
+      "collection": "hanuman-aarti",
+      "path": "hanuman-aarti.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 12,
+        "hi": 12
+      },
+      "checksum": "d636d7ab121995596e801036cbfdb6d2a862242febc8a88daa0e1e5392769aa7"
     }
   ]
 }

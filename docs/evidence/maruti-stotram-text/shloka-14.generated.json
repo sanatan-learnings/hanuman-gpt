@@ -1,0 +1,140 @@
+{
+  "devanagari": "धनधान्य पशुवृद्धी पुत्रपौत्र समग्रही ।\nपावती रूपविद्यादी स्तोत्रपाठें करूनियां ॥ १४ ॥",
+  "transliteration": "dhanadhānya paśuvṛddhī putrapautra samagrahī । pāvatī rūpavidyādī stotrapāṭheṃ karūniyāṃ ॥ १४ ॥",
+  "title_en": "Fruits of Devotional Recitation",
+  "title_hi": "स्तोत्र-पाठ के फल",
+  "phonetic_notes": [
+    {
+      "word": "धनधान्य",
+      "phonetic": "dha-na-dhā-nya",
+      "emphasis": "no fixed stress; hold dhā long"
+    },
+    {
+      "word": "पशुवृद्धी",
+      "phonetic": "pa-śu-vṛd-dhī",
+      "emphasis": "no fixed stress; keep d-dh distinct and hold dhī long"
+    },
+    {
+      "word": "पुत्रपौत्र",
+      "phonetic": "pu-tra-pau-tra",
+      "emphasis": "no fixed stress; keep pau together in one syllable"
+    },
+    {
+      "word": "समग्रही",
+      "phonetic": "sa-ma-gra-hī",
+      "emphasis": "no fixed stress; hold hī long"
+    },
+    {
+      "word": "पावती",
+      "phonetic": "pā-va-tī",
+      "emphasis": "no fixed stress; hold pā and tī long"
+    },
+    {
+      "word": "रूपविद्यादी",
+      "phonetic": "rū-pa-vid-yā-dī",
+      "emphasis": "no fixed stress; hold rū, yā, and dī long"
+    },
+    {
+      "word": "स्तोत्रपाठें",
+      "phonetic": "sto-tra-pā-ṭhẽ",
+      "emphasis": "no fixed stress; use a retroflex ṭh and lightly nasalize the ending in a spelling-based reading"
+    },
+    {
+      "word": "करूनियां",
+      "phonetic": "ka-rū-ni-yā̃",
+      "emphasis": "no fixed stress; hold rū and yā long, with light nasalization at the end in a spelling-based reading"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "धनधान्य",
+      "roman": "dhanadhānya",
+      "meaning": {
+        "en": "wealth and grain",
+        "hi": "धन और अनाज"
+      }
+    },
+    {
+      "word": "पशुवृद्धी",
+      "roman": "paśuvṛddhī",
+      "meaning": {
+        "en": "increase in livestock",
+        "hi": "पशुधन की वृद्धि"
+      }
+    },
+    {
+      "word": "पुत्रपौत्र",
+      "roman": "putrapautra",
+      "meaning": {
+        "en": "sons and grandsons; family descendants",
+        "hi": "पुत्र और पौत्र; वंशज"
+      }
+    },
+    {
+      "word": "समग्रही",
+      "roman": "samagrahī",
+      "meaning": {
+        "en": "all of these, in full",
+        "hi": "ये सब, पूर्ण रूप से"
+      }
+    },
+    {
+      "word": "पावती",
+      "roman": "pāvatī",
+      "meaning": {
+        "en": "they obtain or attain",
+        "hi": "वे पाते हैं, प्राप्त करते हैं"
+      }
+    },
+    {
+      "word": "रूपविद्यादी",
+      "roman": "rūpavidyādī",
+      "meaning": {
+        "en": "beauty, learning, and the like",
+        "hi": "रूप-सौंदर्य, विद्या आदि"
+      }
+    },
+    {
+      "word": "स्तोत्रपाठें",
+      "roman": "stotrapāṭheṃ",
+      "meaning": {
+        "en": "by reciting the hymn",
+        "hi": "स्तोत्र के पाठ से"
+      }
+    },
+    {
+      "word": "करूनियां",
+      "roman": "karūniyāṃ",
+      "meaning": {
+        "en": "by doing; having performed",
+        "hi": "करके, करने से"
+      }
+    }
+  ],
+  "meaning": "",
+  "literal_translation": {
+    "en": "By reciting the hymn, they obtain wealth and grain, an increase in livestock, sons and grandsons, and beauty, learning, and the like—all in full.",
+    "hi": "स्तोत्र का पाठ करने से वे धन-धान्य, पशुधन की वृद्धि, पुत्र-पौत्र तथा रूप-सौंदर्य, विद्या आदि—ये सब पूर्ण रूप से प्राप्त करते हैं।"
+  },
+  "interpretive_meaning": {
+    "en": "The verse presents material provision, family continuity, beauty, and learning as fruits of devotion to Hanuman Ji. In light of his service to Shri Ram, devotees can read these blessings as resources to use responsibly and in service, not as guaranteed rewards for recitation.",
+    "hi": "यह पद धन-धान्य, वंश की निरंतरता, रूप और विद्या को हनुमान जी की भक्ति के फल के रूप में रखता है। श्रीराम के प्रति उनकी सेवा को ध्यान में रखकर भक्त इन फलों को जिम्मेदारी और सेवा के अवसर के रूप में देख सकते हैं, न कि पाठ से मिलने वाले निश्चित प्रतिफल के रूप में।"
+  },
+  "story": {
+    "en": "The Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra*, is traditionally attributed to the seventeenth-century saint Samarth Ramdas. In the selected seventeen-verse reference, this verse follows the hymn’s sweeping portrayals of Hanuman Ji’s power and turns to the fruits of recitation. It narrates no new episode; instead, it names blessings recognizable in household life, while the hymn’s closing verse brings Hanuman Ji’s devotion to Shri Ram into focus.",
+    "hi": "मराठी *मारुति स्तोत्र*, जिसे *भीमरूपी महारुद्र* भी कहा जाता है, परंपरा में सत्रहवीं शताब्दी के संत समर्थ रामदास की रचना माना जाता है। चुने हुए सत्रह-पदों वाले पाठ में हनुमान जी की विराट शक्ति के वर्णन के बाद यह पद स्तोत्र-पाठ के फल बताता है। इसमें कोई नई कथा नहीं है; यहाँ गृहस्थ जीवन से जुड़े मंगल फलों का उल्लेख है, जबकि अंतिम पद श्रीराम के प्रति हनुमान जी की भक्ति को केंद्र में रखता है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Give thanks for food, livelihood, family, and learning. In the spirit of Hanuman Ji’s service to Shri Ram, put one of those blessings to use for someone else.",
+      "hi": "अन्न, आजीविका, परिवार और विद्या के लिए कृतज्ञ रहें। हनुमान जी की श्रीराम-सेवा से प्रेरणा लेकर इनमें से किसी एक साधन से किसी की सहायता करें।"
+    },
+    "when_to_use": {
+      "en": "Recite it during household prayer or before study. Follow it with a concrete action, such as sharing food or setting aside time to learn.",
+      "hi": "गृह-प्रार्थना में या पढ़ाई शुरू करने से पहले इसका पाठ करें। फिर कोई ठोस काम करें, जैसे भोजन बाँटना या अध्ययन के लिए समय निकालना।"
+    }
+  },
+  "translation": {
+    "en": "By reciting the hymn, they obtain wealth and grain, an increase in livestock, sons and grandsons, and beauty, learning, and the like—all in full."
+  }
+}

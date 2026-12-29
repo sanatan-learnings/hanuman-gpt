@@ -1,0 +1,192 @@
+{
+  "devanagari": "हे धरा पंधरा श्लोकी लाभली शोभली बरी ।\nदृढदेहो नि:संदेहो संख्या चंद्रकळा गुणें ॥ १६ ॥",
+  "transliteration": "he dharā paṃdharā ślokī lābhalī śobhalī barī । dṛḍhadeho niḥsaṃdeho saṃkhyā caṃdrakaḷā guṇeṃ ॥ १६ ॥",
+  "title_en": "The Fifteen-Verse Hymn",
+  "title_hi": "पंद्रह श्लोकों की स्तुति",
+  "phonetic_notes": [
+    {
+      "word": "हे",
+      "phonetic": "he",
+      "emphasis": "keep e steady"
+    },
+    {
+      "word": "धरा",
+      "phonetic": "dha-rā",
+      "emphasis": "breathe out on dh; sustain ā"
+    },
+    {
+      "word": "पंधरा",
+      "phonetic": "pan-dha-rā",
+      "emphasis": "use dental n and dh; sustain ā"
+    },
+    {
+      "word": "श्लोकी",
+      "phonetic": "ślo-kī",
+      "emphasis": "keep śl together; sustain ī"
+    },
+    {
+      "word": "लाभली",
+      "phonetic": "lā-bha-lī",
+      "emphasis": "sustain ā and ī; breathe out on bh"
+    },
+    {
+      "word": "शोभली",
+      "phonetic": "śo-bha-lī",
+      "emphasis": "keep o steady; sustain ī"
+    },
+    {
+      "word": "बरी",
+      "phonetic": "ba-rī",
+      "emphasis": "sustain ī"
+    },
+    {
+      "word": "दृढदेहो",
+      "phonetic": "dṛ-ḍha-de-ho",
+      "emphasis": "curl the tongue back for ḍh"
+    },
+    {
+      "word": "नि:संदेहो",
+      "phonetic": "niḥ-san-de-ho",
+      "emphasis": "keep ḥ light and n dental"
+    },
+    {
+      "word": "संख्या",
+      "phonetic": "saṅ-khyā",
+      "emphasis": "use the ng sound before kh; sustain ā"
+    },
+    {
+      "word": "चंद्रकळा",
+      "phonetic": "can-dra-ka-ḷā",
+      "emphasis": "curl the tongue back for Marathi ḷ"
+    },
+    {
+      "word": "गुणें",
+      "phonetic": "gu-ṇẽ",
+      "emphasis": "curl the tongue back for ṇ; lightly nasalize e"
+    }
+  ],
+  "word_meanings": [
+    {
+      "word": "हे",
+      "roman": "he",
+      "meaning": {
+        "en": "this, referring to the hymn",
+        "hi": "यह, अर्थात् यह स्तोत्र"
+      }
+    },
+    {
+      "word": "धरा",
+      "roman": "dharā",
+      "meaning": {
+        "en": "hold on to; take to heart",
+        "hi": "धारण करो; हृदय में रखो"
+      }
+    },
+    {
+      "word": "पंधरा",
+      "roman": "paṃdharā",
+      "meaning": {
+        "en": "fifteen",
+        "hi": "पंद्रह"
+      }
+    },
+    {
+      "word": "श्लोकी",
+      "roman": "ślokī",
+      "meaning": {
+        "en": "in verses; with पंधरा, a hymn of fifteen verses",
+        "hi": "श्लोकों में; पंधरा के साथ, पंद्रह श्लोकों की रचना"
+      }
+    },
+    {
+      "word": "लाभली",
+      "roman": "lābhalī",
+      "meaning": {
+        "en": "was obtained; came to hand",
+        "hi": "प्राप्त हुई; मिली"
+      }
+    },
+    {
+      "word": "शोभली",
+      "roman": "śobhalī",
+      "meaning": {
+        "en": "shone; appeared pleasing",
+        "hi": "सुशोभित हुई; शोभा पाई"
+      }
+    },
+    {
+      "word": "बरी",
+      "roman": "barī",
+      "meaning": {
+        "en": "good; pleasing",
+        "hi": "अच्छी; मनभावन"
+      }
+    },
+    {
+      "word": "दृढदेहो",
+      "roman": "dṛḍhadeho",
+      "meaning": {
+        "en": "firm or strong in body; bodily firmness in context",
+        "hi": "दृढ़ देह वाला; प्रसंग में देह की दृढ़ता"
+      }
+    },
+    {
+      "word": "नि:संदेहो",
+      "roman": "niḥsaṃdeho",
+      "meaning": {
+        "en": "beyond doubt; assuredly",
+        "hi": "निःसंदेह; इसमें संदेह नहीं"
+      }
+    },
+    {
+      "word": "संख्या",
+      "roman": "saṃkhyā",
+      "meaning": {
+        "en": "number; count",
+        "hi": "संख्या; गिनती"
+      }
+    },
+    {
+      "word": "चंद्रकळा",
+      "roman": "caṃdrakaḷā",
+      "meaning": {
+        "en": "lunar digits or portions, associated here with fifteen",
+        "hi": "चंद्रमा की कलाएँ, यहाँ पंद्रह की संख्या के संकेत के रूप में"
+      }
+    },
+    {
+      "word": "गुणें",
+      "roman": "guṇeṃ",
+      "meaning": {
+        "en": "by virtue of; here, with reference to the lunar count",
+        "hi": "के गुण से; यहाँ चंद्रकलाओं की गणना के अनुसार"
+      }
+    }
+  ],
+  "meaning": "",
+  "literal_translation": {
+    "en": "Hold on to this fifteen-verse hymn, now received, lovely and good. The body becomes firm, without doubt; the number accords with the lunar digits.",
+    "hi": "इस पंद्रह श्लोकों की स्तुति को धारण करो; यह प्राप्त हुई है, शोभायमान और अच्छी है। देह दृढ़ होती है, इसमें संदेह नहीं; इसकी संख्या चंद्रकलाओं की गणना के अनुरूप है।"
+  },
+  "interpretive_meaning": {
+    "en": "“Hold on to this” invites the devotee to carry the hymn in memory and put its teaching into practice. The verse voices confidence in bodily strength; read devotionally, it can also inspire steadiness in following Hanuman Ji’s example of service to Shri Ram, without promising a physical outcome.",
+    "hi": "“इसे धारण करो” का भाव है कि भक्त स्तोत्र को स्मरण में रखे और उसकी सीख को आचरण में उतारे। पद देह की दृढ़ता का भक्तिपूर्ण आश्वासन देता है; साधक इससे श्रीराम की सेवा में लगे हनुमान जी जैसी स्थिरता की प्रेरणा भी ले सकता है, इसे किसी शारीरिक परिणाम की गारंटी माने बिना।"
+  },
+  "story": {
+    "en": "This is a closing verse of the Marathi *Maruti Stotram*, also known as *Bhimrupi Maharudra* and traditionally attributed to the seventeenth-century Samarth Ramdas. Rather than recounting another deed of Hanuman Ji, it turns to the hymn itself and evokes the lunar digits to mark its count. “Fifteen verses” is the text’s own description; the selected Chinmaya edition contains seventeen numbered verses, and the internal count is not a reason to omit or renumber any of them.",
+    "hi": "यह मराठी *मारुति स्तोत्र* का एक समापन पद है। *भीमरूपी महारुद्र* नाम से भी प्रचलित यह स्तोत्र परंपरा से सत्रहवीं शताब्दी के समर्थ रामदास की रचना माना जाता है। यहाँ हनुमान जी का कोई नया पराक्रम नहीं बताया गया है; पद स्वयं स्तोत्र की ओर लौटता है और चंद्रकलाओं के संकेत से उसकी संख्या बताता है। “पंद्रह श्लोक” पाठ का अपना कथन है; चुने हुए चिन्मय संस्करण में सत्रह क्रमांकित पद हैं, इसलिए इस कथन के आधार पर किसी पद को हटाना या उसका क्रमांक बदलना उचित नहीं है।"
+  },
+  "practical_application": {
+    "teaching": {
+      "en": "Take the hymn to heart by putting one quality it praises into practice: bring steadiness to an act of service, remembering Hanuman Ji’s devotion to Shri Ram.",
+      "hi": "स्तोत्र को हृदय में धारण करने के लिए उसके किसी एक गुण को आचरण में उतारें। श्रीराम के प्रति हनुमान जी की भक्ति का स्मरण करते हुए किसी सेवा-कार्य को धैर्य और दृढ़ता से पूरा करें।"
+    },
+    "when_to_use": {
+      "en": "Recite this verse where it occurs near the end of your regular stotram reading, then choose one act of service to carry out that day.",
+      "hi": "नियमित स्तोत्र-पाठ में इस पद को उसके निर्धारित स्थान पर पढ़ें और उस दिन के लिए सेवा का एक काम चुनें।"
+    }
+  },
+  "translation": {
+    "en": "Hold on to this fifteen-verse hymn, now received, lovely and good. The body becomes firm, without doubt; the number accords with the lunar digits."
+  }
+}

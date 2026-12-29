@@ -90,6 +90,18 @@
         "hi": 21
       },
       "checksum": "36d201d780802f4ccfef729f32310fc1886b7d74716c2c01a5fb6091eb9d4f96"
+    },
+    {
+      "collection": "maruti-stotram",
+      "path": "/data/embeddings/providers/openai/collections/maruti-stotram.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 17,
+        "hi": 17
+      },
+      "checksum": "c6e2e091124356b5b170b4d1500c52b12702091fa4e374260c079caa4fbd0846"
     }
   ]
 }

@@ -1,0 +1,210 @@
+# Parsed from the selected definitive Marathi source.
+
+_meta:
+  collection: maruti-stotram
+  source: https://chinfo.org/maruti-stotra-bhimrupi-maharudra/
+  source_file: data/sources/maruti-stotram.txt
+  source_attribution: Traditionally attributed to Samarth Ramdas; Chinmaya International Foundation reference
+  source_language: mr
+  description: Seventeen Marathi verses praising Hanuman Ji, also known as Bhimrupi Maharudra
+  counts:
+    shloka: 17
+  nonverse:
+  - kind: title
+    text: मारुति स्तोत्र
+    source_lines:
+    - 12
+    - 12
+  - kind: colophon
+    text: इति श्रीरामदासकृतं संकटनिरसनं मारुतिस्तोत्रं संपूर्णम् ॥
+    source_lines:
+    - 65
+    - 65
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+  - shloka-07
+  - shloka-08
+  - shloka-09
+  - shloka-10
+  - shloka-11
+  - shloka-12
+  - shloka-13
+  - shloka-14
+  - shloka-15
+  - shloka-16
+  - shloka-17
+shloka-01:
+  devanagari: 'भीमरूपी महारुद्रा वज्रहनुमान मारुती।
+
+    वनारी अंजनीसुता रामदूता प्रभंजना ॥ १ ॥'
+  verse_type: shloka
+  source_number: १
+  section: principal
+  source_lines:
+  - 14
+  - 15
+shloka-02:
+  devanagari: 'महाबळी प्राणदाता सकळां उठवी बळें ।
+
+    सौख्यकारी दुःखहारी धूर्त वैष्णव गायका ॥ २ ॥'
+  verse_type: shloka
+  source_number: २
+  section: principal
+  source_lines:
+  - 17
+  - 18
+shloka-03:
+  devanagari: 'दीनानाथा हरीरुपा सुंदरा जगदंतरा ।
+
+    पाताळदेवताहंता भव्यसिंदूरलेपना ॥ ३ ॥'
+  verse_type: shloka
+  source_number: ३
+  section: principal
+  source_lines:
+  - 20
+  - 21
+shloka-04:
+  devanagari: 'लोकनाथा जगन्नाथा प्राणनाथा पुरातना ।
+
+    पुण्यवंता पुण्यशीला पावना परितोषका ॥ ४ ॥'
+  verse_type: shloka
+  source_number: ४
+  section: principal
+  source_lines:
+  - 23
+  - 24
+shloka-05:
+  devanagari: 'ध्वजांगे उचली बाहो आवेशें लोटला पुढें ।
+
+    काळाग्नी काळरुद्राग्नी देखितां कांपती भयें ॥ ५ ॥'
+  verse_type: shloka
+  source_number: ५
+  section: principal
+  source_lines:
+  - 26
+  - 27
+shloka-06:
+  devanagari: 'ब्रह्मांडें माईली नेणों आवळे दंतपंगती ।
+
+    नेत्राग्नी चालिल्या ज्वाळा भ्रुकुटी ताठिल्या बळें ॥ ६ ॥'
+  verse_type: shloka
+  source_number: ६
+  section: principal
+  source_lines:
+  - 29
+  - 30
+shloka-07:
+  devanagari: 'पुच्छ ते मुरडिले माथा किरीटी कुंडले बरी ।
+
+    सुवर्णकटी कासोटी घंटा किंकिणी नागरा ॥ ७ ॥'
+  verse_type: shloka
+  source_number: ७
+  section: principal
+  source_lines:
+  - 32
+  - 33
+shloka-08:
+  devanagari: 'ठकारे पर्वता ऐसा नेटका सडपातळू ।
+
+    चपळांग पाहतां मोठें महाविद्युल्लतेपरी ॥ ८ ॥'
+  verse_type: shloka
+  source_number: ८
+  section: principal
+  source_lines:
+  - 35
+  - 36
+shloka-09:
+  devanagari: 'कोटिच्या कोटि उड्डाणें झेपावे उत्तरेकडे ।
+
+    मंद्राद्रीसारिखा द्रोणू क्रोधें उत्पाटिला बळें ॥ ९ ॥'
+  verse_type: shloka
+  source_number: ९
+  section: principal
+  source_lines:
+  - 38
+  - 39
+shloka-10:
+  devanagari: 'आणिला मागुतीं नेला आला गेला मनोगती ।
+
+    मनासी टाकिलें मागें गतीसी तुळणा नसे ॥ १० ॥'
+  verse_type: shloka
+  source_number: १०
+  section: principal
+  source_lines:
+  - 41
+  - 42
+shloka-11:
+  devanagari: 'अणुपासोनि ब्रह्मांडाएवढा होत जातसे ।
+
+    तयासी तुळणा कैसी मेरु मंदार धाकुटे ॥ ११ ॥'
+  verse_type: shloka
+  source_number: ११
+  section: principal
+  source_lines:
+  - 44
+  - 45
+shloka-12:
+  devanagari: 'ब्रह्मांडाभोवते वेढे वज्रपुच्छें करूं शके ।
+
+    तयासी तुळणा कैंची ब्रह्मांडीं पाहतां नसे ॥ १२ ॥'
+  verse_type: shloka
+  source_number: १२
+  section: principal
+  source_lines:
+  - 47
+  - 48
+shloka-13:
+  devanagari: 'आरक्त देखिलें डोळां ग्रासिलें सूर्यमंडळा ।
+
+    वाढतां वाढतां वाढे भेदिलें शून्यमंडळा ॥ १३ ॥'
+  verse_type: shloka
+  source_number: १३
+  section: principal
+  source_lines:
+  - 50
+  - 51
+shloka-14:
+  devanagari: 'धनधान्य पशुवृद्धी पुत्रपौत्र समग्रही ।
+
+    पावती रूपविद्यादी स्तोत्रपाठें करूनियां ॥ १४ ॥'
+  verse_type: shloka
+  source_number: १४
+  section: recitation-and-devotion
+  source_lines:
+  - 53
+  - 54
+shloka-15:
+  devanagari: 'भूतप्रेतसमंधादी रोगव्याधी समस्तही ।
+
+    नासती तूटती चिंता आनंदें भीमदर्शनें ॥ १५ ॥'
+  verse_type: shloka
+  source_number: १५
+  section: recitation-and-devotion
+  source_lines:
+  - 56
+  - 57
+shloka-16:
+  devanagari: 'हे धरा पंधरा श्लोकी लाभली शोभली बरी ।
+
+    दृढदेहो नि:संदेहो संख्या चंद्रकळा गुणें ॥ १६ ॥'
+  verse_type: shloka
+  source_number: १६
+  section: recitation-and-devotion
+  source_lines:
+  - 59
+  - 60
+shloka-17:
+  devanagari: 'रामदासीं अग्रगण्यू कपिकुळासि मंडणू ।
+
+    रामरूपीं अंतरात्मा दर्शनें दोष नासती ॥ १७ ॥'
+  verse_type: shloka
+  source_number: १७
+  section: recitation-and-devotion
+  source_lines:
+  - 62
+  - 63

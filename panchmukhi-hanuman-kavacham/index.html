@@ -1,0 +1,55 @@
+---
+layout: default
+title: Panchmukhi Hanuman Kavacham
+description: Twenty-one Sanskrit verses on Hanuman Ji's five-faced form, with English and Hindi translations and explanations.
+permalink: /panchmukhi-hanuman-kavacham/
+---
+{% assign coll = site.data.collections.panchmukhi-hanuman-kavacham %}
+{% assign canonical_meta = site.data.canonical_source_metadata[coll.key] %}
+{% assign verses = site.verses | where: "collection_key", "panchmukhi-hanuman-kavacham" | sort: "verse_number" %}
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        <p class="collection-description-large"><span data-lang="en">Contemplating the five-faced form of Hanuman Ji</span><span data-lang="hi">हनुमान जी के पंचमुखी रूप का ध्यान</span></p>
+    </div>
+    <p class="site-description"><span data-lang="en">Also called Panchmukhi Kavach Stotra, this Sanskrit text contemplates Hanuman Ji with five faces: Hanuman, Narasimha, Garuda, Varaha and Hayagriva. Read the 21 main numbered verses with English and Hindi translations, word meanings and reflections.</span><span data-lang="hi">पंचमुखी कवच स्तोत्र के नाम से भी जाना जाने वाला यह संस्कृत पाठ हनुमान जी के पाँच मुखों का ध्यान कराता है: हनुमान, नरसिंह, गरुड़, वराह और हयग्रीव। इक्कीस मुख्य क्रमांकित श्लोक अंग्रेज़ी और हिंदी अनुवाद, शब्दार्थ और चिंतन सहित पढ़ें।</span></p>
+    <p><span data-lang="en">This is distinct from our <a href="{{ '/hanuman-kavacham/' | relative_url }}">17-verse Hanuman Kavacham</a>. The selected edition also contains an introductory dialogue and unnumbered ritual passages; those are preserved separately below, outside the 21 translated verse pages.</span><span data-lang="hi">यह हमारे <a href="{{ '/hanuman-kavacham/' | relative_url }}">सत्रह श्लोकों वाले हनुमान कवचम्</a> से अलग रचना है। चुने हुए स्रोत में आरंभिक संवाद और बिना क्रमांक के अनुष्ठानिक अंश भी हैं; उन्हें इक्कीस अनूदित श्लोकों से अलग नीचे सुरक्षित रखा गया है।</span></p>
+    <div class="quick-actions"><a href="{{ '/panchmukhi-hanuman-kavacham/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Start reading →</span><span data-lang="hi">पढ़ना शुरू करें →</span></a></div>
+</div>
+<section class="verses-section">
+    <h2><span data-lang="en">The 21 main verses</span><span data-lang="hi">इक्कीस मुख्य श्लोक</span></h2>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}{% if verse.source_section == 'phalashruti' %} · Fruit of recitation{% endif %}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}{% if verse.source_section == 'phalashruti' %} · फलश्रुति{% endif %}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p lang="sa">{{ verse.devanagari | newline_to_br }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+<section class="resources supporting-source">
+    <h2><span data-lang="en">Source and supporting sections</span><span data-lang="hi">स्रोत और सहायक अंश</span></h2>
+    <p><span data-lang="en">We follow the <a href="https://sanskritdocuments.org/doc_hanumaana/panchamukha.html">selected Sanskrit Documents edition</a>, whose colophon identifies Sudarshana Samhita. This records the source's traditional attribution rather than independently establishing authorship or a composition date. Sanskrit proofreading is credited there to Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhayay.</span><span data-lang="hi">हम <a href="https://sanskritdocuments.org/doc_hanumaana/panchamukha.html">चुने हुए संस्कृत डॉक्यूमेंट्स संस्करण</a> का अनुसरण करते हैं, जिसकी पुष्पिका इसे सुदर्शनसंहिता से जोड़ती है। यह स्रोत की पारंपरिक संबद्धता का उल्लेख है, लेखक या रचना-तिथि का स्वतंत्र निर्धारण नहीं। स्रोत में संस्कृत की पाठ-जाँच का श्रेय रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय को दिया गया है।</span></p>
+    <p><span data-lang="en">The printed numbering restarts after the 28-verse dialogue. The reading sequence here follows the main kavacham's numbers 1–21; verses 15–21 state the fruit of recitation. Source wording and uncertain readings are retained. The explanations distinguish ritual and devotional claims from present-day practical reflection.</span><span data-lang="hi">अट्ठाईस श्लोकों के संवाद के बाद स्रोत में क्रमांक फिर शुरू होते हैं। यहाँ मुख्य कवचम् का 1–21 क्रम अपनाया गया है; श्लोक 15–21 पाठ का फल बताते हैं। स्रोत के शब्द और अनिश्चित पाठ यथावत् रखे गए हैं। व्याख्याओं में अनुष्ठानिक और भक्तिपरक दावों को आज के जीवन के चिंतन से अलग रखा गया है।</span></p>
+    <p><span data-lang="en">The following supporting material is preserved in Sanskrit for reference; English/Hindi explanations on this site cover the 21 main verses only. The introductory dialogue's statements about ritual eligibility are part of the source, not rules for using this website.</span><span data-lang="hi">नीचे के सहायक अंश संदर्भ के लिए संस्कृत में सुरक्षित हैं; इस साइट पर अंग्रेज़ी और हिंदी व्याख्याएं केवल इक्कीस मुख्य श्लोकों की हैं। आरंभिक संवाद में अनुष्ठान की पात्रता के कथन स्रोत का हिस्सा हैं, इस वेबसाइट के उपयोग के नियम नहीं।</span></p>
+    <details><summary><span data-lang="en">Introductory dialogue · 28 verses</span><span data-lang="hi">आरंभिक संवाद · अट्ठाईस श्लोक</span></summary>
+        {% for part in canonical_meta.supporting_sections %}{% if part.section == 'introductory-dialogue' %}<p lang="sa">{{ part.devanagari | escape | newline_to_br }}</p>{% endif %}{% endfor %}
+    </details>
+    <details><summary><span data-lang="en">Unnumbered mantras and ritual passages</span><span data-lang="hi">बिना क्रमांक के मंत्र और अनुष्ठानिक अंश</span></summary>
+        <p><span data-lang="en">The opening viniyoga precedes verse 1; the other passages occur between verses 14 and 15.</span><span data-lang="hi">आरंभिक विनियोग श्लोक 1 से पहले है; अन्य अंश श्लोक 14 और 15 के बीच आते हैं।</span></p>
+        {% for part in canonical_meta.supporting_sections %}{% if part.section == 'ritual' %}<p lang="sa">{{ part.devanagari | escape | newline_to_br }}</p>{% endif %}{% endfor %}
+    </details>
+    <details><summary><span data-lang="en">Opening invocations and closing colophon</span><span data-lang="hi">आरंभिक नमस्कार और समापन पुष्पिका</span></summary>
+        {% for part in canonical_meta.supporting_sections %}{% if part.section == 'opening' or part.section == 'closing' %}<p lang="sa">{{ part.devanagari | escape | newline_to_br }}</p>{% endif %}{% endfor %}
+    </details>
+</section>
+<style>
+.supporting-source details { margin: 1rem 0; padding: .75rem 1rem; border: 1px solid #e4cbb9; border-radius: 8px; }
+.supporting-source summary { min-height: 44px; cursor: pointer; font-weight: 600; }
+.supporting-source p { overflow-wrap: anywhere; }
+.supporting-source summary:focus-visible { outline: 3px solid #713516; outline-offset: 3px; }
+</style>

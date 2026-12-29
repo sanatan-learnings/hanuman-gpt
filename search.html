@@ -401,6 +401,12 @@ function searchVerses(query, filters) {
         }
 
         const matches = [];
+        const collectionNames = [verse.collection_name_en, verse.collection_name_hi,
+            ...(Array.isArray(verse.collection_aliases) ? verse.collection_aliases : [])];
+        const matchedCollection = collectionNames.find(name => typeof name === 'string' && name.toLowerCase().includes(searchTerm));
+        if (matchedCollection) {
+            matches.push({ type: currentLang === 'hi' ? 'संग्रह' : 'Collection', text: matchedCollection });
+        }
 
         const labelDevanagari = currentLang === 'hi' ? 'देवनागरी' : 'Devanagari';
         const labelTranslit = currentLang === 'hi' ? 'लिप्यंतरण' : 'Transliteration';

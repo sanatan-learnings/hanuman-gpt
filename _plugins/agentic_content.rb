@@ -41,9 +41,13 @@ module HanumanContent
         @collections.key?(doc.data['collection_key']) && doc.data['layout'] == 'verse' && doc.data['published'] != false && doc.data['draft'] != true && doc.date <= @site.time
       end
       docs.each { |doc| @published[url(doc.url).sub(%r{/$}, '')] = doc }
+      # Rebuild the template metadata table so disabled collections cannot leave stale entries.
+      site.data['canonical_source_metadata'] = {}
       @collections.each do |key, config|
         selected = docs.select { |doc| doc.data['collection_key'] == key }
         canonical, metadata = canonical_data(key)
+        # Let collection pages render preserved supporting text without duplicating source data.
+        site.data['canonical_source_metadata'][key] = canonical.fetch('_meta', {})
         sequence = canonical.fetch('_meta', {}).fetch('sequence', [])
         selected.sort_by! { |doc| [sequence.index(doc.basename_without_ext) || sequence.size, doc.data['verse_number'].to_i, doc.basename_without_ext] }
         entries = selected.map do |doc|

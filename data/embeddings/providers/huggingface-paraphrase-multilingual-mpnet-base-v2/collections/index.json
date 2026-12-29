@@ -100,6 +100,18 @@
         "hi": 6
       },
       "checksum": "ca74f85d7bbea5b7a4f5a9c4eaf094b8175faa54310b2ffa6cb728694966f6fc"
+    },
+    {
+      "collection": "panchmukhi-hanuman-kavacham",
+      "path": "panchmukhi-hanuman-kavacham.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 21,
+        "hi": 21
+      },
+      "checksum": "8c24960740760ccfe5f339e3d7ee4b0b1d40454aca8b7f1ba660ba0df25bfc0b"
     }
   ]
 }

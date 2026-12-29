@@ -39,10 +39,11 @@ See [monitoring access and current instrumentation](docs/guides/observability.md
 | [Hanuman Kavacham](https://hanumanji.ai/hanuman-kavacham/) | 17; text only |
 | [Hanuman Stuti](https://hanumanji.ai/hanuman-stuti/) | 4; text only |
 | [Hanumat Pancharatnam](https://hanumanji.ai/hanumat-pancharatnam/) | 6; text only |
+| [Panchmukhi Hanuman Kavacham](https://hanumanji.ai/panchmukhi-hanuman-kavacham/) | 21; text only |
 
 These counts describe published pages, not uniform translation, source-review or
 media completeness. Sundar Kaand is partial; its latest ten entries are text only.
-Hanuman Bahuk audio is also partial. Hanuman Stuti, Hanuman Kavacham and Hanumat Pancharatnam are text-only collections;
+Hanuman Bahuk audio is also partial. Hanuman Stuti, Hanuman Kavacham, Hanumat Pancharatnam and Panchmukhi Hanuman Kavacham are text-only collections;
 images and audio will come later. See the [coverage audit](docs/reference/content-coverage.md) for scope,
 media counts and how to verify them.
 

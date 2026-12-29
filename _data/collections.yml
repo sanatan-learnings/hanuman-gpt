@@ -75,8 +75,8 @@ hanuman-kavacham:
   name_hi: "हनुमान कवचम्"
   author_en: "Traditional"
   author_hi: "पारंपरिक"
-  description_en: "Seventeen Sanskrit verses invoking Hanuman Ji's protection, with English and Hindi explanations"
-  description_hi: "हनुमान जी की रक्षा-प्रार्थना के सत्रह संस्कृत श्लोक, अंग्रेज़ी और हिंदी अर्थ सहित"
+  description_en: "A prayer for protection of the body."
+  description_hi: "शरीर की रक्षा के लिए प्रार्थना।"
   permalink_base: "/hanuman-kavacham/"
   icon: "⚔️"
   subdirectory: "hanuman-kavacham"
@@ -115,4 +115,27 @@ hanumat-pancharatnam:
   permalink_base: "/hanumat-pancharatnam/"
   icon: "💎"
   subdirectory: "hanumat-pancharatnam"
+  enabled: true
+
+panchmukhi-hanuman-kavacham:
+  key: "panchmukhi-hanuman-kavacham"
+  canonical_entries: 21
+  source_language: sa
+  transliteration_scheme: iso15919
+  text_only: true
+  verse_label_hi: "श्लोक"
+  name_en: "Panchmukhi Hanuman Kavacham"
+  name_hi: "पंचमुखी हनुमान कवचम्"
+  search_aliases:
+    - "Panchmukhi Kavach Stotra"
+    - "Panchamukha Hanumat Kavacham"
+    - "पंचमुखी कवच स्तोत्र"
+    - "पञ्चमुखहनुमत्कवचम्"
+  author_en: "Traditional"
+  author_hi: "पारंपरिक"
+  description_en: "A prayer to Hanuman Ji’s five-faced form."
+  description_hi: "हनुमान जी के पंचमुखी रूप की प्रार्थना।"
+  permalink_base: "/panchmukhi-hanuman-kavacham/"
+  icon: "🛡️"
+  subdirectory: "panchmukhi-hanuman-kavacham"
   enabled: true

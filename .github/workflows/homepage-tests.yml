@@ -1,11 +1,11 @@
-name: Homepage discovery tests
+name: Website discovery and reference tests
 
 on:
   pull_request:
-    paths: ['index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/sacred-texts.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
+    paths: ['sources/**', '_data/references.yml', '_plugins/references.rb', '_learning/**', '_data/chalisa-learning.json', '_data/translations/**', 'assets/css/references.css', 'tests/references_test.py', 'index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/sacred-texts.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
   push:
     branches: [main]
-    paths: ['index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/sacred-texts.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
+    paths: ['sources/**', '_data/references.yml', '_plugins/references.rb', '_learning/**', '_data/chalisa-learning.json', '_data/translations/**', 'assets/css/references.css', 'tests/references_test.py', 'index.html', 'docs/user-guide.html', 'library/**', 'Gemfile*', '_plugins/homepage_discovery.rb', '_layouts/default.html', '_data/homepage.yml', '_data/sacred-texts.yml', '_data/collections.yml', '_includes/collection*.html', '_includes/continue-reading.html', '_includes/home-teachings.html', 'assets/js/reading-history.js', 'assets/js/home-teachings.js', 'assets/js/language.js', 'assets/css/home*.css', 'tests/homepage*', '.github/workflows/homepage-tests.yml']
 
 permissions:
   contents: read
@@ -29,4 +29,5 @@ jobs:
       - run: ./venv/bin/python -m pip install PyYAML beautifulsoup4
       - run: node --test tests/homepage-discovery.test.mjs
       - run: ./venv/bin/python -m unittest discover -s tests -p 'homepage*_test.py' -v
+      - run: ./venv/bin/python -m unittest discover -s tests -p 'references_test.py' -v
       - run: bundle exec jekyll build

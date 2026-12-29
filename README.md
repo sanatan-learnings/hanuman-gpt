@@ -79,7 +79,8 @@ and current [chat](docs/guides/chat-provider-switching.md) and
 
 ## Sources and license
 
-Source attributions and editorial conventions live in [data/sources](data/sources/README.md)
+Reader-facing attributions are on [Sources and References](https://hanumanji.ai/sources/).
+Contributor conventions live in [data/sources](data/sources/README.md)
 and [canonical verse data](data/verses/README.md). Content generation uses
 [sanatan-verse-sdk](https://github.com/sanatan-learnings/sanatan-verse-sdk).
 

@@ -1,0 +1,2 @@
+{% assign reference = site.data.references.references | where: 'collection', include.collection | first %}
+{% if reference %}<p class="collection-reference-link"><a href="{{ '/sources/' | relative_url }}#{{ reference.id | escape }}"><span data-lang="en">Source and edition details</span><span data-lang="hi">स्रोत और संस्करण का विवरण</span> →</a></p>{% endif %}

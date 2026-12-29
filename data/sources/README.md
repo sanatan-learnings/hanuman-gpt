@@ -1,13 +1,14 @@
 # Sources
 
-This directory contains authoritative source texts for sacred verse collections in their original format, used as input for parsing into structured verse files.
+Selected input texts and their transcription/editing conventions live here.
+Selection identifies the edition used by this project; it does not establish a
+universal definitive text or historical authorship.
 
-## Purpose
-
-- **Authoritative Sources**: Original texts from reliable sources (Wikipedia, sacred text websites, scholarly editions)
-- **Parsing Input**: These files are parsed to generate the structured YAML files in `data/verses/`
-- **Version Control**: Track changes to source texts over time
-- **Attribution**: Clearly document the source and provenance of each text
+The maintained inventory is [`_data/references.yml`](../../_data/references.yml),
+rendered on the website’s [Sources and References](https://hanumanji.ai/sources/)
+page alongside references from the pinned Learn chapters. See the
+[reference workflow](../../docs/guides/sources-and-references.md) for status,
+attribution and update requirements. Detailed parser and editorial notes follow.
 
 ## Files
 
@@ -42,7 +43,7 @@ This directory contains authoritative source texts for sacred verse collections 
 - **Structure**: 44 verses across mixed meters — छप्पय (1-2), झूलना (3), घनाक्षरी (4-15), सवैया (16-19), घनाक्षरी (20-35), सवैया (36), घनाक्षरी (37-44)
 - **⚠️ Editorial notes**:
   - 7 consecutive duplicate lines (paste artifacts) were removed before saving — verses 3, 6, 9, 12, 15, 39, 42.
-  - Verse-number OCR errors left as-is in the source and to be corrected during parsing: verse 15 shows `॥९५॥`, verse 21 shows `॥२२१॥`, verse 41 shows `॥४२१॥`.
+  - The saved source header records corrections of OCR verse numbers: 15 (`॥९५॥`), 21 (`॥२२१॥`) and 41 (`॥४२१॥`). See that header for the recorded editorial changes.
 
 ### Sankat Mochan Hanumanashtak reference
 
@@ -128,7 +129,7 @@ When adding a new source text:
 
 3. **Format**: Plain text, UTF-8 encoding, Devanagari script
 
-4. **Update this README** with the new file details
+4. **Update `_data/references.yml`** in the same change, including actual usage and any reconciliation gaps; keep detailed parsing notes here.
 
 ### panchmukhi-hanuman-kavacham.txt
 - **Selected reference**: https://sanskritdocuments.org/doc_hanumaana/panchamukha.html (Sudarshana Samhita attribution in the colophon).
@@ -166,10 +167,3 @@ Before committing changes:
 - [ ] Ensure proper line breaks and verse structure
 - [ ] Document any variants or editorial decisions
 - [ ] Test parsing to structured YAML format
-
-## Sources
-
-- **Wikipedia**: Community-edited, generally reliable for popular texts
-- **Gita Press**: Traditional publisher, authoritative editions
-- **Sacred-Texts.com**: Digital library of religious texts
-- **IGNCA**: Indira Gandhi National Centre for the Arts, scholarly editions

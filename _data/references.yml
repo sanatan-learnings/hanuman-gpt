@@ -186,6 +186,23 @@ references:
   credit:
     en: 'Proofreading: Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhyay.'
     hi: 'प्रूफ़रीडिंग: रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय।'
+- id: hanuman-aarti
+  group: texts
+  status: in-use
+  edition:
+    en: Chinmaya Mission Columbus’s twelve-couplet Hindi Hanuman Arati PDF, checked against all three printed pages.
+    hi: चिन्मय मिशन कोलंबस की बारह पदों वाली हिंदी हनुमान आरती PDF, तीनों मुद्रित पृष्ठों से मिलाई गई।
+  use:
+    en: Original Hindi for the Hanuman Aarti collection, including the opening refrain once.
+    hi: हनुमान आरती संग्रह का मूल हिंदी पाठ, जिसमें आरंभिक टेक एक बार शामिल है।
+  note:
+    en: The selected reference names no author. Its joined words, spellings and numbering are preserved; other versions have not been combined. English/Hindi explanations are independently written reading aids, separate from the PDF’s modern translation. The compact jam-kare expression has a provisional contextual reading.
+    hi: चुना हुआ स्रोत रचनाकार का नाम नहीं देता। संयुक्त शब्द, वर्तनी और क्रमांक यथावत् हैं; दूसरे पाठ नहीं मिलाए गए हैं। अंग्रेज़ी/हिंदी व्याख्याएँ स्वतंत्र पठन-सहायता हैं, PDF के आधुनिक अनुवाद से अलग। संक्षिप्त जम-कारे पद का अर्थ प्रसंगानुसार संभावित रूप में दिया गया है।
+  links:
+  - label: Chinmaya Mission Columbus PDF
+    url: https://chinmayamissioncolumbus.org/wp-content/uploads/2021/05/Hanuman-Arati.pdf
+  collection: hanuman-aarti
+  source_file: data/sources/hanuman-aarti.txt
 - id: maruti-stotram
   group: texts
   status: in-use

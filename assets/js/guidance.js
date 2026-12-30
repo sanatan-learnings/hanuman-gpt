@@ -1,10 +1,10 @@
 import { normalizeRetrievalConfig, retrieveSemanticVerses, retrieveKeywordVerses } from './guidance-retrieval.mjs';
 import { createBrowserReporter } from './operational-client.mjs';
 import { elapsed } from './operational-events.mjs';
-import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
+import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse } from './embedding-protocol.mjs';
 import { buildSystemPrompt, buildRerankPrompt } from './chat-prompt.mjs';
 import { sourceIdentity, candidateFromSourceId, loadVerifiedSources, parseSourceSelection, parseGroundedAnswer, unavailableAnswer } from './guidance-sources.mjs';
-import { mergeBackgroundIndex } from './background-index.mjs';
+import { createGuidanceIndexLoader } from './guidance-index.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
 import { GuidanceQuotaClient } from './guidance-quota.mjs';
 import { initLimitRequestForm } from './guidance-request.mjs';
@@ -13,7 +13,7 @@ import { initLimitRequestForm } from './guidance-request.mjs';
  * Hanuman Chalisa Spiritual Guidance - RAG System
  *
  * This script implements a client-side RAG (Retrieval Augmented Generation) pipeline:
- * 1. Loads pre-generated embeddings across enabled collections
+ * 1. Loads the selected provider's index in the question's language
  * 2. Uses provider-aware query embeddings (OpenAI/Bedrock/Hugging Face) + configured chat
  * 3. Detects query language (English/Hindi)
  * 4. Performs semantic search using cosine similarity
@@ -22,7 +22,6 @@ import { initLimitRequestForm } from './guidance-request.mjs';
  */
 
 // Global state
-let embeddingsData = null;
 let apiKey = null;
 let conversationHistory = [];
 let isProcessing = false;
@@ -76,7 +75,7 @@ function readGuidanceQuota(response) {
 }
 
 // Configuration
-const BASE_URL = ''; // Custom domain (hanumanji.ai) - no baseurl needed
+const BASE_URL = window.GUIDANCE_BASE_URL || '';
 const GUIDANCE_CONFIG = normalizeRetrievalConfig(window.GUIDANCE_CONFIG);
 const GUIDANCE_COLLECTIONS = window.GUIDANCE_COLLECTIONS || {};
 const EMBEDDINGS_CONFIG = (typeof window !== 'undefined' && window.EMBEDDINGS_CONFIG)
@@ -88,7 +87,6 @@ const CHAT_CONFIG = (typeof window !== 'undefined' && window.CHAT_CONFIG)
 const HF_API_TOKEN_STORAGE_KEY = 'hc_hf_token';
 const EMBEDDINGS_OVERRIDE_STORAGE_KEY = 'hc_embeddings_provider_override';
 const EMBEDDINGS_MODEL_STORAGE_KEY = 'hc_embeddings_model_overrides';
-let isLoadingEmbeddings = false;
 const CHAT_OVERRIDE_STORAGE_KEY = 'hc_chat_provider_override';
 const CHAT_MODEL_STORAGE_KEY = 'hc_chat_model_overrides';
 const PROVIDER_CONFIG_MAP = EMBEDDINGS_CONFIG.providers || {};
@@ -100,6 +98,18 @@ const reportOperationalEvent = createBrowserReporter({
     enabled: window.OPERATIONAL_TELEMETRY?.enabled === true,
     workerUrl: WORKER_URL, providers: PROVIDER_CONFIG_MAP,
     send: (url, options) => fetch(url, options)
+});
+const loadGuidanceIndex = createGuidanceIndexLoader({
+    collections: GUIDANCE_COLLECTIONS,
+    fetchJson: async path => {
+        const response = await fetch(resolveAssetPath(path), { signal: AbortSignal.timeout(30000) });
+        if (!response.ok) throw Error(`Guidance index HTTP ${response.status}`);
+        return response.json();
+    },
+    onLoad: (selection, duration, outcome) => reportOperationalEvent({
+        event: 'index_load', provider: selection.provider, model: selection.model,
+        duration_ms: duration, outcome, mode: WORKER_URL ? 'worker' : 'direct'
+    })
 });
 
 let embeddingProviderRecovery = null;
@@ -294,10 +304,10 @@ async function applyEmbeddingSelection(modelChanged) {
     const providerSelect = document.getElementById('runtimeProviderSelect');
     const modelSelect = document.getElementById('runtimeEmbeddingModelSelect');
     if (!providerSelect || !modelSelect) return;
-    if (isProcessing || isLoadingEmbeddings) {
+    if (isProcessing) {
         providerSelect.value = runtimeEmbeddingsConfig.provider;
         modelSelect.value = runtimeEmbeddingsConfig.model;
-        showRuntimeConfigStatus('Wait for loading or the current answer before switching embeddings.', true);
+        showRuntimeConfigStatus('Wait for the current answer before switching embeddings.', true);
         return;
     }
     try {
@@ -316,7 +326,7 @@ async function applyEmbeddingSelection(modelChanged) {
         updateEmbeddingRecoveryNotice();
         populateEmbeddingModels();
         updateRuntimeBadge();
-        await loadEmbeddings();
+        showRuntimeConfigStatus('Embedding model updated');
     } catch (error) {
         providerSelect.value = runtimeEmbeddingsConfig.provider;
         modelSelect.value = runtimeEmbeddingsConfig.model;
@@ -384,9 +394,6 @@ function initGuidanceSystem() {
         initApiKey();
     }
 
-    // Load embeddings
-    loadEmbeddings();
-
     // Set up event listeners
     setupEventListeners();
     initGuidanceQuota();
@@ -406,43 +413,6 @@ function initGuidanceSystem() {
 }
 
 /**
- * Infer collection key from URL path for backward compatibility.
- */
-function inferCollectionFromUrl(url = '') {
-    const segment = url.replace(/^\/+/, '').split('/')[0];
-    const mapping = {
-        'chalisa': 'hanuman-chalisa',
-        'sundar-kaand': 'sundar-kaand',
-        'sankat-mochan-hanumanashtak': 'sankat-mochan-hanumanashtak',
-        'bajrang-baan': 'bajrang-baan'
-    };
-    return mapping[segment] || null;
-}
-
-/**
- * Normalize verse records so collection metadata is always available.
- */
-function normalizeVerse(verse, fallbackCollection = null) {
-    return {
-        ...verse,
-        collection: verse.collection || fallbackCollection || inferCollectionFromUrl(verse.url)
-    };
-}
-
-/**
- * Merge a single embeddings payload into aggregated structure.
- */
-function mergeEmbeddingsPayload(target, payload, fallbackCollection = null) {
-    if (!payload?.verses) return;
-    ['en', 'hi'].forEach(lang => {
-        const verses = payload.verses[lang] || [];
-        verses.forEach(verse => {
-            target.verses[lang].push(normalizeVerse(verse, fallbackCollection));
-        });
-    });
-}
-
-/**
  * Build absolute fetch path from configured index path.
  */
 function resolveAssetPath(path) {
@@ -451,98 +421,9 @@ function resolveAssetPath(path) {
     return `${BASE_URL}${path}`;
 }
 
-/**
- * Load embeddings from per-collection manifest and files.
- */
-async function loadEmbeddingsFromManifest(indexPath, selection = runtimeEmbeddingsConfig) {
-    const manifestUrl = resolveAssetPath(indexPath);
-    const manifestResponse = await fetch(manifestUrl);
-    if (!manifestResponse.ok) {
-        throw new Error(`Manifest HTTP ${manifestResponse.status}`);
-    }
-
-    const manifest = await manifestResponse.json();
-    validateEmbeddingMetadata(selection, manifest);
-    const files = Array.isArray(manifest?.files) ? manifest.files : [];
-    const collections = Array.isArray(manifest?.collections) ? manifest.collections : [];
-    if (files.length === 0 && collections.length === 0) {
-        throw new Error('Embeddings manifest has no files');
-    }
-
-    const manifestBasePath = manifestUrl.substring(0, manifestUrl.lastIndexOf('/') + 1);
-    const entries = files.length > 0
-        ? files
-        : collections.map(entry => ({
-            collection: entry.collection,
-            provider: entry.provider,
-            model: entry.model,
-            dimensions: entry.dimensions,
-            path: entry.path?.startsWith('/')
-                ? entry.path
-                : `${manifestBasePath}${entry.path || ''}`
-        }));
-
-    const payloads = await Promise.all(entries.map(async (entry) => {
-        const response = await fetch(resolveAssetPath(entry.path));
-        if (!response.ok) {
-            throw new Error(`Embeddings file HTTP ${response.status}: ${entry.path}`);
-        }
-        const data = await response.json();
-        validateEmbeddingMetadata(selection, entry);
-        validateEmbeddingMetadata(selection, data, true);
-        for (const verses of Object.values(data.verses || {})) {
-            for (const verse of verses) validateEmbeddingVector(verse.embedding, selection.profile.dimensions);
-        }
-        return { entry, data };
-    }));
-
-    const merged = {
-        model: payloads[0].data.model,
-        dimensions: payloads[0].data.dimensions,
-        provider: payloads[0].data.provider,
-        generated_at: payloads[0].data.generated_at,
-        verses: { en: [], hi: [] }
-    };
-
-    payloads.forEach(({ entry, data }) => {
-        mergeEmbeddingsPayload(merged, data, entry.collection || data.collection || null);
-    });
-    validateEmbeddingMetadata(selection, merged, true);
-
-    return merged;
-}
-
-/**
- * Load embeddings data from per-collection manifest/files.
- */
-async function loadEmbeddings() {
-    const started = Date.now();
-    const selection = runtimeEmbeddingsConfig;
-    let outcome = 'failure';
-    isLoadingEmbeddings = true;
-    embeddingsData = null;
-    showRuntimeConfigStatus('Loading embeddings...');
-    try {
-        assertEmbeddingProviderSelectable(runtimeEmbeddingsConfig.provider);
-        embeddingsData = await loadEmbeddingsFromManifest(selection.indexPath, selection);
-        for (const path of window.GUIDANCE_BACKGROUND_INDEXES || []) {
-            const response = await fetch(resolveAssetPath(path));
-            if (!response.ok) throw Error('Background index unavailable');
-            mergeBackgroundIndex(embeddingsData, await response.json(), selection, GUIDANCE_COLLECTIONS);
-        }
-        outcome = 'success';
-        console.log(`Loaded per-collection embeddings: ${embeddingsData.verses.en.length} English + ${embeddingsData.verses.hi.length} Hindi verses`);
-        showRuntimeConfigStatus('Embeddings loaded');
-    } catch (error) {
-        console.error('Verse index loading failed.');
-        embeddingsData = null;
-        showRuntimeConfigStatus('Failed to load embeddings', true);
-        showError('Failed to load verse embeddings. Please refresh the page.');
-    } finally {
-        reportOperationalEvent({ event: 'index_load', provider: selection.provider, model: selection.model,
-            duration_ms: elapsed(started), outcome, mode: WORKER_URL ? 'worker' : 'direct' });
-        isLoadingEmbeddings = false;
-    }
+async function loadQuestionIndex(selection, language) {
+    assertEmbeddingProviderSelectable(selection.provider);
+    return loadGuidanceIndex(selection, language);
 }
 
 /**
@@ -698,8 +579,7 @@ function detectLanguage(text) {
 }
 
 /** Get query vectors using the registered adapter and its matching index dimensions. */
-async function getQueryEmbedding(query) {
-    const selection = runtimeEmbeddingsConfig;
+async function getQueryEmbedding(query, selection) {
     assertEmbeddingProviderSelectable(selection.provider);
     const config = selection.providerConfig;
     let url, headers = { 'Content-Type': 'application/json' }, body;
@@ -729,17 +609,6 @@ async function getQueryEmbedding(query) {
     // Preserve the established Bedrock Worker response shape.
     const data = config.api === 'bedrock_cohere' && WORKER_URL ? { embeddings: [payload.embedding] } : payload;
     return normalizeEmbeddingResponse(selection, data);
-}
-
-/** Find keyword matches without padding empty searches with unrelated verses. */
-function findRelevantVersesByKeywords(query, lang) {
-    return retrieveKeywordVerses(embeddingsData.verses[lang] || [], query, GUIDANCE_CONFIG);
-}
-
-/** Rank all verses, then select a bounded, relevance-first context. */
-function findRelevantVerses(queryEmbedding, lang) {
-    if (!queryEmbedding) return findRelevantVersesByKeywords(embeddingsData.lastQuery || '', lang);
-    return retrieveSemanticVerses(embeddingsData.verses[lang] || [], queryEmbedding, GUIDANCE_CONFIG);
 }
 
 /**
@@ -877,15 +746,6 @@ async function handleSendQuery() {
         return;
     }
 
-    if (!embeddingsData) {
-        const lang = getCurrentLanguage();
-        const errorMsg = lang === 'hi'
-            ? 'एम्बेडिंग लोड हो रही हैं, कृपया प्रतीक्षा करें...'
-            : 'Embeddings are loading, please wait...';
-        showError(errorMsg);
-        return;
-    }
-
     if (isProcessing) {
         return;
     }
@@ -913,7 +773,7 @@ async function handleSendQuery() {
     updateSendButton(false);
 
     // Add user message to chat
-    addMessage('user', query);
+    const questionMessage = addMessage('user', query);
 
     // Scroll to bottom
     scrollToBottom();
@@ -926,19 +786,24 @@ async function handleSendQuery() {
         const queryLang = detectLanguage(query);
         console.log(`Query language: ${queryLang}`);
 
-        // Step 2: Store query for fallback search
-        embeddingsData.lastQuery = query;
+        // Load the local index before the metered question request.
+        let verses;
+        try {
+            verses = await loadQuestionIndex(retrievalSelection, queryLang);
+        } catch (cause) {
+            throw Object.assign(Error('Guidance index unavailable', { cause }), { code: 'guidance_index_unavailable' });
+        }
 
         // Step 3: Generate query embedding and run retrieval
         console.log(`Generating query embedding via ${runtimeEmbeddingsConfig.provider}/${runtimeEmbeddingsConfig.model}...`);
         let queryEmbedding = null;
         let fallbackReason = 'query_embedding_empty';
         try {
-            queryEmbedding = await getQueryEmbedding(query);
+            queryEmbedding = await getQueryEmbedding(query, retrievalSelection);
         } catch (embeddingError) {
             fallbackReason = 'query_embedding_failed';
             if (['daily_quota_exceeded', 'burst_rate_limit_exceeded', 'duplicate_question'].includes(embeddingError.type)) throw embeddingError;
-            const mustUseEmbeddings = runtimeEmbeddingsConfig.provider === 'bedrock-cohere';
+            const mustUseEmbeddings = retrievalSelection.provider === 'bedrock-cohere';
             if (mustUseEmbeddings) {
                 throw new Error(`Bedrock embeddings unavailable: ${embeddingError.message}`);
             }
@@ -948,13 +813,13 @@ async function handleSendQuery() {
         let retrieval;
         if (queryEmbedding) {
             console.log('Finding relevant verses using semantic similarity...');
-            retrieval = findRelevantVerses(queryEmbedding, queryLang);
+            retrieval = retrieveSemanticVerses(verses, queryEmbedding, GUIDANCE_CONFIG);
         } else {
-            if (runtimeEmbeddingsConfig.provider === 'bedrock-cohere') {
+            if (retrievalSelection.provider === 'bedrock-cohere') {
                 throw new Error('Bedrock embeddings unavailable: query embedding is empty');
             }
             console.log('No query embedding available for active provider; using keyword fallback.');
-            retrieval = findRelevantVersesByKeywords(query, queryLang);
+            retrieval = retrieveKeywordVerses(verses, query, GUIDANCE_CONFIG);
         }
         const minimum = queryEmbedding ? GUIDANCE_CONFIG.min_semantic_similarity : GUIDANCE_CONFIG.keyword_min_coverage;
         const standaloneCandidates = GUIDANCE_CONFIG.rerank_enabled
@@ -1032,7 +897,13 @@ async function handleSendQuery() {
             ? 'त्रुटि: कुछ गलत हो गया। कृपया पुनः प्रयास करें।'
             : 'Error: Something went wrong. Please try again.';
 
-        if (error.code === 'guidance_unverified_selection' || error.code === 'guidance_source_unavailable') {
+        if (error.code === 'guidance_index_unavailable') {
+            questionMessage?.remove();
+            if (!queryInput.value) queryInput.value = query;
+            errorMsg = lang === 'hi'
+                ? 'पदों की सूची लोड नहीं हो पाई। कृपया फिर से भेजें।'
+                : 'Could not load the verse index. Please send your question again.';
+        } else if (error.code === 'guidance_unverified_selection' || error.code === 'guidance_source_unavailable') {
             errorMsg = lang === 'hi'
                 ? 'संबंधित स्रोतों की पुष्टि नहीं हो पाई। कृपया दोबारा प्रयास करें या किसी खास पद के बारे में पूछें।'
                 : 'I couldn’t verify the relevant sources. Please retry or ask about a specific verse.';
@@ -1117,6 +988,7 @@ function addMessage(role, content, sources = null) {
     messageDiv.appendChild(contentDiv);
     messageList.appendChild(messageDiv);
     scrollToBottom();
+    return messageDiv;
 }
 
 /**

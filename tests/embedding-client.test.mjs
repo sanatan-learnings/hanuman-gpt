@@ -2,6 +2,7 @@ import * as guidanceSources from '../assets/js/guidance-sources.mjs';
 import * as guidanceRetrieval from '../assets/js/guidance-retrieval.mjs';
 import { createBrowserReporter } from '../assets/js/operational-client.mjs';
 import { elapsed } from '../assets/js/operational-events.mjs';
+import { createGuidanceIndexLoader } from '../assets/js/guidance-index.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -28,7 +29,7 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     }
     const provider = options.defaultProvider || 'openai';
     const context = vm.createContext({
-        createBrowserReporter, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
+        createBrowserReporter, createGuidanceIndexLoader, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
         window: { GUIDANCE_CONFIG: options.guidance, GUIDANCE_COLLECTIONS: options.collections || {}, OPERATIONAL_TELEMETRY: { enabled: options.telemetry === true }, location: { search: options.lang === 'hi' ? '?lang=hi' : '' }, EMBEDDINGS_CONFIG: { provider, model: providers[provider].default_model, providers, indexes }, CHAT_CONFIG: { provider: 'nvidia-api', model: 'nvidia/nemotron-3.5-lightning-30b-a3b', providers: chatProviders, workerUrl: direct ? '' : 'http://worker.local' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
         localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => { if (options.readOnlyStorage) throw Error('Read-only storage'); storage.set(key, value); } },
@@ -39,13 +40,20 @@ function browser(saved = {}, extraModel = false, direct = false, options = {}) {
     const run = code => vm.runInContext(code, context);
     context.showError = () => {};
     run('quotaClient().accept({ limit: 5, used: 0, remaining: 5, serverNow: Date.now(), resetAt: Date.now() + 86400000 })');
-    context.fetch = async url => {
-        const file = String(url);
-        if (file === '/test-index.json') return Response.json({ files: [{ path: '/test-data.json' }] });
-        if (file === '/test-data.json') return Response.json({ provider: 'openai', model: 'test-alternate', dimensions: 2, verses: { en: [{ embedding: [1, 2] }], hi: [] } });
-        return Response.json(JSON.parse(fs.readFileSync(new URL('..' + file, import.meta.url))));
-    };
     return { context, elements, storage, run };
+}
+
+function fakeIndex(b, requests) {
+    b.context.fetch = async url => {
+        requests.push(url);
+        const selection = b.run('runtimeEmbeddingsConfig');
+        const identity = { provider: selection.provider, model: selection.model, dimensions: selection.profile.dimensions };
+        const language = url.endsWith('.hi.json') ? 'hi' : 'en';
+        const path = `/test-data.${language}.json`;
+        if (url === path) return Response.json({ ...identity, language, verses: [{ embedding: Array(identity.dimensions).fill(1) }] });
+        assert.equal(url, selection.indexPath.replace(/\.json$/u, `.${language}.json`));
+        return Response.json({ ...identity, language, files: [{ path, count: 1, collection: 'hanuman-chalisa' }], background: [] });
+    };
 }
 
 test('fresh default, legacy provider preferences and corrupt saved models resolve to compatible indexes', () => {
@@ -69,7 +77,8 @@ test('non-string saved model values recover to the configured model without abor
 });
 
 test('separate selectors remember a non-default model and its index without changing chat', async () => {
-    const b = browser({}, true);
+    const b = browser({}, true), requests = [];
+    fakeIndex(b, requests);
     b.context.populateEmbeddingModels();
     assert.equal(b.elements.get('runtimeEmbeddingModelSelect').options.length, 2);
     b.run("conversationHistory = [{role: 'user', content: 'Earlier question'}]");
@@ -77,49 +86,45 @@ test('separate selectors remember a non-default model and its index without chan
     b.elements.get('runtimeEmbeddingModelSelect').value = 'test-alternate';
     await b.context.applyRuntimeEmbeddingModelSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.indexPath'), '/test-index.json');
-    assert.equal(b.run('embeddingsData.dimensions'), 2);
+    assert.equal(requests.length, 0);
+    const alt = await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'en')");
+    assert.equal(alt[0].embedding.length, 2);
     b.elements.get('runtimeProviderSelect').value = 'huggingface';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.elements.get('runtimeEmbeddingModelSelect').options.length, 1);
-    assert.equal(b.run('embeddingsData.dimensions'), 768);
+    assert.equal(requests.length, 2);
+    const hf = await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'en')");
+    assert.equal(hf[0].embedding.length, 768);
     b.elements.get('runtimeProviderSelect').value = 'openai';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.model'), 'test-alternate');
+    assert.equal(await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'en')"), alt);
+    assert.equal(requests.length, 4);
     assert.equal(b.run('runtimeChatConfig.model'), chatModel);
     assert.equal(b.run('conversationHistory[0].content'), 'Earlier question');
     const restored = browser(Object.fromEntries(b.storage), true);
     assert.equal(restored.run('runtimeEmbeddingsConfig.model'), 'test-alternate');
 });
 
-test('switching clears old vectors immediately and blocks another switch while loading or answering', async () => {
+test('switching is blocked while a question is being processed', async () => {
     const b = browser();
-    b.run("embeddingsData = { marker: true }; isProcessing = true");
+    b.run('isProcessing = true');
     b.elements.get('runtimeProviderSelect').value = 'huggingface';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'openai');
     b.run('isProcessing = false');
-    let finish;
-    b.context.fetch = () => new Promise(resolve => { finish = resolve; });
     b.elements.get('runtimeProviderSelect').value = 'huggingface';
-    const pending = b.context.applyRuntimeProviderSelection();
-    assert.equal(b.run('embeddingsData'), null);
-    b.elements.get('runtimeProviderSelect').value = 'openai';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'huggingface');
-    finish(new Response('', { status: 503 }));
-    await pending;
-    assert.equal(b.run('isLoadingEmbeddings'), false);
-    assert.equal(b.run('embeddingsData'), null);
 });
 
 test('every collection is checked: a mismatched second file cannot mix into the active index', async () => {
-    const b = browser({}, true);
-    b.context.fetch = async url => {
-        if (url === '/test-index.json') return Response.json({ files: [{ path: '/first' }, { path: '/second' }] });
-        return Response.json({ provider: 'openai', model: url === '/first' ? 'test-alternate' : 'different-model', dimensions: 2, verses: { en: [{ embedding: [1, 2] }] } });
-    };
-    const selected = embeddingProtocol.resolveEmbeddingModel(b.run('PROVIDER_CONFIG_MAP'), b.run('EMBEDDINGS_CONFIG.indexes'), 'openai', 'test-alternate');
-    await assert.rejects(b.context.loadEmbeddingsFromManifest('/test-index.json', selected), /model mismatch/);
+    const model = { provider: 'openai', model: 'test-alternate', dimensions: 2 };
+    const load = createGuidanceIndexLoader({ collections: {}, fetchJson: async url => url === '/test-index.en.json'
+        ? { ...model, language: 'en', files: [{ path: '/first', count: 1 }, { path: '/second', count: 1 }], background: [] }
+        : { ...model, model: url === '/first' ? model.model : 'different-model', language: 'en', verses: [{ embedding: [1, 2] }] }
+    });
+    await assert.rejects(load({ ...model, indexPath: '/test-index.json', profile: model }, 'en'), /model mismatch/);
 });
 
 test('query requests use selected model and validate dimensions in Worker and direct browser modes', async () => {
@@ -135,9 +140,9 @@ test('query requests use selected model and validate dimensions in Worker and di
             if (direct) assert.equal(init.headers.Authorization, 'Bearer user-key');
             return Response.json({ data: [{ embedding: [1, 2] }] });
         };
-        assert.deepEqual(await b.context.getQueryEmbedding('courage'), [1, 2]);
+        assert.deepEqual(await b.run("getQueryEmbedding('courage', runtimeEmbeddingsConfig)"), [1, 2]);
         b.context.fetch = async () => Response.json({ data: [{ embedding: [1] }] });
-        await assert.rejects(b.context.getQueryEmbedding('courage'), /Invalid embedding vector/);
+        await assert.rejects(b.run("getQueryEmbedding('courage', runtimeEmbeddingsConfig)"), /Invalid embedding vector/);
     }
 });
 
@@ -188,19 +193,16 @@ test('disabled selection cannot be applied, loaded, or queried through client st
     const b = browser();
     let requests = 0;
     b.context.fetch = async () => { requests++; throw Error('Unexpected disabled-provider request'); };
-    b.run('embeddingsData = { originalIndex: true }');
     b.elements.get('runtimeProviderSelect').value = 'bedrock-cohere';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'openai');
-    assert.equal(b.run('embeddingsData.originalIndex'), true);
     assert.equal(b.storage.has('hc_embeddings_provider_override'), false);
     assert.equal(b.elements.get('runtimeProviderSelect').value, 'openai');
     assert.match(b.elements.get('runtimeConfigStatus').textContent, /validation pending/);
     b.run("runtimeEmbeddingsConfig = resolveEmbeddingModel(PROVIDER_CONFIG_MAP, EMBEDDINGS_CONFIG.indexes, 'bedrock-cohere')");
     await b.context.applyRuntimeEmbeddingModelSelection();
-    await assert.rejects(b.context.getQueryEmbedding('courage'), /validation pending/);
-    await b.context.loadEmbeddings();
-    assert.equal(b.run('embeddingsData'), null);
+    await assert.rejects(b.run("getQueryEmbedding('courage', runtimeEmbeddingsConfig)"), /validation pending/);
+    await assert.rejects(b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'hi')"), /validation pending/);
     assert.equal(requests, 0);
 });
 
@@ -214,7 +216,7 @@ test('enabled saved choices are preserved and selecting HF clears the old recove
     b.elements.get('runtimeProviderSelect').value = 'huggingface';
     await b.context.applyRuntimeProviderSelection();
     assert.equal(b.run('runtimeEmbeddingsConfig.provider'), 'huggingface');
-    assert.equal(b.run('embeddingsData.dimensions'), 768);
+    assert.equal(b.run('runtimeEmbeddingsConfig.profile.dimensions'), 768);
     assert.equal(b.elements.get('embeddingProviderRecovery').hidden, true);
 });
 
@@ -241,20 +243,45 @@ function telemetryBrowser() {
 
 test('index load telemetry records success and failure without retaining stale vectors', async () => {
     const b = telemetryBrowser();
-    b.context.loadEmbeddingsFromManifest = async () => ({ verses: { en: [], hi: [] } });
-    await b.context.loadEmbeddings();
+    const telemetryFetch = b.context.fetch;
+    fakeIndex(b, []);
+    const fetchIndex = b.context.fetch;
+    b.context.fetch = (url, options) => url.startsWith('http://') ? telemetryFetch(url, options) : fetchIndex(url, options);
+    await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'en')");
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(b.events.length, 1);
     assert.equal(b.events[0].event, 'index_load');
     assert.equal(b.events[0].outcome, 'success');
-    b.context.loadEmbeddingsFromManifest = async () => { throw Error('private-index-error'); };
-    await b.context.loadEmbeddings();
+    b.context.fetch = (url, options) => url.startsWith('http://') ? telemetryFetch(url, options) : Promise.reject(Error('private-index-error'));
+    await assert.rejects(b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'hi')"), /private-index-error/);
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(b.events.length, 2);
     assert.equal(b.events[1].outcome, 'failure');
-    assert.equal(b.run('embeddingsData'), null);
-    assert.equal(b.run('isLoadingEmbeddings'), false);
+    await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'en')");
+    assert.equal(b.events.length, 2);
+    b.context.fetch = (url, options) => url.startsWith('http://') ? telemetryFetch(url, options) : fetchIndex(url, options);
+    await b.run("loadQuestionIndex(runtimeEmbeddingsConfig, 'hi')");
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(b.events.length, 3);
+    assert.equal(b.events[2].outcome, 'success');
     assert.doesNotMatch(JSON.stringify(b.events), /private-index-error/);
+});
+
+test('a failed first index load restores the question without making a metered request', async () => {
+    const b = browser();
+    const input = { value: 'How can I find courage?' };
+    b.elements.set('queryInput', input);
+    for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+    let removed = false, metered = false, error;
+    b.context.addMessage = () => ({ remove: () => { removed = true; } });
+    b.context.loadQuestionIndex = async () => { throw Error('Index unavailable'); };
+    b.context.getQueryEmbedding = () => { metered = true; };
+    b.context.showError = message => { error = message; };
+    await b.context.handleSendQuery();
+    assert.equal(metered, false);
+    assert.equal(removed, true);
+    assert.equal(input.value, 'How can I find courage?');
+    assert.match(error, /send your question again/);
 });
 
 function verifiedFlow(b) {
@@ -280,18 +307,19 @@ test('real query pipeline reports one bounded retrieval outcome across ranking a
             return scenario === 'empty_embedding' ? null : [1, 2];
         };
         const row = { url: '/chalisa/chaupai-26/', similarity: 1 };
-        b.context.findRelevantVerses = () => {
+        b.context.retrieveSemanticVerses = () => {
             if (scenario === 'retrieval_error') throw Error('private-error-sentinel');
             return { candidates: [row], selected: [row] };
         };
-        b.context.findRelevantVersesByKeywords = () => ({ candidates: [row], selected: [row] });
+        b.context.retrieveKeywordVerses = () => ({ candidates: [row], selected: [row] });
         if (scenario === 'source_error') b.context.verifyGuidanceCandidates = async () => ({ sources: [], failed: ['hanuman-chalisa/chaupai-26'] });
         if (scenario === 'rerank_error') b.context.rerankGuidanceSources = async () => { throw Error('private-error-sentinel'); };
         b.context.getGuidance = async (_query, sources) => {
             if (scenario === 'chat_error') throw Error('private-error-sentinel');
             return { source_ids: [sources[0].id], reflection: 'private-answer-sentinel', practices: [], uncertainty: '' };
         };
-        b.run("embeddingsData = { verses: { en: [], hi: [] } }; apiKey = 'private-key-sentinel'");
+        b.context.loadQuestionIndex = async () => [];
+        b.run("apiKey = 'private-key-sentinel'");
         await b.context.handleSendQuery();
         await new Promise(resolve => setImmediate(resolve));
         assert.equal(b.events.length, 1, scenario);
@@ -316,9 +344,9 @@ test('no candidates produce a bilingual message without a chat request or invent
         b.context.addMessage = (...args) => messages.push(args);
         b.context.detectLanguage = () => lang;
         b.context.getQueryEmbedding = async () => [1, 0];
-        b.context.findRelevantVerses = () => ({ candidates: [], selected: [] });
+        b.context.retrieveSemanticVerses = () => ({ candidates: [], selected: [] });
         b.context.getGuidance = async () => { throw Error('Chat must not be called for empty context'); };
-        b.run("embeddingsData = { verses: { en: [], hi: [] } }");
+        b.context.loadQuestionIndex = async () => [];
         await b.context.handleSendQuery();
         assert.equal(messages.length, 2);
         assert.equal(messages[1][0], 'assistant');
@@ -337,10 +365,10 @@ test('configured dense-only limits reach the answer and only actual citations re
         let displayed;
         b.context.addMessage = (role, _answer, sources) => { if (role === 'assistant') displayed = sources; };
         b.context.getQueryEmbedding = async () => [1, 0];
-        b.run(`embeddingsData = { verses: { en: Array.from({ length: 8 }, (_, i) => ({
+        b.context.loadQuestionIndex = async () => Array.from({ length: 8 }, (_, i) => ({
             collection: 'hanuman-chalisa', url: '/chalisa/chaupai-0' + (i + 1) + '/', embedding: [1, 0],
             title: 'Passage ' + i, metadata: { literal_translation: 'Courage in service' }
-        })), hi: [] } }`);
+        }));
         let supplied;
         b.context.getGuidance = async (_query, sources) => {
             supplied = sources;
@@ -361,10 +389,10 @@ test('reranking can select a directly relevant candidate outside the old relativ
     b.elements.set('queryInput', { value: 'private-question-sentinel' });
     for (const fn of ['updateSendButton', 'addMessage', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
     b.context.getQueryEmbedding = async () => [1, 0];
-    b.run("embeddingsData = { verses: { en: [], hi: [] } }");
+    b.context.loadQuestionIndex = async () => [];
     const first = { url: '/bajrang-baan/chaupai-50/', collection: 'bajrang-baan', similarity: 0.41 };
     const later = { url: '/chalisa/chaupai-22/', collection: 'hanuman-chalisa', similarity: 0.268 };
-    b.context.findRelevantVerses = () => ({ candidates: [first, later], selected: [first] });
+    b.context.retrieveSemanticVerses = () => ({ candidates: [first, later], selected: [first] });
     b.context.rerankGuidanceSources = async (_query, sources) => {
         assert.equal(sources.length, 2);
         return [sources[1]];
@@ -392,7 +420,8 @@ function followupBrowser(lang = 'en', options = {}) {
     b.context.previousTurns = [{ role: 'user', content: 'How can I face fear?' },
         { role: 'assistant', content: JSON.stringify({ source_ids: [id], reflection: 'Earlier reflection, not evidence.',
             practices: ['Pause.', 'Ask a friend.'], uncertainty: '' }) }];
-    b.run('conversationHistory = previousTurns; embeddingsData = { verses: { en: [], hi: [] } }');
+    b.run('conversationHistory = previousTurns');
+    b.context.loadQuestionIndex = async () => [];
     b.context.fetch = async (url, fetchOptions) => {
         if (fetchOptions?.body && JSON.parse(fetchOptions.body).type === 'guidance_quota') {
             return Response.json({ quota: { limit: 5, used: 1, remaining: 4, serverNow: Date.now(), resetAt: Date.now() + 86400000 } });
@@ -451,7 +480,7 @@ test('prior context is deduplicated and cleared with conversation history', asyn
     const b = followupBrowser();
     b.context.getQueryEmbedding = async () => [1, 0];
     const duplicate = { collection: 'hanuman-kavacham', url: '/hanuman-kavacham/shloka-04/', similarity: 0.9 };
-    b.context.findRelevantVerses = () => ({ candidates: [duplicate], selected: [duplicate] });
+    b.context.retrieveSemanticVerses = () => ({ candidates: [duplicate], selected: [duplicate] });
     await b.context.handleSendQuery();
     assert.equal(b.records.length, 1);
     const candidateText = b.calls[0][0].content.split('Candidate source passages:\n')[1].trim();

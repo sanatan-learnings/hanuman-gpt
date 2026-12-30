@@ -34,6 +34,10 @@ references:
   links:
   - label: Hindi Wikipedia
     url: https://hi.wikipedia.org/wiki/सुन्दरकाण्ड
+  - label: Textual variants (comparison only)
+    url: https://pujadeep.com/hi/library/sundarkand/part-1/
+  - label: Garuda address (gloss comparison only)
+    url: https://manaschintan.in/ramcharitmanas/sundar-kand/chaupai/doha-5-chaupai-2-%E0%A4%97%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%BC-%E0%A4%B8%E0%A5%81%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%81-%E0%A4%B0%E0%A5%87%E0%A4%A8%E0%A5%82-%E0%A4%B8%E0%A4%AE-%E0%A4%A4%E0%A4%BE%E0%A4%B9%E0%A5%80
   collection: sundar-kaand
   source_file: data/sources/sundar-kaand-wikipedia.txt
 - id: bajrang-baan

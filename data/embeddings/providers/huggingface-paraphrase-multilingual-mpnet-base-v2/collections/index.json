@@ -53,12 +53,12 @@
       "provider": "huggingface"
     },
     {
-      "checksum": "90e8160d594462aebe683b508c6cbaf0dd77027f484cb8639aaf6c8b379abb5a",
+      "checksum": "ad5b34dd63d520e3708a9b92e34b32bc2aa9b6d8347de9a6b31c02e622f69ea6",
       "collection": "sundar-kaand",
       "counts": {
-        "en": 45,
-        "hi": 45,
-        "total": 45
+        "en": 55,
+        "hi": 55,
+        "total": 55
       },
       "dimensions": 768,
       "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",

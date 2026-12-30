@@ -46,6 +46,11 @@ profile requires an explicit reevaluation decision here.
 
 ## Configuration and evidence
 
+**Sundar Kaand continuation, 2026-12-30:** retain `gpt-6.2-sol` with the existing
+Responses profile and SDK 0.103.0 prompt/parser for ten reviewed entries; retain
+both enabled matching embedding models. No media model selected. See the
+[batch evidence](../evidence/sundar-kaand-next-batch.md).
+
 **Hanuman–Bhima background source, 2026-12-29 (#19):** retain
 `text-embedding-3-small` and the registered multilingual MPNet model for nine
 episode summaries, available to live Guidance in their matching embedding spaces.

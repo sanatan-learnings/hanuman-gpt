@@ -1,0 +1,90 @@
+_meta:
+  collection: hanumat-vandana
+  source: https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&oldid=338573
+  source_file: data/sources/hanumat-vandana.txt
+  source_language: sa
+  source_text_license: CC-BY-SA-4.0
+  source_attribution: Sanskrit Wikisource contributors, revision 338573
+  nonverse:
+  - kind: title
+    text: श्रीहनुमत्प्रणामः
+    source_lines:
+    - 12
+    - 12
+  counts:
+    shloka: 7
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+  - shloka-07
+shloka-01:
+  devanagari: 'अतुलितबलधामं स्वर्णशैलाभदेहं
+
+    दनुजवनकृशानुं ज्ञानिनामग्रगण्यम् ।
+
+    सकलगुणनिधानं वानराणामधीशं
+
+    रघुपतिवरदूतं वातजातं नमामि ॥ १॥'
+  verse_type: shloka
+  source_number: १
+  source_lines:
+  - 14
+  - 17
+shloka-02:
+  devanagari: 'गोष्पदीकृतवाराशिं मशकीकृतराक्षसम् ।
+
+    रामायणमहामालारत्नं वन्देऽनिलात्मजम् ॥ २॥'
+  verse_type: shloka
+  source_number: २
+  source_lines:
+  - 19
+  - 20
+shloka-03:
+  devanagari: 'अञ्जनानन्दनं वीरं जानकीशोकनाशनम् ।
+
+    कपीशमक्षहन्तारं वन्दे लङ्काभयङ्करम् ॥ ३॥'
+  verse_type: shloka
+  source_number: ३
+  source_lines:
+  - 22
+  - 23
+shloka-04:
+  devanagari: 'उल्लङ्घ्य सिन्धोः सलिलं सलीलं यः शोकवह्निं जनकात्मजायाः ।
+
+    आदाय तेनैव ददाह लङ्कां नमामि तं प्राञ्जलिराञ्जनेयम् ॥ ४॥'
+  verse_type: shloka
+  source_number: ४
+  source_lines:
+  - 25
+  - 26
+shloka-05:
+  devanagari: 'मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।
+
+    वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शिरसा नमामि ॥ ५॥'
+  verse_type: shloka
+  source_number: ५
+  source_lines:
+  - 28
+  - 29
+shloka-06:
+  devanagari: 'आञ्जनेयमतिपाटलाननं काञ्चनाद्रिकमनीयविग्रहम् ।
+
+    पारिजाततरुमूलवासिनं भावयामि पवमाननन्दनम् ॥ ६॥'
+  verse_type: shloka
+  source_number: ६
+  source_lines:
+  - 31
+  - 32
+shloka-07:
+  devanagari: 'यत्र यत्र रघुनाथकीर्तनं तत्र तत्र कृतमस्तकाञ्जलिम् ।
+
+    वाष्पवारिपरिपूर्णलोचनं मारुतिं नमत राक्षसान्तकम् ॥ ७॥'
+  verse_type: shloka
+  source_number: ७
+  source_lines:
+  - 34
+  - 35

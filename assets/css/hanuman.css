@@ -714,6 +714,28 @@ main {
     color: #ff6b35;
 }
 
+.practical-application-block + .practical-application-block {
+    margin-block-start: 1.25rem;
+}
+
+.practical-application-block h3 {
+    color: #863b17;
+    font-size: 1rem;
+    margin-block-end: 0.25rem;
+}
+
+.reflection-invitation {
+    color: #555;
+    font-size: 0.925rem;
+    margin-block-start: 0.5rem;
+}
+
+.verse-guide-note {
+    border-block-start: 1px solid #dee2e6;
+    margin-block-start: 1.5rem;
+    padding-block-start: 0.75rem;
+}
+
 /* Verse Sections */
 .verse-section {
     margin: 3rem 0;

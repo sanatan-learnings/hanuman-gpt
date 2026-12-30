@@ -41,6 +41,22 @@ Deploy a serverless proxy for configurable chat (OpenAI or NVIDIA API Catalog) a
 
 Guidance also requires the Durable Object binding and quota secrets described in [Guidance daily allowance and exceptions](guidance-quotas.md). Deploy using the repository's Wrangler configuration, whose entry point is `workers/entry.js`.
 
+### Sacred text suggestions
+
+The homepage form creates a public issue in `sanatan-learnings/hanuman-gpt`.
+Create a separate fine-grained GitHub token scoped to **hanuman-gpt** with
+**Issues → Read and write**. [GitHub issue creation permissions](https://docs.github.com/en/rest/issues/issues#create-an-issue).
+Set it on the Worker with
+`wrangler secret put SACRED_TEXT_SUGGESTIONS_GITHUB_TOKEN`.
+The form uses the existing Turnstile site key and secret, with the
+`sacred-text-suggestion` action. Deploy the Worker with
+`wrangler deploy --keep-vars` and publish the matching site.
+
+Visitors can send one suggestion per network address per day. The Worker
+accepts only the text name, optional language and source for the public issue.
+It keeps the request receipt in a separate quota record. The homepage offers
+a GitHub link if the form is unavailable.
+
 ### Benefits
 
 - ✅ Keep GitHub Pages static hosting

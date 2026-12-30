@@ -28,7 +28,9 @@ import { elapsed } from '../assets/js/operational-events.mjs';
 import chatProviders from '../_data/chat-providers.json' with { type: 'json' };
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from '../assets/js/chat-protocol.mjs';
 import { UUID, quotaKey, quotaStub, callQuota } from './guidance-quota.js';
-import { handleLimitRequest, readLimitRequest, requestConfiguration } from './guidance-requests.js';
+import { handleLimitRequest, requestConfiguration } from './guidance-requests.js';
+import { readIntakeJson } from './request-intake.js';
+import { handleSacredTextSuggestion } from './sacred-text-suggestions.js';
 
 function chatError(message, status, type) {
   return Response.json({ error: { message, type } }, { status, headers: CORS_HEADERS });
@@ -311,18 +313,24 @@ async function handleRequest(request, env, metrics) {
   }
 
   try {
-    const intakeRoute = new URL(request.url).pathname === '/quota/requests';
-    if (intakeRoute) metrics.skip = true;
-    const body = intakeRoute ? await readLimitRequest(request) : await request.json();
+    const pathname = new URL(request.url).pathname;
+    const intakeRoute = pathname === '/quota/requests';
+    const suggestionRoute = pathname === '/sacred-text-suggestions';
+    if (intakeRoute || suggestionRoute) metrics.skip = true;
+    const body = intakeRoute || suggestionRoute ? await readIntakeJson(request) : await request.json();
     if (!body || typeof body !== 'object' || Array.isArray(body)) {
       return chatError('Provide a JSON object.', 400, 'invalid_request_error');
     }
-    if (new URL(request.url).pathname === '/quota/admin' || ['guidance_quota', 'guidance_limit_request'].includes(body.type)) metrics.skip = true;
+    if (suggestionRoute) {
+      const response = await handleSacredTextSuggestion(request, body, env);
+      return new Response(response.body, { status: response.status, headers: { ...Object.fromEntries(response.headers), ...CORS_HEADERS } });
+    }
+    if (pathname === '/quota/admin' || ['guidance_quota', 'guidance_limit_request'].includes(body.type)) metrics.skip = true;
     if (!env.GUIDANCE_QUOTA || !env.GUIDANCE_QUOTA_SECRET) {
       return chatError('Guidance quota storage is not configured.', 503, 'configuration_error');
     }
     // Admin requests never trust a browser-supplied exemption flag or IP address.
-    if (new URL(request.url).pathname === '/quota/admin') {
+    if (pathname === '/quota/admin') {
       if (!env.GUIDANCE_QUOTA_ADMIN_TOKEN || request.headers.get('Authorization') !== `Bearer ${env.GUIDANCE_QUOTA_ADMIN_TOKEN}`) {
         return chatError('Unauthorized.', 401, 'authentication_error');
       }

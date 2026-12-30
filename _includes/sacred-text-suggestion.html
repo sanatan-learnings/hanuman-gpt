@@ -1,0 +1,38 @@
+<details id="sacredTextSuggestion" class="sacred-text-suggestion" data-worker-url="{{ site.guidance_worker_url | escape }}">
+    <summary><span data-lang="en">Suggest a sacred text</span><span data-lang="hi">कोई पवित्र ग्रंथ सुझाएँ</span></summary>
+    <form id="sacredTextSuggestionForm">
+        <fieldset hidden disabled>
+            <label for="suggestionName"><span data-lang="en">Text name</span><span data-lang="hi">ग्रंथ का नाम</span></label>
+            <input id="suggestionName" name="name" required maxlength="100">
+
+            <label for="suggestionLanguage"><span data-lang="en">Original language (optional)</span><span data-lang="hi">मूल भाषा (वैकल्पिक)</span></label>
+            <input id="suggestionLanguage" name="language" maxlength="60">
+
+            <label for="suggestionSource"><span data-lang="en">Source link or edition (optional)</span><span data-lang="hi">स्रोत का लिंक या संस्करण (वैकल्पिक)</span></label>
+            <input id="suggestionSource" name="source" maxlength="400">
+
+            <div hidden>
+                <label for="suggestionWebsite">Website</label>
+                <input id="suggestionWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="suggestion-consent">
+                <input type="checkbox" name="consent" required>
+                <span data-lang="en">I understand my suggestion will be public on GitHub. I’ll leave out personal details.</span>
+                <span data-lang="hi">मैं समझता/समझती हूँ कि मेरा सुझाव GitHub पर सार्वजनिक होगा। मैं निजी जानकारी नहीं दूँगा/दूँगी।</span>
+            </label>
+
+            <div id="suggestionVerification"></div>
+            <button type="submit" disabled><span data-lang="en">Send suggestion</span><span data-lang="hi">सुझाव भेजें</span></button>
+        </fieldset>
+        <p id="suggestionStatus" role="status" aria-live="polite"></p>
+    </form>
+    <p id="suggestionFallback">
+        {% capture suggestion_body -%}
+- Text name / ग्रंथ का नाम
+- Original language, if known / मूल भाषा, यदि ज्ञात हो
+- Source link or edition, if known / स्रोत का लिंक या संस्करण, यदि ज्ञात हो
+        {%- endcapture %}
+        <a href="https://github.com/sanatan-learnings/hanuman-gpt/issues/new?body={{ suggestion_body | url_encode }}"><span data-lang="en">Suggest on GitHub</span><span data-lang="hi">GitHub पर सुझाव दें</span></a>
+    </p>
+</details>
+<script type="module" src="{{ '/assets/js/sacred-text-suggestion.mjs' | relative_url }}"></script>

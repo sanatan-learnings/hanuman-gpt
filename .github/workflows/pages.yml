@@ -11,7 +11,13 @@ on:
       - '_plugins/**'
       - 'scripts/check-agentic-content.py'
       - 'scripts/check-chalisa-learning-links.mjs'
+      - 'scripts/import-chalisa-learning.mjs'
+      - 'tests/chalisa-learning.test.mjs'
   workflow_dispatch:
+    inputs:
+      guide_revision:
+        description: Guide commit selected for publication
+        type: string
 
 permissions:
   contents: read
@@ -23,8 +29,13 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      guide_repository: ${{ steps.guide.outputs.repository }}
+      guide_ref_revision: ${{ steps.guide.outputs.ref_revision }}
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
@@ -32,6 +43,43 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Select the guide publication commit
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        id: guide
+        env:
+          REQUESTED_REVISION: ${{ inputs.guide_revision }}
+        run: |
+          repository=$(node -p "require('./_data/chalisa-learning.json').repository")
+          selected_ref=$(git ls-remote "https://github.com/${repository}.git" refs/heads/website-source)
+          revision=${selected_ref%%$'\t'*}
+          echo "ref_revision=$revision" >> "$GITHUB_OUTPUT"
+          if [[ -z "$revision" ]]; then
+            revision=$(node -p "require('./_data/chalisa-learning.json').revision")
+            echo "Guide publication ref is absent; using the committed fallback."
+          fi
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          if [[ -n "$REQUESTED_REVISION" && ( -z "$selected_ref" || "$REQUESTED_REVISION" != "$revision" ) ]]; then
+            echo "::error::Requested guide revision differs from the publication ref."
+            exit 1
+          fi
+          echo "repository=$repository" >> "$GITHUB_OUTPUT"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          echo "Guide revision: \`$revision\`" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check out the selected guide
+        if: steps.guide.outputs.revision != ''
+        uses: actions/checkout@v6
+        with:
+          repository: ${{ steps.guide.outputs.repository }}
+          ref: ${{ steps.guide.outputs.revision }}
+          path: .learning-source
+          persist-credentials: false
+      - name: Import and verify guide content
+        if: steps.guide.outputs.revision != ''
+        env:
+          GUIDE_REVISION: ${{ steps.guide.outputs.revision }}
+        run: |
+          node scripts/import-chalisa-learning.mjs --source .learning-source --build-revision "$GUIDE_REVISION"
+          node scripts/import-chalisa-learning.mjs --source .learning-source --check
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -65,6 +113,21 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Confirm the website and guide selections are current
+        env:
+          GUIDE_REPOSITORY: ${{ needs.build.outputs.guide_repository }}
+          GUIDE_REF_REVISION: ${{ needs.build.outputs.guide_ref_revision }}
+        run: |
+          latest=$(git ls-remote "https://github.com/${GITHUB_REPOSITORY}.git" refs/heads/main)
+          if [[ "${latest%%$'\t'*}" != "$GITHUB_SHA" ]]; then
+            echo "::error::A newer website commit is available; this build will not deploy."
+            exit 1
+          fi
+          selected_ref=$(git ls-remote "https://github.com/${GUIDE_REPOSITORY}.git" refs/heads/website-source)
+          if [[ "${selected_ref%%$'\t'*}" != "$GUIDE_REF_REVISION" ]]; then
+            echo "::error::The selected guide commit changed; this build will not deploy."
+            exit 1
+          fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Deploy the validated artifact

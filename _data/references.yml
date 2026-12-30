@@ -299,23 +299,23 @@ references:
       सेक्रेड टेक्स्ट आर्काइव का पाठ।
   credit:
     en: 'English translation: Kisari Mohan Ganguli. Digital text: Internet Sacred Text Archive; Books
-      1–4 proofread at Distributed Proofreading (project manager Juliet Sutherland).'
+      1–4 proofread at Distributed Proofreaders (project manager Juliet Sutherland).'
     hi: 'अंग्रेज़ी अनुवाद: किसारी मोहन गांगुली। डिजिटल पाठ: इंटरनेट सेक्रेड टेक्स्ट आर्काइव; पुस्तक 1–4
-      का प्रूफ़रीडिंग कार्य डिस्ट्रिब्यूटेड प्रूफ़रीडिंग में हुआ (परियोजना प्रबंधक जूलियट सदरलैंड)।'
+      का प्रूफ़रीडिंग कार्य डिस्ट्रिब्यूटेड प्रूफ़रीडर्स में हुआ (परियोजना प्रबंधक जूलियट सदरलैंड)।'
   use:
-    en: Reviewed background connections on four Hanuman Chalisa pages, with a nine-episode index for offline
-      context retrieval.
-    hi: हनुमान चालीसा के चार पृष्ठों पर जाँचे गए पृष्ठभूमि-संबंध और ऑफ़लाइन संदर्भ-खोज के लिए नौ प्रसंगों
-      की अनुक्रमणिका।
+    en: Reviewed background connections on four Hanuman Chalisa pages, with nine locally readable episodes
+      included in website search and Guidance.
+    hi: हनुमान चालीसा के चार पृष्ठों पर जाँचे गए पृष्ठभूमि-संबंध और वेबसाइट की खोज तथा मार्गदर्शन में शामिल
+      नौ स्थानीय रूप से पढ़े जा सकने वाले प्रसंग।
   note:
     en: Section numbers belong to this English edition, not Sanskrit verse numbering. Summaries and practical
       reflections are project interpretations reviewed against this translation, without Sanskrit collation
       or external scholarly review. The Mahabharata is an Itihasa, included here among background stories;
-      it is not a Purana. This source is not part of live Guidance retrieval.
+      it is not a Purana. Reviewed summaries are searchable and available to live Guidance; original English sections can be read locally.
     hi: खंड-संख्याएँ इस अंग्रेज़ी संस्करण की हैं, संस्कृत श्लोक-संख्याएँ नहीं। सार और व्यावहारिक चिंतन
       परियोजना की व्याख्याएँ हैं, जिनका इस अनुवाद से मिलान हुआ है; संस्कृत-पाठ या बाहरी विद्वान से समीक्षा
-      नहीं हुई। महाभारत इतिहास-ग्रंथ है, पुराण नहीं; यहाँ इसे पृष्ठभूमि की कथाओं में रखा गया है। यह स्रोत
-      लाइव मार्गदर्शन की खोज में शामिल नहीं है।
+      नहीं हुई। महाभारत इतिहास-ग्रंथ है, पुराण नहीं; यहाँ इसे पृष्ठभूमि की कथाओं में रखा गया है। समीक्षित सार
+      वेबसाइट की खोज और लाइव मार्गदर्शन में उपलब्ध हैं; अंग्रेज़ी के संदर्भ-खंड स्थानीय रूप से पढ़े जा सकते हैं।
   links:
   - label: Ganguli §145 (CXLV)
     url: https://sacred-texts.com/hin/m03/m03145.htm
@@ -331,6 +331,7 @@ references:
     url: https://sacred-texts.com/hin/m03/m03150.htm
   source_file: data/sources/mahabharata-vana-parva-hanuman.txt
   context_source_name: Mahabharata, Vana Parva (Ganguli)
+  reading_path: /background/mahabharata-vana-parva-hanuman/
 - id: parasara-samhita
   group: proposed
   status: proposed

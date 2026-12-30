@@ -13,6 +13,13 @@ const REFERENCE_IN_PROSE = new RegExp(
 const CANONICAL_ID_IN_PROSE = /[a-z][a-z0-9-]*\/[a-z]+-(?:[0-9०-९]+|opening|closing)/iu;
 
 export function sourceIdentity(verse, collections) {
+    const background = /^\/background\/([a-z][a-z0-9-]*)\/([a-z][a-z0-9-]*)\/$/u.exec(verse?.url || '');
+    if (background) {
+        const [, key, localId] = background, config = collections[key];
+        if (!config?.enabled || config.source_kind !== 'background' || !config.episode_ids?.includes(localId)
+            || (verse.collection && verse.collection !== key)) throw Error('Unknown background passage');
+        return { id: `background/${key}/${localId}`, collection: key, localId, url: verse.url, type: 'background' };
+    }
     const match = /^\/([a-z][a-z0-9-]*)\/([a-z]+-(?:[0-9]+|opening|closing))\/$/u.exec(verse?.url || '');
     if (!match) throw Error('Invalid indexed source path');
     const key = Object.keys(collections).find(key => collections[key].enabled === true
@@ -23,6 +30,19 @@ export function sourceIdentity(verse, collections) {
 
 export function verifiedSource(verse, record, collections, lang) {
     const identity = sourceIdentity(verse, collections);
+    if (identity.type === 'background') {
+        if (!record || record.schema_version !== '1.0' || record.type !== 'background' || record.id !== identity.id
+            || record.collection !== identity.collection || record.language !== lang
+            || typeof record.summary !== 'string' || !record.summary.trim()
+            || typeof record.original_excerpt !== 'string' || !record.original_excerpt.trim()
+            || typeof record.label !== 'string' || !record.label.trim()
+            || !/^[a-f0-9]{64}$/u.test(record.source_sha256 || '')) throw Error('Published background metadata mismatch');
+        const canonical = new URL(record.canonical_url), citation = new URL(record.source_url);
+        if (!['https:', 'http:'].includes(canonical.protocol) || canonical.pathname !== identity.url
+            || !['https:', 'http:'].includes(citation.protocol)) throw Error('Published background URL mismatch');
+        return { ...identity, kind: 'background', label: record.label, quote: record.summary.trim(),
+            evidence: record.original_excerpt, original: record.original_excerpt, contentHash: record.source_sha256 };
+    }
     if (!record || record.id !== identity.id || record.type !== 'verse'
         || record.collection !== identity.collection || record.language !== lang
         || !['1.0', '1.0.0'].includes(record.schema_version)) throw Error('Published source metadata mismatch');
@@ -58,7 +78,10 @@ export async function loadVerifiedSources(verses, collections, lang, fetchRecord
         try {
             identity = sourceIdentity(verse, collections);
             const key = `${lang}/${identity.id}`;
-            if (!cache.has(key)) cache.set(key, Promise.resolve().then(() => fetchRecord(`/content/v1/${lang}/verses/${identity.id}.json`)));
+            const path = identity.type === 'background'
+                ? `/assets/data/background/${lang}/${identity.collection}/${identity.localId}.json`
+                : `/content/v1/${lang}/verses/${identity.id}.json`;
+            if (!cache.has(key)) cache.set(key, Promise.resolve().then(() => fetchRecord(path)));
             let record;
             try { record = await cache.get(key); }
             catch (error) { cache.delete(key); throw error; }
@@ -75,6 +98,18 @@ export async function loadVerifiedSources(verses, collections, lang, fetchRecord
         seen.add(source.id);
         return true;
     }), failed };
+}
+
+export function candidateFromSourceId(id, collections) {
+    if (typeof id !== 'string') return null;
+    const parts = id.split('/');
+    const background = parts[0] === 'background';
+    const [key, localId, extra] = background ? parts.slice(1) : parts;
+    const base = collections[key]?.permalink_base;
+    if (!base || extra !== undefined || !localId) return null;
+    const candidate = { collection: key, url: `${base}${localId}/` };
+    try { return sourceIdentity(candidate, collections).id === id ? candidate : null; }
+    catch { return null; }
 }
 
 export function parseSourceSelection(content, sources, limit) {
@@ -113,6 +148,7 @@ export function parseGroundedAnswer(content, sources) {
     const claim = [answer.reflection, ...answer.practices].join('\n');
     if (prose.length > 4000 || /[<>\[\]]|https?:|www\./iu.test(prose)
         || REFERENCE_IN_PROSE.test(prose) || CANONICAL_ID_IN_PROSE.test(prose)
+        || /background\/[a-z0-9-]+\/[a-z0-9-]+/iu.test(prose)
         || /birthright|divine consciousness|fear\s+(?:is|means)\s+(?:a\s+)?(?:distrust\s+(?:of|in)\s+God|(?:lack|absence)\s+of\s+faith)|डर\s+ईश्वर\s+के\s+प्रति\s+अविश्वास\s+है/iu.test(claim)) {
         throw Error('Unverified reference, markup or unsupported claim');
     }

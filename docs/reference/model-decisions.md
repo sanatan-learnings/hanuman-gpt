@@ -45,10 +45,13 @@ profile requires an explicit reevaluation decision here.
 ## Configuration and evidence
 
 **Hanuman–Bhima background source, 2026-12-29 (#19):** retain
-`text-embedding-3-small` for nine reviewed episode summaries. Summaries and four
+`text-embedding-3-small` and the registered multilingual MPNet model for nine
+episode summaries, available to live Guidance in their matching embedding spaces.
+MPNet vectors use the cached revision `4328cf26390c98c5e3c738b4460a05b95f4911f5`.
+Summaries and four
 Chalisa connections were drafted and reviewed in-session; no external text model
 was called. Bypass the legacy SDK commands' hardcoded GPT-4o/GPT-4 generation.
-Chat defaults and live Guidance indexes are unchanged. See the
+Chat defaults are unchanged; no cross-provider vector fallback. See the
 [source workflow](puranic-context.md#hanumanbhima-reviewed-source).
 
 **Hanuman Aarti, 2026-12-28 (#116):** retain the existing `gpt-6.2-sol`

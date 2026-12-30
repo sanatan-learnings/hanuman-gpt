@@ -2,10 +2,10 @@ name: Agentic content exports
 
 on:
   pull_request:
-    paths: ['learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml', '.github/workflows/preview.yml']
+    paths: ['data/puranic-index/**', 'data/puranic-references.yml', 'data/embeddings/puranic/mahabharata-vana-parva-hanuman*.json', 'data/sources/mahabharata-vana-parva-hanuman.txt', 'tests/background_passages_test.py', 'learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml', '.github/workflows/preview.yml']
   push:
     branches: [main]
-    paths: ['learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml']
+    paths: ['data/puranic-index/**', 'data/puranic-references.yml', 'data/embeddings/puranic/mahabharata-vana-parva-hanuman*.json', 'data/sources/mahabharata-vana-parva-hanuman.txt', 'tests/background_passages_test.py', 'learn/**', '_plugins/**', 'Gemfile*', '_config*.yml', '_layouts/**', '_verses/**', '_learning/**', '_data/collections.yml', '_data/chalisa-learning.json', 'data/verses/**', 'content/**', 'scripts/check-agentic-content.py', 'tests/agentic_exports_test.py', '.github/workflows/agentic-content.yml']
 
 permissions:
   contents: read
@@ -26,9 +26,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m venv venv
-      - run: ./venv/bin/python -m pip install PyYAML 'jsonschema>=4.18,<5'
+      - run: ./venv/bin/python -m pip install PyYAML beautifulsoup4 'jsonschema>=4.18,<5'
       - name: Exercise publication filtering and raw export builds
         run: ./venv/bin/python -m unittest discover -s tests -p 'agentic_exports_test.py' -v
+      - name: Verify background reader and source records
+        run: ./venv/bin/python -m unittest discover -s tests -p 'background_passages_test.py' -v
       - name: Build production content
         run: bundle exec jekyll build
         env:

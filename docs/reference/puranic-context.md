@@ -89,22 +89,43 @@ After editing and reviewing the episode summaries, rebuild their vectors with
 ./venv/bin/python scripts/index-hanuman-bhima.py --embed
 ```
 
-Only the registered OpenAI `text-embedding-3-small` model is called; no text
-generation or fallback is used. The small JSON file is the SDK's required vector
-artifact, not a duplicate evidence report. Source changes fail validation until
+The default command calls only OpenAI `text-embedding-3-small`. For the selected
+Hugging Face alternative, use a venv containing Sentence Transformers and the
+cached approved model:
+
+```bash
+./venv/bin/python scripts/index-hanuman-bhima.py --embed-huggingface --hf-cache /path/to/cache
+```
+
+No text generation, model download or cross-provider fallback is used. Both
+JSON files hold required vectors, not duplicate evidence reports. Source changes fail validation until
 the section fingerprints and episode evidence are deliberately re-reviewed.
 
-`data/puranic-references.yml` enables offline SDK retrieval. Existing context is
-preserved; no blanket `--regenerate` was run. This does **not** add passages to
-live Guidance, change its models, rebuild collection embeddings, or publish a
-new reading collection. Sources and References lists actual citing pages.
+`data/puranic-references.yml` retains offline SDK retrieval and explicitly opts
+this reviewed source into live search with `live: true` and model-specific vector
+paths. Legacy OCR indexes remain outside live retrieval. The background generator
+checks source/section hashes and vector freshness before producing nine local
+reading pages, bilingual source records and search/index feeds. Search labels
+these as background passages; Guidance verifies their registered IDs and reads
+records from this build before reranking and answering. Citations link to local
+pages and distinguish reviewed summaries from Ganguli's English excerpts.
+
+Existing Chalisa context is preserved; no blanket `--regenerate` was run. The
+background pages are separate from verse collections. Chat defaults and existing
+collection embeddings are unchanged. Both selectable embedding models use
+matching background vectors, never vectors from another provider.
 
 Verification (2026-12-29): 74 source tests, seven bibliography tests and the Jekyll
 build passed. English/Hindi story cards and citation links were checked at 1440,
 390 and 320 px. Three English queries (tail, Vayu kinship, Arjuna's banner) and
 one Hindi humility query ranked the expected episode first within these nine
 episodes, after making humility explicit in the tail summary. This is a small
-source-local retrieval check, not an evaluation across the full corpus.
+source-local retrieval check, not an evaluation across the full corpus. The
+live-integration update passed 137 Node tests, 74 source tests and 25 Jekyll
+fixture tests. Browser checks exercised search → local reading, attributed
+English/Hindi summaries, source verification, citations and follow-ups for both
+embedding configurations at 1440/390 px. Provider responses in those browser
+checks were mocked; live generated-answer quality has not been reevaluated.
 
 ## Quality Rules
 

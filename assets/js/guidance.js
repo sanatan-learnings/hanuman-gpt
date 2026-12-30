@@ -3,7 +3,8 @@ import { createBrowserReporter } from './operational-client.mjs';
 import { elapsed } from './operational-events.mjs';
 import { resolveEmbeddingModel, buildEmbeddingRequest, normalizeEmbeddingResponse, validateEmbeddingMetadata, validateEmbeddingVector } from './embedding-protocol.mjs';
 import { buildSystemPrompt, buildRerankPrompt } from './chat-prompt.mjs';
-import { sourceIdentity, loadVerifiedSources, parseSourceSelection, parseGroundedAnswer, unavailableAnswer } from './guidance-sources.mjs';
+import { sourceIdentity, candidateFromSourceId, loadVerifiedSources, parseSourceSelection, parseGroundedAnswer, unavailableAnswer } from './guidance-sources.mjs';
+import { mergeBackgroundIndex } from './background-index.mjs';
 import { resolveChatModel, buildChatRequest, normalizeChatResponse } from './chat-protocol.mjs';
 import { GuidanceQuotaClient } from './guidance-quota.mjs';
 import { initLimitRequestForm } from './guidance-request.mjs';
@@ -524,6 +525,11 @@ async function loadEmbeddings() {
     try {
         assertEmbeddingProviderSelectable(runtimeEmbeddingsConfig.provider);
         embeddingsData = await loadEmbeddingsFromManifest(selection.indexPath, selection);
+        for (const path of window.GUIDANCE_BACKGROUND_INDEXES || []) {
+            const response = await fetch(resolveAssetPath(path));
+            if (!response.ok) throw Error('Background index unavailable');
+            mergeBackgroundIndex(embeddingsData, await response.json(), selection, GUIDANCE_COLLECTIONS);
+        }
         outcome = 'success';
         console.log(`Loaded per-collection embeddings: ${embeddingsData.verses.en.length} English + ${embeddingsData.verses.hi.length} Hindi verses`);
         showRuntimeConfigStatus('Embeddings loaded');
@@ -827,13 +833,8 @@ function previousGuidanceCandidates() {
         const answer = JSON.parse(turn.content);
         if (!Array.isArray(answer.source_ids)) return [];
         return answer.source_ids.slice(0, GUIDANCE_CONFIG.context_verse_limit).flatMap(id => {
-            if (typeof id !== 'string') return [];
-            const [collection, localId, extra] = id.split('/');
-            const base = GUIDANCE_COLLECTIONS[collection]?.permalink_base;
-            if (!base || extra !== undefined) return [];
-            const verse = { collection, url: `${base}${localId}/` };
-            try { return sourceIdentity(verse, GUIDANCE_COLLECTIONS).id === id ? [verse] : []; }
-            catch { return []; }
+            const candidate = candidateFromSourceId(id, GUIDANCE_COLLECTIONS);
+            return candidate ? [candidate] : [];
         });
     } catch { return []; }
 }
@@ -1097,13 +1098,18 @@ function addMessage(role, content, sources = null) {
     if (sources?.length) {
         const section = document.createElement('section'); section.className = 'verse-citations';
         appendText('h3', hi ? `स्रोत (${sources.length})` : `Sources (${sources.length})`, section);
-        appendText('p', hi ? 'प्रकाशित अर्थ' : 'Published translations', section);
         for (const source of sources) {
             const card = document.createElement('div'); card.className = 'citation-card';
             const link = document.createElement('a');
             link.href = BASE_URL + source.url + '?lang=' + (hi ? 'hi' : 'en');
             link.textContent = source.label; card.appendChild(link);
-            appendText('blockquote', source.quote, card).className = 'source-translation';
+            appendText('p', source.kind === 'background' ? (hi ? 'समीक्षित पृष्ठभूमि-सार' : 'Reviewed background summary')
+                : (hi ? 'प्रकाशित अर्थ' : 'Published translation'), card).className = 'answer-reading-note';
+            appendText(source.kind === 'background' ? 'p' : 'blockquote', source.quote, card).className = 'source-translation';
+            if (source.kind === 'background') {
+                appendText('p', hi ? 'मूल संदर्भ: गांगुली का अंग्रेज़ी अनुवाद' : 'Source excerpt: Ganguli’s English translation', card);
+                appendText('blockquote', source.evidence, card).lang = 'en';
+            }
             section.appendChild(card);
         }
         contentDiv.appendChild(section);

@@ -10,3 +10,13 @@ mahabharata-vana-parva-hanuman:
   enabled: true
   name: Mahabharata, Vana Parva (Ganguli)
   format: txt
+  live: true
+  live_embeddings:
+  - provider: openai
+    model: text-embedding-3-small
+    dimensions: 1536
+    path: data/embeddings/puranic/mahabharata-vana-parva-hanuman.json
+  - provider: huggingface
+    model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+    dimensions: 768
+    path: data/embeddings/puranic/mahabharata-vana-parva-hanuman-huggingface.json

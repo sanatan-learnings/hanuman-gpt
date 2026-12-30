@@ -26,6 +26,7 @@
             {% unless reference.collection %}<p><strong><span data-lang="en">Used for: </span><span data-lang="hi">उपयोग: </span></strong><span data-lang="en">{{ reference.use.en | escape }}</span><span data-lang="hi">{{ reference.use.hi | escape }}</span></p>{% endunless %}
             <p class="reference-note"><span data-lang="en">{{ reference.note.en | escape }}</span><span data-lang="hi">{{ reference.note.hi | escape }}</span></p>
             <ul class="reference-links">
+                {% if reference.reading_path %}<li><a href="{{ reference.reading_path | relative_url }}"><span data-lang="en">Read background passages</span><span data-lang="hi">पृष्ठभूमि के प्रसंग पढ़ें</span></a></li>{% endif %}
                 {% if collection.enabled %}<li><a href="{{ collection.permalink_base | relative_url }}"><span data-lang="en">Read {{ collection.name_en | escape }}</span><span data-lang="hi">{{ collection.name_hi | escape }} पढ़ें</span></a></li>{% endif %}
                 {% assign record = reference.source_file | default: reference.record %}
                 {% if record %}<li><a href="https://github.com/sanatan-learnings/hanuman-gpt/blob/main/{{ record | escape }}"><span data-lang="en">Saved text record</span><span data-lang="hi">सहेजा गया पाठ-अभिलेख</span></a></li>{% endif %}

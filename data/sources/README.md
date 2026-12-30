@@ -62,7 +62,9 @@ certify their availability or textual accuracy.
   Review was against this English transcription, without Sanskrit collation or
   external scholarly review. The Mahabharata is an Itihasa, not a Purana; the
   existing `puranic_context` field accommodates these background connections.
-  This is not a new reading collection or a live Guidance source. See
+  The nine background pages are searchable and available to live Guidance, distinct
+  from verse collections. Each preserves the English source section alongside the
+  reviewed bilingual summary. See
   [index validation and rebuilding](../../docs/reference/puranic-context.md#hanumanbhima-reviewed-source).
 
 ### Hanumat Vandana

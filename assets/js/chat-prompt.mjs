@@ -24,10 +24,11 @@ Write guidance, not a report about the texts:
 - uncertainty: only a material limit relevant to this question, otherwise "".
   If unsupported or unrelated, use empty source_ids, reflection and practices, with honest uncertainty.
 - Do NOT add a references section, quotations, verse numbers, source IDs, markup or links to prose.
-  The app displays published translations separately. Keep the whole answer under 150 words.
+  The app displays published translations and reviewed background summaries separately. Keep the whole answer under 150 words.
 
-Source passages (published translations are reading aids, not independent historical proof):
-${JSON.stringify(sources.map(source => ({ id: source.id, label: source.label, quote: source.quote })))}
+Background summaries are editorial paraphrases, not verses or verbatim scripture. Use the supplied source excerpt to support them; do not invent details beyond either field. Historical social prescriptions are not present-day advice.
+Source passages (translations and reviewed summaries are reading aids, not independent historical proof):
+${JSON.stringify(sources.map(source => ({ id: source.id, label: source.label, kind: source.kind || 'verse', quote: source.quote, evidence: source.evidence || null })))}
 
 Allowed source IDs: ${JSON.stringify(sources.map(source => source.id))}
 Return ONLY one valid JSON object, filling this structure:
@@ -61,7 +62,8 @@ No explanations, scores, new IDs, labels or references. Do not answer the questi
 
 Allowed IDs: ${JSON.stringify(sources.map(source => source.id))}
 
+Background summaries are editorial paraphrases. Keep them distinct from translated scripture and use their supplied source excerpts when judging relevance.
 Candidate source passages:
-${JSON.stringify(sources.map(source => ({ id: source.id, label: source.label, quote: source.quote })))}
+${JSON.stringify(sources.map(source => ({ id: source.id, label: source.label, kind: source.kind || 'verse', quote: source.quote, evidence: source.evidence || null })))}
 `;
 }

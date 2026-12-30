@@ -21,6 +21,9 @@ KEY = 'mahabharata-vana-parva-hanuman'
 MODEL = 'text-embedding-3-small'
 INDEX = ROOT / 'data/puranic-index' / f'{KEY}.yml'
 VECTORS = ROOT / 'data/embeddings/puranic' / f'{KEY}.json'
+HF_MODEL = 'sentence-transformers/paraphrase-multilingual-mpnet-base-v2'
+HF_REVISION = '4328cf26390c98c5e3c738b4460a05b95f4911f5'
+HF_VECTORS = VECTORS.with_name(f'{KEY}-huggingface.json')
 
 
 def digest(text):
@@ -66,9 +69,9 @@ def load_reviewed_index():
     return index
 
 
-def validate_vectors(data, index):
+def validate_vectors(data, index, model=MODEL, dimensions=1536):
     episodes = index['episodes']
-    if data['model'] != MODEL or data['source_sha256'] != index['_meta']['source_sha256']:
+    if data['model'] != model or data['source_sha256'] != index['_meta']['source_sha256']:
         raise ValueError('Wrong embedding model or source revision')
     records = data['episodes']
     if [e['id'] for e in records] != [e['id'] for e in episodes]:
@@ -77,7 +80,7 @@ def validate_vectors(data, index):
         vector = record['embedding']
         if record['input_sha256'] != digest(input_text(episode)):
             raise ValueError('Stale summary embedding: ' + episode['id'])
-        if (len(vector) != 1536 or not all(isinstance(v, (int, float)) and math.isfinite(v) for v in vector)
+        if (len(vector) != dimensions or not all(isinstance(v, (int, float)) and math.isfinite(v) for v in vector)
                 or not any(vector)):
             raise ValueError('Invalid embedding: ' + episode['id'])
 
@@ -101,14 +104,39 @@ def embed(index):
     temporary.replace(VECTORS)
 
 
+def embed_huggingface(index, cache):
+    from sentence_transformers import SentenceTransformer
+
+    model = SentenceTransformer(HF_MODEL, device='cpu', revision=HF_REVISION,
+                                cache_folder=cache, local_files_only=True, trust_remote_code=False,
+                                model_kwargs={'use_safetensors': True})
+    vectors = model.encode([input_text(e) for e in index['episodes']], batch_size=8,
+                           show_progress_bar=False, normalize_embeddings=False)
+    data = {'model': HF_MODEL, 'model_revision': HF_REVISION,
+            'generated_at': datetime.now(timezone.utc).isoformat(),
+            'source_sha256': index['_meta']['source_sha256'],
+            'episodes': [{'id': e['id'], 'input_sha256': digest(input_text(e)), 'embedding': v.tolist()}
+                         for e, v in zip(index['episodes'], vectors)]}
+    validate_vectors(data, index, HF_MODEL, 768)
+    temporary = HF_VECTORS.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n')
+    temporary.replace(HF_VECTORS)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--embed', action='store_true', help='Rebuild vectors using the approved OpenAI model')
+    parser.add_argument('--embed-huggingface', action='store_true', help='Rebuild with the cached approved HF model')
+    parser.add_argument('--hf-cache', help='Local SentenceTransformer cache; no model download is performed')
     args = parser.parse_args()
     index = load_reviewed_index()
     if args.embed:
         embed(index)
+    if args.embed_huggingface:
+        embed_huggingface(index, args.hf_cache)
     validate_vectors(json.loads(VECTORS.read_text()), index)
+    if HF_VECTORS.exists():
+        validate_vectors(json.loads(HF_VECTORS.read_text()), index, HF_MODEL, 768)
     print(f"Validated six source sections and {len(index['episodes'])} reviewed episodes with matching embeddings")
 
 

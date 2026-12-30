@@ -39,6 +39,8 @@ class HanumanBhimaTests(unittest.TestCase):
 
     def test_vectors_match_the_reviewed_source_and_summaries(self):
         source.validate_vectors(self.vectors, self.index)
+        hf = json.loads(source.HF_VECTORS.read_text())
+        source.validate_vectors(hf, self.index, source.HF_MODEL, 768)
 
     def test_wrong_model_stale_summary_incomplete_and_invalid_vectors_fail(self):
         def wrong_model(data):

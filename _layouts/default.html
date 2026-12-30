@@ -2,6 +2,22 @@
 {% assign t = site.data.translations.en %}
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
+{% assign primary_section = '' %}
+{% if page.home %}
+    {% assign primary_section = 'home' %}
+{% elsif page.learning %}
+    {% assign primary_section = 'learn' %}
+{% elsif page.url contains '/guidance/' %}
+    {% assign primary_section = 'guidance' %}
+{% elsif page.url contains '/quiz/' %}
+    {% assign primary_section = 'quiz' %}
+{% elsif page.collection_key or page.url == '/library/' %}
+    {% assign primary_section = 'texts' %}
+{% else %}
+    {% for entry in site.data.collections %}
+        {% if entry[1].enabled and page.url == entry[1].permalink_base %}{% assign primary_section = 'texts' %}{% endif %}
+    {% endfor %}
+{% endif %}
 <!DOCTYPE html>
 <html lang="{{ lang }}" dir="{{ t.direction }}">
 <head>
@@ -99,35 +115,30 @@
     </footer>
 
     <nav class="mobile-bottom-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url == '/' %} active{% endif %}">
-            <span class="bottom-nav-icon">🏠</span>
+        <a href="{{ '/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if primary_section == 'home' %} active{% endif %}"{% if primary_section == 'home' %} aria-current="page"{% endif %}>
+            <span class="bottom-nav-icon" aria-hidden="true">🏠</span>
             <span class="bottom-nav-label" data-lang="en">Home</span>
             <span class="bottom-nav-label" data-lang="hi">होम</span>
         </a>
-        <a href="{{ '/learn/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.learning %} active{% endif %}"{% if page.learning %} aria-current="true"{% endif %}>
-            <span class="bottom-nav-icon">📖</span>
+        <a href="{{ '/learn/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if primary_section == 'learn' %} active{% endif %}"{% if primary_section == 'learn' %} aria-current="true"{% endif %}>
+            <span class="bottom-nav-icon" aria-hidden="true">📖</span>
             <span class="bottom-nav-label" data-lang="en">Learn</span>
             <span class="bottom-nav-label" data-lang="hi">सीखें</span>
         </a>
-        <a href="{{ '/chalisa/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url contains '/chalisa' %} active{% endif %}">
-            <span class="bottom-nav-icon">📜</span>
-            <span class="bottom-nav-label" data-lang="en">Chalisa</span>
-            <span class="bottom-nav-label" data-lang="hi">चालीसा</span>
+        <a href="{{ '/library/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if primary_section == 'texts' %} active{% endif %}"{% if primary_section == 'texts' %} aria-current="true"{% endif %}>
+            <span class="bottom-nav-icon" aria-hidden="true">📚</span>
+            <span class="bottom-nav-label" data-lang="en">Texts</span>
+            <span class="bottom-nav-label" data-lang="hi">ग्रंथ</span>
         </a>
-        <a href="{{ '/sundar-kaand/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url contains '/sundar-kaand' %} active{% endif %}">
-            <span class="bottom-nav-icon">🌿</span>
-            <span class="bottom-nav-label" data-lang="en">Sundar Kaand</span>
-            <span class="bottom-nav-label" data-lang="hi">सुंदर काण्ड</span>
+        <a href="{{ '/guidance/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if primary_section == 'guidance' %} active{% endif %}"{% if primary_section == 'guidance' %} aria-current="true"{% endif %}>
+            <span class="bottom-nav-icon" aria-hidden="true">💬</span>
+            <span class="bottom-nav-label" data-lang="en">Guidance</span>
+            <span class="bottom-nav-label" data-lang="hi">मार्गदर्शन</span>
         </a>
-        <a href="{{ '/library/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url contains '/library' or page.url contains '/bajrang-baan' or page.url contains '/sankat-mochan' %} active{% endif %}">
-            <span class="bottom-nav-icon">📚</span>
-            <span class="bottom-nav-label" data-lang="en">Library</span>
-            <span class="bottom-nav-label" data-lang="hi">पुस्तकालय</span>
-        </a>
-        <a href="{{ '/guidance/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if page.url contains '/guidance' %} active{% endif %}">
-            <span class="bottom-nav-icon">💬</span>
-            <span class="bottom-nav-label" data-lang="en">Ask</span>
-            <span class="bottom-nav-label" data-lang="hi">पूछें</span>
+        <a href="{{ '/quiz/' | relative_url }}?lang={{ lang }}" class="bottom-nav-item{% if primary_section == 'quiz' %} active{% endif %}"{% if primary_section == 'quiz' %} aria-current="page"{% endif %}>
+            <span class="bottom-nav-icon" aria-hidden="true">🧠</span>
+            <span class="bottom-nav-label" data-lang="en">Quiz</span>
+            <span class="bottom-nav-label" data-lang="hi">प्रश्नोत्तरी</span>
         </a>
     </nav>
 

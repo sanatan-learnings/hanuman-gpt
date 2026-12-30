@@ -1,4 +1,4 @@
-<section class="home-teachings home-explore-card" aria-labelledby="home-teachings-heading" data-teaching-carousel>
+<section class="home-teachings" aria-labelledby="home-teachings-heading" data-daily-reflection>
     <h2 id="home-teachings-heading"><span aria-hidden="true">🪔</span> <span data-lang="en">Today’s reflection</span><span data-lang="hi">आज का चिंतन</span></h2>
     <div class="home-teachings-track" id="home-teachings-track">
         {% for teaching in site.data.home-teachings %}
@@ -15,16 +15,10 @@
             {% when 'ghanakshari' %}{% assign verse_label_hi = 'घनाक्षरी' %}
         {% endcase %}
         <article class="home-teaching" role="group" aria-labelledby="home-teaching-title-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
+            <p class="home-teaching-thought" id="home-teaching-title-{{ forloop.index }}"><span data-lang="en">{{ teaching.title.en | escape }}</span><span data-lang="hi">{{ teaching.title.hi | escape }}</span></p>
             <p class="home-teaching-source"><span data-lang="en">{{ collection.name_en | escape }} · {{ verse_kind | capitalize }} {{ verse_number }}</span><span data-lang="hi">{{ collection.name_hi | escape }} · {{ verse_label_hi }} {{ verse_number }}</span></p>
-            <h3 id="home-teaching-title-{{ forloop.index }}"><span data-lang="en">{{ teaching.title.en | escape }}</span><span data-lang="hi">{{ teaching.title.hi | escape }}</span></h3>
-            <p class="home-teaching-practice"><strong><span data-lang="en">Try today:</span><span data-lang="hi">आज का अभ्यास:</span></strong> <span data-lang="en">{{ teaching.practice.en | escape }}</span><span data-lang="hi">{{ teaching.practice.hi | escape }}</span></p>
             <a class="home-teaching-link" href="{{ verse.url | relative_url }}"><span data-lang="en">Read the verse</span><span data-lang="hi">पद पढ़ें</span> <span aria-hidden="true">→</span></a>
         </article>
         {% endfor %}
-    </div>
-    <div class="home-teachings-controls" hidden>
-        <button type="button" data-teaching-previous aria-controls="home-teachings-track"><span aria-hidden="true">←</span> <span class="sr-only"><span data-lang="en">Previous reflection</span><span data-lang="hi">पिछला चिंतन</span></span></button>
-        <p class="home-teachings-position" aria-live="polite" aria-atomic="true"><span data-lang="en"><span class="sr-only">Reflection </span><span data-teaching-position>1</span> / {{ site.data.home-teachings.size }}</span><span data-lang="hi"><span class="sr-only">चिंतन </span><span data-teaching-position>1</span> / {{ site.data.home-teachings.size }}</span></p>
-        <button type="button" data-teaching-next aria-controls="home-teachings-track"><span class="sr-only"><span data-lang="en">Next reflection</span><span data-lang="hi">अगला चिंतन</span></span> <span aria-hidden="true">→</span></button>
     </div>
 </section>

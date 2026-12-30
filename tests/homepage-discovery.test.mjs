@@ -131,3 +131,17 @@ test('reference deep links preserve the selected language, fragment and other qu
     context.updateNavigationLinks();
     assert.equal(links[0].href, '/sources/?lang=hi#hanuman-stuti');
 });
+
+test('the reflection card shows one daily thought without requiring browsing controls', async () => {
+    let initialize;
+    const thoughts = Array.from({ length: 7 }, () => ({ hidden: false }));
+    const card = { querySelectorAll() { return thoughts; } };
+    const source = (await readFile(new URL('../assets/js/home-teachings.js', import.meta.url), 'utf8')).replace(/^export /gm, '');
+    const context = vm.createContext({ document: { addEventListener(type, callback) { initialize = callback; }, querySelectorAll() { return [card]; } } });
+    vm.runInContext(source, context);
+    initialize();
+    assert.equal(thoughts.filter(thought => !thought.hidden).length, 1);
+    const selected = thoughts.findIndex(thought => !thought.hidden);
+    initialize();
+    assert.equal(thoughts.findIndex(thought => !thought.hidden), selected);
+});

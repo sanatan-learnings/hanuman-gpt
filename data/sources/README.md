@@ -74,6 +74,12 @@ certify their availability or textual accuracy.
 - **Credit and reuse**: Sanskrit Wikisource contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The saved transcription and its reformatted copies retain that license. The Sanskrit Documents compilation was considered for comparison.
 - **Files**: [Saved source](hanumat-vandana.txt), [review and parallels](../../docs/guides/hanumat-vandana-text.md).
 
+### Anjaneya Suprabhatam
+
+- **Selected source**: [Learn Sanskrit's Śrīmad Āñjaneya Suprabhātam](https://learn-sanskrit.org/stotras/hanuman/shrimadanjaneyasuprabhatam/), using the Sanskrit text identified there as public domain.
+- **Scope**: Opening salutations and an unnumbered meditation followed by 11 shlokas. The [Shlokam presentation](https://shlokam.org/shloka/hanuman-suprabhatam.htm) has an additional dawn invocation and refrain.
+- **Files**: [Saved source](anjaneya-suprabhatam.txt), [canonical shlokas](../verses/anjaneya-suprabhatam.yml), and [parser](../../scripts/parse-anjaneya-suprabhatam.py).
+
 ### Original language labels
 
 Record the collection's primary original language in `_data/collections.yml`

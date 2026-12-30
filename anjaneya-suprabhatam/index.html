@@ -1,0 +1,54 @@
+---
+layout: default
+title: Anjaneya Suprabhatam
+description: A Sanskrit morning hymn to Hanuman Ji with IAST and English and Hindi meanings.
+permalink: /anjaneya-suprabhatam/
+---
+{% assign coll = site.data.collections.anjaneya-suprabhatam %}
+{% assign verses = site.verses | where: 'collection_key', coll.key | sort: 'verse_number' %}
+{% assign opening = site.data.canonical_source_metadata[coll.key].nonverse %}
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large" aria-hidden="true">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        {% include collection-language.html collection=coll %}
+    </div>
+    <p class="site-description">
+        <span data-lang="en">A suprabhatam is a morning greeting offered in worship. These eleven shlokas greet Hanuman Ji at dawn and remember his devotion and service to Shri Ram.</span>
+        <span data-lang="hi">सुप्रभातम् पूजा में किया जाने वाला प्रातः अभिवादन है। इन ग्यारह श्लोकों में भोर के समय हनुमान जी का अभिवादन है और श्रीराम के प्रति उनकी भक्ति और सेवा का स्मरण है।</span>
+    </p>
+</div>
+
+<section class="resources suprabhatam-opening" aria-labelledby="opening">
+    <h2 id="opening"><span data-lang="en">Opening salutations and meditation</span><span data-lang="hi">आरंभिक प्रणाम और ध्यान</span></h2>
+    <div>
+        <p lang="sa">{{ opening[0].text | escape }}</p>
+        <p lang="sa-Latn"><i>{{ opening[0].transliteration | escape }}</i></p>
+        <p><span data-lang="en">Salutations to Sita Ji and Shri Ram. Salutations to the venerable Anjaneya.</span><span data-lang="hi">सीता जी और श्रीराम को प्रणाम। श्री आञ्जनेय को प्रणाम।</span></p>
+    </div>
+    <div>
+        <p lang="sa">{{ opening[1].text | escape | newline_to_br }}</p>
+        <p lang="sa-Latn"><i>{{ opening[1].transliteration | escape | newline_to_br }}</i></p>
+        <p><span data-lang="en">I bow to Shri Ram’s messenger, golden in hue, with eyes bright as fire and a face like a lotus. Ever gracious, he has a well-formed body adorned with earrings and bears a sword that vanquishes foes.</span><span data-lang="hi">मैं श्रीराम के दूत को प्रणाम करता हूँ। उनका वर्ण स्वर्ण जैसा, नेत्र अग्नि जैसे दीप्त और मुख कमल जैसा है। वे सदा प्रसन्न हैं, उनका सुगठित शरीर कुंडलों से सुशोभित है और वे शत्रुओं पर विजय पाने वाली तलवार धारण करते हैं।</span></p>
+    </div>
+</section>
+
+<section class="verse-navigation" aria-labelledby="hymn">
+    <h2 id="hymn"><span data-lang="en">Read the eleven shlokas</span><span data-lang="hi">ग्यारह श्लोक पढ़ें</span></h2>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en | escape }}</span><span data-lang="hi">{{ verse.title_hi | escape }}</span></div>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="resources" aria-labelledby="edition">
+    <h2 id="edition"><span data-lang="en">About this edition</span><span data-lang="hi">इस पाठ के बारे में</span></h2>
+    <p><span data-lang="en">This reading follows the eleven numbered shlokas in the <a href="https://learn-sanskrit.org/stotras/hanuman/shrimadanjaneyasuprabhatam/">Learn Sanskrit edition</a>. It presents the opening salutations and meditation before the hymn. Each numbered shloka ends with a morning greeting to Hanuman Ji.</span><span data-lang="hi">यह पाठ <a href="https://learn-sanskrit.org/stotras/hanuman/shrimadanjaneyasuprabhatam/">Learn Sanskrit के संस्करण</a> के ग्यारह क्रमांकित श्लोकों के अनुसार है। आरंभिक प्रणाम और ध्यान स्तुति से पहले दिए गए हैं। हर क्रमांकित श्लोक का अंत हनुमान जी के प्रातः अभिवादन से होता है।</span></p>
+    {% include collection-reference-link.html collection=coll.key %}
+</section>

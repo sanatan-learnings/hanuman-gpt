@@ -878,6 +878,15 @@ main {
     border-radius: 8px;
 }
 
+.suprabhatam-opening {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.suprabhatam-opening p {
+    overflow-wrap: anywhere;
+}
+
 .resources h3 {
     color: #ff6b35;
     margin-bottom: 1rem;

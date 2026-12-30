@@ -31,9 +31,10 @@
       "collection": "sundar-kaand",
       "path": "/data/embeddings/providers/openai/collections/sundar-kaand.json",
       "counts": {
-        "en": 45,
-        "hi": 45
-      }
+        "en": 55,
+        "hi": 55
+      },
+      "checksum": "3f086cdf6601621563029b01338f03db882de9be65fe93f1ac9c3da547e0ece8"
     },
     {
       "collection": "hanuman-bahuk",

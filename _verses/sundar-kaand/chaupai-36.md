@@ -8,7 +8,7 @@ verse_number: 45
 section_verse_number: 36
 verse_type: chaupai
 previous_verse: /sundar-kaand/chaupai-35/
-next_verse: /sundar-kaand/
+next_verse: /sundar-kaand/chaupai-37/
 audio_available: false
 source_lines:
 - 78

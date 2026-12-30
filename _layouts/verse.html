@@ -147,7 +147,7 @@ layout: default
             <p>{{ t_en.labels.key_words }}:</p>
             <ul>
             {% for note in page.phonetic_notes %}
-                <li><strong>{{ note.word }}</strong> - [Phonetic: {{ note.phonetic }}] (emphasis on {{ note.emphasis }})</li>
+                <li><strong>{{ note.word }}</strong> - [Phonetic: {{ note.phonetic }}]{% if note.reading_note %} ({{ note.reading_note }}){% elsif note.emphasis %} (emphasis on {{ note.emphasis }}){% endif %}</li>
             {% endfor %}
             </ul>
             <p><em>{{ t_en.labels.guide_link }} <a href="{{ '/docs/user-guide' | relative_url }}?lang={{ lang }}">{{ t_en.labels.comprehensive_guide }}</a>.</em></p>

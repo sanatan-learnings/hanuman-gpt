@@ -22,3 +22,7 @@ GUIDANCE_QUOTA_ADMIN_TOKEN=
 GUIDANCE_REQUESTS_GITHUB_TOKEN=
 GUIDANCE_REQUESTS_TURNSTILE_SECRET=
 GUIDANCE_REQUESTS_TURNSTILE_SITE_KEY=
+
+# Optional public sacred-text suggestions. Fine-grained token for hanuman-gpt
+# only, with Issues write. Uses the Turnstile widget above.
+SACRED_TEXT_SUGGESTIONS_GITHUB_TOKEN=

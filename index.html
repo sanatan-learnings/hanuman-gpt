@@ -53,13 +53,18 @@ teaching_carousel: true
 <section class="collections-section" aria-labelledby="sacred-texts">
     <div class="collections-heading-row">
         <h2 id="sacred-texts" tabindex="-1"><span data-lang="en">Sacred Texts of Hanuman Ji</span><span data-lang="hi">हनुमान जी के पवित्र ग्रंथ</span></h2>
-        <div class="collections-heading-links">
-            <a href="{{ '/search/' | relative_url }}"><span data-lang="en">Search texts and stories</span><span data-lang="hi">ग्रंथों और कथाओं में खोजें</span> →</a>
-            <a href="{{ '/sources/' | relative_url }}"><span data-lang="en">Sources and References</span><span data-lang="hi">स्रोत और संदर्भ</span> →</a>
+        <div class="collections-links">
+            <a href="{{ '/search/' | relative_url }}"><span data-lang="en">Search</span><span data-lang="hi">खोजें</span> <span aria-hidden="true">→</span></a>
+            <button type="button" id="suggestionToggle" aria-controls="sacredTextSuggestion" aria-expanded="false" hidden><span data-lang="en">Suggest a sacred text</span><span data-lang="hi">कोई पवित्र ग्रंथ सुझाएँ</span></button>
+            <noscript><a href="https://github.com/sanatan-learnings/hanuman-gpt/issues/new"><span data-lang="en">Suggest on GitHub</span><span data-lang="hi">GitHub पर सुझाव दें</span></a></noscript>
         </div>
     </div>
+    {% include sacred-text-suggestion.html %}
     {% include collections-grid.html heading='h3' %}
     {% include collection-feature-legend.html %}
+    <div class="collections-links">
+        <a href="{{ '/sources/' | relative_url }}"><span data-lang="en">Sources and References</span><span data-lang="hi">स्रोत और संदर्भ</span> <span aria-hidden="true">→</span></a>
+    </div>
 </section>
 
 {% include coming-soon.html %}

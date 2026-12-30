@@ -270,10 +270,18 @@
 .collection-legend p { margin: .75rem 0; }
 .collection-legend ul { margin: .5rem 0 0; padding-left: 1.2rem; }
 .collections-heading-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
-.collections-heading-links { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; }
+.collections-links { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; }
 .collections-heading-row #sacred-texts { margin: 0; }
-.collections-heading-links a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; font-size: .9rem; color: #863b17; text-underline-offset: .2em; }
-.collections-heading-links a:focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
+.collections-links :is(a, button:not([hidden])) { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; font-size: .9rem; color: #863b17; text-underline-offset: .2em; }
+.collections-links button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.collections-links :is(a, button):focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
 :is(.home-page, .library-page) .collections-grid { gap: 1rem; margin-top: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 :is(.home-page, .library-page) .collection-card-overlay { flex: 1; padding: 1rem; }
 :is(.home-page, .library-page) .collection-card { min-width: 0; }
@@ -323,3 +331,38 @@
 @media (max-width: 480px) {
     .home-resume { align-items: flex-start; flex-direction: column; }
 }
+
+.sacred-text-suggestion { margin: .25rem 0 1rem; max-width: 35rem; }
+.sacred-text-suggestion fieldset {
+    margin: .4rem 0 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+}
+.sacred-text-suggestion label { display: block; }
+.sacred-text-suggestion input:not([type="checkbox"]) {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    margin: .2rem 0 .75rem;
+    padding: .4rem .6rem;
+    font: inherit;
+    border: 1px solid #b59377;
+    border-radius: .35rem;
+}
+.sacred-text-suggestion .suggestion-consent { margin: .75rem 0; }
+.sacred-text-suggestion button {
+    min-height: 44px;
+    margin: .75rem 0 .25rem;
+    padding: .4rem .8rem;
+    border: 1px solid #863b17;
+    border-radius: .35rem;
+    color: white;
+    background: #863b17;
+    font: inherit;
+    cursor: pointer;
+}
+.sacred-text-suggestion button:disabled { opacity: .6; cursor: default; }
+.sacred-text-suggestion :is(button, input):focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
+.sacred-text-suggestion p:empty { display: none; }

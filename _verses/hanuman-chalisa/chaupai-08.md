@@ -113,6 +113,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Hanuman Ji delights in hearing Shri Ram’s story and keeps Ram, Lakshman and Sita in his heart. What story do you return to because it reminds you of someone or something you hold dear?"
+    hi: "हनुमान जी रामकथा सुनने में आनंद पाते हैं और राम, लक्ष्मण और सीता को हृदय में रखते हैं। आप कौन-सी कथा बार-बार सुनना पसंद करते हैं क्योंकि वह किसी प्रिय व्यक्ति या बात की याद दिलाती है?"
   teaching:
     en: What you repeatedly listen to helps shape your attention. Hanuman's love for Rama's
       story invites remembrance that nourishes devotion and compassionate conduct.

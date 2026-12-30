@@ -114,6 +114,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse remembers Hanuman Ji as a remover of distress. If you brought one worry to him in your own words, what would you most want to say?"
+    hi: "यह चौपाई संकट हरने वाले हनुमान जी का स्मरण करती है। अगर आप अपनी कोई चिंता अपने शब्दों में उनके सामने रखें, तो सबसे पहले क्या कहना चाहेंगे?"
   teaching:
     en: Remembering Hanuman offers hope in suffering. Alongside the prayer for relief, seek
       courage to meet the present difficulty and receive support.

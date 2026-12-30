@@ -117,6 +117,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Shri Ram speaks of Shesha’s thousand voices and then embraces Hanuman Ji. When has a simple gesture conveyed appreciation better than words could?"
+    hi: "श्रीराम शेषनाग के हज़ार मुखों से होने वाले गुणगान का उल्लेख करते हैं और फिर हनुमान जी को गले लगाते हैं। कब किसी छोटे से हावभाव ने शब्दों से अधिक गहरी सराहना जताई?"
   teaching:
     en: Rama's embrace expresses affection and belonging within devotion. Let appreciation
       strengthen loving relationships and shared service.

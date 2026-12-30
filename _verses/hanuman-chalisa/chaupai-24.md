@@ -100,6 +100,9 @@ story:
     कठिन समय में हनुमान चालीसा का पाठ करते हैं। परंपरा मानती है कि जहां हनुमान का
     नाम जप किया जाता है, वह स्थान नकारात्मक प्रभावों से मुक्त रहता है।
 practical_application:
+  reflection:
+    en: "The verse invokes the name Mahavir for protection. What changes in your attention when you quietly repeat a name or phrase that makes you feel steadier?"
+    hi: "यहाँ रक्षा के लिए महावीर नाम का स्मरण है। जब आप मन को स्थिर करने वाला कोई नाम या वाक्य धीरे-धीरे दोहराते हैं, तो आपके ध्यान में क्या बदलता है?"
   teaching:
     en: Hanuman's name is traditionally invoked for protection. In moments of fear, remembrance
       can offer a point of attention and a sense of companionship.

@@ -105,6 +105,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "The verse speaks of taking refuge in Hanuman Ji when we feel afraid. What does feeling supported make possible for you, even while the fear is still there?"
+    hi: "यह चौपाई भय के समय हनुमान जी की शरण का स्मरण कराती है। भय अभी बना हो, तब भी किसी का सहारा मिलने से आप क्या कर पाते हैं?"
   teaching:
     en: Taking refuge in Hanuman offers a devotional foundation for trust. You can acknowledge
       fear honestly while continuing to care for yourself and meet your responsibilities.

@@ -93,6 +93,9 @@ story:
     के बाद, राम ने विभीषण को लंका का राजा बनाया। यह कहानी सिखाती है कि धर्म रक्त संबंधों
     से परे है।
 practical_application:
+  reflection:
+    en: "Vibhishana listens to Hanuman Ji’s counsel despite the pressures around him. What helps you recognize advice worth following when it goes against what others expect of you?"
+    hi: "अपने आसपास के दबावों के बीच विभीषण हनुमान जी की सलाह मानते हैं। अगर कोई सलाह लोगों की आपसे अपेक्षाओं के विपरीत हो, तो आप कैसे पहचानते हैं कि उस पर चलना ठीक होगा?"
   teaching:
     en: Vibhishana's acceptance of counsel invites the courage to choose what is right despite
       pressure. Seek guidance that strengthens conscience and responsible action.

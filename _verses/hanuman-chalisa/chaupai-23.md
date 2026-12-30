@@ -94,6 +94,9 @@ story:
     बलाता है कि उनके पास सबसे दुर्लभ संयोजन था - पूर्ण नियंत्रण के साथ असीमित शक्ति,
     जो केवल धर्म की सेवा में उपयोग की जाती थी।
 practical_application:
+  reflection:
+    en: "Hanuman Ji can restrain his own tremendous power. When has choosing how much force to use taken more strength than reacting immediately?"
+    hi: "हनुमान जी अपने अपार बल को संयम में रखते हैं। कब तुरंत प्रतिक्रिया देने की अपेक्षा यह तय करने में अधिक आत्मबल लगा कि कितनी सख्ती ज़रूरी है?"
   teaching:
     en: Hanuman can contain his own immense power. Self-restraint is a form of strength, especially
       when you have the ability to intimidate or retaliate.

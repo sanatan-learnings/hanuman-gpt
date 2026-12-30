@@ -89,6 +89,9 @@ story:
     यह भूमिका राम के प्रति उनकी निकटता और उनकी सुरक्षात्मक प्रकृति दोनों पर जोर देती
     है - वे सुनिश्चित करते हैं कि केवल ईमानदार भक्त ही दिव्य के पास पहुंचें।
 practical_application:
+  reflection:
+    en: "This verse places Hanuman Ji at Shri Ram’s door. What does that image suggest to you about the attitude you bring to prayer or service?"
+    hi: "इस चौपाई में हनुमान जी श्रीराम के द्वार पर हैं। यह चित्र आपको प्रार्थना या सेवा के लिए अपने मन के भाव के बारे में क्या सोचने को प्रेरित करता है?"
   teaching:
     en: Hanuman's place at Rama's door invites reflection on how devotion prepares your conduct.
       Let humility, honesty, and service guide your approach to Rama.

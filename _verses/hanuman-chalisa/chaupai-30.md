@@ -113,6 +113,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse praises Hanuman Ji as a protector of those devoted to goodness. How could you use your voice or position to support someone who is being overlooked?"
+    hi: "यह चौपाई सज्जनों की रक्षा करने वाले हनुमान जी की स्तुति करती है। जिस व्यक्ति की बात अनसुनी हो रही है, उसका साथ देने के लिए आप अपनी आवाज़ या अपनी भूमिका का उपयोग कैसे कर सकते हैं?"
   teaching:
     en: Hanuman protects those devoted to goodness and stands against harm. Let your strength
       create safety and support people whose voices are overlooked.

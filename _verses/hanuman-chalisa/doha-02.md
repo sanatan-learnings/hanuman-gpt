@@ -126,6 +126,9 @@ story:
     हनुमान के आशीर्वाद की खोज करते हैं। हनुमान, अत्यधिक शक्तिशाली होने के बावजूद,
     सदा विनम्र और समर्पित रहे - ये गुण तुलसीदास अनुकरण करना चाहते थे।
 practical_application:
+  reflection:
+    en: "Tulsidas asks Hanuman Ji for strength, wisdom and learning. Which of those gifts would help you most with something you’re facing now?"
+    hi: "तुलसीदास हनुमान जी से बल, बुद्धि और विद्या माँगते हैं। अभी जिस परिस्थिति से आप गुज़र रहे हैं, उसमें इनमें से किसकी सबसे ज़्यादा ज़रूरत है?"
   teaching:
     en: Asking for strength, wisdom, and learning begins with accepting that you need help.
       Humility makes room for growth and sound judgment.

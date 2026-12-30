@@ -96,6 +96,9 @@ story:
     उन्हें उनका नाम मिला। इंद्र ने उन्हें अजेयता का आशीर्वाद दिया। यह घटना दर्शाती
     है कि बाधाएं अक्सर बड़े आशीर्वाद की ओर ले जाती हैं।
 practical_application:
+  reflection:
+    en: "This verse pairs Hanuman Ji’s thunderbolt strength with wise thinking. When has questioning your first reaction helped you respond with more courage or care?"
+    hi: "इस चौपाई में हनुमान जी के वज्र जैसे बल के साथ सद्बुद्धि का स्मरण है। कब अपनी पहली प्रतिक्रिया पर दोबारा सोचने से आप अधिक साहस या संवेदना से पेश आ सके?"
   teaching:
     en: Courage includes recognizing harmful thinking and choosing wiser action. Hanuman's
       companionship with good judgment invites strength guided by discernment.

@@ -93,6 +93,9 @@ story:
     विद्वान और समर्पित सेवक के रूप में दर्शाते हैं, न कि केवल योद्धा के रूप में। घुंघराले
     बाल और कुंडल वानर रूप होने के बावजूद उनके दिव्य मूल को इंगित करते हैं।
 practical_application:
+  reflection:
+    en: "As you picture Hanuman Ji’s radiant form, from his golden complexion to his earrings, what feeling does the verse bring up for you?"
+    hi: "सुनहरे वर्ण और कानों में कुंडल वाले हनुमान जी के दीप्त रूप की कल्पना करने पर आपके मन में कौन-सा भाव उठता है?"
   teaching:
     en: Hanuman's radiant appearance can inspire reflection on the dignity of a life rooted
       in devotion. Let your presence offer calm through sincerity and considerate conduct.

@@ -135,6 +135,9 @@ story:
     करके, कोई राम, सीता और लक्ष्मण का भी स्वागत करता है। हृदय एक मंदिर बन जाता है,
     और जीवन पूजा बन जाता है।
 practical_application:
+  reflection:
+    en: "The closing prayer invites Hanuman Ji, Shri Ram, Lakshman and Sita to dwell in the heart. How might remembering them together shape one choice you make after reciting or reading the Chalisa?"
+    hi: "अंतिम दोहे में हनुमान जी से श्रीराम, लक्ष्मण और सीता सहित हृदय में बसने की प्रार्थना है। चालीसा पढ़ने या उसका पाठ करने के बाद चारों को साथ स्मरण करने से आपका कोई निर्णय कैसे बदल सकता है?"
   teaching:
     en: Inviting Hanuman, Rama, Lakshmana, and Sita into the heart carries devotion beyond
       recitation. Let remembrance support courage, loving service, and gratitude in ordinary

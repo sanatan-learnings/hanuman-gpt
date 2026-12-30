@@ -101,6 +101,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Hanuman Ji treasures devotion to Shri Ram and remains in his service. After an achievement, what helps you stay close to the purpose that drew you to the work?"
+    hi: "हनुमान जी के लिए श्रीराम की भक्ति अमृत है और वे उनकी सेवा में रहते हैं। किसी सफलता के बाद उस उद्देश्य से जुड़े रहने में क्या मदद मिलती है जिसने आपको काम की ओर खींचा था?"
   teaching:
     en: Hanuman's continuing service to Rama shows devotion enduring alongside great power.
       Let success deepen gratitude and keep your purpose centered in service.

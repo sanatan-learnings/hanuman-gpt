@@ -224,6 +224,24 @@ layout: default
         <p><strong><span data-lang="en">{{ t_en.labels.when_to_use }}</span><span data-lang="hi">{{ t_hi.labels.when_to_use }}</span>:</strong><br>
         {% if page.practical_application.when_to_use.en %}<span data-lang="en">{{ page.practical_application.when_to_use.en }}</span>{% endif %}{% if page.practical_application.when_to_use.hi %}<span data-lang="hi">{{ page.practical_application.when_to_use.hi }}</span>{% endif %}
         </p>
+        {% assign reflection = page.practical_application.reflection %}
+        {% if reflection.en or reflection.hi %}
+        <section aria-labelledby="reflection">
+            <h3 id="reflection"><span data-lang="en">{{ t_en.labels.reflection }}</span><span data-lang="hi">{{ t_hi.labels.reflection }}</span></h3>
+            {% if reflection.en %}
+            <div data-lang="en">
+                <p>{{ reflection.en | escape }}</p>
+                <p>{{ t_en.labels.reflection_invitation }}</p>
+            </div>
+            {% endif %}
+            {% if reflection.hi %}
+            <div data-lang="hi">
+                <p>{{ reflection.hi | escape }}</p>
+                <p>{{ t_hi.labels.reflection_invitation }}</p>
+            </div>
+            {% endif %}
+        </section>
+        {% endif %}
         {% endif %}
 
         {% comment %} Puranic Context Boxes {% endcomment %}

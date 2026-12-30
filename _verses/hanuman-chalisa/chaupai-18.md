@@ -119,6 +119,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "As a child, Hanuman Ji leaps toward the sun, thinking it is a sweet fruit. What have you learned from a time when excitement made you act before you understood the situation?"
+    hi: "बाल हनुमान सूर्य को मीठा फल समझकर उसकी ओर छलाँग लगाते हैं। उस अनुभव से आपने क्या सीखा जब उत्साह में आपने परिस्थिति समझने से पहले ही कदम उठा लिया?"
   teaching:
     en: Hanuman's leap toward the sun evokes extraordinary energy and possibility. Let this
       inspire curiosity and courage guided by preparation and discernment.

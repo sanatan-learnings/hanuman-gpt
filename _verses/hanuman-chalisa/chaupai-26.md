@@ -118,6 +118,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse brings mind, action and speech together in remembering Hanuman Ji. In a difficult situation, where could what you think, say and do come into closer agreement?"
+    hi: "यह चौपाई मन, कर्म और वचन से हनुमान जी का स्मरण करने की बात कहती है। किसी कठिन परिस्थिति में आपकी सोच, बात और काम के बीच कहाँ अधिक मेल हो सकता है?"
   teaching:
     en: Devotion engages mind, action, and speech together. Let prayer guide what you say
       and do when facing a difficulty.

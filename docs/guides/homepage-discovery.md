@@ -96,7 +96,7 @@ has a stronger green border and a “Start here” action, with an English-guide
 A compact daily-reflection strip sits beneath them. Search and Sources and
 References sit beside the Sacred Texts heading; the quiz remains in Learn and the
 footer. The existing mobile bar offers Home, Learn, Texts, Guidance and Quiz.
-The top banner keeps its existing layout. The collection feature legend stays
+The top banner contains branding and language selection, without navigation links. The collection feature legend stays
 below the texts.
 
 ## Checks

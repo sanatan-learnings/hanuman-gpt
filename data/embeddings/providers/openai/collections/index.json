@@ -126,6 +126,18 @@
         "hi": 7
       },
       "checksum": "2ac0ebb757c2713fc7ecd1f563c9cc88a16a14cb9799f4117c40a348bceec4f6"
+    },
+    {
+      "collection": "hanuman-ashtottara",
+      "path": "/data/embeddings/providers/openai/collections/hanuman-ashtottara.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 108,
+        "hi": 108
+      },
+      "checksum": "11c982512d04a24b6dfd0341108fd124c3c074604937736e962df3e1c6ec71bc"
     }
   ]
 }

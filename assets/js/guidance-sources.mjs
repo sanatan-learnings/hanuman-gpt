@@ -3,7 +3,8 @@ const UNITS = {
     chaupai: ['Chaupai', 'चौपाई'], doha: ['Doha', 'दोहा'], shloka: ['Shloka', 'श्लोक'],
     pada: ['Pada', 'पद'], chhanda: ['Chhanda', 'छंद'], soratha: ['Soratha', 'सोरठा'],
     chhappay: ['Chhappay', 'छप्पय'], jhulna: ['Jhulna', 'झूलना'],
-    ghanakshari: ['Ghanakshari', 'घनाक्षरी'], savaiya: ['Savaiya', 'सवैया']
+    ghanakshari: ['Ghanakshari', 'घनाक्षरी'], savaiya: ['Savaiya', 'सवैया'],
+    name: ['Name', 'नाम']
 };
 // Prose must not create a second citation channel. Derive meter names from the
 // same registry as display labels, including its English/Hindi entry forms.

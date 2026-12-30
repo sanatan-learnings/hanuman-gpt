@@ -186,6 +186,34 @@ references:
   credit:
     en: 'Proofreading: Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhyay.'
     hi: 'प्रूफ़रीडिंग: रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय।'
+- id: hanuman-ashtottara
+  group: texts
+  status: in-use
+  collection: hanuman-ashtottara
+  source_file: data/sources/hanuman-ashtottara.txt
+  edition:
+    en: Śrīmad Āñjaneyāṣṭottaraśatanāmāvaliḥ, the 108 numbered invocations in hindu-devotional-texts v0.8.0.
+    hi: श्रीमदाञ्जनेयाष्टोत्तरशतनामावलिः, hindu-devotional-texts v0.8.0 की १०८ क्रमांकित नाम-वंदनाएँ।
+  use:
+    en: Sanskrit and IAST follow the edition's names array. The unnumbered opening meditation falls outside this selection.
+    hi: संस्कृत पाठ और IAST लिप्यंतरण नामों की मूल सूची के अनुसार हैं। आरंभ का अक्रमांकित ध्यान-श्लोक इस चयन से बाहर है।
+  note:
+    en: This is one traditional Anjaneya namavali. Other readings can differ in wording and order.
+    hi: यह आञ्जनेय नामावली का एक पारंपरिक पाठ है। अन्य पाठों में शब्द और क्रम भिन्न हो सकते हैं।
+  credit:
+    en: Ishank Gupta and contributors to hindu-devotional-texts, MIT.
+    hi: इशांक गुप्ता और hindu-devotional-texts के योगदानकर्ता, MIT।
+  links:
+  - label: hindu-devotional-texts v0.8.0
+    url: https://unpkg.com/hindu-devotional-texts@0.8.0/src/ashtottara/hanuman.ts
+  - label: Source license (MIT)
+    url: https://unpkg.com/hindu-devotional-texts@0.8.0/LICENSE
+  - label: Valmiki Ramayana, Kishkindha Kanda, sarga 3
+    url: https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindha_3_prose.htm
+  - label: Valmiki Ramayana, Sundara Kanda, sarga 36
+    url: https://www.valmikiramayan.net/utf8/sundara/sarga36/sundara_36_prose.htm
+  - label: Valmiki Ramayana, Sundara Kanda, sarga 48
+    url: https://www.valmikiramayan.net/utf8/sundara/sarga48/sundara_48_prose.htm
 - id: hanumat-vandana
   group: texts
   status: in-use

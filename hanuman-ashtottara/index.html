@@ -1,0 +1,55 @@
+---
+layout: default
+title: Hanuman Ashtottara Shatanamavali
+description: Read 108 names of Hanuman Ji in Sanskrit with IAST and English and Hindi meanings.
+permalink: /hanuman-ashtottara/
+---
+{% assign coll = site.data.collections.hanuman-ashtottara %}
+{% assign names = site.verses | where: 'collection_key', coll.key | sort: 'verse_number' %}
+{% assign starts = '1,19,37,55,73,91' | split: ',' %}
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large" aria-hidden="true">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        {% include collection-language.html collection=coll %}
+    </div>
+    <p class="site-description">
+        <span data-lang="en">A namavali is a list of names for worship. In these 108 Sanskrit invocations, each name of Hanuman Ji is offered with <i lang="sa-Latn">oṃ</i> and <i lang="sa-Latn">namaḥ</i>. Read the names in order or open one for its transliteration and meaning.</span>
+        <span data-lang="hi">नामावली पूजा में लिए जाने वाले नामों की सूची है। इन १०८ संस्कृत नाम-वंदनाओं में हनुमान जी के हर नाम के साथ ॐ और नमः आते हैं। क्रम से पढ़ें या लिप्यंतरण और अर्थ के लिए कोई नाम चुनें।</span>
+    </p>
+</div>
+
+<section class="namavali" aria-labelledby="names-heading">
+    <h2 id="names-heading"><span data-lang="en">Read the 108 names</span><span data-lang="hi">१०८ नाम पढ़ें</span></h2>
+    <nav aria-labelledby="names-heading">
+        <ul class="namavali-jumps">
+            {% for start in starts %}
+            {% assign end = start | plus: 17 %}
+            <li><a href="#names-{{ start }}"><span data-lang="en">Names</span><span data-lang="hi">नाम</span> {{ start }}–{{ end }}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
+    {% for start in starts %}
+    {% assign offset = start | minus: 1 %}
+    {% assign end = start | plus: 17 %}
+    <h3 id="names-{{ start }}"><span data-lang="en">Names</span><span data-lang="hi">नाम</span> {{ start }}–{{ end }}</h3>
+    <ol class="namavali-list" start="{{ start }}">
+        {% for name in names offset:offset limit:18 %}
+        <li>
+            <a href="{{ name.url | relative_url }}">
+                <span lang="sa">{{ name.devanagari | escape }}</span>
+                <span class="namavali-gloss" data-lang="en">{{ name.title_en | escape }}</span>
+                <span class="namavali-gloss" data-lang="hi">{{ name.title_hi | escape }}</span>
+            </a>
+        </li>
+        {% endfor %}
+    </ol>
+    {% endfor %}
+</section>
+
+<section class="resources">
+    <h2><span data-lang="en">About this text</span><span data-lang="hi">इस पाठ के बारे में</span></h2>
+    <p><span data-lang="en">This collection follows the numbered Anjaneya namavali. A namastotra arranges names into verses for recitation. <a href="{{ '/hanuman-stuti/' | relative_url }}">Hanuman Stuti</a> is a separate prayer on twelve names.</span><span data-lang="hi">यह संग्रह आञ्जनेय नामावली के क्रमांकित पाठ पर आधारित है। नामस्तोत्र में नामों को श्लोकों में पिरोया जाता है। <a href="{{ '/hanuman-stuti/' | relative_url }}">हनुमान स्तुति</a> बारह नामों की एक अलग प्रार्थना है।</span></p>
+    <p><span data-lang="en">Sanskrit and IAST transcription by Ishank Gupta and contributors to <a href="https://unpkg.com/hindu-devotional-texts@0.8.0/src/ashtottara/hanuman.ts">hindu-devotional-texts v0.8.0</a>, under the <a href="{{ '/hanuman-ashtottara/source-license.txt' | relative_url }}">MIT license</a>.</span><span data-lang="hi">संस्कृत पाठ और IAST लिप्यंतरण का श्रेय इशांक गुप्ता और <a href="https://unpkg.com/hindu-devotional-texts@0.8.0/src/ashtottara/hanuman.ts">hindu-devotional-texts v0.8.0</a> के योगदानकर्ताओं को है। पाठ <a href="{{ '/hanuman-ashtottara/source-license.txt' | relative_url }}">MIT लाइसेंस</a> के अंतर्गत है।</span></p>
+    {% include collection-reference-link.html collection=coll.key %}
+</section>

@@ -148,6 +148,18 @@
         "hi": 7
       },
       "checksum": "5721934b6eaf8cc98ca9acb07739966544a172fcf0231bf196bc4f4d0c453b40"
+    },
+    {
+      "collection": "hanuman-ashtottara",
+      "path": "hanuman-ashtottara.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 108,
+        "hi": 108
+      },
+      "checksum": "276cf428acbe8c1b7c359f83c107f9d1006b74799b0d84bb12bba94f9db71e95"
     }
   ]
 }

@@ -175,6 +175,8 @@ module HanumanContent
         end
         # Existing phonetic notes have English instructions and are not a Hindi translation.
         content['pronunciation_notes'] = lang == 'en' ? d['phonetic_notes'] : nil
+        name_entry = d['verse_type'] == 'name'
+        sections = name_entry ? SECTIONS - %w[word-meanings story practical-application] : SECTIONS
         record = { 'schema_version' => VERSION, 'type' => 'verse', 'id' => id, 'language' => lang,
                    'title' => d["title_#{lang}"] || (lang == 'en' ? d['title'] : nil),
                    'canonical_url' => url(doc.url), 'reading_url' => url(doc.url) + "?lang=#{lang}",
@@ -184,8 +186,8 @@ module HanumanContent
                    'content' => content, 'provenance' => provenance(doc).merge(
                      'source_text_license' => canonical_metadata['source_text_license']),
                    'navigation' => { 'previous' => canonical_link(d['previous_verse']), 'next' => canonical_link(d['next_verse']) },
-                   'sections' => (SECTIONS + (present?(d['puranic_context']) ? ['sources'] : [])).to_h do |section|
-                     section_language = section == 'transliteration' ? 'en' : lang
+                   'sections' => (sections + (present?(d['puranic_context']) ? ['sources'] : [])).to_h do |section|
+                     section_language = section == 'transliteration' && !name_entry ? 'en' : lang
                      [section, url(doc.url) + "?lang=#{section_language}##{section}"]
                    end,
                    'media' => { 'image' => media(d['image']),

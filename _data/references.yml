@@ -186,6 +186,34 @@ references:
   credit:
     en: 'Proofreading: Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhyay.'
     hi: 'प्रूफ़रीडिंग: रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय।'
+- id: anjaneya-suprabhatam
+  group: texts
+  status: in-use
+  collection: anjaneya-suprabhatam
+  source_file: data/sources/anjaneya-suprabhatam.txt
+  edition:
+    en: Śrīmad Āñjaneya Suprabhātam, eleven numbered shlokas in the Learn Sanskrit edition.
+    hi: श्रीमदाञ्जनेयसुप्रभातम्, Learn Sanskrit के पाठ के ग्यारह क्रमांकित श्लोक।
+  use:
+    en: The opening salutations and meditation are presented before the numbered morning hymn.
+    hi: आरंभिक प्रणाम और ध्यान क्रमांकित प्रातःस्तुति से पहले दिए गए हैं।
+  note:
+    en: The morning greeting at the end of each shloka follows the selected edition. The Shlokam presentation includes an additional dawn invocation and refrain.
+    hi: हर श्लोक के अंत का प्रातः अभिवादन चुने हुए पाठ के अनुसार है। Shlokam के पाठ में एक अतिरिक्त प्रातः आह्वान और दोहराई जाने वाली पंक्ति है।
+  credit:
+    en: Traditional Sanskrit text as presented by Learn Sanskrit and identified there as public domain.
+    hi: Learn Sanskrit पर प्रस्तुत पारंपरिक संस्कृत पाठ, जिसे वहाँ सार्वजनिक डोमेन में बताया गया है।
+  links:
+  - label: Selected 11-shloka edition
+    url: https://learn-sanskrit.org/stotras/hanuman/shrimadanjaneyasuprabhatam/
+  - label: Shlokam comparison
+    url: https://shlokam.org/shloka/hanuman-suprabhatam.htm
+  - label: Valmiki Ramayana, Kishkindha Kanda, sarga 5
+    url: https://www.valmikiramayan.net/utf8/kish/sarga5/kishkindha_5_prose.htm
+  - label: Valmiki Ramayana, Sundara Kanda, sarga 1
+    url: https://www.valmikiramayan.net/utf8/sundara/sarga1/sundaraitrans1.htm
+  - label: Monier-Williams, rooster (caraṇāyudha)
+    url: https://gretil.sub.uni-goettingen.de/gretil/6_sres/2_dict/mwes_u.htm
 - id: hanuman-ashtottara
   group: texts
   status: in-use

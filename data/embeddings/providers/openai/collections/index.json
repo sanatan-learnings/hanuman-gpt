@@ -138,6 +138,18 @@
         "hi": 108
       },
       "checksum": "11c982512d04a24b6dfd0341108fd124c3c074604937736e962df3e1c6ec71bc"
+    },
+    {
+      "collection": "anjaneya-suprabhatam",
+      "path": "/data/embeddings/providers/openai/collections/anjaneya-suprabhatam.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 11,
+        "hi": 11
+      },
+      "checksum": "ab8746b49ae809b28828f8e10e2a5df640b649498e1b116d5b9c8d2735cbc5e6"
     }
   ]
 }

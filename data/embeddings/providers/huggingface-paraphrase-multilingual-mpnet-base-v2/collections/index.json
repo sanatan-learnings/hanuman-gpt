@@ -160,6 +160,18 @@
         "hi": 108
       },
       "checksum": "276cf428acbe8c1b7c359f83c107f9d1006b74799b0d84bb12bba94f9db71e95"
+    },
+    {
+      "collection": "anjaneya-suprabhatam",
+      "path": "anjaneya-suprabhatam.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 11,
+        "hi": 11
+      },
+      "checksum": "76e46533065c76fd129a816a7dec93c629c14846ecad2776439e60439e679034"
     }
   ]
 }

@@ -1,0 +1,137 @@
+_meta:
+  collection: anjaneya-suprabhatam
+  source: https://learn-sanskrit.org/stotras/hanuman/shrimadanjaneyasuprabhatam/
+  source_file: data/sources/anjaneya-suprabhatam.txt
+  source_language: sa
+  source_text_license: Public domain
+  source_attribution: Traditional Sanskrit text as presented by Learn Sanskrit
+  nonverse:
+  - kind: invocation
+    text: श्रीसीतारामाभ्यां नमः । श्रीमदाञ्जनेयाय नमः ।
+    transliteration: śrīsītārāmābhyāṃ namaḥ | śrīmadāñjaneyāya namaḥ |
+    source_lines:
+    - 13
+    - 13
+  - kind: meditation
+    text: 'अमलकनकवर्णं प्रज्वलत्पावकाक्षं सरसिजनिभवक्त्रं सर्वदा सुप्रसन्नम्
+
+      रणरचनसुगात्रं कुण्डलालङ्कृताङ्गं परजयकरवालं रामदूतं नमामि ॥'
+    transliteration: 'amalakanakavarṇaṃ prajvalatpāvakākṣaṃ sarasijanibhavaktraṃ sarvadā suprasannam
+
+      raṇaracanasugātraṃ kuṇḍalālaṅkṛtāṅgaṃ parajayakaravālaṃ rāmadūtaṃ namāmi ||'
+    source_lines:
+    - 15
+    - 16
+  counts:
+    shloka: 11
+  sequence:
+  - shloka-01
+  - shloka-02
+  - shloka-03
+  - shloka-04
+  - shloka-05
+  - shloka-06
+  - shloka-07
+  - shloka-08
+  - shloka-09
+  - shloka-10
+  - shloka-11
+shloka-01:
+  devanagari: 'श्रीरामचन्द्रचरणाम्बुजमत्तभृङ्ग श्रीराममन्त्रजपशील भवाब्धिपोत ।
+
+    श्रीजानकीहृदयतापनिवारमूर्ते श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ १॥'
+  verse_type: shloka
+  source_number: १
+  source_lines:
+  - 18
+  - 19
+shloka-02:
+  devanagari: 'श्रीरामदिव्यचरितामृतास्वादलोल श्रीरामकिङ्कर गुणाकर दीनबन्धो ।
+
+    श्रीरामभक्त जगदेकमहोग्रशौर्य श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ २॥'
+  verse_type: shloka
+  source_number: २
+  source_lines:
+  - 21
+  - 22
+shloka-03:
+  devanagari: 'सुग्रीवमित्र कपिशेखर पुण्यमूर्ते सुग्रीवराघवसमागमदिव्यकीर्ते ।
+
+    सुग्रीवमन्त्रिवर शूरकुलाग्रगण्य श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ ३॥'
+  verse_type: shloka
+  source_number: ३
+  source_lines:
+  - 24
+  - 25
+shloka-04:
+  devanagari: 'भक्तार्तिभञ्जन दयाकर योगिवन्द्य श्रीकेसरीप्रियतनूज सुवर्णदेह ।
+
+    श्रीभास्करात्मजमनोऽम्बुजचञ्चरीक श्रीवीर धीर हनुमन् तव सुप्रभातम्॥ ४॥'
+  verse_type: shloka
+  source_number: ४
+  source_lines:
+  - 27
+  - 28
+shloka-05:
+  devanagari: 'श्रीमारुतप्रियतनूज महाबलाढ्य मैनाकवन्दितपदाम्बुज दण्डितारिन् ।
+
+    श्री उष्ट्रवाहन सुलक्षणलक्षिताङ्ग श्रीवीर धीर हनुमन् तव सुप्रभातम्॥ ५॥'
+  verse_type: shloka
+  source_number: ५
+  source_lines:
+  - 30
+  - 31
+shloka-06:
+  devanagari: 'पञ्चाननस्य भवभीतिहरस्य रामपादाब्जसेवनपरस्य परात्परस्य ।
+
+    श्री अञ्जनाप्रियसुतस्य सुविग्रहस्य श्रीवीर धीर हनुमन् तव सुप्रभातम्॥ ६॥'
+  verse_type: shloka
+  source_number: ६
+  source_lines:
+  - 33
+  - 34
+shloka-07:
+  devanagari: 'गन्धर्वयक्षभुजगाधिपकिन्नराश्च आदित्यविश्ववसुरुद्रसुरर्षिसङ्घाः ।
+
+    सङ्कीर्तयन्ति तव दिव्यसुनामपङ्क्तिं श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ ७॥'
+  verse_type: shloka
+  source_number: ७
+  source_lines:
+  - 36
+  - 37
+shloka-08:
+  devanagari: 'श्रीगौतमच्यवनतुम्बुरुनारदात्रिमैत्रेयव्यासजनकादिमहर्षिसङ्घाः ।
+
+    गायन्ति हर्षभरितास्तव दिव्यकीर्तिं श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ ८॥'
+  verse_type: shloka
+  source_number: ८
+  source_lines:
+  - 39
+  - 40
+shloka-09:
+  devanagari: 'भृङ्गावली च मकरन्दरसं पिबेद्यं कूजन्त्युदारमधुरं चरणायुधाश्च ।
+
+    देवालये घनगभीरसुशङ्खघोषः श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ ९॥'
+  verse_type: shloka
+  source_number: ९
+  source_lines:
+  - 42
+  - 43
+shloka-10:
+  devanagari: 'पम्पासरोवरसुपुण्यपवित्रतीर्थमादाय हेमकलशैश्च महर्षिसङ्घाः ।
+
+    तिष्ठन्ति त्वच्चरणपङ्कजसेवनार्थं श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ १०॥'
+  verse_type: shloka
+  source_number: १०
+  source_lines:
+  - 45
+  - 46
+shloka-11:
+  devanagari: 'श्रीसूर्यपुत्रप्रिय नाथ मनोज्ञमूर्ते वातात्मजात कपिवीर सुपिङ्गलाक्ष ।
+
+    सञ्जीवनाय रघुवीरसुभक्तवर्य श्रीवीर धीर हनुमन् तव सुप्रभातम् ॥ ११॥'
+  verse_type: shloka
+  source_number: ११
+  source_lines:
+  - 48
+  - 49

@@ -1,3 +1,32 @@
+anjaneya-suprabhatam:
+  key: anjaneya-suprabhatam
+  name_en: Anjaneya Suprabhatam
+  name_hi: आञ्जनेय सुप्रभातम्
+  author_en: Traditional
+  author_hi: पारंपरिक
+  source_language: sa
+  transliteration_scheme: iast
+  canonical_entries: 11
+  count_label_en: shlokas
+  count_label_hi: श्लोक
+  verse_label_hi: श्लोक
+  text_only: true
+  search_aliases:
+    - Hanuman Suprabhatam
+    - Anjaneya Suprabhatam
+    - Shrimad Anjaneya Suprabhatam
+    - Hanuman Morning Prayer
+    - आञ्जनेय सुप्रभातम्
+    - श्रीमदाञ्जनेयसुप्रभातम्
+    - हनुमान सुप्रभातम्
+    - हनुमान सुप्रभात
+  description_en: A morning hymn greeting Hanuman Ji and remembering his service to Shri Ram.
+  description_hi: हनुमान जी का प्रातः अभिवादन और श्रीराम के प्रति उनकी सेवा का स्मरण करने वाली स्तुति।
+  permalink_base: /anjaneya-suprabhatam/
+  subdirectory: anjaneya-suprabhatam
+  icon: "🌅"
+  enabled: true
+
 hanuman-ashtottara:
   key: hanuman-ashtottara
   name_en: Hanuman Ashtottara Shatanamavali

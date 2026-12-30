@@ -6,7 +6,6 @@ permalink: /hanuman-ashtottara/
 ---
 {% assign coll = site.data.collections.hanuman-ashtottara %}
 {% assign names = site.verses | where: 'collection_key', coll.key | sort: 'verse_number' %}
-{% assign starts = '1,19,37,55,73,91' | split: ',' %}
 <div class="hero-section">
     <div class="collection-banner">
         <span class="collection-icon-large" aria-hidden="true">{{ coll.icon }}</span>
@@ -21,20 +20,8 @@ permalink: /hanuman-ashtottara/
 
 <section class="namavali" aria-labelledby="names-heading">
     <h2 id="names-heading"><span data-lang="en">Read the 108 names</span><span data-lang="hi">१०८ नाम पढ़ें</span></h2>
-    <nav aria-labelledby="names-heading">
-        <ul class="namavali-jumps">
-            {% for start in starts %}
-            {% assign end = start | plus: 17 %}
-            <li><a href="#names-{{ start }}"><span data-lang="en">Names</span><span data-lang="hi">नाम</span> {{ start }}–{{ end }}</a></li>
-            {% endfor %}
-        </ul>
-    </nav>
-    {% for start in starts %}
-    {% assign offset = start | minus: 1 %}
-    {% assign end = start | plus: 17 %}
-    <h3 id="names-{{ start }}"><span data-lang="en">Names</span><span data-lang="hi">नाम</span> {{ start }}–{{ end }}</h3>
-    <ol class="namavali-list" start="{{ start }}">
-        {% for name in names offset:offset limit:18 %}
+    <ol class="namavali-list">
+        {% for name in names %}
         <li>
             <a href="{{ name.url | relative_url }}">
                 <span lang="sa">{{ name.devanagari | escape }}</span>
@@ -44,7 +31,6 @@ permalink: /hanuman-ashtottara/
         </li>
         {% endfor %}
     </ol>
-    {% endfor %}
 </section>
 
 <section class="resources">

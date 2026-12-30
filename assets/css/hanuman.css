@@ -440,24 +440,6 @@ main {
     margin: 1.5rem 0;
 }
 
-.namavali-jumps {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1.25rem;
-    padding: 0;
-    list-style: none;
-}
-
-.namavali-jumps a {
-    display: inline-block;
-    padding-block: 0.35rem;
-}
-
-.namavali h3 {
-    margin-block: 1.75rem 0.5rem;
-    scroll-margin-top: 5rem;
-}
-
 .namavali-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));

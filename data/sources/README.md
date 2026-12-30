@@ -44,6 +44,27 @@ certify their availability or textual accuracy.
 
 ## Files
 
+### Mahabharata: Hanuman–Bhima encounter
+
+- **File**: [mahabharata-vana-parva-hanuman.txt](mahabharata-vana-parva-hanuman.txt).
+- **Edition**: Kisari Mohan Ganguli's public-domain English translation, Vana Parva,
+  Tirtha-yatra Parva, complete sections CXLV–CL (145–150), from the
+  [Internet Sacred Text Archive](https://sacred-texts.com/hin/m03/m03145.htm),
+  accessed 2026-12-29. Each section URL is recorded in the marked metadata block.
+  These are English section numbers, not Sanskrit verse numbers.
+- **Extraction**: Narrative paragraphs and section headings; HTML entities decoded
+  and paragraph whitespace normalized. Ads, navigation, page-number anchors and
+  `[paragraph continues]` furniture excluded. Page-break paragraph splits, spelling,
+  punctuation and apparent transcription errors retained. No modern commentary or
+  annotations copied. The selected historical text includes social prescriptions;
+  preserving it does not endorse those prescriptions as present-day guidance.
+- **Use**: Nine curated bilingual episodes and four reviewed Chalisa connections.
+  Review was against this English transcription, without Sanskrit collation or
+  external scholarly review. The Mahabharata is an Itihasa, not a Purana; the
+  existing `puranic_context` field accommodates these background connections.
+  This is not a new reading collection or a live Guidance source. See
+  [index validation and rebuilding](../../docs/reference/puranic-context.md#hanumanbhima-reviewed-source).
+
 ### Hanumat Vandana
 
 - **Selected source**: [Sanskrit Wikisource, revision 338573](https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&oldid=338573), Śrī Hanumat Pranama section of Śrī Rāmanāmasaṅkīrtanam.

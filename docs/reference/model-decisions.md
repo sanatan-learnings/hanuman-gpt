@@ -1,6 +1,6 @@
 # Model decisions
 
-Reviewed: 2026-12-28. This is the single record for model choices and status changes.
+Reviewed: 2026-12-29. This is the single record for model choices and status changes.
 Decisions are workflow-specific; procedures and detailed results belong in linked guides.
 
 ## Current choices
@@ -43,6 +43,13 @@ remain evaluation proposals. None is approved as a replacement. Reusing a reject
 profile requires an explicit reevaluation decision here.
 
 ## Configuration and evidence
+
+**Hanuman–Bhima background source, 2026-12-29 (#19):** retain
+`text-embedding-3-small` for nine reviewed episode summaries. Summaries and four
+Chalisa connections were drafted and reviewed in-session; no external text model
+was called. Bypass the legacy SDK commands' hardcoded GPT-4o/GPT-4 generation.
+Chat defaults and live Guidance indexes are unchanged. See the
+[source workflow](puranic-context.md#hanumanbhima-reviewed-source).
 
 **Hanuman Aarti, 2026-12-28 (#116):** retain the existing `gpt-6.2-sol`
 Responses text profile (low reasoning) after a three-couplet pilot and assistant

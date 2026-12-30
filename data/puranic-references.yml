@@ -6,3 +6,7 @@ ananda-ramayan:
   enabled: true
   name: Ananda Ramayan
   format: txt
+mahabharata-vana-parva-hanuman:
+  enabled: true
+  name: Mahabharata, Vana Parva (Ganguli)
+  format: txt

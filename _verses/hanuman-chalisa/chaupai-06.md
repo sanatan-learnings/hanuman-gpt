@@ -177,4 +177,35 @@ puranic_context:
   - text: Shiv Puran Part1
     section: Rudrasamhita, Kumarakhanda
   related_verses: []
+- id: hanuman-bhima-vayu-lineage
+  type: story
+  priority: medium
+  title:
+    en: Another account of Hanuman Ji’s parentage
+    hi: हनुमान जी के जन्म का एक अन्य विवरण
+  icon: 🌬️
+  story_summary:
+    en: The narrator identifies Hanuman Ji and Bhima as sons of the wind-god. Hanuman Ji tells Bhima
+      that the wind-god begot him upon Kesari’s wife; this is the passage’s account of his parentage,
+      not an assertion here that he is Shiva’s incarnation.
+    hi: कथावाचक हनुमान जी और भीम दोनों को वायु-पुत्र बताते हैं। हनुमान जी भीम से कहते हैं कि उनका
+      जन्म वायु से केसरी की पत्नी के गर्भ में हुआ। इस अंश में उनके जन्म का यह विवरण है; यहाँ उन्हें
+      शिव का अवतार नहीं कहा गया है।
+  theological_significance:
+    en: This passage provides a parallel to the Chalisa’s mention of Kesari and connects Hanuman
+      Ji with Bhima through Vayu. It does not itself identify Hanuman Ji as Shiva’s incarnation;
+      that claim belongs to other cited traditions.
+    hi: यह अंश चालीसा में आए केसरी के उल्लेख का समानांतर देता है और वायु के माध्यम से हनुमान जी को
+      भीम से जोड़ता है। यह अंश स्वयं हनुमान जी को शिव का अवतार नहीं कहता; वह विवरण अन्य उद्धृत परंपराओं
+      में आता है।
+  practical_application:
+    en: Notice how different traditions describe family and divine relationships. Read each account
+      on its own terms before combining their details.
+    hi: ध्यान दें कि अलग परंपराएँ पारिवारिक और दैवी संबंधों को कैसे बताती हैं। उनके विवरण मिलाने
+      से पहले प्रत्येक कथा को उसके अपने संदर्भ में पढ़ें।
+  source_texts:
+  - text: Mahabharata, Vana Parva (Ganguli)
+    section: Vana Parva, Section CXLVI (146), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+  related_verses: []
 ---

@@ -1,0 +1,250 @@
+_meta:
+  source_file: mahabharata-vana-parva-hanuman.txt
+  source_name: Mahabharata, Vana Parva (Ganguli)
+  legend: 📜 Mahabharata, Vana Parva (Ganguli)
+  edition: Kisari Mohan Ganguli, English translation; Internet Sacred Text Archive transcription
+  source_sha256: 0fff1353eea6dcdc2333ff15d6a3e95d73508d266b95ffe8317eb31254c089c0
+  reviewed_at: '2026-12-29'
+  review_method: Assistant editorial review against the six saved English sections; no external scholarly
+    review or Sanskrit collation.
+  generation_method: Curated episode summaries; no external text-generation API.
+  embedding_provider: openai
+  embedding_model: text-embedding-3-small
+  episode_count: 9
+  sections:
+  - section: CXLV
+    number: 145
+    url: https://sacred-texts.com/hin/m03/m03145.htm
+    line_start: 20
+    line_end: 32
+    sha256: 82419fc6483139f96d5eccad2a13ea2338a5eabf87bb444c25a70b3fea62c893
+  - section: CXLVI
+    number: 146
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+    line_start: 34
+    line_end: 40
+    sha256: bf01c82cc401e1f7c018fe59a0b8a85a4c07a41dc275c2be2ecd98af7c35a939
+  - section: CXLVII
+    number: 147
+    url: https://sacred-texts.com/hin/m03/m03147.htm
+    line_start: 42
+    line_end: 46
+    sha256: 787db945050c5446f917e76d5b7ffe70f6aa164997c55fb533fabd5f9c24f03c
+  - section: CXLVIII
+    number: 148
+    url: https://sacred-texts.com/hin/m03/m03148.htm
+    line_start: 48
+    line_end: 54
+    sha256: 906e3d91ccaf4e6795aba3688ed47bb474b618a3032f2df9bf95b2d9dda0c8ec
+  - section: CXLIX
+    number: 149
+    url: https://sacred-texts.com/hin/m03/m03149.htm
+    line_start: 56
+    line_end: 70
+    sha256: d9183fa809966ecf01d425853bc426e29b26447241b021e8329aab91178900a2
+  - section: CL
+    number: 150
+    url: https://sacred-texts.com/hin/m03/m03150.htm
+    line_start: 72
+    line_end: 78
+    sha256: ce8cfe83bcf4eefedd0e1368118814476ca7abd919725c65e24091f88faf1fd2
+episodes:
+- id: bhima-compassion-and-safe-passage
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - compassion
+  - restraint
+  - protection
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLV (145), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03145.htm
+    line_start: 20
+    line_end: 32
+  evidence: Thou shouldst show kindness to all creatures
+  summary_en: While seeking flowers for Draupadi, Bhima disturbs the forest and harms animals. Hanuman
+    Ji blocks the celestial path to protect his brother from danger and rebukes him for failing to show
+    kindness to other creatures.
+  summary_hi: द्रौपदी के लिए फूल खोजते समय भीम वन में उपद्रव करते हैं और पशुओं को हानि पहुँचाते हैं। हनुमान
+    जी अपने भाई को संकट से बचाने के लिए देवताओं का मार्ग रोकते हैं और अन्य जीवों के प्रति दया न दिखाने
+    पर उन्हें समझाते हैं।
+- id: bhima-tail-and-humility
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - tail
+  - humility
+  - strength
+  - wisdom
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLVI (146), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+    line_start: 34
+    line_end: 40
+  evidence: I ask thee as a disciple
+  summary_en: Hanuman Ji teaches Bhima humility when the warrior, proud of his strength, cannot lift his
+    tail with one hand or with both. Bhima apologizes for his harsh words and asks to learn as a disciple;
+    Hanuman Ji then reveals his identity.
+  summary_hi: 'हनुमान जी भीम को विनम्रता की सीख देते हैं: अपने बल पर गर्व करने वाले भीम पहले एक हाथ और
+    फिर दोनों हाथों से उनकी पूँछ उठाने का प्रयास करते हैं, पर उठा नहीं पाते। वे अपने कठोर वचनों के लिए
+    क्षमा माँगते हैं और शिष्य की तरह जानना चाहते हैं; तब हनुमान जी अपना परिचय देते हैं।'
+- id: hanuman-bhima-vayu-lineage
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - Vayu
+  - Kesari
+  - brothers
+  - lineage
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLVI (146), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+    line_start: 34
+    line_end: 40
+  evidence: I was begotten by the wind-god that life of the world--upon the wife of Kesari
+  summary_en: The narrator identifies Hanuman Ji and Bhima as sons of the wind-god. Hanuman Ji tells Bhima
+    that the wind-god begot him upon Kesari’s wife; this is the passage’s account of his parentage, not
+    an assertion here that he is Shiva’s incarnation.
+  summary_hi: कथावाचक हनुमान जी और भीम दोनों को वायु-पुत्र बताते हैं। हनुमान जी भीम से कहते हैं कि उनका
+    जन्म वायु से केसरी की पत्नी के गर्भ में हुआ। इस अंश में उनके जन्म का यह विवरण है; यहाँ उन्हें शिव
+    का अवतार नहीं कहा गया है।
+- id: hanuman-recounts-service-to-rama
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - Rama
+  - Sita
+  - Lanka
+  - service
+  - ocean
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLVII (147), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03147.htm
+    line_start: 42
+    line_end: 46
+  evidence: with the object of securing success unto Rama
+  summary_en: Hanuman Ji recounts his search for Sita, crossing of the ocean, meeting with her and burning
+    of Lanka. He reports returning to Rama, who then crosses with his army, defeats Ravana and returns
+    to Ayodhya with Sita.
+  summary_hi: हनुमान जी सीता जी की खोज, समुद्र-लाँघन, उनसे भेंट और लंका-दहन का वर्णन करते हैं। वे बताते
+    हैं कि उनके लौटकर समाचार देने के बाद श्री राम सेना सहित समुद्र पार करते हैं, रावण को हराते हैं और
+    सीता जी के साथ अयोध्या लौटते हैं।
+- id: hanuman-lives-with-rama-story
+  type: story
+  keywords:
+  - Hanuman
+  - Rama
+  - Sita
+  - boon
+  - devotion
+  - Ramakatha
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLVII (147), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03147.htm
+    line_start: 42
+    line_end: 46
+  evidence: may I live as long as the history of thy deeds remaineth extant on earth
+  summary_en: Hanuman Ji says he asked Rama to let him live as long as the account of Rama’s deeds remains
+    on earth, and Rama agreed. He also describes Sita’s grace and celestial singers recounting Rama’s
+    deeds where he dwells.
+  summary_hi: हनुमान जी बताते हैं कि उन्होंने श्री राम से वर माँगा कि जब तक धरती पर उनकी कथा रहे, वे जीवित
+    रहें; श्री राम ने स्वीकार किया। वे सीता जी की कृपा और अपने निवास पर देव-गायकों द्वारा रामकथा गाए जाने
+    का भी वर्णन करते हैं।
+- id: hanuman-explains-changing-yugas
+  type: concept
+  keywords:
+  - Hanuman
+  - Bhima
+  - yugas
+  - time
+  - change
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLVIII (148), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03148.htm
+    line_start: 48
+    line_end: 54
+  evidence: Verily, Time is irresistible
+  summary_en: When Bhima asks to see Hanuman Ji’s former form, Hanuman Ji describes changes across the
+    Krita, Treta, Dwapara and Kali ages. His account includes the religious and social order attributed
+    to each age; these are claims of the historical narrative, not present-day prescriptions.
+  summary_hi: भीम के पूर्व रूप देखने के आग्रह पर हनुमान जी कृत, त्रेता, द्वापर और कलि युगों के परिवर्तन
+    बताते हैं। उनके वर्णन में प्रत्येक युग की धार्मिक और सामाजिक व्यवस्था भी आती है; यह ऐतिहासिक कथा का
+    कथन है, आज के आचरण का निर्देश नहीं।
+- id: hanuman-shows-bhima-great-form
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - form
+  - size
+  - strength
+  - ocean
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLIX (149), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03149.htm
+    line_start: 56
+    line_end: 70
+  evidence: Hanuman assumed a gigantic body
+  summary_en: At Bhima’s insistence, Hanuman Ji assumes the vast form associated with his leap across
+    the ocean. Overwhelmed, Bhima asks him to become smaller again. This meeting with Bhima is distinct
+    from the Lanka events remembered in the Chalisa.
+  summary_hi: भीम के आग्रह पर हनुमान जी समुद्र-लाँघन से जुड़ा अपना विशाल रूप दिखाते हैं। अभिभूत भीम उनसे
+    फिर छोटा रूप धारण करने की प्रार्थना करते हैं। भीम से यह भेंट चालीसा में स्मरण किए गए लंका के प्रसंगों
+    से अलग घटना है।
+- id: hanuman-preserves-rama-glory
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - Rama
+  - Ravana
+  - restraint
+  - service
+  - glory
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CXLIX (149), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03149.htm
+    line_start: 56
+    line_end: 70
+  evidence: the glory of Raghu's son would have been obscured
+  summary_en: Bhima asks why Rama fought Ravana when Hanuman Ji could have defeated him. Hanuman Ji replies
+    that killing Ravana himself would have obscured Rama’s glory. He then advises Bhima against rashly
+    taking flowers by force and urges discernment and self-restraint.
+  summary_hi: भीम पूछते हैं कि जब हनुमान जी रावण को हरा सकते थे, तब श्री राम ने स्वयं युद्ध क्यों किया।
+    हनुमान जी उत्तर देते हैं कि रावण को स्वयं मारने से श्री राम की कीर्ति ढक जाती। आगे वे भीम को बलपूर्वक
+    फूल लेने में उतावलापन न करने और विवेक तथा संयम रखने की सीख देते हैं।
+- id: hanuman-embrace-and-banner-promise
+  type: story
+  keywords:
+  - Hanuman
+  - Bhima
+  - Arjuna
+  - banner
+  - protection
+  - support
+  - roar
+  source:
+    book: Mahabharata, Vana Parva (Ganguli)
+    sarga: Vana Parva, Section CL (150), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03150.htm
+    line_start: 72
+    line_end: 78
+  evidence: Remaining on the flagstaff of Arjuna's car
+  summary_en: Hanuman Ji embraces Bhima, whose fatigue leaves him and whose strength is restored. After
+    Bhima welcomes his protection, Hanuman Ji promises to strengthen Bhima’s roars with his own and to
+    shout from Arjuna’s banner, weakening their enemies’ courage; he then departs.
+  summary_hi: हनुमान जी भीम को गले लगाते हैं; उनकी थकान दूर होती है और बल लौट आता है। भीम उनका संरक्षण
+    पाकर प्रसन्न होते हैं। हनुमान जी वचन देते हैं कि वे भीम की गर्जना में अपनी गर्जना मिलाएँगे और अर्जुन
+    के ध्वज से पुकारकर शत्रुओं का उत्साह घटाएँगे; फिर वे अंतर्धान होते हैं।

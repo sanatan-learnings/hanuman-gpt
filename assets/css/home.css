@@ -79,6 +79,12 @@
     color: #555;
 }
 
+.home-intro-copy .home-intro-pronunciation {
+    margin-top: 0.5rem;
+    color: #6b6157;
+    font-size: 0.8rem;
+}
+
 .home-intro-image {
     display: block;
     width: 100%;

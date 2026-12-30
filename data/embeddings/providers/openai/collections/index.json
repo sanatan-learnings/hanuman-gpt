@@ -114,6 +114,18 @@
         "hi": 12
       },
       "checksum": "d58f9aabe1c003900a0141d86007dc6f5222d36b6e226d33092529261f68cf44"
+    },
+    {
+      "collection": "hanumat-vandana",
+      "path": "/data/embeddings/providers/openai/collections/hanumat-vandana.json",
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "counts": {
+        "en": 7,
+        "hi": 7
+      },
+      "checksum": "2ac0ebb757c2713fc7ecd1f563c9cc88a16a14cb9799f4117c40a348bceec4f6"
     }
   ]
 }

@@ -181,7 +181,8 @@ module HanumanContent
                    'collection' => key, 'verse_type' => d['verse_type'], 'position' => position,
                    'source' => source,
                    'transliteration' => { 'text' => d['transliteration'], 'scheme' => d['transliteration_scheme'] || config['transliteration_scheme'] },
-                   'content' => content, 'provenance' => provenance(doc),
+                   'content' => content, 'provenance' => provenance(doc).merge(
+                     'source_text_license' => canonical_metadata['source_text_license']),
                    'navigation' => { 'previous' => canonical_link(d['previous_verse']), 'next' => canonical_link(d['next_verse']) },
                    'sections' => (SECTIONS + (present?(d['puranic_context']) ? ['sources'] : [])).to_h do |section|
                      section_language = section == 'transliteration' ? 'en' : lang

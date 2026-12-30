@@ -44,6 +44,13 @@ certify their availability or textual accuracy.
 
 ## Files
 
+### Hanumat Vandana
+
+- **Selected source**: [Sanskrit Wikisource, revision 338573](https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&oldid=338573), Śrī Hanumat Pranama section of Śrī Rāmanāmasaṅkīrtanam.
+- **Scope**: The section heading and all seven numbered Sanskrit verses, in order. The closing line of the enclosing work is outside this section.
+- **Credit and reuse**: Sanskrit Wikisource contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The saved transcription and its reformatted copies retain that license. The Sanskrit Documents compilation was considered for comparison.
+- **Files**: [Saved source](hanumat-vandana.txt), [review and parallels](../../docs/guides/hanumat-vandana-text.md).
+
 ### Original language labels
 
 Record the collection's primary original language in `_data/collections.yml`

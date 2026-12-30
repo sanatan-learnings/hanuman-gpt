@@ -1,0 +1,294 @@
+{
+  "new_source_records_verified": 14,
+  "scope": "Four focused queries per provider over all enabled collection payloads, using production semantic selection and source-verification helpers. No live chat/reranker assessment.",
+  "reports": [
+    {
+      "provider": "openai",
+      "language": "en",
+      "query": "In Hanumat Vandana, who is the jewel in the great garland of the Ramayana?",
+      "expected_url": "/hanumat-vandana/shloka-02/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.6579014540534461,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-02/",
+          "label": "Hanumat Vandana · Shloka 2"
+        },
+        {
+          "url": "/chalisa/chaupai-30/",
+          "label": "Hanuman Chalisa · Chaupai 30"
+        },
+        {
+          "url": "/maruti-stotram/shloka-07/",
+          "label": "Maruti Stotram · Shloka 7"
+        },
+        {
+          "url": "/chalisa/chaupai-02/",
+          "label": "Hanuman Chalisa · Chaupai 2"
+        },
+        {
+          "url": "/maruti-stotram/shloka-17/",
+          "label": "Maruti Stotram · Shloka 17"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-04/",
+          "label": "Hanumat Pancharatnam · Shloka 4"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "hi",
+      "query": "हनुमत् वंदना में पारिजात के नीचे किसके रूप का ध्यान किया जाता है?",
+      "expected_url": "/hanumat-vandana/shloka-06/",
+      "rank": null,
+      "raw_rank": 20,
+      "score": 0.37140233691664076,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-08/",
+          "label": "हनुमान आरती · पद ८"
+        },
+        {
+          "url": "/chalisa/chaupai-04/",
+          "label": "हनुमान चालीसा · चौपाई 4"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-01/",
+          "label": "हनुमत् पञ्चरत्नम् · श्लोक १"
+        },
+        {
+          "url": "/sundar-kaand/doha-03/",
+          "label": "सुंदर कांड · दोहा ३"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-02/",
+          "label": "पंचमुखी हनुमान कवचम् · श्लोक २"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-03/",
+          "label": "हनुमान कवचम् · श्लोक 3"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "en",
+      "query": "In Hanumat Vandana, why is Sita’s sorrow compared to the fire that burns Lanka?",
+      "expected_url": "/hanumat-vandana/shloka-04/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.6806450342108795,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-04/",
+          "label": "Hanumat Vandana · Shloka 4"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-01/",
+          "label": "Hanuman Kavacham · Shloka 1"
+        },
+        {
+          "url": "/sankat-mochan-hanumanashtak/pada-04/",
+          "label": "Sankat Mochan Hanumanashtak · Pada entry 4"
+        },
+        {
+          "url": "/hanumat-vandana/shloka-03/",
+          "label": "Hanumat Vandana · Shloka 3"
+        },
+        {
+          "url": "/hanuman-aarti/pada-06/",
+          "label": "Hanuman Aarti · Pada 6"
+        },
+        {
+          "url": "/sankat-mochan-hanumanashtak/pada-03/",
+          "label": "Sankat Mochan Hanumanashtak · Pada entry 3"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "openai",
+      "language": "hi",
+      "query": "श्रीराम का कीर्तन सुनकर मारुति के नेत्रों में आँसू आने का वर्णन किस श्लोक में है?",
+      "expected_url": "/hanumat-vandana/shloka-07/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.4810506467307322,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-07/",
+          "label": "हनुमत् वंदना · श्लोक ७"
+        },
+        {
+          "url": "/maruti-stotram/shloka-01/",
+          "label": "मारुति स्तोत्र · श्लोक १"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-02/",
+          "label": "हनुमान कवचम् · श्लोक 2"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-05/",
+          "label": "हनुमान कवचम् · श्लोक 5"
+        },
+        {
+          "url": "/sundar-kaand/doha-01/",
+          "label": "सुंदर कांड · दोहा १"
+        },
+        {
+          "url": "/hanuman-stuti/shloka-01/",
+          "label": "हनुमान स्तुति · श्लोक १"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "en",
+      "query": "In Hanumat Vandana, who is the jewel in the great garland of the Ramayana?",
+      "expected_url": "/hanumat-vandana/shloka-02/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.7795251155813521,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-02/",
+          "label": "Hanumat Vandana · Shloka 2"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-04/",
+          "label": "Hanumat Pancharatnam · Shloka 4"
+        },
+        {
+          "url": "/sundar-kaand/shloka-01/",
+          "label": "Sundar Kaand · Shloka 1"
+        },
+        {
+          "url": "/maruti-stotram/shloka-01/",
+          "label": "Maruti Stotram · Shloka 1"
+        },
+        {
+          "url": "/panchmukhi-hanuman-kavacham/shloka-11/",
+          "label": "Panchmukhi Hanuman Kavacham · Shloka 11"
+        },
+        {
+          "url": "/hanuman-kavacham/shloka-02/",
+          "label": "Hanuman Kavacham · Shloka 2"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "hi",
+      "query": "हनुमत् वंदना में पारिजात के नीचे किसके रूप का ध्यान किया जाता है?",
+      "expected_url": "/hanumat-vandana/shloka-06/",
+      "rank": null,
+      "raw_rank": 110,
+      "score": 0.4593511637725974,
+      "citations": [
+        {
+          "url": "/hanuman-aarti/pada-09/",
+          "label": "हनुमान आरती · पद ९"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-32/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 32"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-51/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 51"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-56/",
+          "label": "बजरंग बाण · चौपाई प्रविष्टि 56"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-30/",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 30"
+        },
+        {
+          "url": "/maruti-stotram/shloka-03/",
+          "label": "मारुति स्तोत्र · श्लोक ३"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "en",
+      "query": "In Hanumat Vandana, why is Sita’s sorrow compared to the fire that burns Lanka?",
+      "expected_url": "/hanumat-vandana/shloka-04/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.6868949849386162,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-04/",
+          "label": "Hanumat Vandana · Shloka 4"
+        },
+        {
+          "url": "/hanumat-vandana/shloka-03/",
+          "label": "Hanumat Vandana · Shloka 3"
+        },
+        {
+          "url": "/hanuman-aarti/pada-06/",
+          "label": "Hanuman Aarti · Pada 6"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-03/",
+          "label": "Sundar Kaand · Chaupai entry 3"
+        },
+        {
+          "url": "/bajrang-baan/chaupai-07/",
+          "label": "Bajrang Baan · Chaupai entry 7"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-01/",
+          "label": "Hanumat Pancharatnam · Shloka 1"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    },
+    {
+      "provider": "huggingface",
+      "language": "hi",
+      "query": "श्रीराम का कीर्तन सुनकर मारुति के नेत्रों में आँसू आने का वर्णन किस श्लोक में है?",
+      "expected_url": "/hanumat-vandana/shloka-07/",
+      "rank": 1,
+      "raw_rank": 1,
+      "score": 0.7527580188134548,
+      "citations": [
+        {
+          "url": "/hanumat-vandana/shloka-07/",
+          "label": "हनुमत् वंदना · श्लोक ७"
+        },
+        {
+          "url": "/hanumat-pancharatnam/shloka-01/",
+          "label": "हनुमत् पञ्चरत्नम् · श्लोक १"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-14/",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 14"
+        },
+        {
+          "url": "/sundar-kaand/chaupai-20/",
+          "label": "सुंदर कांड · चौपाई प्रविष्टि 20"
+        },
+        {
+          "url": "/hanuman-aarti/pada-07/",
+          "label": "हनुमान आरती · पद ७"
+        },
+        {
+          "url": "/chalisa/chaupai-11/",
+          "label": "हनुमान चालीसा · चौपाई 11"
+        }
+      ],
+      "excluded_preexisting_sources": []
+    }
+  ]
+}

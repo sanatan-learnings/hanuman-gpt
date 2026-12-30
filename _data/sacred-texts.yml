@@ -11,6 +11,7 @@ groups:
       - hanuman-chalisa
       - hanuman-aarti
       - hanuman-stuti
+      - hanumat-vandana
       - hanumat-pancharatnam
       - maruti-stotram
   - id: stories

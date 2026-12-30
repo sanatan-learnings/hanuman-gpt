@@ -1,0 +1,46 @@
+---
+layout: default
+title: Hanumat Vandana
+description: Seven Sanskrit salutations with Roman transliteration and English and Hindi reading aids.
+permalink: /hanumat-vandana/
+source_nonverse:
+- kind: title
+  text: श्रीहनुमत्प्रणामः
+  source_lines: [12, 12]
+---
+{% assign coll = site.data.collections.hanumat-vandana %}
+{% assign verses = site.verses | where: "collection_key", coll.key | sort: "verse_number" %}
+<div class="hero-section">
+    <div class="collection-banner">
+        <span class="collection-icon-large" aria-hidden="true">{{ coll.icon }}</span>
+        <h1><span data-lang="en">{{ coll.name_en }}</span><span data-lang="hi">{{ coll.name_hi }}</span></h1>
+        {% include collection-language.html collection=coll %}
+    </div>
+    <p class="site-description"><span data-lang="en">These salutations remember Hanuman Ji crossing the ocean, comforting Sita Ji and bowing wherever Shri Ram is praised. The seven verses follow the Hanumat Pranama section of the selected Ram Nam Sankirtan text.</span><span data-lang="hi">इन वंदनाओं में हनुमान जी की समुद्र-यात्रा, सीता जी को दी गई सांत्वना और श्रीराम के कीर्तन में उनका नमन याद किया गया है। सातों श्लोक चुने हुए राम नाम संकीर्तन के हनुमत्प्रणाम खंड के क्रम में हैं।</span></p>
+    <div class="quick-actions"><a href="{{ '/hanumat-vandana/shloka-01/' | relative_url }}" class="btn-primary"><span data-lang="en">Begin with Atulita Baladhamam</span><span data-lang="hi">अतुलितबलधामं से आरंभ करें</span> →</a></div>
+</div>
+
+<section class="verse-navigation">
+    <h2><span data-lang="en">Read the salutations</span><span data-lang="hi">वंदनाएँ पढ़ें</span></h2>
+    <div class="verse-grid">
+        {% for verse in verses %}
+        <a href="{{ verse.url | relative_url }}" class="verse-card">
+            <div class="card-content">
+                <div class="verse-number"><span data-lang="en">Shloka {{ verse.verse_number }}</span><span data-lang="hi">श्लोक {{ verse.verse_number }}</span></div>
+                <div class="verse-title"><span data-lang="en">{{ verse.title_en }}</span><span data-lang="hi">{{ verse.title_hi }}</span></div>
+                <p lang="sa">{{ verse.devanagari | escape | newline_to_br }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+<section class="resources">
+    <h2><span data-lang="en">Related readings</span><span data-lang="hi">संबंधित पाठ</span></h2>
+    <ul>
+        <li><span data-lang="en">Compare the opening salutation with <a href="{{ '/sundar-kaand/shloka-03/' | relative_url }}">Sundar Kaand’s third opening shloka</a>.</span><span data-lang="hi">आरंभिक वंदना की तुलना <a href="{{ '/sundar-kaand/shloka-03/' | relative_url }}">सुंदर कांड के तीसरे आरंभिक श्लोक</a> से करें।</span></li>
+        <li><span data-lang="en">Read Manojavam in <a href="{{ '/hanuman-kavacham/shloka-02/' | relative_url }}">Hanuman Kavacham</a>.</span><span data-lang="hi">मनोजवं <a href="{{ '/hanuman-kavacham/shloka-02/' | relative_url }}">हनुमान कवचम्</a> में पढ़ें।</span></li>
+        <li><span data-lang="en"><a href="{{ '/hanuman-stuti/' | relative_url }}">Hanuman Stuti</a> is a separate prayer on the twelve names of Hanuman Ji.</span><span data-lang="hi"><a href="{{ '/hanuman-stuti/' | relative_url }}">हनुमान स्तुति</a> हनुमान जी के बारह नामों पर केंद्रित एक अलग प्रार्थना है।</span></li>
+    </ul>
+    <p><span data-lang="en">Sanskrit transcription by Sanskrit Wikisource contributors, <a href="https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&amp;oldid=338573">revision 338573</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. This selection uses the original section order with spacing adapted for reading.</span><span data-lang="hi">संस्कृत पाठ के लिए संस्कृत विकिस्रोत के योगदानकर्ताओं को श्रेय। <a href="https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&amp;oldid=338573">संशोधन 338573</a> का पाठ <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> के अंतर्गत है। खंड का मूल क्रम रखा गया है और पढ़ने के लिए अंतराल दिए गए हैं।</span></p>
+    {% include collection-reference-link.html collection=coll.key %}
+</section>

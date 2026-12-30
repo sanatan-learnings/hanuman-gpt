@@ -186,6 +186,28 @@ references:
   credit:
     en: 'Proofreading: Ravin Bhalekar, Sunder Hattangadi and Gopal Upadhyay.'
     hi: 'प्रूफ़रीडिंग: रविन भालेकर, सुंदर हट्टंगड़ी और गोपाल उपाध्याय।'
+- id: hanumat-vandana
+  group: texts
+  status: in-use
+  collection: hanumat-vandana
+  source_file: data/sources/hanumat-vandana.txt
+  edition:
+    en: The Śrī Hanumat Pranama section of Śrī Rāmanāmasaṅkīrtanam, Sanskrit Wikisource revision 338573.
+    hi: श्रीरामनामसंकीर्तनम् का श्रीहनुमत्प्रणामः खंड, संस्कृत विकिस्रोत का संशोधन 338573।
+  use:
+    en: Seven Sanskrit salutations in their printed order.
+    hi: मूल क्रम में सात संस्कृत वंदनाएँ।
+  note:
+    en: The selected section collects traditional verses and gives no single author. Paragraph spacing is adapted for reading.
+    hi: चुने हुए खंड में पारंपरिक श्लोक संकलित हैं और किसी एक रचनाकार का नाम नहीं दिया गया है। पठन के लिए अनुच्छेदों के बीच जगह रखी गई है।
+  credit:
+    en: Sanskrit Wikisource contributors, CC BY-SA 4.0.
+    hi: संस्कृत विकिस्रोत के योगदानकर्ता, CC BY-SA 4.0।
+  links:
+  - label: Sanskrit Wikisource, revision 338573
+    url: 'https://sa.wikisource.org/w/index.php?title=श्रीरामनामसंकीर्तनम्&oldid=338573'
+  - label: CC BY-SA 4.0
+    url: https://creativecommons.org/licenses/by-sa/4.0/
 - id: hanuman-aarti
   group: texts
   status: in-use

@@ -1,3 +1,33 @@
+hanumat-vandana:
+  key: hanumat-vandana
+  name_en: Hanumat Vandana
+  name_hi: हनुमत् वंदना
+  author_en: Traditional
+  author_hi: पारंपरिक
+  source_language: sa
+  transliteration_scheme: iso15919
+  canonical_entries: 7
+  count_label_en: verses
+  count_label_hi: पद
+  verse_label_hi: श्लोक
+  text_only: true
+  search_aliases:
+    - Hanumat Stavan
+    - Hanuman Vandana
+    - Hanumat Pranama
+    - Atulita Baladhamam
+    - Manojavam
+    - हनुमत् स्तवन
+    - हनुमान वंदना
+    - अतुलितबलधामं
+    - मनोजवं
+  description_en: "Salutations to Hanuman Ji that recall his strength, wisdom and devotion to Shri Ram."
+  description_hi: "हनुमान जी के बल, ज्ञान और श्रीराम के प्रति भक्ति का स्मरण कराती वंदनाएँ।"
+  permalink_base: /hanumat-vandana/
+  subdirectory: hanumat-vandana
+  icon: "🌺"
+  enabled: true
+
 hanuman-chalisa:
   key: "hanuman-chalisa"
   source_language: awd

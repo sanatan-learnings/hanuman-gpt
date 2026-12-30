@@ -136,6 +136,18 @@
         "hi": 12
       },
       "checksum": "d636d7ab121995596e801036cbfdb6d2a862242febc8a88daa0e1e5392769aa7"
+    },
+    {
+      "collection": "hanumat-vandana",
+      "path": "hanumat-vandana.json",
+      "provider": "huggingface",
+      "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "dimensions": 768,
+      "counts": {
+        "en": 7,
+        "hi": 7
+      },
+      "checksum": "5721934b6eaf8cc98ca9acb07739966544a172fcf0231bf196bc4f4d0c453b40"
     }
   ]
 }

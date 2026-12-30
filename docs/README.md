@@ -30,6 +30,7 @@ for the reader experience and [contributing guide](../CONTRIBUTING.md) for the P
 | Review the 21-verse Panchmukhi Hanuman Kavacham collection | [Source, review and retrieval evidence](evidence/panchmukhi-hanuman-kavacham.md) |
 | Review the seventeen-verse Marathi Maruti Stotram collection | [Maruti Stotram publication notes](guides/maruti-stotram-text.md) |
 | Review the Hindi Hanuman Aarti collection | [Aarti source and review notes](guides/hanuman-aarti-text.md) |
+| Review the Sanskrit Hanumat Vandana collection | [Vandana source and verse parallels](guides/hanumat-vandana-text.md) |
 | Generate and review Sundar Kaand text | [Text-only workflow](guides/sundar-kaand-text-generation.md), [ISO 15919 transliteration](guides/sundar-kaand-transliteration.md) |
 | Generate images and audio | [Content generation](guides/content-generation.md) |
 | Update shared Learn content and the Chalisa reading path | [Pinned source imports](guides/chalisa-learning.md) |

@@ -96,6 +96,9 @@ story:
     वे विशाल हो गए, स्वयं को पकड़वा लिया लेकिन फिर अपनी जलती पूंछ से लंका को आग लगा
     दी, यह प्रदर्शित करते हुए कि वे बंधन में रहते हुए भी राज्य को नष्ट कर सकते थे।
 practical_application:
+  reflection:
+    en: "Hanuman Ji takes a small form before Sita Ji and a fierce form in Lanka. How do you tell when someone needs a gentle approach and when a situation calls for firmness?"
+    hi: "हनुमान जी सीता जी के सामने छोटा रूप और लंका में प्रचंड रूप धारण करते हैं। आप कैसे पहचानते हैं कि कब कोमलता की ज़रूरत है और कब दृढ़ता की?"
   teaching:
     en: Hanuman adapts his form to the needs of the task. Wisdom includes knowing when gentleness
       will help and when firm action is needed.

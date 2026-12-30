@@ -111,6 +111,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Hanuman Ji dedicates his work to Shri Ram. How might remembering whom an ordinary responsibility serves change the way you carry it out?"
+    hi: "हनुमान जी अपना कार्य श्रीराम को समर्पित करते हैं। किसी रोज़मर्रा की ज़िम्मेदारी से किसका भला होता है, यह याद रखने से उसे निभाने का आपका ढंग कैसे बदल सकता है?"
   teaching:
     en: Hanuman dedicates his effort to Rama's work. A higher purpose can help align daily
       responsibilities with honesty, care, and service.

@@ -99,6 +99,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "The verse presents devotion to Hanuman Ji as a way toward Shri Ram. What does Hanuman Ji’s devotion help you understand about Shri Ram?"
+    hi: "इस चौपाई में हनुमान जी की भक्ति श्रीराम तक पहुँचने की राह है। हनुमान जी का समर्पण आपको श्रीराम के बारे में क्या समझने में मदद करता है?"
   teaching:
     en: Devotion to Hanuman leads toward Rama. Let remembrance deepen a relationship expressed
       through compassion, truthfulness, and care for others.

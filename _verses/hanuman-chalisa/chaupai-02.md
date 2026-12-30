@@ -97,6 +97,9 @@ story:
     रूप में उनकी पहचान तब स्थापित हुई जब उन्होंने लंका में सीता को खोजने के लिए समुद्र
     पार किया।
 practical_application:
+  reflection:
+    en: "Hanuman Ji puts his strength to work as Shri Ram’s messenger. How might a responsibility someone trusts you with change the way you use one of your strengths?"
+    hi: "हनुमान जी अपना बल श्रीराम के दूत के रूप में लगाते हैं। जब कोई भरोसे से आपको ज़िम्मेदारी सौंपता है, तो आप अपनी किसी क्षमता का उपयोग किस तरह करते हैं?"
   teaching:
     en: As Rama's messenger, Hanuman places immense strength in the service of a higher purpose.
       Dedication can give your abilities direction beyond personal recognition.

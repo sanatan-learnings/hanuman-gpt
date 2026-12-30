@@ -105,6 +105,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This chaupai remembers Hanuman Ji’s grace amid difficult work. When has accepting help made a hard task feel more manageable, and what helped you accept it?"
+    hi: "यह चौपाई कठिन कामों में हनुमान जी की कृपा का स्मरण कराती है। कब सहायता स्वीकार करने से कोई कठिन काम सँभालना आसान हुआ, और वह सहायता लेने में किस बात ने मदद की?"
   teaching:
     en: Hanuman's grace is a source of hope when work feels difficult. Let devotion support
       patient effort, resourcefulness, and willingness to receive help.

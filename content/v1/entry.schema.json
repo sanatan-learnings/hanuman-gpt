@@ -329,6 +329,12 @@
                       "string",
                       "null"
                     ]
+                  },
+                  "reflection": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
                   }
                 }
               },

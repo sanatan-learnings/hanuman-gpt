@@ -112,6 +112,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse remembers Hanuman Ji in illness and pain. What kind of care or companionship has brought you comfort on a day when your body was hurting?"
+    hi: "यह चौपाई बीमारी और पीड़ा में हनुमान जी का स्मरण कराती है। जब शरीर में तकलीफ़ थी, तब किस तरह की देखभाल या साथ से आपको ढाढ़स मिला?"
   teaching:
     en: This verse expresses faith in Hanuman's care during illness and pain. Let devotion
       sustain hope, patience, and compassionate attention to the body.

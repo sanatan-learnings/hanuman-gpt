@@ -108,6 +108,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Shri Ram tells Hanuman Ji he is as dear to him as Bharata. What can words of appreciation tell someone about their place in your life?"
+    hi: "श्रीराम हनुमान जी से कहते हैं कि वे उन्हें भरत जैसे प्रिय हैं। सराहना के शब्द किसी को आपके जीवन में उसके स्थान के बारे में क्या बता सकते हैं?"
   teaching:
     en: Rama's appreciation honors devoted service. Receive recognition with gratitude while
       remaining connected to the people and purpose behind your effort.

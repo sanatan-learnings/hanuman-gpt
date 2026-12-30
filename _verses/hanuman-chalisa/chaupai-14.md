@@ -90,6 +90,9 @@ story:
     प्राणी हनुमान की प्रशंसा करते हैं, उनकी अनूठी स्थिति को दर्शाता है - वे ज्ञान,
     भक्ति, ब्रह्मचर्य और सेवा को पूर्ण सामंजस्य में संयोजित करते हैं।
 practical_application:
+  reflection:
+    en: "Sages and divine figures join in praising Hanuman Ji. What might people with experiences very different from yours notice in someone you admire?"
+    hi: "ऋषि और देवता हनुमान जी की स्तुति करते हैं। जिन लोगों के अनुभव आपसे बहुत अलग हैं, वे आपके किसी आदर्श व्यक्ति में क्या देख सकते हैं?"
   teaching:
     en: Even sages and divine beings praise Hanuman. Their example invites lifelong learning
       and humility before qualities you have yet to develop.

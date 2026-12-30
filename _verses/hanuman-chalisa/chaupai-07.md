@@ -101,6 +101,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Hanuman Ji is eager to put his learning to work for Shri Ram. What skill could you use to help someone this week?"
+    hi: "हनुमान जी अपनी विद्या श्रीराम के कार्य में लगाने को तत्पर हैं। इस सप्ताह आप अपने किस कौशल से किसी की मदद कर सकते हैं?"
   teaching:
     en: Knowledge, skill, and devotion find expression in readiness to serve. Let a worthy
       purpose turn what you know into useful action.

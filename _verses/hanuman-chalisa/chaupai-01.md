@@ -106,6 +106,9 @@ story:
     वानर रूप होने के बावजूद, उन्होंने सभी शास्त्रों में महारत हासिल की और विद्वान
     बन गए, यह सिद्ध करते हुए कि दिव्यता भौतिक रूप से परे है।
 practical_application:
+  reflection:
+    en: "The Chalisa praises Hanuman Ji as an ocean of knowledge and virtues. Who has shown you what it looks like to be both knowledgeable and kind?"
+    hi: "चालीसा हनुमान जी को ज्ञान और गुणों का सागर कहती है। आपने किसमें ज्ञान और दयालुता को साथ देखा है?"
   teaching:
     en: Hanuman brings knowledge and good qualities together. Let what you learn deepen kindness
       and make your abilities a source of reassurance for others.

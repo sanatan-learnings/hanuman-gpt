@@ -114,6 +114,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse honors repeated recitation. What have you noticed on returning to a familiar prayer, passage or practice that you missed the first time?"
+    hi: "यह चौपाई बार-बार पाठ करने का स्मरण कराती है। किसी परिचित प्रार्थना, अंश या अभ्यास की ओर लौटने पर आपने ऐसी क्या बात देखी जिस पर पहली बार ध्यान नहीं गया था?"
   teaching:
     en: Repeated recitation can provide a rhythm for sincere attention. Let regular practice
       deepen understanding and translate gradually into thoughtful conduct.

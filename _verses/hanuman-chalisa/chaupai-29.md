@@ -103,6 +103,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "The Chalisa remembers Hanuman Ji across all four ages. Which of his qualities would you want people to keep passing on, and what makes that quality worth preserving?"
+    hi: "चालीसा चारों युगों में हनुमान जी का यश याद करती है। उनका कौन-सा गुण आप अगली पीढ़ियों तक पहुँचते देखना चाहेंगे, और क्यों?"
   teaching:
     en: Hanuman's enduring praise invites remembrance of qualities that remain valuable through
       change. Courage, service, and devotion can give continuity to daily life.

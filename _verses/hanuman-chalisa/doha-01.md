@@ -141,6 +141,9 @@ story:
     है, जो किसी भी पवित्र कार्य को शुरू करने से पहले किया जाता है। यह स्वीकार करता
     है कि सभी ज्ञान गुरु से शिष्य की ओर प्रवाहित होता है।
 practical_application:
+  reflection:
+    en: "The opening doha pictures the mind as a mirror. What would help you bring a little more openness or humility to your reading today?"
+    hi: "पहले दोहे में मन को दर्पण कहा गया है। आज इस प्रार्थना को खुले मन और विनम्रता से पढ़ने में क्या आपकी मदद कर सकता है?"
   teaching:
     en: Begin with humility and a clear mind. Like a mirror, the mind needs attention so that
       fear, resentment, and pride do not decide how you act.

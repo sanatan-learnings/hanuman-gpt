@@ -97,6 +97,9 @@ story:
     चुनौती देता है, यह दर्शाता है कि आध्यात्मिक उपलब्धि जन्म से परे है। उनकी गदा वह
     हथियार थी जिसका उपयोग उन्होंने रामायण युद्ध के दौरान धर्म की रक्षा के लिए किया।
 practical_application:
+  reflection:
+    en: "As you picture Hanuman Ji holding both a mace and a flag, what principle would you want to guide you when you have the power to decide for others?"
+    hi: "हनुमान जी के हाथों में गदा और ध्वजा की कल्पना करें। जब दूसरों पर असर डालने वाला निर्णय आपके हाथ में हो, तो किस सिद्धांत को ध्यान में रखना चाहेंगे?"
   teaching:
     en: Hanuman's weapon and banner invite strength with a clear commitment to dharma. Let
       your principles guide how you use authority and face conflict.

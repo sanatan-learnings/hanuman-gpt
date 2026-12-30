@@ -110,6 +110,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse calls Hanuman Ji the joy of Kesari. Whose care or example has helped you grow into a quality you value in yourself?"
+    hi: "इस चौपाई में हनुमान जी को केसरी का नंदन कहा गया है। आपके जिस गुण को आप महत्त्व देते हैं, उसे विकसित करने में किसके स्नेह या उदाहरण का योगदान रहा है?"
   teaching:
     en: Remembering Hanuman's lineage can awaken gratitude for the care and teaching that
       support your life. Honor those gifts through responsible conduct.

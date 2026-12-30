@@ -216,14 +216,37 @@ layout: default
         </div>
         {% endif %}
 
-        <h2 id="practical-application"><span data-lang="en">{{ t_en.sections.practical_application }}</span><span data-lang="hi">{{ t_hi.sections.practical_application }}</span></h2>
-        <p><strong><span data-lang="en">{{ t_en.labels.key_teaching }}</span><span data-lang="hi">{{ t_hi.labels.key_teaching }}</span>:</strong><br>
-        {% if page.practical_application.teaching.en %}<span data-lang="en">{{ page.practical_application.teaching.en }}</span>{% endif %}{% if page.practical_application.teaching.hi %}<span data-lang="hi">{{ page.practical_application.teaching.hi }}</span>{% endif %}
-        </p>
+        <section class="practical-application" aria-labelledby="practical-application">
+            <h2 id="practical-application"><span data-lang="en">{{ t_en.sections.practical_application }}</span><span data-lang="hi">{{ t_hi.sections.practical_application }}</span></h2>
+            <div class="practical-application-block">
+                <h3><span data-lang="en">{{ t_en.labels.key_teaching }}</span><span data-lang="hi">{{ t_hi.labels.key_teaching }}</span></h3>
+                <p>{% if page.practical_application.teaching.en %}<span data-lang="en">{{ page.practical_application.teaching.en }}</span>{% endif %}{% if page.practical_application.teaching.hi %}<span data-lang="hi">{{ page.practical_application.teaching.hi }}</span>{% endif %}</p>
+            </div>
 
-        <p><strong><span data-lang="en">{{ t_en.labels.when_to_use }}</span><span data-lang="hi">{{ t_hi.labels.when_to_use }}</span>:</strong><br>
-        {% if page.practical_application.when_to_use.en %}<span data-lang="en">{{ page.practical_application.when_to_use.en }}</span>{% endif %}{% if page.practical_application.when_to_use.hi %}<span data-lang="hi">{{ page.practical_application.when_to_use.hi }}</span>{% endif %}
-        </p>
+            <div class="practical-application-block">
+                <h3><span data-lang="en">{{ t_en.labels.when_to_use }}</span><span data-lang="hi">{{ t_hi.labels.when_to_use }}</span></h3>
+                <p>{% if page.practical_application.when_to_use.en %}<span data-lang="en">{{ page.practical_application.when_to_use.en }}</span>{% endif %}{% if page.practical_application.when_to_use.hi %}<span data-lang="hi">{{ page.practical_application.when_to_use.hi }}</span>{% endif %}</p>
+            </div>
+
+            {% assign reflection = page.practical_application.reflection %}
+            {% if reflection.en or reflection.hi %}
+            <section class="practical-application-block" aria-labelledby="reflection">
+                <h3 id="reflection"><span data-lang="en">{{ t_en.labels.reflection }}</span><span data-lang="hi">{{ t_hi.labels.reflection }}</span></h3>
+                {% if reflection.en %}
+                <div data-lang="en">
+                    <p>{{ reflection.en | escape }}</p>
+                    <p class="reflection-invitation">{{ t_en.labels.reflection_invitation }}</p>
+                </div>
+                {% endif %}
+                {% if reflection.hi %}
+                <div data-lang="hi">
+                    <p>{{ reflection.hi | escape }}</p>
+                    <p class="reflection-invitation">{{ t_hi.labels.reflection_invitation }}</p>
+                </div>
+                {% endif %}
+            </section>
+            {% endif %}
+        </section>
         {% endif %}
 
         {% comment %} Puranic Context Boxes {% endcomment %}
@@ -276,9 +299,7 @@ layout: default
         {% endif %}
 
         {% unless page.verse_type == "name" %}
-        <hr>
-
-        <p><em><span data-lang="en">{{ t_en.labels.recitation_guidelines }}</span><span data-lang="hi">{{ t_hi.labels.recitation_guidelines }}</span> <a href="{{ '/docs/user-guide' | relative_url }}?lang={{ lang }}"><span data-lang="en">{{ t_en.labels.comprehensive_guide }}</span><span data-lang="hi">{{ t_hi.labels.comprehensive_guide }}</span></a>.</em></p>
+        <p class="verse-guide-note"><em><span data-lang="en">{{ t_en.labels.recitation_guidelines }}</span><span data-lang="hi">{{ t_hi.labels.recitation_guidelines }}</span> <a href="{{ '/docs/user-guide' | relative_url }}?lang={{ lang }}"><span data-lang="en">{{ t_en.labels.comprehensive_guide }}</span><span data-lang="hi">{{ t_hi.labels.comprehensive_guide }}</span></a>.</em></p>
         {% endunless %}
     </div>
 

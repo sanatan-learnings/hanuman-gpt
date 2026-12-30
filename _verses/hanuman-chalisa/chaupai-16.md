@@ -96,6 +96,9 @@ story:
     सुग्रीव ने किष्किंधा का अपना राज्य पुनः प्राप्त किया। बदले में, सुग्रीव की विशाल
     वानर सेना ने सीता को बचाने की खोज में राम की सहायता की।
 practical_application:
+  reflection:
+    en: "Hanuman Ji brings Sugriv and Shri Ram together. When has someone made a helpful introduction for you, and what became possible because of it?"
+    hi: "हनुमान जी सुग्रीव और श्रीराम को मिलाते हैं। कब किसी ने आपका परिचय ऐसे व्यक्ति से कराया जिसकी मदद से आपके लिए कोई नई राह खुली?"
   teaching:
     en: Hanuman helps Sugriva find friendship and a path forward. Service can restore another
       person's confidence and connect them with trustworthy support.

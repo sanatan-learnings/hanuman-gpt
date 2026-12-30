@@ -117,6 +117,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Hanuman Ji carries Shri Ram’s ring as he crosses the ocean. What simple reminder could help you hold on to your purpose when a task feels daunting?"
+    hi: "हनुमान जी समुद्र पार करते समय श्रीराम की मुद्रिका साथ रखते हैं। कोई काम कठिन लगे तो कौन-सी छोटी-सी चीज़ आपको अपना उद्देश्य याद दिला सकती है?"
   teaching:
     en: Carrying Rama's ring, Hanuman crosses the ocean with a clear mission. Remembering
       a trusted purpose can help you meet uncertainty with resolve.

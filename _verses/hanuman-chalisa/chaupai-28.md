@@ -112,6 +112,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse makes room for bringing a wish before Hanuman Ji. What does a wish you’re carrying tell you about what matters most to you?"
+    hi: "यह चौपाई अपनी इच्छा हनुमान जी के सामने रखने का अवसर देती है। मन में रखी कोई इच्छा आपको क्या बताती है कि आपके लिए सबसे महत्त्वपूर्ण क्या है?"
   teaching:
     en: Bringing your wishes to Hanuman can be an invitation to examine them honestly. Seek
       outcomes with effort while nurturing gratitude and patience amid uncertainty.

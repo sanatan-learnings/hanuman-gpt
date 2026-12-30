@@ -112,6 +112,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Tulsidas calls himself a servant of Hari and asks Hanuman Ji to dwell in his heart. What would making room for service look like in a part of your day that usually feels like your own?"
+    hi: "तुलसीदास स्वयं को हरि का सेवक कहते हैं और हनुमान जी से हृदय में बसने की विनती करते हैं। दिन के किसी ऐसे हिस्से में, जो आम तौर पर आपका अपना होता है, सेवा के लिए जगह कैसे बन सकती है?"
   teaching:
     en: Tulsidas asks Hanuman to dwell in his heart. Carry that invitation into your choices
       so that devotion finds expression in humility, truth, and service.

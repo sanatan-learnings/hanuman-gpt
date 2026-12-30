@@ -97,6 +97,9 @@ story:
     ला दिए। इस निर्णायक कार्य ने लक्ष्मण की जान बचाई और समर्पण के माध्यम से समस्या-समाधान
     का उदाहरण प्रस्तुत किया।
 practical_application:
+  reflection:
+    en: "Hanuman Ji brings Sanjivani when Lakshman needs it most. When has someone noticed what you needed and helped at just the right moment?"
+    hi: "जब लक्ष्मण को सबसे ज़्यादा ज़रूरत थी, हनुमान जी संजीवनी लाए। आपके जीवन में कब किसी ने आपकी ज़रूरत समझकर ठीक समय पर मदद की?"
   teaching:
     en: Hanuman's effort to save Lakshmana joins devotion with timely care. Compassion becomes
       service when you respond to another person's real needs.

@@ -107,6 +107,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Even in his fierce form, Hanuman Ji stays focused on Shri Ram’s work. When you need to stand up against harm, what helps you remember the purpose of speaking up?"
+    hi: "प्रचंड रूप में भी हनुमान जी का ध्यान श्रीराम के कार्य पर रहता है। जब आपको किसी नुकसान या अन्याय के विरुद्ध बोलना हो, तो अपना उद्देश्य याद रखने में क्या मदद करता है?"
   teaching:
     en: Hanuman's fierce action serves Rama's work. In daily life, let courage confront harmful
       conduct while keeping anger from becoming the purpose of your actions.

@@ -25,6 +25,8 @@ labels:
   audio_description: "Listen to AI-generated pronunciation guides in full speed (natural pace) or slow speed (for learning)."
   key_teaching: "Key Teaching"
   when_to_use: "When to Use This Verse"
+  reflection: "Reflection"
+  reflection_invitation: "Consider this privately or discuss it with someone."
   phonetic_breakdown: "Phonetic Breakdown"
   key_words: "Key words and their pronunciation"
   guide_link: "For general recitation tips and guidelines, see the"

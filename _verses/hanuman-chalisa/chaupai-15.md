@@ -91,6 +91,9 @@ story:
     करते हैं। यह शिक्षा विभिन्न शास्त्रों में प्रकट होती है - दिव्य हमेशा हमारी वर्णन
     करने की क्षमता से अधिक है। हनुमान की महिमा गाई जाती है लेकिन कभी समाप्त नहीं होती।
 practical_application:
+  reflection:
+    en: "The poet wonders how anyone could fully describe Hanuman Ji’s glory. What good deed have you found hard to put into words, and what made it hard to describe?"
+    hi: "कवि पूछते हैं कि हनुमान जी की महिमा का पूरा वर्णन कौन कर सकता है। किस अच्छे काम को शब्दों में व्यक्त करना आपको कठिन लगा, और क्यों?"
   teaching:
     en: The limits of praise invite humility about what words and judgments can capture. Give
       sincere service room to speak through action.

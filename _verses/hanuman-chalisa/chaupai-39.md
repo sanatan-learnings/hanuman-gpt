@@ -109,6 +109,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "The verse invokes Shiva as witness to the fruit of reciting the Chalisa. What quiet change in your conduct would tell you a practice is bearing fruit?"
+    hi: "यह चौपाई चालीसा-पाठ के फल के लिए शिव को साक्षी मानती है। अपने व्यवहार में कौन-सा छोटा बदलाव देखकर आपको लगेगा कि कोई अभ्यास फल दे रहा है?"
   teaching:
     en: The verse affirms faith in the fruit of reading the Chalisa. In daily practice, attend
       to whether devotion is nurturing honesty, steadiness, and compassionate action.

@@ -103,6 +103,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse expresses the hope of staying close to Shri Ram at the end of life. What part of that hope, or of your own deepest commitments, would you like to see reflected in how you live now?"
+    hi: "यह चौपाई जीवन के अंत में भी श्रीराम के निकट रहने की आशा व्यक्त करती है। उस आशा की या अपनी किसी गहरी निष्ठा की कौन-सी झलक आप आज के जीवन में देखना चाहेंगे?"
   teaching:
     en: This verse expresses the devotee's hope of remaining close to Rama beyond death. It
       also invites a life shaped by the values you wish to hold at its end.

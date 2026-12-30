@@ -100,6 +100,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "Tulsidas asks Hanuman Ji for grace like a teacher’s. What is one thing you are ready to learn from someone who can correct you with kindness?"
+    hi: "तुलसीदास हनुमान जी से गुरु जैसी कृपा माँगते हैं। जो व्यक्ति स्नेह से आपकी भूल बता सके, उससे आप कौन-सी बात सीखने के लिए तैयार हैं?"
   teaching:
     en: Asking Hanuman for a teacher's grace includes openness to correction. Growth begins
       when you can recognize a habit that needs patient attention.

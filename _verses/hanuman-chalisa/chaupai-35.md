@@ -119,6 +119,9 @@ story:
 
     '
 practical_application:
+  reflection:
+    en: "This verse finds a steady center in serving Hanuman Ji. What single practice do you return to when your attention feels pulled in many directions?"
+    hi: "यह चौपाई हनुमान जी की सेवा में मन टिकाने का भाव रखती है। जब आपका ध्यान कई दिशाओं में खिंचता है, तो आप किस एक अभ्यास की ओर लौटते हैं?"
   teaching:
     en: Steadfast devotion can give a restless mind a familiar center. Cultivate your relationship
       with Hanuman while honoring the sincerity of other people's worship.

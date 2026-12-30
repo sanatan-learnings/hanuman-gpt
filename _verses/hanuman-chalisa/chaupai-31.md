@@ -107,6 +107,9 @@ story:
     देवताओं में अद्वितीय बनाता है - वे सांसारिक सफलता और आध्यात्मिक प्राप्ति दोनों
     प्रदान कर सकते हैं।
 practical_application:
+  reflection:
+    en: "Sita Ji’s boon associates Hanuman Ji with remarkable abilities and treasures. If you gained an ability or resource you value, what would make sharing it feel worthwhile?"
+    hi: "सीता जी के वरदान से हनुमान जी सिद्धियाँ और निधियाँ देने वाले माने जाते हैं। यदि आपको कोई प्रिय क्षमता या साधन मिले, तो उसे बाँटना किस बात से सार्थक लगेगा?"
   teaching:
     en: The gifts associated with Hanuman invite reflection on responsible stewardship. Let
       ability, wealth, and influence remain joined to humility and generosity.

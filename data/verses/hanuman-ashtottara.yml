@@ -1,0 +1,982 @@
+_meta:
+  collection: hanuman-ashtottara
+  source: https://unpkg.com/hindu-devotional-texts@0.8.0/src/ashtottara/hanuman.ts
+  source_file: data/sources/hanuman-ashtottara.txt
+  source_language: sa
+  source_text_license: MIT
+  source_attribution: Ishank Gupta and contributors to hindu-devotional-texts, v0.8.0
+  counts:
+    name: 108
+  sequence:
+  - name-01
+  - name-02
+  - name-03
+  - name-04
+  - name-05
+  - name-06
+  - name-07
+  - name-08
+  - name-09
+  - name-10
+  - name-11
+  - name-12
+  - name-13
+  - name-14
+  - name-15
+  - name-16
+  - name-17
+  - name-18
+  - name-19
+  - name-20
+  - name-21
+  - name-22
+  - name-23
+  - name-24
+  - name-25
+  - name-26
+  - name-27
+  - name-28
+  - name-29
+  - name-30
+  - name-31
+  - name-32
+  - name-33
+  - name-34
+  - name-35
+  - name-36
+  - name-37
+  - name-38
+  - name-39
+  - name-40
+  - name-41
+  - name-42
+  - name-43
+  - name-44
+  - name-45
+  - name-46
+  - name-47
+  - name-48
+  - name-49
+  - name-50
+  - name-51
+  - name-52
+  - name-53
+  - name-54
+  - name-55
+  - name-56
+  - name-57
+  - name-58
+  - name-59
+  - name-60
+  - name-61
+  - name-62
+  - name-63
+  - name-64
+  - name-65
+  - name-66
+  - name-67
+  - name-68
+  - name-69
+  - name-70
+  - name-71
+  - name-72
+  - name-73
+  - name-74
+  - name-75
+  - name-76
+  - name-77
+  - name-78
+  - name-79
+  - name-80
+  - name-81
+  - name-82
+  - name-83
+  - name-84
+  - name-85
+  - name-86
+  - name-87
+  - name-88
+  - name-89
+  - name-90
+  - name-91
+  - name-92
+  - name-93
+  - name-94
+  - name-95
+  - name-96
+  - name-97
+  - name-98
+  - name-99
+  - name-100
+  - name-101
+  - name-102
+  - name-103
+  - name-104
+  - name-105
+  - name-106
+  - name-107
+  - name-108
+name-01:
+  devanagari: ॐ आञ्जनेयाय नमः
+  transliteration: oṃ āñjaneyāya namaḥ
+  verse_type: name
+  source_number: '1'
+  source_lines:
+  - 12
+  - 12
+name-02:
+  devanagari: ॐ महावीराय नमः
+  transliteration: oṃ mahāvīrāya namaḥ
+  verse_type: name
+  source_number: '2'
+  source_lines:
+  - 13
+  - 13
+name-03:
+  devanagari: ॐ हनूमते नमः
+  transliteration: oṃ hanūmate namaḥ
+  verse_type: name
+  source_number: '3'
+  source_lines:
+  - 14
+  - 14
+name-04:
+  devanagari: ॐ मारुतात्मजाय नमः
+  transliteration: oṃ mārutātmajāya namaḥ
+  verse_type: name
+  source_number: '4'
+  source_lines:
+  - 15
+  - 15
+name-05:
+  devanagari: ॐ तत्त्वज्ञानप्रदाय नमः
+  transliteration: oṃ tattvajñānapradāya namaḥ
+  verse_type: name
+  source_number: '5'
+  source_lines:
+  - 16
+  - 16
+name-06:
+  devanagari: ॐ सीतादेवीमुद्राप्रदायकाय नमः
+  transliteration: oṃ sītādevīmudrāpradāyakāya namaḥ
+  verse_type: name
+  source_number: '6'
+  source_lines:
+  - 17
+  - 17
+name-07:
+  devanagari: ॐ अशोकवनिकाच्छेत्रे नमः
+  transliteration: oṃ aśokavanikācchetre namaḥ
+  verse_type: name
+  source_number: '7'
+  source_lines:
+  - 18
+  - 18
+name-08:
+  devanagari: ॐ सर्वमायाविभञ्जनाय नमः
+  transliteration: oṃ sarvamāyāvibhañjanāya namaḥ
+  verse_type: name
+  source_number: '8'
+  source_lines:
+  - 19
+  - 19
+name-09:
+  devanagari: ॐ सर्वबन्धविमोक्त्रे नमः
+  transliteration: oṃ sarvabandhavimoktre namaḥ
+  verse_type: name
+  source_number: '9'
+  source_lines:
+  - 20
+  - 20
+name-10:
+  devanagari: ॐ रक्षोविध्वंसकारकाय नमः
+  transliteration: oṃ rakṣovidhvaṃsakārakāya namaḥ
+  verse_type: name
+  source_number: '10'
+  source_lines:
+  - 21
+  - 21
+name-11:
+  devanagari: ॐ परविद्यापरिहर्त्रे नमः
+  transliteration: oṃ paravidyāparihartre namaḥ
+  verse_type: name
+  source_number: '11'
+  source_lines:
+  - 22
+  - 22
+name-12:
+  devanagari: ॐ परशौर्यविनाशनाय नमः
+  transliteration: oṃ paraśauryavināśanāya namaḥ
+  verse_type: name
+  source_number: '12'
+  source_lines:
+  - 23
+  - 23
+name-13:
+  devanagari: ॐ परमन्त्रनिराकर्त्रे नमः
+  transliteration: oṃ paramantranirākartre namaḥ
+  verse_type: name
+  source_number: '13'
+  source_lines:
+  - 24
+  - 24
+name-14:
+  devanagari: ॐ परयन्त्रप्रभेदकाय नमः
+  transliteration: oṃ parayantraprabhedakāya namaḥ
+  verse_type: name
+  source_number: '14'
+  source_lines:
+  - 25
+  - 25
+name-15:
+  devanagari: ॐ सर्वग्रहविनाशकाय नमः
+  transliteration: oṃ sarvagrahavināśakāya namaḥ
+  verse_type: name
+  source_number: '15'
+  source_lines:
+  - 26
+  - 26
+name-16:
+  devanagari: ॐ भीमसेनसहाय्यकृते नमः
+  transliteration: oṃ bhīmasenasahāyyakṛte namaḥ
+  verse_type: name
+  source_number: '16'
+  source_lines:
+  - 27
+  - 27
+name-17:
+  devanagari: ॐ सर्वदुःखहराय नमः
+  transliteration: oṃ sarvaduḥkhaharāya namaḥ
+  verse_type: name
+  source_number: '17'
+  source_lines:
+  - 28
+  - 28
+name-18:
+  devanagari: ॐ सर्वलोकचारिणे नमः
+  transliteration: oṃ sarvalokacāriṇe namaḥ
+  verse_type: name
+  source_number: '18'
+  source_lines:
+  - 29
+  - 29
+name-19:
+  devanagari: ॐ मनोजवाय नमः
+  transliteration: oṃ manojavāya namaḥ
+  verse_type: name
+  source_number: '19'
+  source_lines:
+  - 30
+  - 30
+name-20:
+  devanagari: ॐ पारिजातद्रुमूलस्थाय नमः
+  transliteration: oṃ pārijātadrumūlasthāya namaḥ
+  verse_type: name
+  source_number: '20'
+  source_lines:
+  - 31
+  - 31
+name-21:
+  devanagari: ॐ सर्वमन्त्रस्वरूपवते नमः
+  transliteration: oṃ sarvamantrasvarūpavate namaḥ
+  verse_type: name
+  source_number: '21'
+  source_lines:
+  - 32
+  - 32
+name-22:
+  devanagari: ॐ सर्वतन्त्रस्वरूपिणे नमः
+  transliteration: oṃ sarvatantrasvarūpiṇe namaḥ
+  verse_type: name
+  source_number: '22'
+  source_lines:
+  - 33
+  - 33
+name-23:
+  devanagari: ॐ सर्वयन्त्रात्मकाय नमः
+  transliteration: oṃ sarvayantrātmakāya namaḥ
+  verse_type: name
+  source_number: '23'
+  source_lines:
+  - 34
+  - 34
+name-24:
+  devanagari: ॐ कपीश्वराय नमः
+  transliteration: oṃ kapīśvarāya namaḥ
+  verse_type: name
+  source_number: '24'
+  source_lines:
+  - 35
+  - 35
+name-25:
+  devanagari: ॐ महाकायाय नमः
+  transliteration: oṃ mahākāyāya namaḥ
+  verse_type: name
+  source_number: '25'
+  source_lines:
+  - 36
+  - 36
+name-26:
+  devanagari: ॐ सर्वरोगहराय नमः
+  transliteration: oṃ sarvarogaharāya namaḥ
+  verse_type: name
+  source_number: '26'
+  source_lines:
+  - 37
+  - 37
+name-27:
+  devanagari: ॐ प्रभवे नमः
+  transliteration: oṃ prabhave namaḥ
+  verse_type: name
+  source_number: '27'
+  source_lines:
+  - 38
+  - 38
+name-28:
+  devanagari: ॐ बलसिद्धिकराय नमः
+  transliteration: oṃ balasiddhikarāya namaḥ
+  verse_type: name
+  source_number: '28'
+  source_lines:
+  - 39
+  - 39
+name-29:
+  devanagari: ॐ सर्वविद्यासम्पत्प्रदायकाय नमः
+  transliteration: oṃ sarvavidyāsampatpradāyakāya namaḥ
+  verse_type: name
+  source_number: '29'
+  source_lines:
+  - 40
+  - 40
+name-30:
+  devanagari: ॐ कपिसेनानायकाय नमः
+  transliteration: oṃ kapisenānāyakāya namaḥ
+  verse_type: name
+  source_number: '30'
+  source_lines:
+  - 41
+  - 41
+name-31:
+  devanagari: ॐ भविष्यच्चतुराननाय नमः
+  transliteration: oṃ bhaviṣyaccaturānanāya namaḥ
+  verse_type: name
+  source_number: '31'
+  source_lines:
+  - 42
+  - 42
+name-32:
+  devanagari: ॐ कुमारब्रह्मचारिणे नमः
+  transliteration: oṃ kumārabrahmacāriṇe namaḥ
+  verse_type: name
+  source_number: '32'
+  source_lines:
+  - 43
+  - 43
+name-33:
+  devanagari: ॐ रत्नकुण्डलदीप्तिमते नमः
+  transliteration: oṃ ratnakuṇḍaladīptimate namaḥ
+  verse_type: name
+  source_number: '33'
+  source_lines:
+  - 44
+  - 44
+name-34:
+  devanagari: ॐ चञ्चलद्वालसन्नद्धलम्बमानशिखोज्ज्वलाय नमः
+  transliteration: oṃ cañcaladvālasannaddhalambamānaśikhojjvalāya namaḥ
+  verse_type: name
+  source_number: '34'
+  source_lines:
+  - 45
+  - 45
+name-35:
+  devanagari: ॐ गन्धर्वविद्यातत्त्वज्ञाय नमः
+  transliteration: oṃ gandharvavidyātattvajñāya namaḥ
+  verse_type: name
+  source_number: '35'
+  source_lines:
+  - 46
+  - 46
+name-36:
+  devanagari: ॐ महाबलपराक्रमाय नमः
+  transliteration: oṃ mahābalaparākramāya namaḥ
+  verse_type: name
+  source_number: '36'
+  source_lines:
+  - 47
+  - 47
+name-37:
+  devanagari: ॐ कारागृहविमोक्त्रे नमः
+  transliteration: oṃ kārāgṛhavimoktre namaḥ
+  verse_type: name
+  source_number: '37'
+  source_lines:
+  - 48
+  - 48
+name-38:
+  devanagari: ॐ शृङ्खलाबन्धमोचकाय नमः
+  transliteration: oṃ śṛṅkhalābandhamocakāya namaḥ
+  verse_type: name
+  source_number: '38'
+  source_lines:
+  - 49
+  - 49
+name-39:
+  devanagari: ॐ सागरोत्तारकाय नमः
+  transliteration: oṃ sāgarottārakāya namaḥ
+  verse_type: name
+  source_number: '39'
+  source_lines:
+  - 50
+  - 50
+name-40:
+  devanagari: ॐ प्राज्ञाय नमः
+  transliteration: oṃ prājñāya namaḥ
+  verse_type: name
+  source_number: '40'
+  source_lines:
+  - 51
+  - 51
+name-41:
+  devanagari: ॐ रामदूताय नमः
+  transliteration: oṃ rāmadūtāya namaḥ
+  verse_type: name
+  source_number: '41'
+  source_lines:
+  - 52
+  - 52
+name-42:
+  devanagari: ॐ प्रतापवते नमः
+  transliteration: oṃ pratāpavate namaḥ
+  verse_type: name
+  source_number: '42'
+  source_lines:
+  - 53
+  - 53
+name-43:
+  devanagari: ॐ वानराय नमः
+  transliteration: oṃ vānarāya namaḥ
+  verse_type: name
+  source_number: '43'
+  source_lines:
+  - 54
+  - 54
+name-44:
+  devanagari: ॐ केसरीसूनवे नमः
+  transliteration: oṃ kesarīsūnave namaḥ
+  verse_type: name
+  source_number: '44'
+  source_lines:
+  - 55
+  - 55
+name-45:
+  devanagari: ॐ सीताशोकनिवारणाय नमः
+  transliteration: oṃ sītāśokanivāraṇāya namaḥ
+  verse_type: name
+  source_number: '45'
+  source_lines:
+  - 56
+  - 56
+name-46:
+  devanagari: ॐ अञ्जनागर्भसम्भूताय नमः
+  transliteration: oṃ añjanāgarbhasambhūtāya namaḥ
+  verse_type: name
+  source_number: '46'
+  source_lines:
+  - 57
+  - 57
+name-47:
+  devanagari: ॐ बालार्कसदृशाननाय नमः
+  transliteration: oṃ bālārkasadṛśānanāya namaḥ
+  verse_type: name
+  source_number: '47'
+  source_lines:
+  - 58
+  - 58
+name-48:
+  devanagari: ॐ विभीषणप्रियकराय नमः
+  transliteration: oṃ vibhīṣaṇapriyakarāya namaḥ
+  verse_type: name
+  source_number: '48'
+  source_lines:
+  - 59
+  - 59
+name-49:
+  devanagari: ॐ दशग्रीवकुलान्तकाय नमः
+  transliteration: oṃ daśagrīvakulāntakāya namaḥ
+  verse_type: name
+  source_number: '49'
+  source_lines:
+  - 60
+  - 60
+name-50:
+  devanagari: ॐ लक्ष्मणप्राणदात्रे नमः
+  transliteration: oṃ lakṣmaṇaprāṇadātre namaḥ
+  verse_type: name
+  source_number: '50'
+  source_lines:
+  - 61
+  - 61
+name-51:
+  devanagari: ॐ वज्रकायाय नमः
+  transliteration: oṃ vajrakāyāya namaḥ
+  verse_type: name
+  source_number: '51'
+  source_lines:
+  - 62
+  - 62
+name-52:
+  devanagari: ॐ महाद्युतये नमः
+  transliteration: oṃ mahādyutaye namaḥ
+  verse_type: name
+  source_number: '52'
+  source_lines:
+  - 63
+  - 63
+name-53:
+  devanagari: ॐ चिरञ्जीविने नमः
+  transliteration: oṃ cirañjīvine namaḥ
+  verse_type: name
+  source_number: '53'
+  source_lines:
+  - 64
+  - 64
+name-54:
+  devanagari: ॐ रामभक्ताय नमः
+  transliteration: oṃ rāmabhaktāya namaḥ
+  verse_type: name
+  source_number: '54'
+  source_lines:
+  - 65
+  - 65
+name-55:
+  devanagari: ॐ दैत्यकार्यविघातकाय नमः
+  transliteration: oṃ daityakāryavighātakāya namaḥ
+  verse_type: name
+  source_number: '55'
+  source_lines:
+  - 66
+  - 66
+name-56:
+  devanagari: ॐ अक्षहन्त्रे नमः
+  transliteration: oṃ akṣahantre namaḥ
+  verse_type: name
+  source_number: '56'
+  source_lines:
+  - 67
+  - 67
+name-57:
+  devanagari: ॐ काञ्चनाभाय नमः
+  transliteration: oṃ kāñcanābhāya namaḥ
+  verse_type: name
+  source_number: '57'
+  source_lines:
+  - 68
+  - 68
+name-58:
+  devanagari: ॐ पञ्चवक्त्राय नमः
+  transliteration: oṃ pañcavaktrāya namaḥ
+  verse_type: name
+  source_number: '58'
+  source_lines:
+  - 69
+  - 69
+name-59:
+  devanagari: ॐ महातपसे नमः
+  transliteration: oṃ mahātapase namaḥ
+  verse_type: name
+  source_number: '59'
+  source_lines:
+  - 70
+  - 70
+name-60:
+  devanagari: ॐ लङ्किणीभञ्जनाय नमः
+  transliteration: oṃ laṅkiṇībhañjanāya namaḥ
+  verse_type: name
+  source_number: '60'
+  source_lines:
+  - 71
+  - 71
+name-61:
+  devanagari: ॐ श्रीमते नमः
+  transliteration: oṃ śrīmate namaḥ
+  verse_type: name
+  source_number: '61'
+  source_lines:
+  - 72
+  - 72
+name-62:
+  devanagari: ॐ सिंहिकाप्राणभञ्जनाय नमः
+  transliteration: oṃ siṃhikāprāṇabhañjanāya namaḥ
+  verse_type: name
+  source_number: '62'
+  source_lines:
+  - 73
+  - 73
+name-63:
+  devanagari: ॐ गन्धमादनशैलस्थाय नमः
+  transliteration: oṃ gandhamādanaśailasthāya namaḥ
+  verse_type: name
+  source_number: '63'
+  source_lines:
+  - 74
+  - 74
+name-64:
+  devanagari: ॐ लङ्कापुरविदाहकाय नमः
+  transliteration: oṃ laṅkāpuravidāhakāya namaḥ
+  verse_type: name
+  source_number: '64'
+  source_lines:
+  - 75
+  - 75
+name-65:
+  devanagari: ॐ सुग्रीवसचिवाय नमः
+  transliteration: oṃ sugrīvasacivāya namaḥ
+  verse_type: name
+  source_number: '65'
+  source_lines:
+  - 76
+  - 76
+name-66:
+  devanagari: ॐ धीराय नमः
+  transliteration: oṃ dhīrāya namaḥ
+  verse_type: name
+  source_number: '66'
+  source_lines:
+  - 77
+  - 77
+name-67:
+  devanagari: ॐ शूराय नमः
+  transliteration: oṃ śūrāya namaḥ
+  verse_type: name
+  source_number: '67'
+  source_lines:
+  - 78
+  - 78
+name-68:
+  devanagari: ॐ दैत्यकुलान्तकाय नमः
+  transliteration: oṃ daityakulāntakāya namaḥ
+  verse_type: name
+  source_number: '68'
+  source_lines:
+  - 79
+  - 79
+name-69:
+  devanagari: ॐ सुरार्चिताय नमः
+  transliteration: oṃ surārcitāya namaḥ
+  verse_type: name
+  source_number: '69'
+  source_lines:
+  - 80
+  - 80
+name-70:
+  devanagari: ॐ महातेजसे नमः
+  transliteration: oṃ mahātejase namaḥ
+  verse_type: name
+  source_number: '70'
+  source_lines:
+  - 81
+  - 81
+name-71:
+  devanagari: ॐ रामचूडामणिप्रदाय नमः
+  transliteration: oṃ rāmacūḍāmaṇipradāya namaḥ
+  verse_type: name
+  source_number: '71'
+  source_lines:
+  - 82
+  - 82
+name-72:
+  devanagari: ॐ कामरूपिणे नमः
+  transliteration: oṃ kāmarūpiṇe namaḥ
+  verse_type: name
+  source_number: '72'
+  source_lines:
+  - 83
+  - 83
+name-73:
+  devanagari: ॐ पिङ्गलाक्षाय नमः
+  transliteration: oṃ piṅgalākṣāya namaḥ
+  verse_type: name
+  source_number: '73'
+  source_lines:
+  - 84
+  - 84
+name-74:
+  devanagari: ॐ वार्धिमैनाकपूजिताय नमः
+  transliteration: oṃ vārdhimainākapūjitāya namaḥ
+  verse_type: name
+  source_number: '74'
+  source_lines:
+  - 85
+  - 85
+name-75:
+  devanagari: ॐ कबलीकृतमार्ताण्डमण्डलाय नमः
+  transliteration: oṃ kabalīkṛtamārtāṇḍamaṇḍalāya namaḥ
+  verse_type: name
+  source_number: '75'
+  source_lines:
+  - 86
+  - 86
+name-76:
+  devanagari: ॐ विजितेन्द्रियाय नमः
+  transliteration: oṃ vijitendriyāya namaḥ
+  verse_type: name
+  source_number: '76'
+  source_lines:
+  - 87
+  - 87
+name-77:
+  devanagari: ॐ रामसुग्रीवसन्धात्रे नमः
+  transliteration: oṃ rāmasugrīvasandhātre namaḥ
+  verse_type: name
+  source_number: '77'
+  source_lines:
+  - 88
+  - 88
+name-78:
+  devanagari: ॐ महिरावणमर्दनाय नमः
+  transliteration: oṃ mahirāvaṇamardanāya namaḥ
+  verse_type: name
+  source_number: '78'
+  source_lines:
+  - 89
+  - 89
+name-79:
+  devanagari: ॐ स्फटिकाभाय नमः
+  transliteration: oṃ sphaṭikābhāya namaḥ
+  verse_type: name
+  source_number: '79'
+  source_lines:
+  - 90
+  - 90
+name-80:
+  devanagari: ॐ वागधीशाय नमः
+  transliteration: oṃ vāgadhīśāya namaḥ
+  verse_type: name
+  source_number: '80'
+  source_lines:
+  - 91
+  - 91
+name-81:
+  devanagari: ॐ नवव्याकृतिपण्डिताय नमः
+  transliteration: oṃ navavyākṛtipaṇḍitāya namaḥ
+  verse_type: name
+  source_number: '81'
+  source_lines:
+  - 92
+  - 92
+name-82:
+  devanagari: ॐ चतुर्बाहवे नमः
+  transliteration: oṃ caturbāhave namaḥ
+  verse_type: name
+  source_number: '82'
+  source_lines:
+  - 93
+  - 93
+name-83:
+  devanagari: ॐ दीनबन्धवे नमः
+  transliteration: oṃ dīnabandhave namaḥ
+  verse_type: name
+  source_number: '83'
+  source_lines:
+  - 94
+  - 94
+name-84:
+  devanagari: ॐ महात्मने नमः
+  transliteration: oṃ mahātmane namaḥ
+  verse_type: name
+  source_number: '84'
+  source_lines:
+  - 95
+  - 95
+name-85:
+  devanagari: ॐ भक्तवत्सलाय नमः
+  transliteration: oṃ bhaktavatsalāya namaḥ
+  verse_type: name
+  source_number: '85'
+  source_lines:
+  - 96
+  - 96
+name-86:
+  devanagari: ॐ सञ्जीवननगाहर्त्रे नमः
+  transliteration: oṃ sañjīvananagāhartre namaḥ
+  verse_type: name
+  source_number: '86'
+  source_lines:
+  - 97
+  - 97
+name-87:
+  devanagari: ॐ शुचये नमः
+  transliteration: oṃ śucaye namaḥ
+  verse_type: name
+  source_number: '87'
+  source_lines:
+  - 98
+  - 98
+name-88:
+  devanagari: ॐ वाग्मिने नमः
+  transliteration: oṃ vāgmine namaḥ
+  verse_type: name
+  source_number: '88'
+  source_lines:
+  - 99
+  - 99
+name-89:
+  devanagari: ॐ धृतव्रताय नमः
+  transliteration: oṃ dhṛtavratāya namaḥ
+  verse_type: name
+  source_number: '89'
+  source_lines:
+  - 100
+  - 100
+name-90:
+  devanagari: ॐ कालनेमिप्रमथनाय नमः
+  transliteration: oṃ kālanemipramathanāya namaḥ
+  verse_type: name
+  source_number: '90'
+  source_lines:
+  - 101
+  - 101
+name-91:
+  devanagari: ॐ हरिमर्कटमर्कटाय नमः
+  transliteration: oṃ harimarkaṭamarkaṭāya namaḥ
+  verse_type: name
+  source_number: '91'
+  source_lines:
+  - 102
+  - 102
+name-92:
+  devanagari: ॐ दान्ताय नमः
+  transliteration: oṃ dāntāya namaḥ
+  verse_type: name
+  source_number: '92'
+  source_lines:
+  - 103
+  - 103
+name-93:
+  devanagari: ॐ शान्ताय नमः
+  transliteration: oṃ śāntāya namaḥ
+  verse_type: name
+  source_number: '93'
+  source_lines:
+  - 104
+  - 104
+name-94:
+  devanagari: ॐ प्रसन्नात्मने नमः
+  transliteration: oṃ prasannātmane namaḥ
+  verse_type: name
+  source_number: '94'
+  source_lines:
+  - 105
+  - 105
+name-95:
+  devanagari: ॐ दशकण्ठमदापहाय नमः
+  transliteration: oṃ daśakaṇṭhamadāpahāya namaḥ
+  verse_type: name
+  source_number: '95'
+  source_lines:
+  - 106
+  - 106
+name-96:
+  devanagari: ॐ योगिने नमः
+  transliteration: oṃ yogine namaḥ
+  verse_type: name
+  source_number: '96'
+  source_lines:
+  - 107
+  - 107
+name-97:
+  devanagari: ॐ रामकथालोलाय नमः
+  transliteration: oṃ rāmakathālolāya namaḥ
+  verse_type: name
+  source_number: '97'
+  source_lines:
+  - 108
+  - 108
+name-98:
+  devanagari: ॐ सीतान्वेषणपण्डिताय नमः
+  transliteration: oṃ sītānveṣaṇapaṇḍitāya namaḥ
+  verse_type: name
+  source_number: '98'
+  source_lines:
+  - 109
+  - 109
+name-99:
+  devanagari: ॐ वज्रदंष्ट्राय नमः
+  transliteration: oṃ vajradaṃṣṭrāya namaḥ
+  verse_type: name
+  source_number: '99'
+  source_lines:
+  - 110
+  - 110
+name-100:
+  devanagari: ॐ वज्रनखाय नमः
+  transliteration: oṃ vajranakhāya namaḥ
+  verse_type: name
+  source_number: '100'
+  source_lines:
+  - 111
+  - 111
+name-101:
+  devanagari: ॐ रुद्रवीर्यसमुद्भवाय नमः
+  transliteration: oṃ rudravīryasamudbhavāya namaḥ
+  verse_type: name
+  source_number: '101'
+  source_lines:
+  - 112
+  - 112
+name-102:
+  devanagari: ॐ इन्द्रजित्प्रहितामोघब्रह्मास्त्रविनिवर्तकाय नमः
+  transliteration: oṃ indrajitprahitāmoghabrahmāstravinivartakāya namaḥ
+  verse_type: name
+  source_number: '102'
+  source_lines:
+  - 113
+  - 113
+name-103:
+  devanagari: ॐ पार्थध्वजाग्रसंवासाय नमः
+  transliteration: oṃ pārthadhvajāgrasaṃvāsāya namaḥ
+  verse_type: name
+  source_number: '103'
+  source_lines:
+  - 114
+  - 114
+name-104:
+  devanagari: ॐ शरपञ्जरभेदकाय नमः
+  transliteration: oṃ śarapañjarabhedakāya namaḥ
+  verse_type: name
+  source_number: '104'
+  source_lines:
+  - 115
+  - 115
+name-105:
+  devanagari: ॐ दशबाहवे नमः
+  transliteration: oṃ daśabāhave namaḥ
+  verse_type: name
+  source_number: '105'
+  source_lines:
+  - 116
+  - 116
+name-106:
+  devanagari: ॐ लोकपूज्याय नमः
+  transliteration: oṃ lokapūjyāya namaḥ
+  verse_type: name
+  source_number: '106'
+  source_lines:
+  - 117
+  - 117
+name-107:
+  devanagari: ॐ जाम्बवत्प्रीतिवर्धनाय नमः
+  transliteration: oṃ jāmbavatprītivardhanāya namaḥ
+  verse_type: name
+  source_number: '107'
+  source_lines:
+  - 118
+  - 118
+name-108:
+  devanagari: ॐ सीतासमेतश्रीरामपादसेवाधुरन्धराय नमः
+  transliteration: oṃ sītāsametaśrīrāmapādasevādhurandharāya namaḥ
+  verse_type: name
+  source_number: '108'
+  source_lines:
+  - 119
+  - 119

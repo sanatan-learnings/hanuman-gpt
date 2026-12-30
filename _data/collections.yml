@@ -1,3 +1,32 @@
+hanuman-ashtottara:
+  key: hanuman-ashtottara
+  name_en: Hanuman Ashtottara Shatanamavali
+  name_hi: हनुमान अष्टोत्तरशतनामावली
+  author_en: Traditional
+  author_hi: पारंपरिक
+  source_language: sa
+  transliteration_scheme: iast
+  canonical_entries: 108
+  count_label_en: names
+  count_label_hi: नाम
+  verse_label_hi: नाम
+  text_only: true
+  search_aliases:
+    - 108 Names of Hanuman
+    - Hanuman 108 Names
+    - Anjaneya Ashtottara Shatanamavali
+    - Hanuman Namavali
+    - हनुमान जी के १०८ नाम
+    - हनुमान के 108 नाम
+    - आञ्जनेय अष्टोत्तरशतनामावली
+    - श्रीमदाञ्जनेयाष्टोत्तरशतनामावलिः
+  description_en: Remember Hanuman Ji’s qualities and deeds through a traditional list of invocations.
+  description_hi: पारंपरिक नामावली के माध्यम से हनुमान जी के गुणों और कार्यों का स्मरण करें।
+  permalink_base: /hanuman-ashtottara/
+  subdirectory: hanuman-ashtottara
+  icon: "📿"
+  enabled: true
+
 hanumat-vandana:
   key: hanumat-vandana
   name_en: Hanumat Vandana

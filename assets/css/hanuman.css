@@ -440,6 +440,24 @@ main {
     margin: 1.5rem 0;
 }
 
+.namavali-list {
+    padding-inline-start: 4ch;
+}
+
+.namavali-list li {
+    border-bottom: 1px solid #dbcbbb;
+    overflow-wrap: anywhere;
+}
+
+.namavali-list a {
+    display: block;
+    padding-block: 0.65rem;
+}
+
+.namavali-gloss {
+    margin-inline-start: 0.45rem;
+}
+
 .verse-navigation h3 {
     color: #ff6b35;
     margin: 2.5rem 0 1.5rem;

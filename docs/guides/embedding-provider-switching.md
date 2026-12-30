@@ -104,6 +104,13 @@ verse-embeddings --multi-collection \
 
 Bedrock generation uses your configured AWS credentials and region. After any generation, verify manifest coverage, dimensions and model metadata before publishing. The runtime's model/index registry does not configure the generation SDK.
 
+For the short invocations in Hanuman Ashtottara Shatanamavali, prepend the
+localized collection heading, a newline, the original Sanskrit invocation and
+a blank line to the SDK's `build_document(verse, lang)` output. Use
+`Hanuman Ashtottara Shatanamavali (108 Names of Hanuman)` for English and
+`हनुमान अष्टोत्तरशतनामावली (हनुमान जी के १०८ नाम)` for Hindi. Both enabled
+providers use this input.
+
 ## Local verification and rollout
 
 Run `node --test tests/*.test.mjs` (Node 22+) and serve Jekyll using the [local Worker instructions](chat-provider-switching.md). In `/guidance/?lang=en`, verify the separate selectors, matching index loading, saved choices and Hindi interface. One available model currently appears under each provider; the selector supports additional registered models.

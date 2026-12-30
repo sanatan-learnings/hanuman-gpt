@@ -5,6 +5,15 @@ layout: default
 {% assign t = site.data.translations.en %}
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
+{% assign collection_url = site.data.collections[page.collection_key].permalink_base %}
+{% assign directory_label_en = t_en.nav.home %}
+{% assign directory_label_hi = t_hi.nav.home %}
+{% assign bottom_directory_url = '/' %}
+{% if page.verse_type == "name" %}
+    {% assign directory_label_en = 'All names' %}
+    {% assign directory_label_hi = 'सभी नाम' %}
+    {% assign bottom_directory_url = collection_url %}
+{% endif %}
 
 <article class="verse-container">
     <nav class="verse-nav">
@@ -16,8 +25,8 @@ layout: default
         <span class="nav-button prev disabled">← <span data-lang="en">{{ t_en.nav.previous }}</span><span data-lang="hi">{{ t_hi.nav.previous }}</span></span>
         {% endif %}
 
-        <a href="{{ site.data.collections[page.collection_key].permalink_base | relative_url }}?lang={{ lang }}" class="nav-button home" title="{{ t.nav.home }}">
-            ☰ <span data-lang="en">{{ t_en.nav.home }}</span><span data-lang="hi">{{ t_hi.nav.home }}</span>
+        <a href="{{ collection_url | relative_url }}?lang={{ lang }}" class="nav-button home" title="{{ directory_label_en }}">
+            ☰ <span data-lang="en">{{ directory_label_en }}</span><span data-lang="hi">{{ directory_label_hi }}</span>
         </a>
 
         {% if page.next_verse %}
@@ -62,6 +71,9 @@ layout: default
 
     <div class="verse-content">
         <h1><span data-lang="en">{{ page.title_en | default: page.title }}</span><span data-lang="hi">{{ page.title_hi | default: page.title }}</span></h1>
+        {% if page.verse_type == "name" %}
+        <p><span data-lang="en">Name {{ page.verse_number }} of {{ collection_data.canonical_entries }}</span><span data-lang="hi">नाम {{ page.verse_number }} / {{ collection_data.canonical_entries }}</span></p>
+        {% endif %}
 
         {% if page.image %}
         <div class="verse-image-container">
@@ -72,7 +84,10 @@ layout: default
         {% assign original_language_code = page.source_language | default: collection_data.source_language %}
         {% assign original_language = site.data.source-languages[original_language_code] %}
         <h2 id="original-text">
-            {% if original_language %}
+            {% if page.verse_type == "name" %}
+                <span data-lang="en">Original text ({{ original_language.en }})</span>
+                <span data-lang="hi">मूल पाठ ({{ original_language.hi }})</span>
+            {% elsif original_language %}
                 <span data-lang="en">1. Original text ({{ original_language.en }})</span>
                 <span data-lang="hi">1. मूल पाठ ({{ original_language.hi }})</span>
             {% else %}
@@ -82,10 +97,17 @@ layout: default
         </h2>
         <pre{% if original_language_code %} lang="{{ original_language_code | escape }}"{% endif %}>{{ page.devanagari }}</pre>
 
+        {% if page.verse_type == "name" %}
+        <div>
+            <h2 id="transliteration"><span data-lang="en">Roman transliteration (IAST)</span><span data-lang="hi">रोमन लिप्यंतरण (IAST)</span></h2>
+            <pre lang="sa-Latn">{{ page.transliteration }}</pre>
+        </div>
+        {% else %}
         <div data-lang="en">
             <h2 id="transliteration">{{ t_en.sections.transliteration }}</h2>
             <pre>{{ page.transliteration }}</pre>
         </div>
+        {% endif %}
 
         {% assign collection = page.collection_key | default: "hanuman-chalisa" %}
 
@@ -132,14 +154,22 @@ layout: default
             {% endif %}
         </div>
 
+        {% unless page.verse_type == "name" %}
         <h2 id="word-meanings"><span data-lang="en">{{ t_en.sections.word_meanings }}</span><span data-lang="hi">{{ t_hi.sections.word_meanings }}</span></h2>
         <ul>
         {% for item in page.word_meanings %}
             <li><strong>{{ item.word }}</strong> ({{ item.roman }}) - {% if item.meaning.en %}<span data-lang="en">{{ item.meaning.en }}</span><span data-lang="hi">{{ item.meaning.hi }}</span>{% else %}{{ item.meaning }}{% endif %}</li>
         {% endfor %}
         </ul>
+        {% endunless %}
 
-        <h2 id="literal-translation"><span data-lang="en">{{ t_en.sections.literal_translation }}</span><span data-lang="hi">{{ t_hi.sections.literal_translation }}</span></h2>
+        <h2 id="literal-translation">
+            {% if page.verse_type == "name" %}
+            <span data-lang="en">Literal meaning</span><span data-lang="hi">शाब्दिक अर्थ</span>
+            {% else %}
+            <span data-lang="en">{{ t_en.sections.literal_translation }}</span><span data-lang="hi">{{ t_hi.sections.literal_translation }}</span>
+            {% endif %}
+        </h2>
         {% if page.literal_translation.en %}
         <div data-lang="en">
             <p>{{ page.literal_translation.en }}</p>
@@ -151,7 +181,13 @@ layout: default
         </div>
         {% endif %}
 
-        <h2 id="interpretive-meaning"><span data-lang="en">{{ t_en.sections.interpretive_meaning }}</span><span data-lang="hi">{{ t_hi.sections.interpretive_meaning }}</span></h2>
+        <h2 id="interpretive-meaning">
+            {% if page.verse_type == "name" %}
+            <span data-lang="en">About this name</span><span data-lang="hi">इस नाम के बारे में</span>
+            {% else %}
+            <span data-lang="en">{{ t_en.sections.interpretive_meaning }}</span><span data-lang="hi">{{ t_hi.sections.interpretive_meaning }}</span>
+            {% endif %}
+        </h2>
         {% if page.interpretive_meaning.en %}
         <div data-lang="en">
             <p>{{ page.interpretive_meaning.en }}</p>
@@ -163,6 +199,11 @@ layout: default
         </div>
         {% endif %}
 
+        {% if page.verse_type == "name" %}
+        {% if page.context_reference %}
+        <p><a href="{{ page.context_reference.url | escape }}"><span data-lang="en">{{ page.context_reference.en | escape }}</span><span data-lang="hi">{{ page.context_reference.hi | escape }}</span></a></p>
+        {% endif %}
+        {% else %}
         <h2 id="story"><span data-lang="en">{{ page.context_label_en | default: t_en.sections.story }}</span><span data-lang="hi">{{ page.context_label_hi | default: t_hi.sections.story }}</span></h2>
         {% if page.story.en %}
         <div data-lang="en">
@@ -183,6 +224,7 @@ layout: default
         <p><strong><span data-lang="en">{{ t_en.labels.when_to_use }}</span><span data-lang="hi">{{ t_hi.labels.when_to_use }}</span>:</strong><br>
         {% if page.practical_application.when_to_use.en %}<span data-lang="en">{{ page.practical_application.when_to_use.en }}</span>{% endif %}{% if page.practical_application.when_to_use.hi %}<span data-lang="hi">{{ page.practical_application.when_to_use.hi }}</span>{% endif %}
         </p>
+        {% endif %}
 
         {% comment %} Puranic Context Boxes {% endcomment %}
         {% if page.puranic_context %}
@@ -233,9 +275,11 @@ layout: default
         </section>
         {% endif %}
 
+        {% unless page.verse_type == "name" %}
         <hr>
 
         <p><em><span data-lang="en">{{ t_en.labels.recitation_guidelines }}</span><span data-lang="hi">{{ t_hi.labels.recitation_guidelines }}</span> <a href="{{ '/docs/user-guide' | relative_url }}?lang={{ lang }}"><span data-lang="en">{{ t_en.labels.comprehensive_guide }}</span><span data-lang="hi">{{ t_hi.labels.comprehensive_guide }}</span></a>.</em></p>
+        {% endunless %}
     </div>
 
     <nav class="verse-nav bottom">
@@ -245,7 +289,7 @@ layout: default
         <span class="nav-button prev disabled">← <span data-lang="en">{{ t_en.nav.previous }}</span><span data-lang="hi">{{ t_hi.nav.previous }}</span></span>
         {% endif %}
 
-        <a href="{{ '/' | relative_url }}?lang={{ lang }}" class="nav-button home">☰ <span data-lang="en">{{ t_en.nav.home }}</span><span data-lang="hi">{{ t_hi.nav.home }}</span></a>
+        <a href="{{ bottom_directory_url | relative_url }}?lang={{ lang }}" class="nav-button home">☰ <span data-lang="en">{{ directory_label_en }}</span><span data-lang="hi">{{ directory_label_hi }}</span></a>
 
         {% if page.next_verse %}
         <a href="{{ page.next_verse | relative_url }}?lang={{ lang }}" class="nav-button next"><span data-lang="en">{{ t_en.nav.next }}</span><span data-lang="hi">{{ t_hi.nav.next }}</span> →</a>

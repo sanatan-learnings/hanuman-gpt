@@ -98,3 +98,87 @@ test('grounding evaluation uses an external report and the application chat defa
         assert.doesNotMatch(JSON.stringify(report), /synthetic-key/);
     } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+
+test('quality mode abstains without inference for empty evidence and reserves reports before calls', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'hanuman-quality-eval-'));
+    try {
+        mkdirSync(join(dir, 'guidance'));
+        writeFileSync(join(dir, 'guidance/index.html'),
+            'window.GUIDANCE_COLLECTIONS = {};\nwindow.GUIDANCE_CONFIG = {"rerank_enabled":true,"context_verse_limit":6};');
+        const output = join(dir, 'quality.json');
+        const args = ['--import', 'data:text/javascript,' + encodeURIComponent('globalThis.fetch = () => { throw Error("Unexpected inference"); };'),
+            'scripts/evaluate-guidance-grounding.mjs', '--quality', '--site', dir, '--case', 'no-evidence-en',
+            '--repeat', '2', '--output', output];
+        const options = { cwd: new URL('..', import.meta.url), encoding: 'utf8',
+            env: { ...process.env, OPENAI_API_KEY: 'synthetic-key', NVIDIA_API_KEY: 'synthetic-key' } };
+        const result = spawnSync(process.execPath, args, options);
+        assert.equal(result.status, 0, result.stderr);
+        const report = JSON.parse(readFileSync(output, 'utf8'));
+        assert.equal(report.records.length, 2);
+        for (const row of report.records) {
+            assert.equal(row.status, 'contract_pass');
+            assert.equal(row.editorial_review, 'required');
+            assert.deepEqual(row.stages, []);
+            assert.deepEqual(row.evidence, []);
+            assert.deepEqual(row.answer.source_ids, []);
+        }
+        const original = readFileSync(output, 'utf8');
+        const duplicate = spawnSync(process.execPath, args, options);
+        assert.equal(duplicate.status, 1);
+        assert.match(duplicate.stderr, /EEXIST/);
+        assert.equal(readFileSync(output, 'utf8'), original);
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+
+test('quality follow-ups use verified translated background evidence and stop citing it after a topic change', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'hanuman-quality-followup-'));
+    try {
+        const key = 'mahabharata-vana-parva-hanuman', episode = 'bhima-tail-and-humility';
+        const id = `background/${key}/${episode}`;
+        const registry = { [key]: { enabled: true, source_kind: 'background',
+            permalink_base: `/background/${key}/`, episode_ids: [episode] },
+            'hanuman-chalisa': { enabled: true, permalink_base: '/chalisa/', name_en: 'Hanuman Chalisa' } };
+        mkdirSync(join(dir, 'guidance'));
+        writeFileSync(join(dir, 'guidance/index.html'), 'window.GUIDANCE_COLLECTIONS = ' + JSON.stringify(registry)
+            + ';\nwindow.GUIDANCE_CONFIG = {"rerank_enabled":true,"context_verse_limit":6};');
+        for (const language of ['en', 'hi']) {
+            const backgroundDir = join(dir, 'assets/data/background', language, key);
+            const verseDir = join(dir, 'content/v1', language, 'verses/hanuman-chalisa');
+            mkdirSync(backgroundDir, { recursive: true }); mkdirSync(verseDir, { recursive: true });
+            writeFileSync(join(backgroundDir, episode + '.json'), JSON.stringify({ schema_version: '1.0',
+                type: 'background', id, collection: key, language, label: 'Reviewed background',
+                summary: language === 'hi' ? 'विनम्रता की सीख।' : 'A lesson in humility.',
+                original_excerpt: 'Bhima asked to learn.', source_sha256: 'a'.repeat(64),
+                source_url: 'https://example.org/source', canonical_url: `https://hanumanji.ai/background/${key}/${episode}/` }));
+            writeFileSync(join(verseDir, 'chaupai-03.json'), JSON.stringify({ schema_version: '1.0', type: 'verse',
+                id: 'hanuman-chalisa/chaupai-03', collection: 'hanuman-chalisa', language,
+                canonical_url: 'https://hanumanji.ai/chalisa/chaupai-03/', source: { text: 'पाठ' },
+                content: { literal_translation: 'A companion of good thoughts.' } }));
+        }
+        const mock = `globalThis.fetch = async (url, options) => {
+            const messages = JSON.parse(options.body).messages;
+            const question = messages.at(-1).content;
+            if (question.startsWith('How can I') && !messages.some(m => m.role === 'assistant')) throw Error('Missing history');
+            if (question.startsWith('इसे') && !messages[0].content.includes('विनम्रता की सीख।')) throw Error('Stale language');
+            const rank = messages[0].content.includes('Candidate source passages:');
+            const content = rank ? {source_ids: question.includes('dishwasher') ? [] : [${JSON.stringify(id)}]}
+                : {source_ids:[${JSON.stringify(id)}],reflection:question.startsWith('इसे') ? 'विनम्रता से सीखें।' : 'Try learning with humility.',practices:[],uncertainty:''};
+            return Response.json({choices:[{message:{content:JSON.stringify(content)},finish_reason:'stop'}]});
+        };`;
+        const output = join(dir, 'report.json');
+        const result = spawnSync(process.execPath, ['--import', 'data:text/javascript,' + encodeURIComponent(mock),
+            'scripts/evaluate-guidance-grounding.mjs', '--quality', '--site', dir, '--case', 'bhima-followups', '--output', output],
+            { cwd: new URL('..', import.meta.url), encoding: 'utf8',
+                env: { ...process.env, OPENAI_API_KEY: 'synthetic-key', NVIDIA_API_KEY: 'synthetic-key' } });
+        assert.equal(result.status, 0, result.stderr);
+        const rows = JSON.parse(readFileSync(output, 'utf8')).records;
+        assert.equal(rows.length, 4);
+        assert.ok(rows.every(row => row.status === 'contract_pass'));
+        assert.equal(rows[0].sources[0].kind, 'background');
+        assert.equal(rows[2].sources[0].quote, 'विनम्रता की सीख।');
+        assert.deepEqual(rows[3].answer.source_ids, []);
+        assert.equal(rows[3].stages.length, 1);
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+});

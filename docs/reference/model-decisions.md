@@ -18,8 +18,10 @@ Decisions are workflow-specific; procedures and detailed results belong in linke
 
 The [OpenAI pilot](../evidence/guidance-grounding.md#reader-focused-guidance-pilot-december-26)
 was closer to the intended guidance style, not a comprehensive quality pass.
-Grounding, Hinglish, follow-ups and answer length remain under #53. Valid saved
-browser preferences override the site default.
+The [#53 quality pilot](../evidence/guidance-grounding.md#answer-quality-checklist-53)
+retains the configured default after targeted prompt and length fixes; limited
+assistant review is not comprehensive validation. Lightning and Ultra were not
+retested. Valid saved browser preferences override the site default.
 
 **Ultra, 2026-12-26:** listed by the API, but inference returned 404 and the signed-in
 playground reported high-demand unavailability. This is an availability blocker,

@@ -167,3 +167,29 @@ exclusive and calls are not retried automatically.
 [Live results and limitations](../evidence/guidance-grounding.md) distinguish
 contract checks, provider failures and editorial observations. No model defaults
 or embedding indexes change as part of this work.
+
+
+## Check answer quality and follow-ups
+
+Use the same evaluator with controlled, published source pools:
+
+```bash
+node scripts/evaluate-guidance-grounding.mjs --quality --site _site \
+  --output /private/tmp/guidance-quality.json
+```
+
+The [quality fixture](../../tests/fixtures/guidance-quality.json) contains ten
+public scenarios and thirteen turns: English/Hindi/Hinglish fear, confidence,
+service, the Hanuman–Bhima encounter and follow-ups, protection guarantees,
+unrelated questions and missing evidence. `--case fear-hinglish --repeat 2`
+repeats a selected case (maximum three runs); history resets between cases/runs.
+Each turn revalidates published records in its current language. Empty evidence
+skips inference. This controlled pilot isolates answer quality from retrieval
+recall; use the retrieval benchmark separately to test which passages are found.
+
+The report saves verified evidence, accepted answers, expected outcomes, length,
+script checks, timings and prompt hashes. Review every claim and suggestion
+against the saved evidence using the fixture rubric. A `contract_pass` establishes
+neither faithful interpretation nor natural language. Invalid output is omitted,
+not silently retried; authentication/rate-limit failures stop the pilot. Keep
+reports outside the repository; output files cannot be overwritten.

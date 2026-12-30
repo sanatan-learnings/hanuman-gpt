@@ -121,3 +121,24 @@ test('both prompts use stable IDs without ordinal Verse 1 labels or a model-writ
     assert.doesNotMatch(prompt, /^Verse 1:/m); assert.match(prompt, /Do NOT add a references section/);
     assert.ok(rank.includes(source.id)); assert.match(rank, /at most 6 IDs/);
 });
+
+
+test('answer length is bounded across reflection, practices and uncertainty in both languages', () => {
+    for (const word of ['courage', 'साहस']) {
+        const answer = { ...valid, reflection: Array(100).fill(word).join(' '),
+            practices: [Array(40).fill(word).join(' ')], uncertainty: Array(10).fill(word).join(' ') };
+        assert.doesNotThrow(() => parseGroundedAnswer(JSON.stringify(answer), [source]));
+        assert.throws(() => parseGroundedAnswer(JSON.stringify({ ...answer, uncertainty: answer.uncertainty + ' ' + word }), [source]),
+            error => error.code === 'answer_length' && error.wordCount === 151);
+    }
+});
+
+test('neutral fallback follows Roman Hindi cues without changing ordinary English or Hindi', () => {
+    const roman = unavailableAnswer('en', 'Mujhe darr hai, kya karun?');
+    assert.match(roman.uncertainty, /Diye gaye/);
+    assert.deepEqual(roman.source_ids, []);
+    assert.doesNotThrow(() => parseGroundedAnswer(JSON.stringify(roman), []));
+    assert.equal(unavailableAnswer('en', 'What is the main idea?').uncertainty, unavailableAnswer('en').uncertainty);
+    assert.equal(unavailableAnswer('hi', 'मैं क्या करूँ?').uncertainty, unavailableAnswer('hi').uncertainty);
+    assert.match(unavailableAnswer('en', 'Please use Hinglish').uncertainty, /Diye gaye/);
+});

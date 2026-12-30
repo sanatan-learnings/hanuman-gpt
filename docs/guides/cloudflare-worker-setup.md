@@ -53,7 +53,8 @@ The form uses the existing Turnstile site key and secret, with the
 `wrangler deploy --keep-vars` and publish the matching site.
 
 Visitors can send one suggestion per network address per day. The Worker
-accepts only the text name, optional language and source for the public issue.
+accepts the text name, optional language and source, and an optional public
+credit name or nickname.
 It keeps the request receipt in a separate quota record. The homepage offers
 a GitHub link if the form is unavailable.
 

@@ -10,14 +10,20 @@
             <label for="suggestionSource"><span data-lang="en">Source link or edition (optional)</span><span data-lang="hi">स्रोत का लिंक या संस्करण (वैकल्पिक)</span></label>
             <input id="suggestionSource" name="source" maxlength="400">
 
+            <div id="suggestionAttributionField" hidden>
+                <label for="suggestionAttribution"><span data-lang="en">Suggested by (optional)</span><span data-lang="hi">सुझाव देने वाले का नाम (वैकल्पिक)</span></label>
+                <small id="suggestionAttributionHint"><span data-lang="en">Enter a name or nickname if you’d like public credit on GitHub.</span><span data-lang="hi">GitHub पर सार्वजनिक श्रेय पाने के लिए अपना नाम या उपनाम लिखें।</span></small>
+                <input id="suggestionAttribution" name="attribution" maxlength="80" aria-describedby="suggestionAttributionHint">
+            </div>
+
             <div hidden>
                 <label for="suggestionWebsite">Website</label>
                 <input id="suggestionWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
             </div>
             <label class="suggestion-consent">
                 <input type="checkbox" name="consent" required>
-                <span data-lang="en">I understand my suggestion will be public on GitHub. I’ll leave out personal details.</span>
-                <span data-lang="hi">मैं समझता/समझती हूँ कि मेरा सुझाव GitHub पर सार्वजनिक होगा। मैं निजी जानकारी नहीं दूँगा/दूँगी।</span>
+                <span data-lang="en">I understand my suggestion will be public on GitHub. I’ll leave out contact details.</span>
+                <span data-lang="hi">मैं समझता/समझती हूँ कि मेरा सुझाव GitHub पर सार्वजनिक होगा। मैं संपर्क जानकारी नहीं दूँगा/दूँगी।</span>
             </label>
 
             <div id="suggestionVerification"></div>

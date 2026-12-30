@@ -1,21 +1,22 @@
 ---
 layout: default
-title: "Search Verses"
-description: "Search through all sacred verses across collections by keyword, phrase, or meaning"
+title: "Search"
+description: "Find a verse, story or theme across sacred texts and reviewed background stories."
 ---
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
 
 <div class="search-container">
     <div class="search-header">
-        <h1>🔍 <span data-lang="en">{{ t_en.search.title }}</span><span data-lang="hi">{{ t_hi.search.title }}</span></h1>
+        <h1 id="searchHeading"><span data-lang="en">{{ t_en.search.title }}</span><span data-lang="hi">{{ t_hi.search.title }}</span></h1>
         <p><span data-lang="en">{{ t_en.search.subtitle }}</span><span data-lang="hi">{{ t_hi.search.subtitle }}</span></p>
     </div>
 
     <div class="search-box">
         <input
-            type="text"
+            type="search"
             id="searchInput"
+            aria-labelledby="searchHeading"
             placeholder=""
             data-placeholder-en="{{ t_en.search.placeholder }}"
             data-placeholder-hi="{{ t_hi.search.placeholder }}"
@@ -24,24 +25,37 @@ description: "Search through all sacred verses across collections by keyword, ph
         <button id="clearSearch" style="display: none;">✕ <span data-lang="en">{{ t_en.search.clear }}</span><span data-lang="hi">{{ t_hi.search.clear }}</span></button>
     </div>
 
-    <p><span data-lang="en">Search verses and reviewed background stories.</span><span data-lang="hi">पदों और समीक्षित पृष्ठभूमि-कथाओं में खोजें।</span></p>
-    <div class="search-filters">
-        <div class="filter-group">
-            <label><input type="checkbox" id="searchBackground" checked> <span data-lang="en">Background stories</span><span data-lang="hi">पृष्ठभूमि की कथाएँ</span></label>
-            <strong><span data-lang="en">Search In:</span><span data-lang="hi">खोजें:</span></strong>
-            <label><input type="checkbox" id="searchDevanagari" checked> <span data-lang="en">{{ t_en.search.filter_devanagari }}</span><span data-lang="hi">{{ t_hi.search.filter_devanagari }}</span></label>
-            <label><input type="checkbox" id="searchTransliteration" checked> <span data-lang="en">{{ t_en.search.filter_transliteration }}</span><span data-lang="hi">{{ t_hi.search.filter_transliteration }}</span></label>
-            <label><input type="checkbox" id="searchTranslation" checked> <span data-lang="en">{{ t_en.search.filter_translation }}</span><span data-lang="hi">{{ t_hi.search.filter_translation }}</span></label>
-            <label><input type="checkbox" id="searchMeanings" checked> <span data-lang="en">{{ t_en.search.filter_meanings }}</span><span data-lang="hi">{{ t_hi.search.filter_meanings }}</span></label>
+    <details id="searchFilters" class="filter-disclosure">
+        <summary id="filterToggle"><span data-lang="en">Filters</span><span data-lang="hi">फ़िल्टर</span><span id="activeFilterCount" hidden></span></summary>
+        <div class="search-filters" id="filterPanel">
+            <fieldset>
+                <legend><span data-lang="en">Content</span><span data-lang="hi">सामग्री</span></legend>
+                <div class="filter-group">
+                    <label><input type="checkbox" id="searchVerses" checked> <span data-lang="en">Verses</span><span data-lang="hi">पद</span></label>
+                    <label><input type="checkbox" id="searchBackground" checked> <span data-lang="en">Background stories</span><span data-lang="hi">पृष्ठभूमि की कथाएँ</span></label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend><span data-lang="en">Texts and sources</span><span data-lang="hi">ग्रंथ और स्रोत</span></legend>
+                <div id="collectionFilters" class="source-filters"></div>
+            </fieldset>
+            <details class="field-disclosure">
+                <summary><span data-lang="en">Search specific verse fields</span><span data-lang="hi">पद के विशेष हिस्सों में खोजें</span></summary>
+                <div class="filter-group">
+                    <label><input type="checkbox" id="searchDevanagari" checked> <span data-lang="en">{{ t_en.search.filter_devanagari }}</span><span data-lang="hi">{{ t_hi.search.filter_devanagari }}</span></label>
+                    <label><input type="checkbox" id="searchTransliteration" checked> <span data-lang="en">{{ t_en.search.filter_transliteration }}</span><span data-lang="hi">{{ t_hi.search.filter_transliteration }}</span></label>
+                    <label><input type="checkbox" id="searchTranslation" checked> <span data-lang="en">Translations, meanings and stories</span><span data-lang="hi">अनुवाद, अर्थ और कथाएँ</span></label>
+                    <label><input type="checkbox" id="searchMeanings" checked> <span data-lang="en">{{ t_en.search.filter_meanings }}</span><span data-lang="hi">{{ t_hi.search.filter_meanings }}</span></label>
+                </div>
+            </details>
         </div>
-
-        <div class="filter-group" id="collectionFilters">
-            <strong><span data-lang="en">Collections:</span><span data-lang="hi">संग्रह:</span></strong>
-            <!-- Collection filters will be dynamically added here -->
-        </div>
+    </details>
+    <div id="filterStatus" class="filter-status" hidden>
+        <p id="activeFilterSummary" role="status" aria-live="polite"></p>
+        <button type="button" id="resetFilters"><span data-lang="en">Reset filters</span><span data-lang="hi">फ़िल्टर रीसेट करें</span></button>
     </div>
 
-    <div id="searchStats" class="search-stats"></div>
+    <div id="searchStats" class="search-stats" role="status" aria-live="polite"></div>
 
     <div id="searchResults" class="search-results">
         <p class="search-prompt" data-prompt-en="{{ t_en.search.prompt }}" data-prompt-hi="{{ t_hi.search.prompt }}"><span data-lang="en">{{ t_en.search.prompt }}</span><span data-lang="hi">{{ t_hi.search.prompt }}</span></p>
@@ -49,211 +63,45 @@ description: "Search through all sacred verses across collections by keyword, ph
 </div>
 
 <style>
-.search-container {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-.search-header {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.search-header h1 {
-    color: #ff6b35;
-    margin-bottom: 10px;
-}
-
-.search-header p {
-    color: #666;
-    font-size: 1.1em;
-}
-
-.search-box {
-    position: relative;
-    margin: 30px 0;
-}
-
-#searchInput {
-    width: 100%;
-    padding: 15px 50px 15px 20px;
-    font-size: 1.1em;
-    border: 2px solid #ddd;
-    border-radius: 10px;
-    outline: none;
-    transition: border-color 0.3s;
-}
-
-#searchInput:focus {
-    border-color: #ff6b35;
-}
-
-#clearSearch {
-    position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: #ff6b35;
-    color: white;
-    border: none;
-    padding: 8px 15px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 14px;
-}
-
-#clearSearch:hover {
-    background: #e55a2b;
-}
-
-.filter-group {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.filter-group strong {
-    color: #666;
-    margin-right: 5px;
-}
-
-.search-filters {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin-bottom: 20px;
-}
-
-.search-filters label {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    cursor: pointer;
-    user-select: none;
-}
-
-.search-stats {
-    text-align: center;
-    color: #666;
-    margin-bottom: 20px;
-    font-size: 0.95em;
-}
-
-.search-results {
-    margin-top: 30px;
-}
-
-.search-prompt {
-    text-align: center;
-    color: #999;
-    font-style: italic;
-    padding: 40px 20px;
-}
-
-.no-results {
-    text-align: center;
-    color: #999;
-    padding: 40px 20px;
-}
-
-.search-result-item {
-    background: white;
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    padding: 20px;
-    margin-bottom: 20px;
-    transition: box-shadow 0.3s, transform 0.2s;
-}
-
-.search-result-item:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    transform: translateY(-2px);
-}
-
-.result-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid #f0f0f0;
-}
-
-.result-title {
-    font-size: 1.3em;
-    color: #ff6b35;
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.collection-badge {
-    display: inline-block;
-    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
-    color: white;
-    font-size: 0.5em;
-    padding: 4px 10px;
-    border-radius: 12px;
-    font-weight: 500;
-    text-transform: lowercase;
-}
-
-.result-link {
-    color: #ff6b35;
-    text-decoration: none;
-    font-size: 0.9em;
-}
-
-.result-link:hover {
-    text-decoration: underline;
-}
-
-.result-content {
-    margin-top: 10px;
-}
-
-.result-snippet {
-    margin: 10px 0;
-    line-height: 1.6;
-}
-
-.result-label {
-    font-weight: bold;
-    color: #666;
-    font-size: 0.85em;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.result-text {
-    color: #333;
-    margin-top: 5px;
-}
-
-.highlight {
-    background-color: #fff3cd;
-    padding: 2px 4px;
-    border-radius: 3px;
-    font-weight: 500;
-}
-
-/* Mobile responsive */
-@media (max-width: 768px) {
-    .search-filters {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .result-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-    }
+.search-container { max-width: 900px; margin: 0 auto; padding: 20px; }
+.search-header { margin: 0 0 1.25rem; }
+.search-header h1 { margin-bottom: .4rem; color: #743e22; }
+.search-header p { color: #666; margin: 0; }
+.search-box { display: flex; align-items: center; margin: 1.25rem 0 .75rem; border: 2px solid #cdb8a8; border-radius: 10px; background: white; }
+.search-box:focus-within { border-color: #a44519; outline: 2px solid #f4dbc8; outline-offset: 2px; }
+#searchInput { flex: 1; min-width: 0; width: 100%; padding: 14px 16px; font-size: 1.05em; border: 0; border-radius: inherit; outline: none; background: transparent; }
+#searchInput::-webkit-search-cancel-button { -webkit-appearance: none; }
+#clearSearch { flex-shrink: 0; margin: 5px; min-height: 44px; padding: 6px 12px; border: 0; border-radius: 6px; background: #f7f1eb; color: #743e22; cursor: pointer; }
+.filter-disclosure > summary { width: fit-content; padding: 8px 2px; min-height: 44px; box-sizing: border-box; color: #743e22; cursor: pointer; font-weight: 600; }
+.search-filters { border: 1px solid #dfd3c9; border-radius: 10px; padding: 1rem; margin: .5rem 0; background: #fcfaf7; display: grid; gap: 1.25rem; }
+.search-filters fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.search-filters legend { font-weight: 600; margin-bottom: .5rem; }
+.filter-group { display: flex; align-items: center; gap: .4rem 1rem; flex-wrap: wrap; }
+.source-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem 1rem; }
+.search-filters label { display: flex; align-items: center; gap: .5rem; min-height: 40px; cursor: pointer; overflow-wrap: anywhere; }
+.search-filters input[type="checkbox"] { flex-shrink: 0; width: 18px; height: 18px; accent-color: #874322; }
+.field-disclosure > summary { cursor: pointer; padding: .25rem 0; }
+.field-disclosure .filter-group { margin-top: .5rem; }
+.filter-status { display: flex; align-items: baseline; gap: .5rem 1rem; flex-wrap: wrap; margin: .25rem 0 .75rem; }
+.filter-status[hidden] { display: none; }
+#activeFilterSummary { color: #62564b; font-size: .9em; margin: 0; }
+#resetFilters { color: #743e22; border: 0; background: transparent; text-decoration: underline; cursor: pointer; padding: .5rem 0; min-height: 40px; font: inherit; font-size: .9em; }
+.search-stats { color: #666; margin: .75rem 0; font-size: .95em; }
+.search-prompt, .no-results { color: #666; padding: 1rem 0; }
+.search-result-item { padding: 1.1rem 0; border-top: 1px solid #e3dbd4; overflow-wrap: anywhere; }
+.result-type { color: #685b50; font-size: .85em; margin: 0 0 .3rem; }
+.result-title { font-size: 1.1em; margin: 0 0 .5rem; line-height: 1.4; }
+.result-title a { color: #874322; text-decoration: none; }
+.result-title a:hover { text-decoration: underline; }
+.result-text { color: #444; line-height: 1.6; margin: 0 0 .5rem; }
+.result-link { color: #874322; font-size: .9em; }
+.highlight { background: #fff0c8; border-radius: 2px; }
+.search-container :is(button, summary, a, input):focus-visible { outline: 2px solid #874322; outline-offset: 3px; }
+@media (max-width: 600px) {
+    .search-container { padding: 16px; }
+    .source-filters { grid-template-columns: minmax(0, 1fr); }
+    .search-filters { padding: .75rem; }
+    #searchInput { padding: 12px; font-size: 1em; }
 }
 </style>
 
@@ -261,13 +109,16 @@ description: "Search through all sacred verses across collections by keyword, ph
 let versesData = [];
 let searchTimeout;
 let enabledCollections = new Set();
+let searchReady = false;
+const searchPrompts = { en: {{ t_en.search.prompt | jsonify }}, hi: {{ t_hi.search.prompt | jsonify }} };
+const verseFieldIds = ['searchDevanagari', 'searchTransliteration', 'searchTranslation', 'searchMeanings'];
 
 // Get current language (same as language.js)
 function getCurrentLanguage() {
     const urlParams = new URLSearchParams(window.location.search);
     const urlLang = urlParams.get('lang');
-    const storedLang = localStorage.getItem('preferredLanguage');
-    return urlLang || storedLang || 'en';
+    if (urlLang) return urlLang;
+    try { return localStorage.getItem('preferredLanguage') || 'en'; } catch { return 'en'; }
 }
 
 // Initialize collection filters
@@ -279,7 +130,7 @@ function initializeCollectionFilters(verses) {
                 key: verse.collection,
                 name_en: verse.collection_name_en,
                 name_hi: verse.collection_name_hi,
-                icon: verse.collection_icon
+                kind: verse.record_type === 'background' ? 'background' : 'verse'
             };
             enabledCollections.add(verse.collection);
         }
@@ -296,8 +147,10 @@ function initializeCollectionFilters(verses) {
         checkbox.value = coll.key;
         checkbox.className = 'collection-filter';
 
+        checkbox.dataset.kind = coll.kind;
         const collName = currentLang === 'hi' ? coll.name_hi : coll.name_en;
-        const text = document.createTextNode(` ${coll.icon} ${collName}`);
+        checkbox.dataset.name = collName;
+        const text = document.createTextNode(collName);
 
         label.appendChild(checkbox);
         label.appendChild(text);
@@ -310,8 +163,8 @@ function initializeCollectionFilters(verses) {
             } else {
                 enabledCollections.delete(this.value);
             }
-            const query = document.getElementById('searchInput').value.trim();
-            if (query) performSearch(query);
+            updateFilterState();
+            performSearch(document.getElementById('searchInput').value.trim());
         });
     });
 }
@@ -326,11 +179,14 @@ Promise.all(['{{ "/data/search.json" | relative_url }}', '{{ "/assets/data/backg
         versesData = data;
         console.log(`Loaded ${versesData.length} verses for search`);
         initializeCollectionFilters(data);
+        searchReady = true;
+        updateFilterState();
+        performSearch(document.getElementById('searchInput').value.trim());
     })
     .catch(error => {
         console.error('Error loading search data:', error);
         document.getElementById('searchResults').innerHTML =
-            '<p class="no-results">Error loading search data. Please refresh the page.</p>';
+            `<p class="no-results">${getCurrentLanguage() === 'hi' ? 'खोज उपलब्ध नहीं है। पृष्ठ फिर से लोड करें।' : 'Search is unavailable. Please reload the page.'}</p>`;
     });
 
 // Search input handler
@@ -345,45 +201,76 @@ document.getElementById('searchInput').addEventListener('input', function(e) {
     searchTimeout = setTimeout(() => performSearch(query), 300);
 });
 
-// Clear button handler
+// Clear the query without changing the reader's filters.
 document.getElementById('clearSearch').addEventListener('click', function() {
-    const currentLang = getCurrentLanguage();
-    const promptElement = document.querySelector('.search-prompt');
-    const promptText = currentLang === 'hi' ?
-        promptElement.getAttribute('data-prompt-hi') :
-        promptElement.getAttribute('data-prompt-en');
-
+    clearTimeout(searchTimeout);
     document.getElementById('searchInput').value = '';
     this.style.display = 'none';
-    document.getElementById('searchResults').innerHTML =
-        `<p class="search-prompt">${escapeHtml(promptText)}</p>`;
-    document.getElementById('searchStats').innerHTML = '';
+    performSearch('');
+    document.getElementById('searchInput').focus();
 });
 
-// Filter change handlers
-['searchDevanagari', 'searchTransliteration', 'searchTranslation', 'searchMeanings', 'searchBackground'].forEach(id => {
-    document.getElementById(id).addEventListener('change', function() {
-        const query = document.getElementById('searchInput').value.trim();
-        if (query) performSearch(query);
+function updateFilterState() {
+    const hi = getCurrentLanguage() === 'hi';
+    const verses = document.getElementById('searchVerses').checked;
+    const background = document.getElementById('searchBackground').checked;
+    const sources = [...document.querySelectorAll('.collection-filter')];
+    const uncheckedSources = sources.filter(input => !input.checked);
+    const fields = verseFieldIds.map(id => document.getElementById(id));
+    const uncheckedFields = fields.filter(input => !input.checked);
+    const descriptions = [];
+    if (!verses || !background) descriptions.push(!verses && !background ? (hi ? 'कोई सामग्री नहीं चुनी' : 'No content selected')
+        : verses ? (hi ? 'केवल पद' : 'Verses only') : (hi ? 'केवल पृष्ठभूमि की कथाएँ' : 'Background stories only'));
+    if (uncheckedSources.length) {
+        const selected = sources.filter(input => input.checked);
+        if (uncheckedSources.length <= 2) descriptions.push((hi ? 'शामिल नहीं: ' : 'Excluding: ') + uncheckedSources.map(input => input.dataset.name).join(', '));
+        else if (selected.length && selected.length <= 2) descriptions.push((hi ? 'ग्रंथ और स्रोत: ' : 'Texts and sources: ') + selected.map(input => input.dataset.name).join(', '));
+        else descriptions.push(hi ? `${sources.length} में से ${selected.length} ग्रंथ और स्रोत` : `${selected.length} of ${sources.length} texts and sources`);
+    }
+    if (uncheckedFields.length) descriptions.push(hi ? `पद के ${fields.length} में से ${fields.length - uncheckedFields.length} हिस्से` : `${fields.length - uncheckedFields.length} of ${fields.length} verse fields`);
+    const count = Number(!verses) + Number(!background) + uncheckedSources.length + uncheckedFields.length;
+    const badge = document.getElementById('activeFilterCount');
+    badge.hidden = count === 0;
+    badge.textContent = count ? ` (${count})` : '';
+    document.getElementById('activeFilterSummary').textContent = descriptions.join(' · ');
+    document.getElementById('filterStatus').hidden = count === 0;
+    sources.forEach(input => {
+        input.disabled = input.dataset.kind === 'background' ? !background : !verses;
     });
+    fields.forEach(input => { input.disabled = !verses; });
+}
+
+['searchVerses', 'searchBackground', ...verseFieldIds].forEach(id => {
+    document.getElementById(id).addEventListener('change', function() {
+        updateFilterState();
+        performSearch(document.getElementById('searchInput').value.trim());
+    });
+});
+
+document.getElementById('resetFilters').addEventListener('click', function() {
+    document.querySelectorAll('.search-filters input[type="checkbox"]').forEach(input => { input.checked = true; });
+    enabledCollections = new Set([...document.querySelectorAll('.collection-filter')].map(input => input.value));
+    updateFilterState();
+    performSearch(document.getElementById('searchInput').value.trim());
+    document.getElementById('filterToggle').focus();
 });
 
 function performSearch(query) {
     const resultsDiv = document.getElementById('searchResults');
     const statsDiv = document.getElementById('searchStats');
     const currentLang = getCurrentLanguage();
+    if (!searchReady) return;
+    document.getElementById('clearSearch').style.display = query ? 'block' : 'none';
 
     if (!query) {
-        const promptElement = document.querySelector('.search-prompt');
-        const promptText = currentLang === 'hi' ?
-            promptElement.getAttribute('data-prompt-hi') :
-            promptElement.getAttribute('data-prompt-en');
+        const promptText = searchPrompts[currentLang] || searchPrompts.en;
         resultsDiv.innerHTML = `<p class="search-prompt">${escapeHtml(promptText)}</p>`;
         statsDiv.innerHTML = '';
         return;
     }
 
     const filters = {
+        verses: document.getElementById('searchVerses').checked,
         background: document.getElementById('searchBackground').checked,
         devanagari: document.getElementById('searchDevanagari').checked,
         transliteration: document.getElementById('searchTransliteration').checked,
@@ -416,6 +303,7 @@ function searchVerses(query, filters) {
             if (matches.length) results.push({ verse, matches });
             return;
         }
+        if (filters.verses === false) return;
         const matches = [];
         const collectionNames = [verse.collection_name_en, verse.collection_name_hi,
             ...(Array.isArray(verse.collection_aliases) ? verse.collection_aliases : [])];
@@ -500,55 +388,37 @@ function displayResults(results, query) {
         `Found ${results.length} result${results.length === 1 ? '' : 's'} matching "<strong>${escapeHtml(query)}</strong>"`;
     statsDiv.innerHTML = foundMsg;
 
-    const viewDetailsText = currentLang === 'hi' ? 'विवरण देखें →' : 'View Full Verse →';
-
-    let html = '';
-    results.forEach(result => {
+    resultsDiv.innerHTML = results.map(result => {
         const verse = result.verse;
         const title = currentLang === 'hi' ? verse.title_hi : verse.title_en;
-        const action = verse.record_type === 'background' ? (currentLang === 'hi' ? 'प्रसंग पढ़ें →' : 'Read background passage →') : viewDetailsText;
+        const background = verse.record_type === 'background';
+        const kind = background ? (currentLang === 'hi' ? 'पृष्ठभूमि की कथा' : 'Background story') : (currentLang === 'hi' ? 'पद' : 'Verse');
+        const action = background ? (currentLang === 'hi' ? 'प्रसंग पढ़ें →' : 'Read story →') : (currentLang === 'hi' ? 'पद पढ़ें →' : 'Read verse →');
         const verseUrl = verse.url + (verse.url.includes('?') ? '&' : '?') + 'lang=' + currentLang;
+        const collection = (currentLang === 'hi' ? verse.collection_name_hi : verse.collection_name_en) || verse.collection || '';
+        const match = result.matches.find(match => ![title, verse.collection_name_en, verse.collection_name_hi].includes(match.text)) || result.matches[0];
+        return `<article class="search-result-item">
+            <p class="result-type">${escapeHtml(kind)} · ${escapeHtml(collection)}</p>
+            <h2 class="result-title"><a href="${escapeHtml(verseUrl)}">${escapeHtml(title)}</a></h2>
+            <p class="result-text">${highlightQuery(searchSnippet(match?.text || '', query), query)}</p>
+            <a href="${escapeHtml(verseUrl)}" class="result-link">${action}</a>
+        </article>`;
+    }).join('');
+}
 
-        const collectionBadge = verse.collection ?
-            `<span class="collection-badge">${verse.collection_icon || ''} ${escapeHtml((currentLang === 'hi' ? verse.collection_name_hi : verse.collection_name_en) || verse.collection)}</span>` : '';
-
-        html += `
-            <div class="search-result-item">
-                <div class="result-header">
-                    <h3 class="result-title">
-                        ${escapeHtml(title)}
-                        ${collectionBadge}
-                    </h3>
-                    <a href="${verseUrl}" class="result-link">${action}</a>
-                </div>
-                <div class="result-content">
-        `;
-
-        result.matches.forEach(match => {
-            const highlightedText = highlightQuery(match.text, query);
-            html += `
-                <div class="result-snippet">
-                    <div class="result-label">${match.type}</div>
-                    <div class="result-text">${highlightedText}</div>
-                </div>
-            `;
-        });
-
-        html += `
-                </div>
-            </div>
-        `;
-    });
-
-    resultsDiv.innerHTML = html;
+function searchSnippet(text, query, limit = 220) {
+    if (text.length <= limit) return text;
+    const at = text.toLowerCase().indexOf(query.toLowerCase());
+    const start = Math.max(0, at - 60);
+    const end = Math.min(text.length, start + Math.max(limit, query.length + 60));
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
 }
 
 function highlightQuery(text, query) {
-    if (!text) return '';
-    const escapedText = escapeHtml(text);
-    const escapedQuery = escapeHtml(query);
-    const regex = new RegExp(`(${escapedQuery})`, 'gi');
-    return escapedText.replace(regex, '<span class="highlight">$1</span>');
+    if (!text || !query) return escapeHtml(text || '');
+    const literal = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return text.split(new RegExp(`(${literal})`, 'gi')).map((part, index) => index % 2
+        ? `<mark class="highlight">${escapeHtml(part)}</mark>` : escapeHtml(part)).join('');
 }
 
 function escapeHtml(text) {

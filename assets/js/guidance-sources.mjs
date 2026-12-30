@@ -163,20 +163,37 @@ export function parseGroundedAnswer(content, sources) {
     return answer;
 }
 
-// Limited Roman-Hindi cues customize only the neutral fallback, never retrieval.
-export function isHinglishQuery(query = '') {
-    if (/hinglish|roman hindi/iu.test(query)) return true;
-    if (/[\u0900-\u097F]/u.test(query)) return false;
+// Limited language/register hints customize only the neutral fallback, never retrieval.
+function fallbackLanguage(lang, query) {
+    const language = name => /^(?:hinglish|roman hindi)$/iu.test(name) ? 'hinglish'
+        : /^hindi$/iu.test(name) ? 'hi' : 'en';
+    const excluded = new Set();
+    for (const match of query.matchAll(/\b(?:not|no|avoid)\s+(?:using\s+)?(roman hindi|hinglish|english|hindi)\b/giu)) {
+        excluded.add(language(match[1]));
+    }
+    const requests = [];
+    const request = /\b(?:(?:answer|reply|respond|explain|write|speak)\s+(?:only\s+)?in|use)\s+(roman hindi|hinglish|english|hindi)\b/giu;
+    for (const match of query.matchAll(request)) {
+        const target = language(match[1]);
+        if (/(?:do not|don't|don’t|never|not)\s*$/iu.test(query.slice(0, match.index))) excluded.add(target);
+        else requests.push(target);
+    }
+    const explicit = requests.filter(target => !excluded.has(target)).at(-1);
+    if (explicit) return explicit;
+    if (excluded.has('hinglish') || /[\u0900-\u097F]/u.test(query)) return lang;
     const words = new Set(query.toLowerCase().match(/[a-z]+/gu) || []);
-    const cues = ['mujhe', 'mujhko', 'main', 'mera', 'meri', 'mere', 'kaise', 'kya', 'kyun',
+    const cues = ['mujhe', 'mujhko', 'mera', 'meri', 'kaise', 'kya', 'kyun',
         'nahi', 'nahin', 'hai', 'hain', 'hoon', 'batao', 'bataiye', 'karun', 'chahiye', 'seekh', 'sakta', 'sakti'];
-    return cues.filter(word => words.has(word)).length >= 2;
+    // English "main" and "mere" may reinforce a cue, but cannot trigger a switch alone.
+    const count = cues.filter(word => words.has(word)).length;
+    return count > 0 && count + Number(words.has('main')) + Number(words.has('mere')) >= 2 ? 'hinglish' : lang;
 }
 
 export function unavailableAnswer(lang, query = '') {
-    if (isHinglishQuery(query)) return { source_ids: [], reflection: '', practices: [],
+    const language = fallbackLanguage(lang, query);
+    if (language === 'hinglish') return { source_ids: [], reflection: '', practices: [],
         uncertainty: 'Diye gaye anshon se is sawal ka bharosemand jawab nahi mil raha. Kisi khaas pad ya prasang ke baare mein poochhein.' };
-    return { source_ids: [], reflection: '', practices: [], uncertainty: lang === 'hi'
+    return { source_ids: [], reflection: '', practices: [], uncertainty: language === 'hi'
         ? 'इन अंशों से उत्तर को विश्वसनीय रूप से जोड़ नहीं पाया। किसी खास पद या प्रसंग के बारे में पूछें।'
         : 'I couldn’t reliably connect an answer to these passages. Please ask about a specific verse or episode.' };
 }

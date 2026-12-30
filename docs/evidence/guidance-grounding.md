@@ -85,3 +85,9 @@ Validation: 146 Node tests and a Jekyll build passed. Eight English/Hindi
 browser checks (desktop/mobile, both enabled embedding indexes) passed search,
 local source attribution, citations and follow-ups using real site data and
 mocked chat/embedding responses; they do not add live retrieval evidence.
+
+
+PR #138 review fixes: neutral fallback now honors explicit English/Hindi/register
+requests before Roman-Hindi cues, ignores mere mentions or rejections of Hinglish,
+and requires a cue beyond the English words “main” and “mere”. Regression cases
+cover both review findings; all 147 Node tests pass.

@@ -113,7 +113,21 @@
 }
 
 .home-path-learn {
-    background: #f2f8ef;
+    background: #edf6e8;
+    border-color: #91a77e;
+}
+
+.home-path-learn .home-path-action {
+    padding: 0.45rem 0.7rem;
+    border-radius: 6px;
+    background: #3e592f;
+    color: #fff;
+}
+
+.home-path-note {
+    margin-bottom: 0.75rem;
+    color: #5c6a52;
+    font-size: 0.78rem;
 }
 
 .home-path-read {
@@ -160,7 +174,6 @@
 }
 
 .home-start a:focus-visible,
-.home-explore-card:focus-visible,
 #sacred-texts:focus-visible {
     outline: 3px solid #713516;
     outline-offset: 4px;
@@ -168,45 +181,6 @@
 
 #sacred-texts {
     scroll-margin-top: 1rem;
-}
-
-.home-explore-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 1.15rem;
-    border: 1px solid #e4cbb9;
-    border-radius: 12px;
-    color: #392113;
-    text-decoration: none;
-}
-
-.home-explore-card h2 {
-    margin: 0 0 0.75rem;
-    color: #392113;
-    font-size: 1.1rem;
-    line-height: 1.35;
-}
-
-.home-explore-card > p {
-    color: #5c5049;
-    font-size: 0.94rem;
-}
-
-.home-explore-search { background: #f5f1fa; }
-.home-explore-quiz { background: #eef8f7; }
-
-.home-explore-action {
-    margin-top: auto;
-    padding-top: 0.75rem;
-    color: #913b16;
-    font-weight: 600;
-    font-size: 0.94rem;
-}
-
-:is(.home-explore-search, .home-explore-quiz):hover {
-    border-color: #913b16;
-    box-shadow: 0 3px 12px #71351614;
 }
 
 @media (max-width: 700px) {
@@ -240,8 +214,7 @@
         gap: 0.6rem;
     }
 
-    .home-path,
-    .home-explore-card {
+    .home-path {
         padding: 0.8rem;
     }
 
@@ -297,9 +270,10 @@
 .collection-legend p { margin: .75rem 0; }
 .collection-legend ul { margin: .5rem 0 0; padding-left: 1.2rem; }
 .collections-heading-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
+.collections-heading-links { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; }
 .collections-heading-row #sacred-texts { margin: 0; }
-.collections-heading-row > a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; font-size: .9rem; color: #863b17; text-underline-offset: .2em; }
-.collections-heading-row > a:focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
+.collections-heading-links a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; font-size: .9rem; color: #863b17; text-underline-offset: .2em; }
+.collections-heading-links a:focus-visible { outline: 3px solid #79421d; outline-offset: 3px; }
 :is(.home-page, .library-page) .collections-grid { gap: 1rem; margin-top: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 :is(.home-page, .library-page) .collection-card-overlay { flex: 1; padding: 1rem; }
 :is(.home-page, .library-page) .collection-card { min-width: 0; }

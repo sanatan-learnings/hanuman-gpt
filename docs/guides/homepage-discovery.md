@@ -87,15 +87,17 @@ homepage available. Preview base paths are included in generated destinations.
 
 `assets/js/home-teachings.js` selects an existing curated teaching using the local
 calendar date. It is stable within a day and advances on adjacent dates, including
-DST boundaries. Previous/Next and arrow-key navigation remain manual, with no
-timer. Without JavaScript, the first teaching remains readable.
+DST boundaries. The card shows one short thought and its source, with a link to
+read the verse. There are no browsing controls or automatic transitions. Without JavaScript, the first teaching remains readable.
 
-All six homepage cards share one grid with equal widths and heights on desktop;
-they stack with natural content heights on mobile. Reflection, Search and Quiz
-form the second row. Reflection uses a short curated title and bilingual practice from
-`_data/home-teachings.yml`; full teachings remain on the linked verse pages.
-The collection feature legend sits below the cards on the homepage and Library.
-Cream, lavender and aqua backgrounds distinguish the cards with equal borders.
+Three homepage entry cards offer an introduction, reading and guidance. They share
+equal widths/heights on desktop and stack naturally on mobile. The beginner card
+has a stronger green border and a “Start here” action, with an English-guide note.
+A compact daily-reflection strip sits beneath them. Search and Sources and
+References sit beside the Sacred Texts heading; the quiz remains in Learn and the
+footer. The existing mobile bar offers Home, Learn, Texts, Guidance and Quiz.
+The top banner contains branding and language selection, without navigation links. The collection feature legend stays
+below the texts.
 
 ## Checks
 

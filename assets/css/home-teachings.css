@@ -1,119 +1,33 @@
 .home-teachings {
-    margin: 0;
-    background: #fff8ed;
-}
-
-.home-teachings [hidden] {
-    display: none !important;
-}
-
-.home-teachings-track,
-.home-teaching {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-}
-
-.home-teaching-source {
-    margin: 0 0 0.35rem;
-    color: #715340;
-    font-size: 0.75rem;
-}
-
-.home-teaching h3 {
-    margin: 0 0 0.5rem;
-    font-size: 1rem;
-    line-height: 1.4;
-    color: #392113;
-}
-
-.home-teaching-practice {
-    margin: 0 0 0.5rem;
-    color: #5c5049;
-    font-size: 0.9rem;
-    line-height: 1.5;
-}
-
-.home-teaching-link {
-    align-self: flex-start;
-    margin-top: auto;
-    padding: 0.5rem 0;
-    color: #913b16;
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-underline-offset: 3px;
-}
-
-.home-teachings-controls {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
     align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
-    margin-top: 0.35rem;
-    padding-top: 0.35rem;
-    border-top: 1px solid #e4cbb9;
+    gap: 0.5rem 1.4rem;
+    margin: 0 0 2rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid #e4cbb9;
+    border-radius: 10px;
+    background: #fffaf3;
 }
 
-.home-teachings-controls button {
-    min-width: 44px;
-    min-height: 44px;
-    padding: 0.35rem;
-    border: 1px solid #b6845d;
-    border-radius: 8px;
-    background: #fff;
-    color: #913b16;
-    font: inherit;
-    font-weight: 600;
-    cursor: pointer;
+.home-teachings [hidden] { display: none !important; }
+.home-teachings h2 { margin: 0; color: #392113; font-size: 1rem; line-height: 1.4; }
+.home-teachings-track { min-width: 0; }
+.home-teaching {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 1rem;
 }
+.home-teaching-thought { grid-column: 1; margin: 0; color: #5c5049; font-size: 0.94rem; line-height: 1.5; }
+.home-teaching-source { grid-column: 1; margin: 0.2rem 0 0; color: #715340; font-size: 0.75rem; }
+.home-teaching-link { grid-column: 2; grid-row: 1 / 3; color: #913b16; font-size: 0.9rem; font-weight: 600; white-space: nowrap; text-underline-offset: 3px; }
+.home-teaching-link:focus-visible { outline: 3px solid #392113; outline-offset: 3px; }
 
-.home-teachings-controls button:hover {
-    background: #ffebdc;
+@media (max-width: 700px) {
+    .home-teachings { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; padding: 0.8rem; }
 }
-
-.home-teachings-position {
-    margin: 0;
-    color: #715340;
-    font-size: 0.8rem;
-    text-align: center;
-}
-
-.home-teachings :is(button, a):focus-visible {
-    outline: 3px solid #392113;
-    outline-offset: 3px;
-}
-
-/* Put the verse link and carousel controls on one line when cards are wide enough. */
-@media (min-width: 1100px) {
-    .home-teachings {
-        position: relative;
-        padding-bottom: calc(1.15rem + 44px + 0.5rem);
-    }
-
-    .home-teaching-link {
-        position: absolute;
-        left: 1.15rem;
-        bottom: 1.15rem;
-        min-height: 44px;
-        display: flex;
-        align-items: center;
-        gap: 0.3rem;
-        padding: 0;
-    }
-
-    .home-teachings-controls {
-        position: absolute;
-        right: 1.15rem;
-        bottom: 1.15rem;
-        width: 145px;
-        margin: 0;
-        padding: 0;
-        border: 0;
-    }
-}
-
-@media print {
-    .home-teachings-controls {
-        display: none;
-    }
+@media (max-width: 450px) {
+    .home-teaching { grid-template-columns: minmax(0, 1fr); }
+    .home-teaching-link { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 0.5rem; }
 }

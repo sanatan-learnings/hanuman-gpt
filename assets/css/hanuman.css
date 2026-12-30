@@ -1967,8 +1967,8 @@ footer .footer-project-links {
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    color: #888;
-    font-size: 0.58rem;
+    color: #62564b;
+    font-size: 0.65rem;
     gap: 2px;
     padding: 6px 2px;
     transition: color 0.2s;
@@ -1977,8 +1977,11 @@ footer .footer-project-links {
 }
 
 .bottom-nav-item.active {
-    color: #ff6b35;
+    color: #863b17;
+    background: #fff4eb;
 }
+
+.bottom-nav-item:focus-visible { outline: 2px solid #863b17; outline-offset: -3px; }
 
 .bottom-nav-item:active {
     color: #ff6b35;
@@ -2313,20 +2316,8 @@ html.flashcard-active {
     }
 }
 
-/* Learn is a site-wide destination; the compact mobile nav keeps all six links. */
-.header-learning-nav a {
-    display: inline-block;
-    padding: 8px 12px;
-    color: #392113;
-    font-weight: 600;
-    border-radius: 6px;
-    text-decoration: none;
-}
-.header-learning-nav a:hover,
-.header-learning-nav a[aria-current] { background: #ffffff26; }
-.header-learning-nav a:focus-visible { outline: 2px solid #392113; outline-offset: 2px; }
+/* Mobile primary navigation: Home, Learn, Texts, Guidance and Quiz. */
 @media (max-width: 768px) {
-    .header-learning-nav { display: none; }
     .mobile-bottom-nav { height: 64px; }
     body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
     .bottom-nav-item { min-width: 0; }

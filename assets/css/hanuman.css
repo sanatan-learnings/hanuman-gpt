@@ -441,10 +441,7 @@ main {
 }
 
 .namavali-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-    column-gap: 3rem;
-    padding-inline-start: 3ch;
+    padding-inline-start: 4ch;
 }
 
 .namavali-list li {

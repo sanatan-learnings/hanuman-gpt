@@ -898,8 +898,10 @@ async function handleSendQuery() {
             : 'Error: Something went wrong. Please try again.';
 
         if (error.code === 'guidance_index_unavailable') {
-            questionMessage?.remove();
-            if (!queryInput.value) queryInput.value = query;
+            if (!queryInput.value) {
+                queryInput.value = query;
+                questionMessage?.remove();
+            }
             errorMsg = lang === 'hi'
                 ? 'पदों की सूची लोड नहीं हो पाई। कृपया फिर से भेजें।'
                 : 'Could not load the verse index. Please send your question again.';

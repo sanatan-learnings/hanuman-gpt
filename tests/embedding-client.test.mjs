@@ -267,21 +267,27 @@ test('index load telemetry records success and failure without retaining stale v
     assert.doesNotMatch(JSON.stringify(b.events), /private-index-error/);
 });
 
-test('a failed first index load restores the question without making a metered request', async () => {
-    const b = browser();
-    const input = { value: 'How can I find courage?' };
-    b.elements.set('queryInput', input);
-    for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
-    let removed = false, metered = false, error;
-    b.context.addMessage = () => ({ remove: () => { removed = true; } });
-    b.context.loadQuestionIndex = async () => { throw Error('Index unavailable'); };
-    b.context.getQueryEmbedding = () => { metered = true; };
-    b.context.showError = message => { error = message; };
-    await b.context.handleSendQuery();
-    assert.equal(metered, false);
-    assert.equal(removed, true);
-    assert.equal(input.value, 'How can I find courage?');
-    assert.match(error, /send your question again/);
+test('a failed first index load preserves the submitted question and any new draft without using quota', async () => {
+    const question = 'How can I find courage?';
+    for (const draft of ['', 'How can I be more patient?']) {
+        const b = browser();
+        const input = { value: question };
+        b.elements.set('queryInput', input);
+        for (const fn of ['updateSendButton', 'scrollToBottom', 'showLoading', 'hideLoading']) b.context[fn] = () => {};
+        let removed = false, metered = false, error;
+        b.context.addMessage = () => ({ remove: () => { removed = true; } });
+        b.context.loadQuestionIndex = async () => {
+            input.value = draft;
+            throw Error('Index unavailable');
+        };
+        b.context.getQueryEmbedding = () => { metered = true; };
+        b.context.showError = message => { error = message; };
+        await b.context.handleSendQuery();
+        assert.equal(metered, false);
+        assert.equal(removed, !draft);
+        assert.equal(input.value, draft || question);
+        assert.match(error, /send your question again/);
+    }
 });
 
 function verifiedFlow(b) {

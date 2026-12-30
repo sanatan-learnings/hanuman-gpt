@@ -44,9 +44,13 @@ function sample(overrides = {}) {
 
 test('the form is enabled only with its own GitHub credential and returns only the public widget key', async t => {
     const { env, send, upstream } = setup(t);
-    assert.deepEqual(await (await send({ type: 'config' })).json(), { enabled: true, siteKey: 'public-widget-key' });
+    assert.deepEqual(await (await send({ type: 'config' })).json(), {
+        enabled: true, siteKey: 'public-widget-key', supportsAttribution: true
+    });
     delete env.SACRED_TEXT_SUGGESTIONS_GITHUB_TOKEN;
-    assert.deepEqual(await (await send({ type: 'config' })).json(), { enabled: false, siteKey: null });
+    assert.deepEqual(await (await send({ type: 'config' })).json(), {
+        enabled: false, siteKey: null, supportsAttribution: false
+    });
     assert.equal((await send(sample())).status, 503);
     assert.equal(upstream.mock.callCount(), 0);
 });
@@ -59,7 +63,7 @@ test('anonymous suggestions post literal text to the public repo without storing
     assert.equal(issues.length, 1);
     assert.match(issues[0].title, /Hanuman hymn ＠everyone/);
     assert.match(issues[0].body, /<pre>Public source &lt;tag&gt;<\/pre>/);
-    assert.doesNotMatch(JSON.stringify(issues[0]), /@everyone|192\.0\.2\.42|private-support-token/);
+    assert.doesNotMatch(JSON.stringify(issues[0]), /@everyone|192\.0\.2\.42|private-support-token|Suggested by/);
 
     const receipt = await responses.find(response => response.status === 201).json();
     assert.deepEqual(await (await send({ ...body, requestId: receipt.receipt })).json(), receipt);
@@ -73,12 +77,25 @@ test('anonymous suggestions post literal text to the public repo without storing
 test('invalid fields, oversized bodies and foreign origins fail before any upstream requests', async t => {
     const { send, upstream } = setup(t);
     for (const invalid of [{ consent: false }, { name: '   ' }, { source: 'x'.repeat(401) },
-        { repo: 'other-repo' }, { email: 'reader@example.test' }, { website: 'bot' }, { language: 'Hi\nHeading' }]) {
+        { repo: 'other-repo' }, { email: 'reader@example.test' }, { website: 'bot' }, { language: 'Hi\nHeading' },
+        { attribution: 'x'.repeat(81) }, { attribution: null }, { attribution: 'Reader\nHeading' }]) {
         assert.equal((await send(sample(invalid))).status, 400);
     }
     assert.equal((await send(sample({ source: 'x'.repeat(9000) }))).status, 413);
     assert.equal((await send(sample(), { Origin: 'https://hanumanji.ai.example' })).status, 403);
     assert.equal(upstream.mock.callCount(), 0);
+});
+
+test('an optional public credit is included as literal text only when supplied', async t => {
+    const { send, env, issues } = setup(t);
+    const credit = '  Reader @everyone <fan>  ';
+    assert.equal((await send(sample({ attribution: credit }))).status, 201);
+    assert.match(issues[0].body, /### Suggested by\n<pre>Reader ＠everyone &lt;fan&gt;<\/pre>/);
+    const key = await quotaKey('sacred-text-suggestion', ip, env.GUIDANCE_QUOTA_SECRET);
+    assert.doesNotMatch(JSON.stringify([...env.stores.get(key).data]), /Reader/);
+
+    assert.equal((await send(sample({ attribution: '  ' }), { 'CF-Connecting-IP': '192.0.2.43' })).status, 201);
+    assert.doesNotMatch(issues[1].body, /Suggested by/);
 });
 
 test('a Turnstile token for the private Guidance form cannot file a public issue', async t => {

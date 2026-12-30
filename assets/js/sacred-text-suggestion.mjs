@@ -4,6 +4,7 @@ const panel = document.getElementById('sacredTextSuggestion');
 const toggle = document.getElementById('suggestionToggle');
 const form = document.getElementById('sacredTextSuggestionForm');
 const fields = form.querySelector('fieldset');
+const attributionField = document.getElementById('suggestionAttributionField');
 const submit = form.querySelector('button[type="submit"]');
 const status = document.getElementById('suggestionStatus');
 const fallback = document.getElementById('suggestionFallback');
@@ -41,6 +42,7 @@ async function loadForm() {
         const response = await send({ type: 'config' });
         const config = response.ok ? await response.json() : null;
         if (!config?.enabled || !config.siteKey) throw Error('Suggestions unavailable');
+        attributionField.hidden = config.supportsAttribution !== true;
 
         const turnstile = await loadTurnstile();
         widget = turnstile.render(document.getElementById('suggestionVerification'), {
@@ -83,6 +85,7 @@ form.addEventListener('submit', async event => {
     event.preventDefault();
     if (pending || complete || !token || !form.reportValidity()) return;
     const values = new FormData(form);
+    const attribution = attributionField.hidden ? '' : values.get('attribution').trim();
     pending = true;
     updateControls();
     say('Sending your suggestion…', 'आपका सुझाव भेजा जा रहा है…');
@@ -91,6 +94,7 @@ form.addEventListener('submit', async event => {
         const response = await send({
             type: 'suggestion', requestId,
             name: values.get('name'), language: values.get('language'), source: values.get('source'),
+            ...(attribution ? { attribution } : {}),
             consent: values.get('consent') === 'on', website: values.get('website'), turnstileToken: token
         });
         const result = await response.json();

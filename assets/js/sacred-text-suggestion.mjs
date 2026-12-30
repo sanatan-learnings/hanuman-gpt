@@ -1,6 +1,7 @@
 import { loadTurnstile } from './turnstile.mjs';
 
-const details = document.getElementById('sacredTextSuggestion');
+const panel = document.getElementById('sacredTextSuggestion');
+const toggle = document.getElementById('suggestionToggle');
 const form = document.getElementById('sacredTextSuggestionForm');
 const fields = form.querySelector('fieldset');
 const submit = form.querySelector('button[type="submit"]');
@@ -20,8 +21,8 @@ function updateControls() {
 }
 
 function send(body) {
-    if (!details.dataset.workerUrl) throw Error('Suggestion endpoint unavailable');
-    return fetch(new URL('/sacred-text-suggestions', details.dataset.workerUrl), {
+    if (!panel.dataset.workerUrl) throw Error('Suggestion endpoint unavailable');
+    return fetch(new URL('/sacred-text-suggestions', panel.dataset.workerUrl), {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body), signal: AbortSignal.timeout(30000)
     });
@@ -70,8 +71,13 @@ async function loadForm() {
     }
 }
 
-details.addEventListener('toggle', () => { if (details.open) void loadForm(); });
-if (details.open) void loadForm();
+toggle.addEventListener('click', () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (open) void loadForm();
+});
+toggle.hidden = false;
 
 form.addEventListener('submit', async event => {
     event.preventDefault();

@@ -1,5 +1,4 @@
-<details id="sacredTextSuggestion" class="sacred-text-suggestion" data-worker-url="{{ site.guidance_worker_url | escape }}">
-    <summary><span data-lang="en">Suggest a sacred text</span><span data-lang="hi">कोई पवित्र ग्रंथ सुझाएँ</span></summary>
+<div id="sacredTextSuggestion" class="sacred-text-suggestion" data-worker-url="{{ site.guidance_worker_url | escape }}" hidden>
     <form id="sacredTextSuggestionForm">
         <fieldset hidden disabled>
             <label for="suggestionName"><span data-lang="en">Text name</span><span data-lang="hi">ग्रंथ का नाम</span></label>
@@ -34,5 +33,5 @@
         {%- endcapture %}
         <a href="https://github.com/sanatan-learnings/hanuman-gpt/issues/new?body={{ suggestion_body | url_encode }}"><span data-lang="en">Suggest on GitHub</span><span data-lang="hi">GitHub पर सुझाव दें</span></a>
     </p>
-</details>
+</div>
 <script type="module" src="{{ '/assets/js/sacred-text-suggestion.mjs' | relative_url }}"></script>

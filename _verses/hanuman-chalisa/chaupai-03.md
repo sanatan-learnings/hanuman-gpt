@@ -109,4 +109,36 @@ practical_application:
       Choose one response that protects dignity and avoids unnecessary harm.
     hi: जब क्रोध, ईर्ष्या या आत्मसंदेह किसी निर्णय को प्रभावित करे, रुककर तथ्य और अनुमान अलग
       करें। ऐसा उत्तर चुनें जो गरिमा बनाए रखे और अनावश्यक हानि से बचाए।
+puranic_context:
+- id: bhima-tail-and-humility
+  type: story
+  priority: medium
+  title:
+    en: Strength that teaches humility
+    hi: विनम्रता सिखाने वाला बल
+  icon: 💪
+  story_summary:
+    en: Hanuman Ji teaches Bhima humility when the warrior, proud of his strength, cannot lift his
+      tail with one hand or with both. Bhima apologizes for his harsh words and asks to learn as
+      a disciple; Hanuman Ji then reveals his identity.
+    hi: 'हनुमान जी भीम को विनम्रता की सीख देते हैं: अपने बल पर गर्व करने वाले भीम पहले एक हाथ और
+      फिर दोनों हाथों से उनकी पूँछ उठाने का प्रयास करते हैं, पर उठा नहीं पाते। वे अपने कठोर वचनों
+      के लिए क्षमा माँगते हैं और शिष्य की तरह जानना चाहते हैं; तब हनुमान जी अपना परिचय देते हैं।'
+  theological_significance:
+    en: 'The Chalisa joins strength with good understanding. Bhima’s change from boasting to asking
+      as a disciple offers a parallel: Hanuman Ji uses his strength to make room for learning, rather
+      than to injure his brother.'
+    hi: 'चालीसा बल के साथ सुमति को रखती है। गर्व से बोलने वाले भीम का शिष्य की तरह पूछने लगना इसका
+      एक समानांतर प्रसंग है: हनुमान जी अपने बल से भाई को चोट पहुँचाने के बजाय सीखने का अवसर देते
+      हैं।'
+  practical_application:
+    en: When an argument becomes a contest of strength or status, pause and ask what you have yet
+      to understand. Treat accepting correction as a way to grow.
+    hi: जब कोई विवाद बल या प्रतिष्ठा की होड़ बन जाए, रुककर पूछें कि अभी क्या समझना बाकी है। सुधार
+      स्वीकार करने को आगे बढ़ने का अवसर मानें।
+  source_texts:
+  - text: Mahabharata, Vana Parva (Ganguli)
+    section: Vana Parva, Section CXLVI (146), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+  related_verses: []
 ---

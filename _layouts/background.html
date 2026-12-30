@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="container" style="max-width: 850px; padding: 2rem 1rem; overflow-wrap: anywhere;">
+    <p><a href="{{ '/background/' | append: page.source_key | append: '/' | relative_url }}"><span data-lang="en">{{ page.source_title.en | escape }}</span><span data-lang="hi">{{ page.source_title.hi | escape }}</span></a></p>
+    <h1><span data-lang="en">{{ page.episode.title.en | escape }}</span><span data-lang="hi">{{ page.episode.title.hi | escape }}</span></h1>
+    <p><strong><span data-lang="en">Reviewed background summary</span><span data-lang="hi">समीक्षित पृष्ठभूमि-सार</span></strong></p>
+    <p><span data-lang="en">{{ page.episode.summary_en | escape }}</span><span data-lang="hi">{{ page.episode.summary_hi | escape }}</span></p>
+    <p><span data-lang="en">This is an editorial summary, not a verse or a Sanskrit translation.</span><span data-lang="hi">यह संपादकीय सार है, कोई पद या संस्कृत का अनुवाद नहीं।</span></p>
+    <h2><span data-lang="en">From the source</span><span data-lang="hi">मूल संदर्भ से</span></h2>
+    <p><span data-lang="en">The Mahabharata, Vana Parva. Public-domain English translation by Kisari Mohan Ganguli; digital text from Internet Sacred Text Archive.</span><span data-lang="hi">महाभारत, वनपर्व। किसारी मोहन गांगुली का सार्वजनिक डोमेन अंग्रेज़ी अनुवाद; डिजिटल पाठ इंटरनेट सेक्रेड टेक्स्ट आर्काइव से।</span></p>
+    <blockquote lang="en">{{ page.episode.evidence | escape }}</blockquote>
+    <p><a href="{{ page.episode.source.url | escape }}">{{ page.episode.source.sarga | escape }}</a></p>
+    <details><summary><span data-lang="en">Read the complete source section (English)</span><span data-lang="hi">संदर्भ का पूरा खंड पढ़ें (अंग्रेज़ी)</span></summary>
+        <p><span data-lang="en">Historical social and religious prescriptions are preserved as part of this text, not offered as present-day advice.</span><span data-lang="hi">ऐतिहासिक सामाजिक और धार्मिक विधान पाठ के अंश के रूप में रखे गए हैं, आज के आचरण के निर्देश के रूप में नहीं।</span></p>
+        <div lang="en" style="white-space: pre-line;">{{ page.original | escape }}</div>
+    </details>
+    <p><a href="{{ '/sources/' | relative_url }}#{{ page.source_key }}"><span data-lang="en">Sources and References</span><span data-lang="hi">स्रोत और संदर्भ</span></a></p>
+</article>

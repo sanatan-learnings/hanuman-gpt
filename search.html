@@ -24,8 +24,10 @@ description: "Search through all sacred verses across collections by keyword, ph
         <button id="clearSearch" style="display: none;">✕ <span data-lang="en">{{ t_en.search.clear }}</span><span data-lang="hi">{{ t_hi.search.clear }}</span></button>
     </div>
 
+    <p><span data-lang="en">Search verses and reviewed background stories.</span><span data-lang="hi">पदों और समीक्षित पृष्ठभूमि-कथाओं में खोजें।</span></p>
     <div class="search-filters">
         <div class="filter-group">
+            <label><input type="checkbox" id="searchBackground" checked> <span data-lang="en">Background stories</span><span data-lang="hi">पृष्ठभूमि की कथाएँ</span></label>
             <strong><span data-lang="en">Search In:</span><span data-lang="hi">खोजें:</span></strong>
             <label><input type="checkbox" id="searchDevanagari" checked> <span data-lang="en">{{ t_en.search.filter_devanagari }}</span><span data-lang="hi">{{ t_hi.search.filter_devanagari }}</span></label>
             <label><input type="checkbox" id="searchTransliteration" checked> <span data-lang="en">{{ t_en.search.filter_transliteration }}</span><span data-lang="hi">{{ t_hi.search.filter_transliteration }}</span></label>
@@ -315,8 +317,11 @@ function initializeCollectionFilters(verses) {
 }
 
 // Load verses data
-fetch('{{ "/data/search.json" | relative_url }}')
-    .then(response => response.json())
+Promise.all(['{{ "/data/search.json" | relative_url }}', '{{ "/assets/data/background-search.json" | relative_url }}'].map(async path => {
+    const response = await fetch(path);
+    if (!response.ok) throw Error('Search index unavailable');
+    return response.json();
+})).then(parts => parts.flat())
     .then(data => {
         versesData = data;
         console.log(`Loaded ${versesData.length} verses for search`);
@@ -356,7 +361,7 @@ document.getElementById('clearSearch').addEventListener('click', function() {
 });
 
 // Filter change handlers
-['searchDevanagari', 'searchTransliteration', 'searchTranslation', 'searchMeanings'].forEach(id => {
+['searchDevanagari', 'searchTransliteration', 'searchTranslation', 'searchMeanings', 'searchBackground'].forEach(id => {
     document.getElementById(id).addEventListener('change', function() {
         const query = document.getElementById('searchInput').value.trim();
         if (query) performSearch(query);
@@ -379,6 +384,7 @@ function performSearch(query) {
     }
 
     const filters = {
+        background: document.getElementById('searchBackground').checked,
         devanagari: document.getElementById('searchDevanagari').checked,
         transliteration: document.getElementById('searchTransliteration').checked,
         translation: document.getElementById('searchTranslation').checked,
@@ -400,6 +406,16 @@ function searchVerses(query, filters) {
             return; // Skip verses from disabled collections
         }
 
+        if (verse.record_type === 'background') {
+            if (!filters.background) return;
+            const fields = [currentLang === 'hi' ? verse.title_hi : verse.title_en,
+                currentLang === 'hi' ? verse.story_hi : verse.story_en, verse.original_en,
+                verse.collection_name_en, verse.collection_name_hi];
+            const matches = fields.filter(text => typeof text === 'string' && text.toLowerCase().includes(searchTerm))
+                .map(text => ({ type: currentLang === 'hi' ? 'पृष्ठभूमि-संदर्भ' : 'Background passage', text }));
+            if (matches.length) results.push({ verse, matches });
+            return;
+        }
         const matches = [];
         const collectionNames = [verse.collection_name_en, verse.collection_name_hi,
             ...(Array.isArray(verse.collection_aliases) ? verse.collection_aliases : [])];
@@ -480,8 +496,8 @@ function displayResults(results, query) {
     }
 
     const foundMsg = currentLang === 'hi' ?
-        `"<strong>${escapeHtml(query)}</strong>" के लिए ${results.length} श्लोक मिले` :
-        `Found ${results.length} verse${results.length === 1 ? '' : 's'} matching "<strong>${escapeHtml(query)}</strong>"`;
+        `"<strong>${escapeHtml(query)}</strong>" के लिए ${results.length} परिणाम मिले` :
+        `Found ${results.length} result${results.length === 1 ? '' : 's'} matching "<strong>${escapeHtml(query)}</strong>"`;
     statsDiv.innerHTML = foundMsg;
 
     const viewDetailsText = currentLang === 'hi' ? 'विवरण देखें →' : 'View Full Verse →';
@@ -490,10 +506,11 @@ function displayResults(results, query) {
     results.forEach(result => {
         const verse = result.verse;
         const title = currentLang === 'hi' ? verse.title_hi : verse.title_en;
+        const action = verse.record_type === 'background' ? (currentLang === 'hi' ? 'प्रसंग पढ़ें →' : 'Read background passage →') : viewDetailsText;
         const verseUrl = verse.url + (verse.url.includes('?') ? '&' : '?') + 'lang=' + currentLang;
 
         const collectionBadge = verse.collection ?
-            `<span class="collection-badge">${verse.collection_icon || ''} ${verse.collection}</span>` : '';
+            `<span class="collection-badge">${verse.collection_icon || ''} ${escapeHtml((currentLang === 'hi' ? verse.collection_name_hi : verse.collection_name_en) || verse.collection)}</span>` : '';
 
         html += `
             <div class="search-result-item">
@@ -502,7 +519,7 @@ function displayResults(results, query) {
                         ${escapeHtml(title)}
                         ${collectionBadge}
                     </h3>
-                    <a href="${verseUrl}" class="result-link">${viewDetailsText}</a>
+                    <a href="${verseUrl}" class="result-link">${action}</a>
                 </div>
                 <div class="result-content">
         `;

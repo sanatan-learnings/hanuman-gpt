@@ -31,6 +31,11 @@ class ReferencesTests(unittest.TestCase):
         cls.write('_layouts/verse.html', '{{ content }}')
         cls.write('_layouts/learning.html', '{{ content }}')
         registry = yaml.safe_load((ROOT / '_data/collections.yml').read_text())
+        for reference in yaml.safe_load((ROOT / '_data/references.yml').read_text())['references']:
+            if reference.get('reading_path'):
+                folder = cls.source / reference['reading_path'].strip('/')
+                folder.mkdir(parents=True, exist_ok=True)
+                (folder / 'index.html').write_text('---\n---\nBackground reading')
         for key, config in registry.items():
             folder = cls.source / config['permalink_base'].strip('/')
             folder.mkdir(parents=True, exist_ok=True)

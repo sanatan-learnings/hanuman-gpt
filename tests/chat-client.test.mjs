@@ -245,10 +245,31 @@ test('one visible Sources section uses canonical labels, exact quotes and langua
         const card = section.children.find(node => node.className === 'citation-card');
         assert.equal(card.children[0].textContent, 'Hanuman Kavacham · Shloka 4');
         assert.equal(card.children[0].href, `/hanuman-kavacham/shloka-04/?lang=${lang}`);
-        assert.equal(card.children[1].textContent, '<b>Exact published translation</b>');
-        assert.equal(card.children[1].innerHTML, undefined);
+        assert.equal(card.children[1].textContent, lang === 'hi' ? 'प्रकाशित अर्थ' : 'Published translation');
+        const quotation = card.children.find(node => node.tagName === 'blockquote');
+        assert.equal(quotation.textContent, '<b>Exact published translation</b>');
+        assert.equal(quotation.innerHTML, undefined);
         assert.equal(content.children.some(node => node.tagName === 'details'), false);
     }
+});
+
+test('background citations label summaries separately from the attributed English excerpt', () => {
+    const b = browser();
+    const element = tagName => ({ tagName, children: [], appendChild(child) { this.children.push(child); } });
+    const list = element('div');
+    b.elements.set('messageList', list);
+    b.context.document.createElement = element;
+    b.context.getCurrentLanguage = () => 'hi';
+    b.context.scrollToBottom = () => {};
+    b.context.addMessage('assistant', sampleAnswer, [{ kind: 'background',
+        url: '/background/mahabharata-vana-parva-hanuman/bhima-tail-and-humility/',
+        label: 'Mahabharata · Ganguli §146', quote: 'समीक्षित सार', evidence: 'I ask thee as a disciple' }]);
+    const section = list.children[0].children[0].children.find(node => node.className === 'verse-citations');
+    const card = section.children.find(node => node.className === 'citation-card');
+    assert.match(card.children[0].href, /^\/background\/.+\/?\?lang=hi$/);
+    assert.equal(card.children[1].textContent, 'समीक्षित पृष्ठभूमि-सार');
+    assert.equal(card.children[2].tagName, 'p');
+    assert.equal(card.children.find(node => node.tagName === 'blockquote').textContent, 'I ask thee as a disciple');
 });
 
 test('invalid or fabricated model citations return a safe message without raw model text', async () => {

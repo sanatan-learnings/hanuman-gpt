@@ -332,6 +332,11 @@
 
         {% comment %} Meta Information - Common to All Types {% endcomment %}
         <div class="context-meta">
+            {% for source in context.source_texts %}
+                {% if source.url %}
+                <p class="meta-item"><a href="{{ source.url | escape }}">{{ source.text | escape }} — {{ source.section | escape }}</a></p>
+                {% endif %}
+            {% endfor %}
             {% if context.related_verses and context.related_verses.size > 0 %}
             <div class="meta-item">
                 <span class="meta-icon">🔗</span>

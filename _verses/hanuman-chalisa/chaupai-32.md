@@ -114,4 +114,36 @@ practical_application:
       to one ordinary responsibility with the same care you gave the celebrated task.
     hi: उपलब्धि के बाद राम का धन्यवाद करें और सहयोग देने वालों का योगदान मानें। किसी सामान्य
       जिम्मेदारी को भी उतनी ही सावधानी से निभाएं जितनी प्रशंसित काम में रखी थी।
+puranic_context:
+- id: hanuman-lives-with-rama-story
+  type: story
+  priority: medium
+  title:
+    en: A life devoted to Rama’s story
+    hi: रामकथा को समर्पित जीवन
+  icon: 📖
+  story_summary:
+    en: Hanuman Ji says he asked Rama to let him live as long as the account of Rama’s deeds remains
+      on earth, and Rama agreed. He also describes Sita’s grace and celestial singers recounting
+      Rama’s deeds where he dwells.
+    hi: हनुमान जी बताते हैं कि उन्होंने श्री राम से वर माँगा कि जब तक धरती पर उनकी कथा रहे, वे जीवित
+      रहें; श्री राम ने स्वीकार किया। वे सीता जी की कृपा और अपने निवास पर देव-गायकों द्वारा रामकथा
+      गाए जाने का भी वर्णन करते हैं।
+  theological_significance:
+    en: 'The Chalisa’s remembrance of enduring service to Shri Ram has a parallel here: Hanuman Ji
+      asks for a life that lasts with Rama’s story. This is a connection between the two texts, not
+      an explanation of every meaning of “Rama rasayana.”'
+    hi: 'श्री राम की निरंतर सेवा के चालीसा-वचन का यहाँ समानांतर मिलता है: हनुमान जी रामकथा के बने
+      रहने तक जीवन का वर माँगते हैं। यह दोनों ग्रंथों का संबंध है, “राम रसायन” के सभी अर्थों की व्याख्या
+      नहीं।'
+  practical_application:
+    en: Choose one quality you admire in Shri Ram’s story and express it through a small act of service
+      today. Let remembrance lead into conduct.
+    hi: श्री राम की कथा का एक प्रिय गुण चुनें और आज सेवा के किसी छोटे कार्य में उसे उतारें। स्मरण
+      को आचरण से जोड़ें।
+  source_texts:
+  - text: Mahabharata, Vana Parva (Ganguli)
+    section: Vana Parva, Section CXLVII (147), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03147.htm
+  related_verses: []
 ---

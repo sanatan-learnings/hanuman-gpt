@@ -314,6 +314,52 @@ references:
     hi: शिव पुराण, भाग 1
   source_file: data/sources/shiv-puran-part1.txt
   context_source_name: Shiv Puran Part1
+- id: mahabharata-vana-parva-hanuman
+  group: background
+  status: in-use
+  title:
+    en: 'Mahabharata: Hanuman–Bhima encounter'
+    hi: 'महाभारत: हनुमान जी और भीम की भेंट'
+  edition:
+    en: Kisari Mohan Ganguli’s public-domain English translation, Vana Parva, sections CXLV–CL (145–150);
+      Internet Sacred Text Archive transcription.
+    hi: किसारी मोहन गांगुली का सार्वजनिक डोमेन अंग्रेज़ी अनुवाद, वनपर्व, खंड CXLV–CL (145–150); इंटरनेट
+      सेक्रेड टेक्स्ट आर्काइव का पाठ।
+  credit:
+    en: 'English translation: Kisari Mohan Ganguli. Digital text: Internet Sacred Text Archive; Books
+      1–4 proofread at Distributed Proofreaders (project manager Juliet Sutherland).'
+    hi: 'अंग्रेज़ी अनुवाद: किसारी मोहन गांगुली। डिजिटल पाठ: इंटरनेट सेक्रेड टेक्स्ट आर्काइव; पुस्तक 1–4
+      का प्रूफ़रीडिंग कार्य डिस्ट्रिब्यूटेड प्रूफ़रीडर्स में हुआ (परियोजना प्रबंधक जूलियट सदरलैंड)।'
+  use:
+    en: Reviewed background connections on four Hanuman Chalisa pages, with nine locally readable episodes
+      included in website search and Guidance.
+    hi: हनुमान चालीसा के चार पृष्ठों पर जाँचे गए पृष्ठभूमि-संबंध और वेबसाइट की खोज तथा मार्गदर्शन में शामिल
+      नौ स्थानीय रूप से पढ़े जा सकने वाले प्रसंग।
+  note:
+    en: Section numbers belong to this English edition, not Sanskrit verse numbering. Summaries and practical
+      reflections are project interpretations reviewed against this translation, without Sanskrit collation
+      or external scholarly review. The Mahabharata is an Itihasa, included here among background stories;
+      it is not a Purana. Reviewed summaries are searchable and available to live Guidance; original English sections can be read locally.
+    hi: खंड-संख्याएँ इस अंग्रेज़ी संस्करण की हैं, संस्कृत श्लोक-संख्याएँ नहीं। सार और व्यावहारिक चिंतन
+      परियोजना की व्याख्याएँ हैं, जिनका इस अनुवाद से मिलान हुआ है; संस्कृत-पाठ या बाहरी विद्वान से समीक्षा
+      नहीं हुई। महाभारत इतिहास-ग्रंथ है, पुराण नहीं; यहाँ इसे पृष्ठभूमि की कथाओं में रखा गया है। समीक्षित सार
+      वेबसाइट की खोज और लाइव मार्गदर्शन में उपलब्ध हैं; अंग्रेज़ी के संदर्भ-खंड स्थानीय रूप से पढ़े जा सकते हैं।
+  links:
+  - label: Ganguli §145 (CXLV)
+    url: https://sacred-texts.com/hin/m03/m03145.htm
+  - label: Ganguli §146 (CXLVI)
+    url: https://sacred-texts.com/hin/m03/m03146.htm
+  - label: Ganguli §147 (CXLVII)
+    url: https://sacred-texts.com/hin/m03/m03147.htm
+  - label: Ganguli §148 (CXLVIII)
+    url: https://sacred-texts.com/hin/m03/m03148.htm
+  - label: Ganguli §149 (CXLIX)
+    url: https://sacred-texts.com/hin/m03/m03149.htm
+  - label: Ganguli §150 (CL)
+    url: https://sacred-texts.com/hin/m03/m03150.htm
+  source_file: data/sources/mahabharata-vana-parva-hanuman.txt
+  context_source_name: Mahabharata, Vana Parva (Ganguli)
+  reading_path: /background/mahabharata-vana-parva-hanuman/
 - id: parasara-samhita
   group: proposed
   status: proposed

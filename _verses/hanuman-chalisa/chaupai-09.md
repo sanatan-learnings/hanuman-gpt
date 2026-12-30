@@ -163,4 +163,35 @@ puranic_context:
   source_texts:
   - text: Ananda Ramayan
     section: Hanuman Burns Lanka
+- id: hanuman-shows-bhima-great-form
+  type: story
+  priority: medium
+  title:
+    en: The vast form shown to Bhima
+    hi: भीम को दिखाया गया विशाल रूप
+  icon: 🐒
+  story_summary:
+    en: At Bhima’s insistence, Hanuman Ji assumes the vast form associated with his leap across the
+      ocean. Overwhelmed, Bhima asks him to become smaller again. This meeting with Bhima is distinct
+      from the Lanka events remembered in the Chalisa.
+    hi: भीम के आग्रह पर हनुमान जी समुद्र-लाँघन से जुड़ा अपना विशाल रूप दिखाते हैं। अभिभूत भीम उनसे
+      फिर छोटा रूप धारण करने की प्रार्थना करते हैं। भीम से यह भेंट चालीसा में स्मरण किए गए लंका के
+      प्रसंगों से अलग घटना है।
+  theological_significance:
+    en: The Chalisa recalls the forms used in Lanka. The Mahabharata offers a separate encounter
+      in which Hanuman Ji changes his size for Bhima. It illustrates the same capacity without making
+      Bhima a witness to the Lanka events.
+    hi: चालीसा लंका में धारण किए गए रूपों का स्मरण करती है। महाभारत में हनुमान जी भीम के सामने आकार
+      बदलते हैं; यह एक अलग भेंट है। इससे वही क्षमता दिखाई देती है, पर भीम को लंका के प्रसंगों का
+      साक्षी नहीं बनाया जाता।
+  practical_application:
+    en: Adapt how you use your abilities to the person and situation before you. Being able to do
+      more does not mean every moment calls for a greater display.
+    hi: अपनी क्षमता का उपयोग सामने वाले व्यक्ति और परिस्थिति के अनुसार करें। अधिक कर सकना हर समय
+      अधिक प्रदर्शन करना आवश्यक नहीं बनाता।
+  source_texts:
+  - text: Mahabharata, Vana Parva (Ganguli)
+    section: Vana Parva, Section CXLIX (149), Ganguli translation
+    url: https://sacred-texts.com/hin/m03/m03149.htm
+  related_verses: []
 ---

@@ -5,6 +5,15 @@ layout: default
 {% assign t = site.data.translations.en %}
 {% assign t_en = site.data.translations.en %}
 {% assign t_hi = site.data.translations.hi %}
+{% assign collection_url = site.data.collections[page.collection_key].permalink_base %}
+{% assign directory_label_en = t_en.nav.home %}
+{% assign directory_label_hi = t_hi.nav.home %}
+{% assign bottom_directory_url = '/' %}
+{% if page.verse_type == "name" %}
+    {% assign directory_label_en = 'All names' %}
+    {% assign directory_label_hi = 'सभी नाम' %}
+    {% assign bottom_directory_url = collection_url %}
+{% endif %}
 
 <article class="verse-container">
     <nav class="verse-nav">
@@ -16,8 +25,8 @@ layout: default
         <span class="nav-button prev disabled">← <span data-lang="en">{{ t_en.nav.previous }}</span><span data-lang="hi">{{ t_hi.nav.previous }}</span></span>
         {% endif %}
 
-        <a href="{{ site.data.collections[page.collection_key].permalink_base | relative_url }}?lang={{ lang }}" class="nav-button home" title="{{ t.nav.home }}">
-            ☰ <span data-lang="en">{{ t_en.nav.home }}</span><span data-lang="hi">{{ t_hi.nav.home }}</span>
+        <a href="{{ collection_url | relative_url }}?lang={{ lang }}" class="nav-button home" title="{{ directory_label_en }}">
+            ☰ <span data-lang="en">{{ directory_label_en }}</span><span data-lang="hi">{{ directory_label_hi }}</span>
         </a>
 
         {% if page.next_verse %}
@@ -266,9 +275,11 @@ layout: default
         </section>
         {% endif %}
 
+        {% unless page.verse_type == "name" %}
         <hr>
 
         <p><em><span data-lang="en">{{ t_en.labels.recitation_guidelines }}</span><span data-lang="hi">{{ t_hi.labels.recitation_guidelines }}</span> <a href="{{ '/docs/user-guide' | relative_url }}?lang={{ lang }}"><span data-lang="en">{{ t_en.labels.comprehensive_guide }}</span><span data-lang="hi">{{ t_hi.labels.comprehensive_guide }}</span></a>.</em></p>
+        {% endunless %}
     </div>
 
     <nav class="verse-nav bottom">
@@ -278,7 +289,7 @@ layout: default
         <span class="nav-button prev disabled">← <span data-lang="en">{{ t_en.nav.previous }}</span><span data-lang="hi">{{ t_hi.nav.previous }}</span></span>
         {% endif %}
 
-        <a href="{{ '/' | relative_url }}?lang={{ lang }}" class="nav-button home">☰ <span data-lang="en">{{ t_en.nav.home }}</span><span data-lang="hi">{{ t_hi.nav.home }}</span></a>
+        <a href="{{ bottom_directory_url | relative_url }}?lang={{ lang }}" class="nav-button home">☰ <span data-lang="en">{{ directory_label_en }}</span><span data-lang="hi">{{ directory_label_hi }}</span></a>
 
         {% if page.next_verse %}
         <a href="{{ page.next_verse | relative_url }}?lang={{ lang }}" class="nav-button next"><span data-lang="en">{{ t_en.nav.next }}</span><span data-lang="hi">{{ t_hi.nav.next }}</span> →</a>

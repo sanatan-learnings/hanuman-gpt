@@ -720,7 +720,7 @@ async function getGuidance(query, sources, lang, diagnostics = null) {
         return answer;
     } catch {
         if (diagnostics) diagnostics.answer_validation = 'rejected';
-        return unavailableAnswer(lang);
+        return unavailableAnswer(lang, query);
     }
 }
 
@@ -850,7 +850,7 @@ async function handleSendQuery() {
         if (!candidates.length) {
             reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
             hideLoading();
-            addMessage('assistant', unavailableAnswer(queryLang));
+            addMessage('assistant', unavailableAnswer(queryLang, query));
             return;
         }
         const verified = await verifyGuidanceCandidates(candidates, queryLang);
@@ -867,7 +867,7 @@ async function handleSendQuery() {
         reportRetrieval('success', queryEmbedding ? 'semantic' : 'keyword', queryEmbedding ? 'none' : fallbackReason);
         if (!sources.length) {
             hideLoading();
-            addMessage('assistant', unavailableAnswer(queryLang));
+            addMessage('assistant', unavailableAnswer(queryLang, query));
             return;
         }
 

@@ -48,3 +48,46 @@ Use the [public fixtures](../../tests/fixtures/guidance-retrieval.json) and
 [evaluation commands](../guides/guidance-retrieval.md) to generate fresh
 reports outside the repository. Model selections and their limits live only in
 [model decisions](../reference/model-decisions.md).
+
+
+## Answer-quality checklist (#53)
+
+December 29, 2026: ten controlled public scenarios, thirteen turns, using verified
+published English/Hindi records and the configured default. Assistant editorial
+review compared each accepted answer with its saved source snapshots. This tests
+answer quality and follow-ups, not retrieval recall or a cross-model comparison.
+
+| Observation | Change / recheck |
+| --- | --- |
+| An initial English answer reached 158 words. | Enforced 150 words across all prose fields; tightened the prompt. Revised substantive answers were 47–99 words. |
+| Hindi service advice invented a motive about avoiding praise. | Separated supported conduct from proposed modern application. The revised answer cited eagerness to serve without inventing that motive. |
+| An English reply contained an Arabic word; Hinglish mixed scripts inside a word. | Added script checks to the evaluator and clearer language instructions. Two final Hinglish repeats used Roman script, 83 words each. |
+| A repeat prescribed saying something three times without source support. | Explicitly prohibited invented ritual counts/schedules; neither final repeat included one. |
+| Follow-ups, a Hindi language switch and an unrelated topic. | Reverified current-language records, retained the humility lesson, then abstained on the unrelated question. |
+| Invented breathing habit, absent Sanskrit dialogue and no evidence. | All abstained; empty evidence made no inference calls. The missing-Sanskrit fallback now uses Roman Hindi cues. |
+
+The thirteen-turn revised run passed twelve contract/script expectations; the
+remaining mixed-script Hinglish case prompted the targeted repeats above. Final
+editorial review found no invented episode, quotation, ritual count or physical
+safety guarantee in the affected repeats. Hinglish phrasing remained uneven
+(including “kriz”), and respectful register varied. This is a small assistant
+review, not independent editorial approval or proof that every future answer is
+grounded. No automatic validator establishes semantic support; the known-claim
+filter is deliberately narrow. Further repetitions and reader review remain useful.
+
+Reports contain public questions, verified source snapshots, accepted answers,
+prompt hashes and timing/usage; invalid raw outputs are omitted. They remain
+outside the repository. Reproduce with the [quality command](../guides/guidance-retrieval.md#check-answer-quality-and-follow-ups).
+Model status remains in [model decisions](../reference/model-decisions.md).
+
+
+Validation: 146 Node tests and a Jekyll build passed. Eight English/Hindi
+browser checks (desktop/mobile, both enabled embedding indexes) passed search,
+local source attribution, citations and follow-ups using real site data and
+mocked chat/embedding responses; they do not add live retrieval evidence.
+
+
+PR #138 review fixes: neutral fallback now honors explicit English/Hindi/register
+requests before Roman-Hindi cues, ignores mere mentions or rejections of Hinglish,
+and requires a cue beyond the English words “main” and “mere”. Regression cases
+cover both review findings; all 147 Node tests pass.

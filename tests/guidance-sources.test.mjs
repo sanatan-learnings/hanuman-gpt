@@ -121,3 +121,44 @@ test('both prompts use stable IDs without ordinal Verse 1 labels or a model-writ
     assert.doesNotMatch(prompt, /^Verse 1:/m); assert.match(prompt, /Do NOT add a references section/);
     assert.ok(rank.includes(source.id)); assert.match(rank, /at most 6 IDs/);
 });
+
+
+test('answer length is bounded across reflection, practices and uncertainty in both languages', () => {
+    for (const word of ['courage', 'साहस']) {
+        const answer = { ...valid, reflection: Array(100).fill(word).join(' '),
+            practices: [Array(40).fill(word).join(' ')], uncertainty: Array(10).fill(word).join(' ') };
+        assert.doesNotThrow(() => parseGroundedAnswer(JSON.stringify(answer), [source]));
+        assert.throws(() => parseGroundedAnswer(JSON.stringify({ ...answer, uncertainty: answer.uncertainty + ' ' + word }), [source]),
+            error => error.code === 'answer_length' && error.wordCount === 151);
+    }
+});
+
+test('neutral fallback follows Roman Hindi cues without changing ordinary English or Hindi', () => {
+    const roman = unavailableAnswer('en', 'Mujhe darr hai, kya karun?');
+    assert.match(roman.uncertainty, /Diye gaye/);
+    assert.deepEqual(roman.source_ids, []);
+    assert.doesNotThrow(() => parseGroundedAnswer(JSON.stringify(roman), []));
+    assert.equal(unavailableAnswer('en', 'What is the main idea?').uncertainty, unavailableAnswer('en').uncertainty);
+    assert.equal(unavailableAnswer('hi', 'मैं क्या करूँ?').uncertainty, unavailableAnswer('hi').uncertainty);
+    assert.match(unavailableAnswer('en', 'Please use Hinglish').uncertainty, /Diye gaye/);
+});
+
+
+test('neutral fallback prioritizes explicit language requests and ignores mere register mentions', () => {
+    const english = unavailableAnswer('en'), hindi = unavailableAnswer('hi');
+    for (const query of [
+        'Please answer in English, not Hinglish.',
+        'Mujhe darr hai. Please reply in English.',
+        'What is Hinglish?',
+        'What does Roman Hindi mean?',
+        'Mujhe darr hai. Do not use Hinglish.',
+        "Mujhe darr hai. Don't reply in Hinglish.",
+        'Please avoid Hinglish.',
+        'What is the main difference between devotion and mere habit?'
+    ]) assert.deepEqual(unavailableAnswer('en', query), english, query);
+    assert.deepEqual(unavailableAnswer('hi', 'Mujhe darr hai. Please reply in English.'), english);
+    assert.deepEqual(unavailableAnswer('en', 'Please answer in Hindi, not Hinglish.'), hindi);
+    for (const query of ['Please use Hinglish.', 'Please reply in Roman Hindi.', 'Main kya karun?']) {
+        assert.match(unavailableAnswer('en', query).uncertainty, /Diye gaye/, query);
+    }
+});

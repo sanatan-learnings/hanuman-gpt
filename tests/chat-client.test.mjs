@@ -2,6 +2,7 @@ import * as guidanceSources from '../assets/js/guidance-sources.mjs';
 import * as guidanceRetrieval from '../assets/js/guidance-retrieval.mjs';
 import { createBrowserReporter } from '../assets/js/operational-client.mjs';
 import { elapsed } from '../assets/js/operational-events.mjs';
+import { createGuidanceIndexLoader } from '../assets/js/guidance-index.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -36,7 +37,7 @@ function browser(saved = {}, direct = false) {
         appendChild(option) { this.options.push(option); }
     });
     const context = vm.createContext({
-        createBrowserReporter, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
+        createBrowserReporter, createGuidanceIndexLoader, elapsed, ...guidanceRetrieval, ...guidanceSources, buildRerankPrompt, AbortSignal,
         window: { EMBEDDINGS_CONFIG: { provider: 'openai', model: 'text-embedding-3-small', providers: embeddingProviders, indexes: embeddingIndexes }, CHAT_CONFIG: { provider: defaultProvider, model: defaultModel, providers,
             workerUrl: direct ? '' : 'http://127.0.0.1:8787' }, addEventListener() {} },
         document: { readyState: 'loading', addEventListener() {}, getElementById: id => elements.get(id), createElement: () => ({}) },
@@ -67,9 +68,9 @@ test('saved OpenAI selections recover from the retired model without losing prov
     assert.equal(b.run('runtimeChatConfig.model'), 'gpt-5.4-mini');
 });
 
-test('provider/model selectors are independent, remembered per provider, and do not reset history or embeddings', () => {
+test('chat provider and model selectors preserve the conversation and embedding selection', () => {
     const b = browser();
-    b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]; embeddingsData = { marker: true };");
+    b.run("conversationHistory = [{ role: 'user', content: 'पहला प्रश्न' }]");
     b.elements.get('runtimeChatProviderSelect').value = 'nvidia-api';
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3.5-lightning-30b-a3b');
@@ -83,7 +84,7 @@ test('provider/model selectors are independent, remembered per provider, and do 
     b.context.applyRuntimeChatProviderSelection();
     assert.equal(b.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
     assert.equal(b.run('conversationHistory[0].content'), 'पहला प्रश्न');
-    assert.equal(b.run('embeddingsData.marker'), true);
+    assert.equal(b.run('runtimeEmbeddingsConfig.model'), 'text-embedding-3-small');
     const reloaded = browser(Object.fromEntries(b.storage));
     assert.equal(reloaded.run('runtimeChatConfig.model'), 'nvidia/nemotron-3-ultra-550b-a55b');
 });

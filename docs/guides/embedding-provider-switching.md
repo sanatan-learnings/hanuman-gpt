@@ -4,7 +4,7 @@ Model choices, deferred providers and promotion status are maintained in
 [model decisions](../reference/model-decisions.md). The settings below describe
 the runtime configuration, not a separate selection decision.
 
-Config has separate **Embeddings provider** and **Embeddings model** selectors, matching the chat selectors. Each model is bound to a registered index; switching models loads that index automatically. There is no independent index picker that could pair unrelated vectors. Chat selection and conversation history are preserved.
+Config has separate **Embeddings provider** and **Embeddings model** selectors, matching the chat selectors. Each model is bound to a registered index. Guidance loads the selected model’s English or Hindi index when you send a question and reuses it for follow-ups in that language until you leave the page. Chat selection and conversation history are preserved.
 
 ## Configuration
 
@@ -26,6 +26,8 @@ active_model: text-embedding-3-small
 | Hugging Face | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | 768 | Available |
 
 The existing Hugging Face files contained 768-value vectors but incorrectly labelled them as 384 dimensions. Their dimension metadata and manifest checksums have been corrected; vectors are unchanged.
+
+Jekyll builds separate English and Hindi manifests and collection files from the checked-in bilingual indexes. The generation and evaluation tools still use the bilingual files.
 
 ## Provider availability
 

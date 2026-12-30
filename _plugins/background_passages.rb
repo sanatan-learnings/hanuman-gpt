@@ -19,7 +19,7 @@ module HanumanBackground
       @origin = site.config.fetch('url', '').sub(%r{/$}, '') + @base
       @registry = {}
       search = []
-      bundles = []
+      guidance_bundles = []
       references = site.data.fetch('references', {}).fetch('references', [])
       registry_path = File.join(site.source, 'data/puranic-references.yml')
       configs = File.file?(registry_path) ? YAML.safe_load(File.read(registry_path)) : {}
@@ -67,14 +67,15 @@ module HanumanBackground
           row
         end
         search.concat(rows)
-        json("/assets/data/background/#{key}.json", { 'entries' => rows, 'embeddings' => vectors(config, index) })
-        bundles << "/assets/data/background/#{key}.json"
+        bundle = { 'entries' => rows, 'embeddings' => vectors(config, index) }
+        json("/assets/data/background/#{key}.json", bundle)
+        guidance_bundles << bundle
         page(base, 'background-index', { 'title' => reference.dig('title', 'en'), 'source_title' => reference['title'],
                                         'source_key' => key, 'episodes' => episodes })
       end
       site.data['guidance_background_collections'] = @registry
       site.data['guidance_collections'] = site.data.fetch('collections', {}).merge(@registry)
-      site.data['guidance_background_indexes'] = bundles
+      site.data['guidance_background_bundles'] = guidance_bundles
       json('/assets/data/background-search.json', search)
     end
 

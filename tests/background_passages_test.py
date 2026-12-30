@@ -24,6 +24,21 @@ class BackgroundPagesTests(unittest.TestCase):
         (cls.source / '_config.yml').write_text(yaml.safe_dump({'url': 'https://hanumanji.ai', 'baseurl': '', 'collections': {'verses': {'output': True}, 'learning': {'output': True}}}))
         (cls.source / '_data/collections.yml').write_text('{}')
         (cls.source / '_data/chalisa-learning.yml').write_text('chapters: []')
+        shutil.copy(ROOT / '_data/embedding-providers.json', cls.source / '_data/embedding-providers.json')
+        profiles = json.loads((ROOT / '_data/embedding-indexes.json').read_text())
+        (cls.source / '_data/embedding-indexes.json').write_text(json.dumps(profiles))
+        for profile in profiles.values():
+            if profile['provider'] == 'bedrock-cohere':
+                continue
+            index = Path(profile['index_path'].lstrip('/'))
+            manifest = json.loads((ROOT / index).read_text())
+            entries = 'files' if 'files' in manifest else 'collections'
+            entry = next(entry for entry in manifest[entries] if entry['collection'] == 'hanuman-stuti')
+            path = entry['path']
+            payload_path = Path(path.lstrip('/')) if path.startswith('/') else index.parent / path
+            (cls.source / index).parent.mkdir(parents=True)
+            shutil.copy(ROOT / payload_path, cls.source / payload_path)
+            (cls.source / index).write_text(json.dumps({**manifest, entries: [entry]}))
         registry = yaml.safe_load((ROOT / '_data/references.yml').read_text())
         registry['references'] = [r for r in registry['references'] if r['id'] == KEY]
         (cls.source / '_data/references.yml').write_text(yaml.safe_dump(registry, allow_unicode=True))
@@ -90,6 +105,31 @@ class BackgroundPagesTests(unittest.TestCase):
             self.assertNotEqual(self.build(success=False).returncode, 0)
         finally:
             path.write_text(saved)
+
+    def test_guidance_indexes_keep_only_the_requested_language_and_model(self):
+        profiles = json.loads((self.source / '_data/embedding-indexes.json').read_text())
+        for profile in profiles.values():
+            index = self.output / profile['index_path'].lstrip('/')
+            for lang, other in [('en', 'hi'), ('hi', 'en')]:
+                manifest_path = index.with_suffix(f'.{lang}.json')
+                if profile['provider'] == 'bedrock-cohere':
+                    self.assertFalse(manifest_path.exists())
+                    continue
+                manifest = json.loads(manifest_path.read_text())
+                self.assertEqual(manifest['language'], lang)
+                self.assertEqual(manifest['model'], profile['model'])
+                self.assertEqual(len(manifest['files']), 1)
+                path = manifest['files'][0]['path']
+                self.assertTrue(path.endswith(f'.{lang}.json'))
+                shard = json.loads((self.output / path.lstrip('/')).read_text())
+                original = json.loads((index.parent / 'hanuman-stuti.json').read_text())
+                self.assertEqual(shard['verses'], original['verses'][lang])
+                bundle, = manifest['background']
+                self.assertEqual([space['model'] for space in bundle['embeddings']], [profile['model']])
+                self.assertEqual(len(bundle['entries']), 9)
+                for entry in bundle['entries']:
+                    self.assertIn(f'story_{lang}', entry)
+                    self.assertNotIn(f'story_{other}', entry)
 
 
 if __name__ == '__main__':

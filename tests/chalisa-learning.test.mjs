@@ -63,6 +63,22 @@ test('pinned imports handle checkout paths with spaces and reject source/output 
     await assert.rejects(importLearning({ source, target, settings: { ...settings, revision: 'wrong' } }), /pinned revision/);
     await fs.appendFile(path.join(source, 'chapters', chapter.source), 'dirty edit');
     await assert.rejects(importLearning({ source, target, settings }), /uncommitted changes/);
+
+    await fs.writeFile(path.join(source, 'chapters', chapter.source), '# Part 1 — Updated chapter\n\nRevised body.\n');
+    git(['add', '.']); git(['commit', '-qm', 'guide update']);
+    const publishedRevision = git(['rev-parse', 'HEAD']).trim();
+    const registry = path.join(checkout, '_data/chalisa-learning.json');
+    const staleChapter = path.join(checkout, '_learning', 'removed.md');
+    const oldImage = path.join(checkout, 'assets/chalisa-learn/images/test.png');
+    await fs.writeFile(staleChapter, 'stale chapter');
+    assert.throws(() => run(['--build-revision', settings.revision]), /must match pinned revision/);
+    assert.equal(JSON.parse(await fs.readFile(registry, 'utf8')).revision, settings.revision);
+    run(['--build-revision', publishedRevision]);
+    assert.equal(JSON.parse(await fs.readFile(registry, 'utf8')).revision, publishedRevision);
+    assert.match(await fs.readFile(path.join(checkout, '_learning', chapter.source), 'utf8'), /Revised body/);
+    await assert.rejects(fs.access(staleChapter), { code: 'ENOENT' });
+    await assert.rejects(fs.access(oldImage), { code: 'ENOENT' });
+    run(['--check']);
 });
 
 test('Hindi view hides English chapters and the Read in English link preserves its explicit language', async () => {

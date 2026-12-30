@@ -39,20 +39,40 @@ navigation itself has English and Hindi labels.
 
 ## Content source and updates
 
-The guide repository remains the authoritative place to edit chapter prose and graphics. `_learning/` and `assets/chalisa-learn/images/` are generated snapshots, committed so ordinary GitHub Pages builds and PR previews serve the same reviewed content without runtime cross-repository requests. Do not edit these generated files directly.
+Edit chapter prose and graphics in the guide repository. Merging to the guide's
+`main` selects the exact merge commit on its `website-source` ref and starts the
+website's **Publish GitHub Pages** workflow. That build imports the selected
+commit and verifies the result before deploying. GitHub Pages keeps serving the
+previous build if validation fails. Website merges also build the guide revision
+selected on this ref. The workflow run summary and published Learn exports
+record the guide commit.
 
-`_data/chalisa-learning.json` records the source repository, exact commit, chapter navigation, `track` and canonical `route`. Route changes are applied through the importer and regenerated snapshots; do not hand-edit imported prose. To update:
+For one-time setup, merge the website workflow first. In the guide repository,
+save `WEBSITE_PUBLISH_TOKEN` as an Actions secret. Use a fine-grained token
+restricted to `sanatan-learnings/hanuman-gpt` with repository **Actions: Read and
+write**, then merge the guide workflow. [GitHub workflow dispatch permissions](https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event)
 
-1. Make editorial changes in the guide repository and merge its PR.
-2. Check out the desired source commit locally and update `revision` in `_data/chalisa-learning.json`. It must be a full commit SHA. Update chapter metadata if the source structure changes.
-3. Import from that clean, pinned checkout:
+To retry or roll back, run **Publish guide to Hanumanji.ai** from the guide
+repository's `main` branch. Leave the input blank to publish main or enter the
+full SHA of a previous commit on main. The usual checks still run. A subsequent
+merge to guide main resumes automatic publication.
+
+The checked-in `_learning/` and `assets/chalisa-learn/images/` snapshots support
+local builds and PR previews. `_data/chalisa-learning.json` records their pinned
+revision and owns the chapter routes, IDs and navigation. When a guide change
+renames a published file or changes navigation, coordinate a website registry
+change. A missing configured chapter or image fails the import. The production
+build removes obsolete generated files from its checkout.
+
+To refresh snapshots for a registry change, set `revision` to the full SHA of a
+clean guide checkout and run:
 
 ```bash
 node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-guide
 node scripts/import-chalisa-learning.mjs --source /path/to/hanuman-guide --check
 ```
 
-4. Review the generated diff, graphics and navigation. Commit imported content together with its pin update. If a chapter or graphic is removed, explicitly review and remove its obsolete generated counterpart.
+Review the regenerated content and remove obsolete snapshots from that change.
 
 The importer preserves chapter text and graphic alt text, moves the original title into page metadata, and replaces the source's final GitHub navigation with equivalent site navigation. It rewrites chapter, image and Hanumanji.ai links for site routes, and enables Markdown inside expandable notes for Kramdown. Other references remain linked to their original sources.
 
@@ -69,7 +89,7 @@ screens. Without JavaScript, the original tables remain available.
 
 Keep the column order **What to notice | Valmiki Ramayana | Ramcharitmanas**.
 An inline `<br>` separates each explanation from its source references. Change
-the prose in the guide repository, then follow the pin/import process above.
+the prose in the guide repository.
 
 ## Local checks
 
@@ -94,7 +114,10 @@ The homepage can resume the last visited published chapter or verse using local 
 
 The agreed source repository is [sanatan-learnings/hanuman-guide](https://github.com/sanatan-learnings/hanuman-guide), titled **Hanuman Guide**. Retain the original Hanuman Chalisa Decoded credit alongside the current attribution and keep individual notices and the source license intact.
 
-Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) is merged and the repository has been renamed. The registry pins the merged [guide PR #9](https://github.com/sanatan-learnings/hanuman-guide/pull/9), including Part 3’s focus on Hanuman Ji and its Chitrakoot illustration, the descriptive chapter filenames from [guide PR #8](https://github.com/sanatan-learnings/hanuman-guide/pull/8), and the Ramayana revisions from [guide PR #7](https://github.com/sanatan-learnings/hanuman-guide/pull/7). The exact source revision is recorded in `_data/chalisa-learning.json`. Source merges are not pulled automatically; future updates follow the pinned import procedure above. The old GitHub repository URL returns a permanent redirect to the new location.
+Source [PR #3](https://github.com/sanatan-learnings/hanuman-guide/pull/3) renamed the
+guide repository. The committed snapshot pin is the production fallback until
+the guide's `website-source` ref is set. The old GitHub repository URL redirects
+to the new location.
 
 For an existing source checkout, update its remote after the rename:
 

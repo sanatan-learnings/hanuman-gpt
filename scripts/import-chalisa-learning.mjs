@@ -55,7 +55,7 @@ export function adaptChapter(text, chapter, settings = config) {
     return frontMatter + body + '\n';
 }
 
-export async function importLearning({ source, target = root, check = false, settings = config } = {}) {
+export async function importLearning({ source, target = root, check = false, settings = config, prune = false } = {}) {
     if (!source) throw new Error('--source must point to a checkout of ' + settings.repository);
     const revision = execFileSync('git', ['-C', source, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
     if (revision !== settings.revision) throw new Error('Source checkout must match pinned revision ' + settings.revision);
@@ -85,15 +85,41 @@ export async function importLearning({ source, target = root, check = false, set
             await fs.writeFile(destination, content);
         }
     }
+    if (prune) {
+        for (const directory of ['_learning', 'assets/chalisa-learn/images']) {
+            const destination = path.join(target, directory);
+            await fs.mkdir(destination, { recursive: true });
+            for (const file of await fs.readdir(destination, { withFileTypes: true })) {
+                const relative = directory + '/' + file.name;
+                if (file.isFile() && !outputs.has(relative)) await fs.unlink(path.join(target, relative));
+            }
+        }
+    }
     return { chapters: settings.chapters.filter(item => item.status === 'published').length, images: images.size, revision };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
     const args = process.argv.slice(2), options = {};
+    let buildRevision;
     for (let i = 0; i < args.length; i++) {
         if (args[i] === '--check') options.check = true;
         else if (args[i] === '--source' && args[i + 1]) options.source = args[++i];
-        else throw new Error('Usage: --source PATH [--check]');
+        else if (args[i] === '--build-revision' && args[i + 1]) buildRevision = args[++i];
+        else throw new Error('Usage: --source PATH [--check | --build-revision FULL_SHA]');
     }
-    importLearning(options).then(result => console.log(JSON.stringify(result))).catch(error => { console.error(error.message); process.exitCode = 1; });
+    if (buildRevision) {
+        if (options.check || !/^[a-f0-9]{40}$/.test(buildRevision)) throw new Error('Expected a full guide commit SHA for the build');
+        options.settings = { ...config, revision: buildRevision };
+        options.prune = true;
+    }
+    try {
+        const result = await importLearning(options);
+        if (buildRevision) {
+            await fs.writeFile(path.join(root, '_data/chalisa-learning.json'), JSON.stringify(options.settings, null, 2) + '\n');
+        }
+        console.log(JSON.stringify(result));
+    } catch (error) {
+        console.error(error.message);
+        process.exitCode = 1;
+    }
 }
